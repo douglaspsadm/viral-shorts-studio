@@ -1,0 +1,116 @@
+name: Render & Upload YouTube Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_path:
+        description: "Caminho do project.json (ex: projects/roblox-01/project.json)"
+        required: true
+        default: "examples/exemplo-short-curiosidade/project.json"
+      privacy:
+        description: "Privacidade no YouTube"
+        required: true
+        default: "private"
+        type: choice
+        options:
+          - private
+          - unlisted
+          - public
+      publish_at:
+        description: "Agendamento UTC opcional (ex: 2026-12-05T21:00:00Z)"
+        required: false
+        default: ""
+      upload:
+        description: "Subir para o YouTube após renderizar?"
+        required: true
+        default: true
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - "projects/**/project.json"
+
+jobs:
+  render-and-upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar FFmpeg e dependências Python
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+
+      - name: Resolver project.json alvo
+        id: target
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            PROJECT_PATH="${{ inputs.project_path }}"
+          else
+            PROJECT_PATH=$(git diff-tree --no-commit-id --name-only -r "${{ github.sha }}" | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
+            if [ -z "$PROJECT_PATH" ]; then
+              PROJECT_PATH="examples/exemplo-short-curiosidade/project.json"
+            fi
+          fi
+          SLUG=$(basename "$(dirname "$PROJECT_PATH")")
+          echo "project_path=$PROJECT_PATH" >> "$GITHUB_OUTPUT"
+          echo "output_mp4=output/${SLUG}.mp4" >> "$GITHUB_OUTPUT"
+          echo "Target: $PROJECT_PATH -> output/${SLUG}.mp4"
+
+      - name: Validar e renderizar Short localmente (zero créditos OpenArt)
+        run: |
+          python3 scripts/render_short.py \
+            --project "${{ steps.target.outputs.project_path }}" \
+            --validate-only
+          python3 scripts/render_short.py \
+            --project "${{ steps.target.outputs.project_path }}" \
+            --output "${{ steps.target.outputs.output_mp4 }}"
+
+      - name: Salvar vídeo renderizado nos Artifacts (para revisão)
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-renderizado
+          path: ${{ steps.target.outputs.output_mp4 }}
+          retention-days: 14
+
+      - name: Upload automático para YouTube Shorts
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.upload == true) }}
+        env:
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          if [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_TOKEN" ]; then
+            echo "::notice::Secrets YOUTUBE_CLIENT_SECRET ou YOUTUBE_TOKEN ainda não configurados. Upload pulado (vídeo disponível nos Artifacts)."
+            exit 0
+          fi
+
+          mkdir -p credentials
+          printf '%s' "$YOUTUBE_CLIENT_SECRET" > credentials/client_secret.json
+          printf '%s' "$YOUTUBE_TOKEN" > credentials/youtube_token.json
+
+          PRIVACY="${{ inputs.privacy || 'private' }}"
+          PUBLISH_AT="${{ inputs.publish_at || '' }}"
+
+          CMD=(python3 scripts/upload_youtube.py
+            --video "${{ steps.target.outputs.output_mp4 }}"
+            --project "${{ steps.target.outputs.project_path }}"
+            --privacy "$PRIVACY")
+
+          if [ -n "$PUBLISH_AT" ]; then
+            CMD+=(--publish-at "$PUBLISH_AT")
+          fi
+
+          "${CMD[@]}"
+          rm -rf credentials

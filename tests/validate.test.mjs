@@ -33,6 +33,7 @@ test('todas as 15 skills existem e possuem SKILL.md com frontmatter válido', ()
     'ugc',
     'video-resize',
     'youtube-shorts-uploader',
+    'youtube-trend-hunter',
   ];
 
   const found = fs
@@ -49,6 +50,15 @@ test('todas as 15 skills existem e possuem SKILL.md com frontmatter válido', ()
     const content = fs.readFileSync(skillFile, 'utf8');
     assert.match(content, /^---\s*\n[\s\S]*?name:\s*.+\n[\s\S]*?description:\s*.+\n[\s\S]*?---/m);
   }
+
+  assert.ok(
+    fs.existsSync(path.join(ROOT, '.agents', 'agents', 'pesquisador-tendencias-shorts.md')),
+    'Falta agente pesquisador-tendencias-shorts.md'
+  );
+  assert.ok(
+    fs.existsSync(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml')),
+    'Falta workflow render-and-upload.yml'
+  );
 });
 
 test('nenhuma skill referencia servidor pago da OpenArt (.mcp.json ausente e openart-execution.md removido)', () => {

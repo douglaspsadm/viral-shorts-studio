@@ -97,8 +97,8 @@ def upload_video(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Upload automático de YouTube Shorts via YouTube Data API v3.")
-    parser.add_argument("--video", required=True, help="Caminho do arquivo .mp4 renderizado")
-    parser.add_argument("--project", required=True, help="Caminho do project.json com metadados")
+    parser.add_argument("--video", required=False, help="Caminho do arquivo .mp4 renderizado")
+    parser.add_argument("--project", required=False, help="Caminho do project.json com metadados")
     parser.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
     parser.add_argument("--publish-at", default=None, help="Data/hora ISO-8601 UTC para agendamento (ex: 2026-12-05T21:00:00Z)")
     parser.add_argument("--client-secret", default="credentials/client_secret.json")
