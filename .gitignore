@@ -1,0 +1,27 @@
+# Credenciais OAuth do YouTube (NUNCA commitar!)
+credentials/
+client_secret*.json
+youtube_token.json
+.env
+.env.*
+
+# Saídas de renderização e temporários
+output/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.ass
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# Performance stack caches
+graphify-out/
+.context-mode/
+.DS_Store

@@ -1,0 +1,60 @@
+{
+  "title": "O Truque Psicológico dos 3 Segundos Que Prende Qualquer Pessoa",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+8%",
+  "reference_notes": {
+    "source_format": "Short viral de curiosidade com legenda centralizada em amarelo e cortes a cada 3 segundos",
+    "hook_type": "Quebra de padrão + curiosidade imediata"
+  },
+  "scenes": [
+    {
+      "narration": "Você decide em menos de três segundos se vai assistir a um vídeo ou passar direto.",
+      "caption": "3 SEGUNDOS DECIDEM TUDO",
+      "visual_prompt": "Close-up cinematográfico vertical 9:16 de um cronômetro neon marcando 00:03 com fundo escuro dramático",
+      "motion": "zoom_in",
+      "bg_color": "#0F172A"
+    },
+    {
+      "narration": "E os maiores canais de Shorts usam um truque simples logo na primeira frase.",
+      "caption": "O TRUQUE DOS MAIORES CANAIS",
+      "visual_prompt": "Tela vertical 9:16 com gráficos de retenção subindo rapidamente em luz ciano e dourada, estilo editorial moderno",
+      "motion": "pan_right",
+      "bg_color": "#1E1B4B"
+    },
+    {
+      "narration": "Eles nunca começam dizendo oi pessoal. Eles abrem uma pergunta na sua cabeça que o cérebro precisa fechar.",
+      "caption": "NUNCA DIGA OI PESSOAL",
+      "visual_prompt": "Ilustração vertical 9:16 minimalista de um cérebro iluminado com uma peça de quebra-cabeça faltando",
+      "motion": "zoom_out",
+      "bg_color": "#172554"
+    },
+    {
+      "narration": "Na psicologia, isso se chama Efeito Zeigarnik: sua mente odeia deixar uma história pela metade.",
+      "caption": "EFEITO ZEIGARNIK",
+      "visual_prompt": "Retrato estilizado vertical 9:16 em alto contraste com luz lateral quente, clima de documentário viral",
+      "motion": "zoom_in",
+      "bg_color": "#31102F"
+    },
+    {
+      "narration": "E se o final do vídeo conectar direto com o começo, você assiste duas vezes sem perceber. Porque...",
+      "caption": "O LOOP INVISÍVEL",
+      "visual_prompt": "Símbolo de infinito luminoso girando suavemente em fundo escuro 9:16, estética tech clean",
+      "motion": "pan_left",
+      "bg_color": "#111827"
+    }
+  ],
+  "youtube": {
+    "title": "O Truque Psicológico dos 3 Segundos nos Shorts",
+    "description": "Entenda como o Efeito Zeigarnik e o loop narrativo fazem um vídeo prender a atenção até o último segundo.\n\n#Shorts #Curiosidades #Psicologia #CriacaoDeConteudo",
+    "tags": [
+      "shorts",
+      "psicologia",
+      "curiosidades",
+      "efeito zeigarnik",
+      "videos virais"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false
+  }
+}
