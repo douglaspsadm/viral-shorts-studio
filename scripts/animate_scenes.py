@@ -40,9 +40,16 @@ def _extract_video_path(result: Any) -> Path | None:
 
 
 def _call_zerogpu_space(space_id: str, img_path: Path, prompt: str, hf_token: str) -> Path | None:
+    import inspect
     from gradio_client import Client, handle_file  # type: ignore
 
-    client = Client(space_id, hf_token=hf_token)
+    sig = inspect.signature(Client.__init__)
+    if "token" in sig.parameters:
+        client = Client(space_id, token=hf_token)
+    elif "hf_token" in sig.parameters:
+        client = Client(space_id, hf_token=hf_token)
+    else:
+        client = Client(space_id)
     api = client.view_api(return_format="dict")
     named = api.get("named_endpoints", {})
 
