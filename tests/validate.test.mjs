@@ -128,3 +128,27 @@ test('upload_youtube.py executa --dry-run e suporta --auth-only', () => {
   assert.match(payload.body.snippet.title + payload.body.snippet.description, /#Shorts/);
   assert.equal(typeof payload.body.status.selfDeclaredMadeForKids, 'boolean');
 });
+
+test('projetos reais com status "ready" passam em --strict e upload --dry-run', () => {
+  const projectsDir = path.join(ROOT, 'projects');
+  if (!fs.existsSync(projectsDir)) return;
+
+  for (const entry of fs.readdirSync(projectsDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const projFile = path.join(projectsDir, entry.name, 'project.json');
+    if (!fs.existsSync(projFile)) continue;
+
+    const data = JSON.parse(readText(projFile));
+    if (data.status !== 'ready') continue;
+
+    const valOut = run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', projFile, '--validate-only', '--strict']);
+    assert.match(valOut, /\[ok\] Manifesto válido/);
+
+    const dryOut = run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--project', projFile, '--dry-run']);
+    const payload = JSON.parse(dryOut);
+    assert.equal(payload.ok, true);
+    assert.equal(payload.dry_run, true);
+    assert.equal(typeof payload.body.status.selfDeclaredMadeForKids, 'boolean');
+  }
+});
+
