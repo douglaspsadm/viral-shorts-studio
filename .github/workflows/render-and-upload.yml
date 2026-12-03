@@ -40,6 +40,8 @@ jobs:
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Configurar Python 3.12
         uses: actions/setup-python@v5
@@ -59,7 +61,10 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
           else
-            PROJECT_PATH=$(git diff-tree --no-commit-id --name-only -r "${{ github.sha }}" | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
+            PROJECT_PATH=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
+            if [ -z "$PROJECT_PATH" ]; then
+              PROJECT_PATH=$(ls -t projects/*/project.json 2>/dev/null | head -n 1 || true)
+            fi
             if [ -z "$PROJECT_PATH" ]; then
               PROJECT_PATH="examples/exemplo-short-curiosidade/project.json"
             fi
