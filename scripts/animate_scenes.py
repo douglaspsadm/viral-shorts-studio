@@ -157,11 +157,21 @@ def main() -> int:
         default=os.environ.get("HF_ZEROGPU_SPACES", ",".join(DEFAULT_SPACES)),
         help="Lista de Spaces separados por vírgula",
     )
+    parser.add_argument(
+        "--token-file",
+        default="credentials/hf_token.txt",
+        help="Arquivo local contendo o HF_TOKEN (fallback quando HF_TOKEN não está no ambiente)",
+    )
     args = parser.parse_args()
 
     hf_token = os.environ.get("HF_TOKEN", "").strip()
     if not hf_token:
-        print("[aviso] HF_TOKEN não definido; mantendo imagens originais com Ken Burns.")
+        tf = Path(args.token_file)
+        if tf.exists():
+            hf_token = tf.read_text(encoding="utf-8").strip()
+
+    if not hf_token:
+        print(f"[aviso] HF_TOKEN não definido (nem em {args.token_file}); mantendo imagens originais com Ken Burns.")
         Path(args.out_project).write_text(Path(args.project).read_text(encoding="utf-8"), encoding="utf-8")
         return 0
 
