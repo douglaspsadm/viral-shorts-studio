@@ -154,11 +154,12 @@ async def synthesize_edge_tts(
     text: str,
     voice: str,
     out_mp3: Path,
-    rate: str = "+2%",
+    rate: str = "+0%",
+    pitch: str = "+0Hz",
 ) -> list[tuple[float, float, str]]:
     import edge_tts  # type: ignore
 
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
+    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
     timings: list[tuple[float, float, str]] = []
     with out_mp3.open("wb") as f:
         async for chunk in communicate.stream():
@@ -180,12 +181,13 @@ def synthesize_audio(
     out_audio: Path,
     engine: str,
     rate: str,
+    pitch: str,
     fallback_sec: float,
 ) -> tuple[float, list[tuple[float, float, str]]]:
     if engine == "edge":
         try:
             mp3_tmp = out_audio.with_suffix(".mp3")
-            timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate))
+            timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate, pitch=pitch))
             run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), "-c:a", "aac", "-b:a", "192k", str(out_audio)])
             dur = probe_duration(out_audio)
             if not timings:
@@ -225,6 +227,7 @@ def synthesize_audio(
 
 def render_scene_clip(
     image_path: Path | None,
+    video_path: Path | None,
     duration: float,
     motion: str,
     bg_color: str,
@@ -232,7 +235,31 @@ def render_scene_clip(
     fps: int = 30,
 ) -> None:
     frames = max(1, int(math.ceil(duration * fps)))
-    if image_path and image_path.exists():
+    if video_path and video_path.exists():
+        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={fps},format=yuv420p"
+        run_cmd(
+            [
+                "ffmpeg",
+                "-y",
+                "-stream_loop",
+                "-1",
+                "-i",
+                str(video_path),
+                "-t",
+                f"{duration:.3f}",
+                "-an",
+                "-vf",
+                vf,
+                "-c:v",
+                "libx264",
+                "-preset",
+                "veryfast",
+                "-pix_fmt",
+                "yuv420p",
+                str(out_mp4),
+            ]
+        )
+    elif image_path and image_path.exists():
         if motion == "zoom_out":
             zp = f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
         elif motion == "pan_left":
@@ -296,7 +323,8 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
         raise RuntimeError("FFmpeg/ffprobe não encontrados no PATH. Instale com: sudo apt-get install -y ffmpeg")
 
     voice = data.get("voice", "pt-BR-AntonioNeural")
-    rate = data.get("voice_rate", "+5%")
+    rate = data.get("voice_rate", "+0%")
+    pitch = data.get("voice_pitch", "+0Hz")
     project_dir = project_path.parent
     palette = ["#0F172A", "#1E1B4B", "#172554", "#1F2937", "#31102F", "#111827"]
 
@@ -315,13 +343,15 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
             est_sec = float(scene.get("duration_sec") or max(2.5, len(narration.split()) / 2.6))
 
             audio_path = tmp_dir / f"scene_{idx:02d}.m4a"
-            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, est_sec)
+            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, pitch, est_sec)
 
             img_rel = scene.get("image")
+            vid_rel = scene.get("video")
             img_path = (project_dir / img_rel).resolve() if img_rel else None
+            vid_path = (project_dir / vid_rel).resolve() if vid_rel else None
             clip_path = tmp_dir / f"scene_{idx:02d}.mp4"
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
-            render_scene_clip(img_path, dur, motion, bg, clip_path)
+            render_scene_clip(img_path, vid_path, dur, motion, bg, clip_path)
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
