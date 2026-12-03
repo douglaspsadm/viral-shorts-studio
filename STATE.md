@@ -27,6 +27,7 @@
 - `node --test tests/validate.test.mjs` — 9 testes (skills, links, sobras OpenArt, `--validate-only`,
   `--strict`, `--dry-run` e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
-## Pendências
-- Revogar e gerar de novo as credenciais Google (`YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`) e Hugging Face (`HF_TOKEN`).
-- Primeiro upload real de `roblox-3-palavras` (`status: "ready"`) como `private` para conferir no YouTube Studio.
+## Fila / Pendências
+- Fila pronta (`status: "ready"` sem `upload.json`): `projects/roblox-casa-encolhe/` (48.6s, 6 cenas, validado `--strict`).
+- Publicado: `projects/roblox-3-palavras/` (`upload.json` registrado).
+- Opcional: adicionar trilhas livres de direitos (`.mp3` da YouTube Audio Library) em `assets/bgm/` (`suspense.mp3`, `epico.mp3`, `comedia.mp3`).

@@ -1,0 +1,70 @@
+{
+  "title": "A Casa Que Encolhe Toda Vez Que Você Mente",
+  "status": "ready",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção com Twist de Justiça Poética",
+    "hook_type": "Consequência primeiro — bilionário preso numa caixa por causa de uma única mentira"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O bilionário mentiu uma única vez e ficou preso numa caixa.",
+      "caption": "PRESO NUMA CAIXA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast lighting, rich arrogant Roblox billionaire avatar wearing a shiny purple suit and golden crown trapped squished inside a tiny wooden box-sized house in the middle of a sunny suburban Roblox street, shocked expression, cinematic angle, centered main subject, no text, no watermark",
+      "motion": "zoom_in"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nesse servidor do Roblox, toda mentira faz sua casa diminuir pela metade. Quem conta a verdade ganha uma mansão gigante.",
+      "caption": "MENTIU, A CASA ENCOLHE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant sunny lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing centered on a suburban sidewalk looking up in amazement at a massive glowing white modern mansion right next to a tiny shrinking red house with glowing red magical particles around it, no text, no watermark",
+      "motion": "pan_right"
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O dono do condomínio tinha o maior palácio do mapa. Ele pagava os moradores para mentirem no lugar dele e nunca perdia.",
+      "caption": "O PALÁCIO DO BILIONÁRIO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, golden sunset lighting, arrogant Roblox billionaire avatar wearing shiny purple suit, gold chain and golden crown laughing smugly on the white marble balcony of a gigantic golden mansion palace, tossing green cash bills down to nervous blocky Roblox neighbors standing below, centered composition, no text, no watermark",
+      "motion": "zoom_out"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Até que ele me acusou ao vivo de roubar seu cofre. Se eu negasse nervoso, ninguém acreditaria. Mas eu percebi uma brecha.",
+      "caption": "ACUSADO AO VIVO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, tense dramatic lighting on a sunny Roblox town plaza, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack surrounded by TV news cameras while the arrogant billionaire avatar in shiny purple suit and golden crown points an accusing finger angrily at him, centered framing, no text, no watermark",
+      "motion": "pan_left"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu sorri para a câmera e perguntei bem alto: você já trapaceou neste servidor? Ele riu e respondeu no microfone: nunca na vida.",
+      "caption": "NUNCA NA VIDA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast close-up, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack smiling calmly holding a black microphone toward the arrogant billionaire avatar in shiny purple suit and golden crown who is laughing confidently into the mic, glowing red lightning warning aura starting around the giant palace in the background, no text, no watermark",
+      "motion": "zoom_in"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O palácio encolheu tanto que virou uma caixa de sapato em cima dele. E o servidor ainda transferiu o terreno para mim.",
+      "caption": "VIROU UMA CAIXA DE SAPATO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny comedic justice lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing proudly smiling holding a shiny golden house key in front of a massive glowing white mansion, while on the front lawn beside him the billionaire avatar in shiny purple suit and golden crown peeks angrily out of a tiny wooden shoebox-sized house, centered composition, no text, no watermark",
+      "motion": "static"
+    }
+  ],
+  "youtube": {
+    "title": "A Casa Que Encolhe Toda Vez Que Você Mente 😱 #roblox #shorts",
+    "description": "Nesse servidor do Roblox, toda mentira faz sua casa diminuir pela metade... até o bilionário cair na própria armadilha ao vivo!\n\nVocê sobreviveria um dia inteiro nesse servidor sem mentir? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
