@@ -20,6 +20,7 @@ Este repositório é uma fábrica **100% local e gratuita (zero créditos OpenAr
 
 | Pedido do Usuário | Skill Principal | Apoio |
 | --- | --- | --- |
+| Analisar vídeo viral completo (URL do YouTube Shorts ou `.mp4`) e criar história original semelhante | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py`, `shot-plan`, `hook-variants` |
 | Pesquisar Shorts mais virais do momento no YouTube para decidir nicho/canal | `youtube-trend-hunter` (`pesquisador-tendencias-shorts`) | `scripts/research_shorts.py` |
 | Mandar print de um Short viral para criar versão semelhante narrada | `shorts-from-screenshot` | `shot-plan`, `hook-variants`, `performance-ads` |
 | Renderizar o `.mp4` vertical `1080x1920` narrado e legendado sem créditos | `local-shorts-render` | `scripts/render_short.py` |

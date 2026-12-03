@@ -20,6 +20,7 @@ test('todas as 15 skills existem e possuem SKILL.md com frontmatter válido', ()
   const expectedSkills = [
     'ad-remake',
     'ad-variation',
+    'analyze-viral-video',
     'hook-variants',
     'local-shorts-render',
     'perf-stack',
@@ -56,9 +57,20 @@ test('todas as 15 skills existem e possuem SKILL.md com frontmatter válido', ()
     'Falta agente pesquisador-tendencias-shorts.md'
   );
   assert.ok(
+    fs.existsSync(path.join(ROOT, '.agents', 'agents', 'analisador-videos-virais.md')),
+    'Falta agente analisador-videos-virais.md'
+  );
+  assert.ok(
     fs.existsSync(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml')),
     'Falta workflow render-and-upload.yml'
   );
+  const analyzeHelp = execFileSync(
+    'python3',
+    [path.join(ROOT, 'scripts', 'analyze_video.py'), '--help'],
+    { encoding: 'utf8' }
+  );
+  assert.match(analyzeHelp, /--url/);
+  assert.match(analyzeHelp, /--video/);
 });
 
 test('nenhuma skill referencia servidor pago da OpenArt (.mcp.json ausente e openart-execution.md removido)', () => {
