@@ -1,31 +1,31 @@
 # AGENTS.md — Guia de Agentes (`viral-shorts-studio`)
 
-Este repositório é uma fábrica **100% local e gratuita (zero créditos OpenArt)** para criar YouTube Shorts virais narrados a partir de prints de referência, renderizar em `9:16` com TTS neural + FFmpeg e publicar automaticamente via YouTube Data API v3.
+Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → `project.json` → imagens → render
+`9:16` (edge-tts + FFmpeg) → fila → publicação automática pelo GitHub Actions.
 
-## 1. Regra de Ouro: ZERO Servidor OpenArt / ZERO Créditos Pagos
+## 1. Regras fixas
+- **NUNCA** conecte `https://mcp.openart.ai/mcp` nem chame ferramentas `openart_*`. As skills adaptadas de
+  `OpenArt-AI/skills` (licença MIT em `THIRD_PARTY_LICENSES/OPENART-SKILLS-MIT.txt`) foram reescritas para o
+  fluxo local; as que não servem ao canal estão em `_arquivo/` e não devem ser usadas.
+- Agente **não publica**: quem sobe vídeo é o workflow `.github/workflows/render-and-upload.yml` (cron diário).
+- Nunca leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 
-- **NUNCA** conecte `https://mcp.openart.ai/mcp` nem chame ferramentas `openart_*`.
-- Todas as 11 skills vindas de `OpenArt-AI/skills` (licença MIT em `THIRD_PARTY_LICENSES/OPENART-SKILLS-MIT.txt`) foram **desacopladas** e redirecionadas para `references/local-execution.md`.
-- Toda geração de áudio, legendas, montagem vertical `1080x1920` e upload usa ferramentas locais/gratuitas (`scripts/render_short.py`, `edge-tts`/`piper`, `ffmpeg`, `scripts/upload_youtube.py`).
+## 2. Início e fim de sessão
+1. Leia `STATE.md` primeiro.
+2. Ao terminar mudanças de código ou skills: `node --test tests/validate.test.mjs` e atualize `STATE.md`.
+3. Commit + push só quando houver mudança pronta. Push em `projects/**/project.json` dispara um render de
+   conferência no Actions (não sobe vídeo).
+4. `perf-stack` é opcional: use as ferramentas dela só se já estiverem instaladas (o setup é para Linux).
 
-## 2. Performance Stack Obrigatória (`perf-stack`)
-
-1. **Retomada rápida:** leia `STATE.md` primeiro ao iniciar qualquer sessão.
-2. **Ferramentas:** garanta `rtk`, `graphify`, `context-mode` e `headroom` via `bash scripts/setup-perf-tools.sh` quando necessário.
-3. **Ponytail:** mudanças mínimas, diretas e completas, sem over-engineering.
-4. **RTK:** prefixe comandos ruidosos (`git status`, `git diff`, `git log`, `ls`) com `rtk` quando disponível.
-5. **Validação e Git:** rode `node --test tests/validate.test.mjs`, atualize `STATE.md` e faça commit + push antes de encerrar.
-
-## 3. Roteamento de Skills (`.agents/skills/`)
-
-| Pedido do Usuário | Skill Principal | Apoio |
+## 3. Roteamento
+| Pedido | Agente / Skill principal | Apoio |
 | --- | --- | --- |
-| Analisar vídeo viral completo (URL do YouTube Shorts ou `.mp4`) e criar história original semelhante | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py`, `shot-plan`, `ganchos-shorts` |
-| Pesquisar Shorts mais virais do momento no YouTube para decidir nicho/canal | `youtube-trend-hunter` (`pesquisador-tendencias-shorts`) | `scripts/research_shorts.py` |
-| Mandar print de um Short viral para criar versão semelhante narrada | `shorts-from-screenshot` | `shot-plan`, `ganchos-shorts` |
-| Renderizar o `.mp4` vertical `1080x1920` narrado e legendado sem créditos | `local-shorts-render` | `scripts/render_short.py` |
-| Subir/agendar automaticamente no YouTube Shorts | `youtube-shorts-uploader` | `scripts/upload_youtube.py` |
-| Criar e escolher o gancho (primeiros 3 segundos) | `ganchos-shorts` | `shorts-from-screenshot` |
-| Planejar storytelling, curiosidades, comédia ou drama curto | `shot-plan` | `ganchos-shorts` |
-| Adaptar vídeo existente para 9:16 ou outro formato | `video-resize` | `local-shorts-render` |
-
+| Produzir Shorts sozinho, do zero até a fila | `produtor-shorts-autonomo` | todas abaixo |
+| Pesquisar Shorts em alta para escolher nicho | `youtube-trend-hunter` (`pesquisador-tendencias-shorts`) | `scripts/research_shorts.py` |
+| Analisar vídeo viral (URL ou `.mp4`) e criar história original | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py`, `shot-plan`, `ganchos-shorts` |
+| Criar Short a partir de um print | `shorts-from-screenshot` | `shot-plan`, `ganchos-shorts` |
+| Planejar roteiro, cenas e `project.json` | `shot-plan` | `ganchos-shorts` |
+| Criar e escolher o gancho (0-3 s) | `ganchos-shorts` | `shot-plan` |
+| Renderizar ou conferir o `.mp4` | `local-shorts-render` | `scripts/render_short.py` |
+| Metadados e publicação | `youtube-shorts-uploader` | workflow / `scripts/upload_youtube.py` |
+| Mudar a proporção de um vídeo pronto | `video-resize` | FFmpeg |

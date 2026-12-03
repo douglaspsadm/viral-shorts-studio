@@ -1,37 +1,33 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
-- **Repositório:** `douglaspsadm/viral-shorts-studio` (**PRIVADO**)
-- **Objetivo:** Fábrica local e gratuita (zero créditos OpenArt) para pesquisar tendências, transformar prints de YouTube Shorts virais em vídeos semelhantes narrados em PT-BR e subir automaticamente no YouTube via GitHub Actions + Secrets.
-- **Data da última atualização:** 2026-12-02
+- **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
+- **Última atualização:** 2026-12-03
 
-## O Que Já Foi Implementado
+## Fluxo atual
+1. **Produção (máquina local, Antigravity):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
+   `projects/<slug>/project.json`, imagens (ferramenta de imagem do ambiente), render `--strict` e marca
+   `"status": "ready"`. Commit só de `projects/<slug>/`.
+2. **Publicação (GitHub Actions):** cron diário 20:00 UTC (17h Brasília) pega o próximo projeto `ready` sem
+   `upload.json`, renderiza com `--strict`, sobe via YouTube Data API e commita `upload.json`.
+   Push em `project.json` só renderiza para conferência. Dispatch manual permite escolher projeto, privacidade,
+   agendamento, animação (HF ZeroGPU) e upload.
 
-1. **11 Skills da OpenArt Separadas e Desacopladas do Servidor MCP (`THIRD_PARTY_LICENSES/OPENART-SKILLS-MIT.txt`):**
-   - `.agents/skills/shot-plan`, `hook-variants`, `talking-head`, `ugc`, `pgc`, `tvc`, `performance-ads`, `ad-variation`, `ad-remake`, `product-listing-video`, `video-resize`.
-   - Todas tiveram `.mcp.json` removido e `references/openart-execution.md` substituído por `references/local-execution.md`.
-2. **5 Novas Skills + 2 Agentes Especializados:**
-   - `.agents/skills/shorts-from-screenshot/SKILL.md`
-   - `.agents/skills/analyze-viral-video/SKILL.md`
-   - `.agents/skills/local-shorts-render/SKILL.md`
-   - `.agents/skills/youtube-shorts-uploader/SKILL.md`
-   - `.agents/skills/youtube-trend-hunter/SKILL.md`
-   - `.agents/agents/pesquisador-tendencias-shorts.md`
-   - `.agents/agents/analisador-videos-virais.md`
-3. **Pipeline Local & Automação GitHub Actions:**
-   - `scripts/render_short.py`: narração PT-BR (`edge-tts` + fallback offline), legendas `.ass` e FFmpeg `1080x1920`.
-   - `scripts/upload_youtube.py`: upload oficial via YouTube Data API v3 (`--auth-only`, `--dry-run`, `--privacy`, `--publish-at`).
-   - `scripts/research_shorts.py`: pesquisa YouTube Shorts virais por nicho.
-   - `scripts/analyze_video.py`: analisa vídeos completos (URLs do YouTube Shorts, `.mp4` locais com extração de keyframes e ritmo de transcrição).
-   - `.github/workflows/render-and-upload.yml`: renderiza na nuvem do GitHub e sobe automaticamente usando `YOUTUBE_CLIENT_SECRET` e `YOUTUBE_TOKEN` nos GitHub Secrets.
-4. **Documentação & Testes:**
-   - `README.md`, `docs/ARQUITETURA-SHORTS-VIRAIS.md`, `docs/GUIA-PASSO-A-PASSO.md`, `tests/validate.test.mjs`.
+## Componentes
+- Skills ativas (9): `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`, `perf-stack`,
+  `shorts-from-screenshot`, `shot-plan`, `video-resize`, `youtube-shorts-uploader`, `youtube-trend-hunter`.
+- Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
+- Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
+- Scripts: `render_short.py` (`--strict`, `.render.json`), `upload_youtube.py` (env vars, `upload.json`
+  anti-duplicidade, `made_for_kids` obrigatório), `animate_scenes.py` (opcional, HF ZeroGPU),
+  `research_shorts.py`, `analyze_video.py` (legendas via yt-dlp).
+- Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `HF_TOKEN` (opcional).
 
-## Validações Executadas
+## Validação
+- `node --test tests/validate.test.mjs` — 8 testes (skills, links, sobras OpenArt, `--validate-only`,
+  `--strict`, `--dry-run`). Compatível com Windows.
 
-- `node --test tests/validate.test.mjs` — valida ausência de chamadas OpenArt MCP, integridade das 15 skills, validação do `project.json` via `render_short.py --validate-only` e simulação do `upload_youtube.py --dry-run`.
-
-## Próximos Passos Sugeridos
-
-1. Enviar o primeiro print de um YouTube Short de referência para gerar o primeiro `projects/<slug>/project.json` com a skill `shorts-from-screenshot`.
-2. Configurar `credentials/client_secret.json` no Google Cloud Console (YouTube Data API v3) para ativar o upload automático no canal.
-3. Opcionalmente plugar um gerador de imagens gratuito/local (ex.: ComfyUI + Flux local ou API gratuita) no `scripts/render_short.py` para gerar automaticamente as imagens de `visual_prompt` antes do render.
+## Pendências
+- Revogar e gerar de novo as credenciais Google e Hugging Face (vazaram em consolidado antigo).
+- App OAuth em "Em produção" (em "Testando" o token expira em 7 dias).
+- Definir `made_for_kids` e `status` do projeto `roblox-3-palavras`.
+- Primeiro upload real como `private` para conferir no YouTube Studio.

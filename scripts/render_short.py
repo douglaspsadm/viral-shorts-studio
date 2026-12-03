@@ -59,18 +59,22 @@ def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
     return (project_dir / str(rel).replace("\\", "/")).resolve()
 
 
-def check_assets(data: dict[str, Any], project_dir: Path) -> list[str]:
+def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | None = None) -> list[str]:
+    """Retorna só os problemas FATAIS. Clipe animado ausente com imagem válida vira aviso
+    (o render usa Ken Burns na imagem) - é o caso normal no GitHub Actions, onde *.mp4 não é versionado."""
     missing: list[str] = []
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         img = resolve_asset(project_dir, scene.get("image"))
         vid = resolve_asset(project_dir, scene.get("video"))
+        img_ok = img is not None and img.exists()
+        vid_ok = vid is not None and vid.exists()
         if img is None and vid is None:
             missing.append(f"Cena {idx}: sem 'image' nem 'video' (viraria fundo liso)")
-        # Vídeo tem prioridade; a imagem só é obrigatória se não houver vídeo válido.
-        if vid is not None and not vid.exists():
-            missing.append(f"Cena {idx}: 'video' não encontrado -> {vid}")
-        if img is not None and not img.exists() and not (vid and vid.exists()):
-            missing.append(f"Cena {idx}: 'image' não encontrado -> {img}")
+        elif not img_ok and not vid_ok:
+            alvo = img if img is not None else vid
+            missing.append(f"Cena {idx}: nenhum asset encontrado -> {alvo}")
+        elif vid is not None and not vid_ok and warnings is not None:
+            warnings.append(f"Cena {idx}: clipe animado ausente ({vid.name}); usando a imagem com Ken Burns")
     bgm = resolve_asset(project_dir, data.get("bgm"))
     if bgm is not None and not bgm.exists():
         missing.append(f"bgm não encontrado -> {bgm}")
@@ -331,7 +335,10 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
         )
 
     project_dir = project_path.parent
-    missing = check_assets(data, project_dir)
+    warnings: list[str] = []
+    missing = check_assets(data, project_dir, warnings)
+    for w in warnings:
+        print(f"[aviso] {w}", file=sys.stderr)
     if missing:
         msg = "Assets ausentes:\n- " + "\n- ".join(missing)
         if strict:
@@ -428,6 +435,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
         "duration_sec": round(final_dur, 2),
         "scenes": len(data["scenes"]),
         "missing_assets": missing,
+        "warnings": warnings,
     }
     # Sidecar para o agente/workflow ler sem precisar parsear stdout.
     output_path.with_suffix(".render.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

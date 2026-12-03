@@ -1,79 +1,78 @@
 # Guia Passo a Passo — Conta Nova até Upload Automático via GitHub
 
-Este guia explica **tudo do zero** para você criar a conta, gerar as credenciais gratuitas do YouTube e deixar o **repositório privado no GitHub** renderizando e subindo seus Shorts automaticamente (custo R\$ 0,00).
+Como criar o canal, gerar as credenciais do YouTube e deixar o repositório **privado** no GitHub publicando os
+Shorts sozinho.
 
 ---
 
-## Passo 1 — Criar a Conta Google e o Canal do YouTube
+## Passo 1 — Conta Google e canal do YouTube
 
-1. Crie uma **conta Google nova** exclusiva para o seu projeto de canais (ex.: `seuprojeto.shorts@gmail.com`).
-2. Acesse o [YouTube](https://www.youtube.com/) logado nessa conta e crie o **canal** (pode escolher o nome provisório e ajustar depois).
-3. **Obrigatório (libera uploads e evita travas):**
-   - Entre no [YouTube Studio](https://studio.youtube.com/).
-   - Vá em **Configurações (engrenagem) → Canal → Qualificação para recursos**.
-   - Ative os **Recursos intermediários** confirmando seu **número de telefone via SMS**.
-4. **Dica de aquecimento:** nos primeiros 2 a 3 dias de conta nova, assista a alguns Shorts do seu nicho e faça 1–2 uploads por dia (não suba 10 vídeos no mesmo minuto em conta recém-criada).
+1. Crie uma **conta Google exclusiva** para o projeto.
+2. Entre no [YouTube](https://www.youtube.com/) com essa conta e crie o **canal**.
+3. **Obrigatório:** no [YouTube Studio](https://studio.youtube.com/), vá em **Configurações → Canal →
+   Qualificação para recursos** e ative os **Recursos intermediários** confirmando o telefone por SMS.
+4. Nos primeiros dias, publique pouco (1 a 2 vídeos por dia).
 
 ---
 
-## Passo 2 — Criar as Credenciais Gratuitas no Google Cloud (10.000 unidades/dia grátis)
+## Passo 2 — Credenciais no Google Cloud
 
-1. Acesse o [Google Cloud Console](https://console.cloud.google.com/) usando a **mesma conta Google** do canal.
-2. No topo, clique em **Selecionar projeto → Novo projeto** (nome: `viral-shorts-studio`) e crie.
-3. No menu lateral: **APIs e Serviços → Biblioteca** → pesquise **`YouTube Data API v3`** → clique em **Ativar**.
-4. Vá em **APIs e Serviços → Tela de permissão OAuth** (ou *Google Auth Platform*):
-   - Tipo de usuário: **Externo (External)** → Criar.
-   - Preencha o nome do app (`Viral Shorts Studio`) e seu e-mail.
-   - Em **Escopos**, adicione: `https://www.googleapis.com/auth/youtube.upload`.
-   - Em **Público-alvo / Usuários de teste (Test users)**, adicione o **e-mail da sua conta Google do canal** *(obrigatório enquanto o app estiver em modo "Testando", senão dá erro `403 access_denied`)*.
-5. Vá em **APIs e Serviços → Credenciais → Criar credenciais → ID do cliente OAuth**:
-   - Tipo de aplicativo: **App para computador (Desktop app)**.
-   - Clique em **Criar** e depois em **Fazer download do JSON**.
-   - Renomeie o arquivo baixado para `client_secret.json`.
+1. No [Google Cloud Console](https://console.cloud.google.com/), com a **mesma conta** do canal, crie o projeto
+   `viral-shorts-studio`.
+2. **APIs e Serviços → Biblioteca** → `YouTube Data API v3` → **Ativar**.
+3. **Google Auth Platform** (tela de permissão OAuth):
+   - Tipo de usuário: **Externo**.
+   - Nome do app e seu e-mail.
+   - Escopo: `https://www.googleapis.com/auth/youtube.upload`.
+   - Em **Público-alvo**, clique em **Publicar app** para mudar de "Testando" para **"Em produção"**.
+     Em "Testando", o token expira a cada 7 dias e o upload automático para de funcionar.
+     O app pode continuar "não verificado": na autorização aparece um aviso; clique em
+     **Avançado → Acessar** (é o seu próprio app).
+4. **Credenciais → Criar credenciais → ID do cliente OAuth → App para computador** → **Fazer download do JSON**
+   e renomeie para `client_secret.json`.
 
 ---
 
-## Passo 3 — Gerar o `youtube_token.json` (1 única vez)
+## Passo 3 — Gerar o token (uma única vez, no seu computador)
 
-Como o GitHub Actions roda sem tela/navegador, você faz a autorização **1 única vez** para gerar o arquivo `youtube_token.json` (que contém o `refresh_token` permanente):
-
-1. No seu computador (com Python instalado), baixe o repositório privado ou apenas o `scripts/upload_youtube.py` e `requirements.txt`:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Coloque o `client_secret.json` dentro da pasta `credentials/client_secret.json`.
+1. `pip install -r requirements.txt`
+2. Coloque o arquivo em `credentials/client_secret.json`.
 3. Rode:
    ```bash
-   python3 scripts/upload_youtube.py --auth-only
+   python scripts/upload_youtube.py --auth-only
    ```
-4. Vai abrir o navegador do Google → escolha o **canal do YouTube** → clique em **Continuar / Permitir**.
-5. O script vai salvar o arquivo `credentials/youtube_token.json`.
+4. No navegador, escolha o **canal** e clique em **Permitir**. O token é salvo em
+   `credentials/youtube_token.json`.
 
-*(Nota: nunca faça `git add` nesses dois arquivos; o `.gitignore` já bloqueia a pasta `credentials/`.)*
-
----
-
-## Passo 4 — Subir as Credenciais nos Secrets do GitHub (Seguro e Criptografado)
-
-1. Abra seu repositório **privado** no GitHub: `https://github.com/douglaspsadm/viral-shorts-studio`
-2. Vá em **Settings → Secrets and variables → Actions**.
-3. Clique em **New repository secret** e crie **2 secrets**:
-   - **Secret 1:**
-     - Name: `YOUTUBE_CLIENT_SECRET`
-     - Secret: abra `credentials/client_secret.json` no Bloco de Notas, copie **todo o conteúdo JSON** e cole aqui.
-   - **Secret 2:**
-     - Name: `YOUTUBE_TOKEN`
-     - Secret: abra `credentials/youtube_token.json` no Bloco de Notas, copie **todo o conteúdo JSON** e cole aqui.
+A pasta `credentials/` está no `.gitignore`. Nunca faça `git add` nela.
 
 ---
 
-## Passo 5 — Rodar Tudo Automático na Nuvem!
+## Passo 4 — Secrets do GitHub
 
-Com os 2 Secrets salvos:
-1. Sempre que você mandar um **print** aqui no chat (ou pedir para pesquisar tendências e gerar um Short), eu crio `projects/<nome-do-short>/project.json` e dou `git push`.
-2. O workflow [`.github/workflows/render-and-upload.yml`](../.github/workflows/render-and-upload.yml) dispara automaticamente no GitHub:
-   - Instala `ffmpeg` + `edge-tts`
-   - Narra em PT-BR, gera legendas virais `.ass` e renderiza em `1080x1920`
-   - Salva o `.mp4` nos **Artifacts** da execução (para você baixar se quiser)
-   - Sobe automaticamente para o seu YouTube como **Privado** (rascunho seguro para você conferir e publicar em 2 cliques no YouTube Studio).
-3. Você também pode disparar manualmente na aba **Actions → Render & Upload YouTube Short → Run workflow** escolhendo qualquer `project.json` e a privacidade desejada.
+No repositório: **Settings → Secrets and variables → Actions → New repository secret**.
+
+| Nome | Conteúdo |
+| --- | --- |
+| `YOUTUBE_CLIENT_SECRET` | todo o JSON de `credentials/client_secret.json` |
+| `YOUTUBE_TOKEN` | todo o JSON de `credentials/youtube_token.json` |
+| `HF_TOKEN` (opcional) | token do Hugging Face, só se for usar a animação de cenas |
+
+Opcional: em **Variables**, crie `SCHEDULE_PRIVACY` (`private`, `unlisted` ou `public`) para definir a
+privacidade dos uploads do cron. Sem ela, o padrão é `private`.
+
+---
+
+## Passo 5 — Como os vídeos são publicados
+
+1. **Produção (na sua máquina):** peça ao agente `produtor-shorts-autonomo` no Antigravity, por exemplo
+   "produza 3 Shorts de curiosidades de geografia". Ele cria `projects/<slug>/` com `project.json`, imagens e
+   `decisions.md`, renderiza para conferir, marca `"status": "ready"` e faz push.
+2. **Publicação (GitHub Actions):** todo dia às **17h de Brasília** o workflow
+   `.github/workflows/render-and-upload.yml` pega o próximo projeto `ready` que ainda não tem `upload.json`,
+   renderiza, sobe para o YouTube e grava `upload.json` com o link. Um vídeo por dia.
+3. **Push** de um `project.json` só renderiza para conferência (o `.mp4` fica em **Actions → Artifacts**).
+4. **Manual:** **Actions → Render & Upload YouTube Short → Run workflow**, escolhendo projeto, privacidade,
+   agendamento, animação e se deve subir.
+
+Confira os primeiros uploads no YouTube Studio antes de mudar `SCHEDULE_PRIVACY` para `public`.

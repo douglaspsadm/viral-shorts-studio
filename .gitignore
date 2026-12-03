@@ -1,4 +1,4 @@
-# Credenciais OAuth do YouTube (NUNCA commitar!)
+# Credenciais (NUNCA commitar!)
 credentials/
 client_secret*.json
 youtube_token.json
@@ -6,7 +6,7 @@ hf_token.txt
 .env
 .env.*
 
-
+# Vídeos e áudios gerados
 output/
 renders/
 *.mp4
@@ -18,7 +18,9 @@ renders/
 project.animated.json
 repo_consolidado*.txt
 
-
+# Exceções: assets dos projetos (clipes animados e música) vão para o repositório
+!projects/**/assets/**/*.mp4
+!projects/**/assets/**/*.mp3
 
 # Python / Node
 __pycache__/
@@ -30,4 +32,5 @@ node_modules/
 # Performance stack caches
 graphify-out/
 .context-mode/
+
 .DS_Store
