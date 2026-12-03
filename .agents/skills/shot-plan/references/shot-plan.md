@@ -48,12 +48,17 @@ replay, mas nunca termine com frase cortada ou "porque..." sem resposta.
 
 ## Modelo de `project.json`
 
+Quando houver trilha disponível em `assets/bgm/` (ex.: `suspense.mp3`, `epico.mp3`, `comedia.mp3`), sempre
+preencha o campo opcional `"bgm"` para evitar vídeos com voz seca e risco de reprovação por conteúdo
+repetitivo.
+
 ```json
 {
   "title": "Título interno",
   "status": "draft",
   "voice": "pt-BR-AntonioNeural",
   "voice_rate": "+5%",
+  "bgm": "assets/bgm/suspense.mp3",
   "scenes": [
     {
       "narration": "Gancho de até 12 palavras.",

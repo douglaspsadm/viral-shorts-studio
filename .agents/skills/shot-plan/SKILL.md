@@ -56,8 +56,10 @@ e [plano de cenas](references/shot-plan.md).
 - Roteiro original. Não copie frases, personagens, nome de canal ou marca d'água de vídeo de referência.
 - Curiosidade precisa ser verdadeira e verificável. Na dúvida sobre um fato, troque o fato.
 - Nada de pessoa real identificável em situação inventada.
-- `youtube.made_for_kids` sempre declarado. Conteúdo dirigido a crianças (jogos e personagens infantis,
-  linguagem infantil) = `true`. Na dúvida, `true`.
+- `youtube.made_for_kids` sempre declarado. Histórias ficcionais de Roblox com conflito, mistério, regras
+  absurdas ou reviravoltas (Roblox Storytime) têm público-alvo infantojuvenil e público geral (9–18+) e
+  devem usar `"made_for_kids": false` (mantendo anúncios personalizados e comentários ativos). Reserve
+  `"made_for_kids": true` apenas para conteúdo estritamente pré-escolar ou com linguagem/estética infantilizada.
 - `youtube.contains_synthetic_media: true` quando houver imagem gerada por IA com aparência realista.
 - Cada vídeo precisa de roteiro novo. Trocar só o tema ou a voz de um vídeo anterior não é vídeo novo.
 

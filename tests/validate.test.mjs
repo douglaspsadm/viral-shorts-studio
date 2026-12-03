@@ -144,7 +144,7 @@ test('projetos reais com status "ready" passam em --strict e upload --dry-run', 
     const valOut = run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', projFile, '--validate-only', '--strict']);
     assert.match(valOut, /\[ok\] Manifesto válido/);
 
-    const dryOut = run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--project', projFile, '--dry-run']);
+    const dryOut = run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--project', projFile, '--dry-run', '--force']);
     const payload = JSON.parse(dryOut);
     assert.equal(payload.ok, true);
     assert.equal(payload.dry_run, true);

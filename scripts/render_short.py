@@ -23,6 +23,10 @@ VALID_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "static"}
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FONTS_DIR = REPO_ROOT / "assets" / "fonts"  # opcional: coloque aqui .ttf/.otf para legenda idêntica em Windows e Linux
 CMD_TIMEOUT_SEC = 900
+ASPECT_SPECS: dict[str, dict[str, int]] = {
+    "9:16": {"w": 1080, "h": 1920, "font_size": 74, "margin_v": 430},
+    "16:9": {"w": 1920, "h": 1080, "font_size": 58, "margin_v": 90},
+}
 
 
 def validate_project(data: dict[str, Any]) -> list[str]:
@@ -59,6 +63,20 @@ def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
     return (project_dir / str(rel).replace("\\", "/")).resolve()
 
 
+def resolve_bgm(project_dir: Path, rel: str | None) -> Path | None:
+    """Procura a trilha primeiro na pasta do projeto; se não existir, faz fallback para a raiz do repositório."""
+    if not rel:
+        return None
+    norm = str(rel).replace("\\", "/")
+    local = (project_dir / norm).resolve()
+    if local.exists():
+        return local
+    shared = (REPO_ROOT / norm).resolve()
+    if shared.exists():
+        return shared
+    return local
+
+
 def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | None = None) -> list[str]:
     """Retorna só os problemas FATAIS. Clipe animado ausente com imagem válida vira aviso
     (o render usa Ken Burns na imagem) - é o caso normal no GitHub Actions, onde *.mp4 não é versionado."""
@@ -75,7 +93,7 @@ def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | 
             missing.append(f"Cena {idx}: nenhum asset encontrado -> {alvo}")
         elif vid is not None and not vid_ok and warnings is not None:
             warnings.append(f"Cena {idx}: clipe animado ausente ({vid.name}); usando a imagem com Ken Burns")
-    bgm = resolve_asset(project_dir, data.get("bgm"))
+    bgm = resolve_bgm(project_dir, data.get("bgm"))
     if bgm is not None and not bgm.exists():
         missing.append(f"bgm não encontrado -> {bgm}")
     return missing
@@ -126,17 +144,19 @@ def build_ass_subtitles(
     out_path: Path,
     words_per_block: int = 3,
     font_name: str = "Arial",
+    aspect: str = "9:16",
 ) -> None:
+    spec = ASPECT_SPECS[aspect]
     header = f"""[Script Info]
 ScriptType: v4.00+
-PlayResX: 1080
-PlayResY: 1920
+PlayResX: {spec["w"]}
+PlayResY: {spec["h"]}
 WrapStyle: 0
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Viral,{font_name},74,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,430,1
+Style: Viral,{font_name},{spec["font_size"]},&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,{spec["margin_v"]},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -285,10 +305,14 @@ def render_scene_clip(
     bg_color: str,
     out_mp4: Path,
     fps: int = 30,
+    aspect: str = "9:16",
 ) -> None:
+    spec = ASPECT_SPECS[aspect]
+    w, h = spec["w"], spec["h"]
+    sw, sh = w * 2, h * 2
     frames = max(1, int(math.ceil(duration * fps)))
     if video_path and video_path.exists():
-        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={fps},format=yuv420p"
+        vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},format=yuv420p"
         run_cmd([
             "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(video_path),
             "-t", f"{duration:.3f}", "-an", "-vf", vf,
@@ -296,19 +320,19 @@ def render_scene_clip(
         ])
     elif image_path and image_path.exists():
         if motion == "zoom_out":
-            zp = f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
+            zp = f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
         elif motion == "pan_left":
-            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
+            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
         elif motion == "pan_right":
-            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
+            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
         elif motion == "static":
-            zp = f"zoompan=z='1.0':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
+            zp = f"zoompan=z='1.0':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
         else:  # zoom_in
-            zp = f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
+            zp = f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
 
         # Escala 2x antes do zoompan: elimina o "tremido" (jitter) do Ken Burns,
         # que acontece porque o zoompan arredonda x/y para pixels inteiros.
-        vf = f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,{zp},format=yuv420p"
+        vf = f"scale={sw}:{sh}:force_original_aspect_ratio=increase,crop={sw}:{sh},{zp},format=yuv420p"
         run_cmd([
             "ffmpeg", "-y", "-loop", "1", "-i", str(image_path),
             "-t", f"{duration:.3f}", "-vf", vf,
@@ -317,12 +341,18 @@ def render_scene_clip(
     else:
         run_cmd([
             "ffmpeg", "-y", "-f", "lavfi",
-            "-i", f"color=c={bg_color}:s=1080x1920:r={fps}:d={duration:.3f}",
+            "-i", f"color=c={bg_color}:s={w}x{h}:r={fps}:d={duration:.3f}",
             "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
         ])
 
 
-def render_project(project_path: Path, output_path: Path, tts_engine: str, strict: bool = False) -> dict[str, Any]:
+def render_project(
+    project_path: Path,
+    output_path: Path,
+    tts_engine: str,
+    strict: bool = False,
+    aspect: str = "9:16",
+) -> dict[str, Any]:
     data = json.loads(project_path.read_text(encoding="utf-8"))
     errors = validate_project(data)
     if errors:
@@ -350,6 +380,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
     pitch = data.get("voice_pitch", "+0Hz")
     font_name = data.get("caption_font", "Arial")
     palette = ["#0F172A", "#1E1B4B", "#172554", "#1F2937", "#31102F", "#111827"]
+    spec = ASPECT_SPECS[aspect]
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -372,14 +403,14 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
             vid_path = resolve_asset(project_dir, scene.get("video"))
             clip_path = tmp_dir / f"scene_{idx:02d}.mp4"
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
-            render_scene_clip(img_path, vid_path, dur, motion, bg, clip_path)
+            render_scene_clip(img_path, vid_path, dur, motion, bg, clip_path, aspect=aspect)
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
             all_word_timings.append([(cursor + ws, cursor + we, w) for ws, we, w in word_timings])
             cursor += dur
 
-        if cursor > 60.0:
+        if aspect == "9:16" and cursor > 60.0:
             print(f"[aviso] Duração total {cursor:.1f}s ultrapassa 60s.", file=sys.stderr)
 
         v_list = tmp_dir / "v_concat.txt"
@@ -393,7 +424,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
         run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(a_list), "-c", "copy", str(merged_a)])
 
         ass_path = tmp_dir / "subtitles.ass"
-        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3, font_name=font_name)
+        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3, font_name=font_name, aspect=aspect)
 
         # Legenda por caminho RELATIVO (cwd=tmp_dir): elimina todo o problema de escape de "C:\" no filtro ass.
         ass_filter = "ass=subtitles.ass"
@@ -404,7 +435,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
         # Normaliza volume para o padrão do YouTube (~ -14 LUFS).
         loudnorm = "loudnorm=I=-14:TP=-1.5:LRA=11"
 
-        bgm_path = resolve_asset(project_dir, data.get("bgm"))
+        bgm_path = resolve_bgm(project_dir, data.get("bgm"))
         if bgm_path and bgm_path.exists():
             cmd = [
                 "ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a),
@@ -432,6 +463,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
         "ok": True,
         "project": str(project_path),
         "output": str(output_path),
+        "aspect": aspect,
         "duration_sec": round(final_dur, 2),
         "scenes": len(data["scenes"]),
         "missing_assets": missing,
@@ -439,7 +471,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str, stric
     }
     # Sidecar para o agente/workflow ler sem precisar parsear stdout.
     output_path.with_suffix(".render.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[ok] Short renderizado em: {output_path} ({final_dur:.1f}s, 1080x1920)")
+    print(f"[ok] Short renderizado em: {output_path} ({final_dur:.1f}s, {spec['w']}x{spec['h']})")
     return result
 
 
@@ -448,6 +480,8 @@ def main() -> int:
     parser.add_argument("--project", required=True, help="Caminho para o arquivo project.json")
     parser.add_argument("--output", default="output/short.mp4", help="Caminho do vídeo .mp4 de saída")
     parser.add_argument("--tts-engine", choices=["edge", "offline"], default="edge", help="Motor de narração (edge ou offline)")
+    parser.add_argument("--aspect", choices=["9:16", "16:9"], default="9:16",
+                        help="Proporção de saída (9:16 para Shorts, 16:9 para vídeos horizontais)")
     parser.add_argument("--validate-only", action="store_true", help="Valida apenas o JSON sem renderizar vídeo")
     parser.add_argument("--strict", action="store_true",
                         help="Modo automação: falha se faltar asset ou se não houver TTS (nunca gera vídeo mudo/fundo liso)")
@@ -473,7 +507,7 @@ def main() -> int:
         return 0
 
     try:
-        render_project(project_path, Path(args.output).resolve(), args.tts_engine, args.strict)
+        render_project(project_path, Path(args.output).resolve(), args.tts_engine, args.strict, args.aspect)
     except Exception as exc:
         print(f"[erro] {exc}", file=sys.stderr)
         return 2

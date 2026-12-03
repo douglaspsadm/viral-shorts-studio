@@ -23,7 +23,15 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 2. **Gancho** - skill `ganchos-shorts`: 3 ganchos, pontuação, escolha registrada.
 3. **Roteiro e project.json** - skill `shot-plan`: 5-8 cenas, 100-140 palavras, crie
    `projects/<slug>/project.json` (slug em kebab-case, sem acento) com `"status": "draft"`,
-   caminhos sempre com `/`, `youtube.made_for_kids` declarado (na dúvida, `true`).
+   caminhos sempre com `/`.
+   - `youtube.made_for_kids`: sempre declarado. Histórias ficcionais de Roblox com conflito, mistério,
+     regras absurdas ou reviravoltas (Roblox Storytime) têm público-alvo infantojuvenil e público geral
+     (9–18+) e devem usar `"made_for_kids": false` (mantendo anúncios personalizados e comentários ativos).
+     Reserve `"made_for_kids": true` apenas para conteúdo estritamente pré-escolar ou com
+     linguagem/estética infantilizada.
+   - `bgm` (opcional, recomendado): se houver arquivo de trilha disponível em `assets/bgm/` (ex.:
+     `"bgm": "assets/bgm/suspense.mp3"`), sempre preencha o campo para evitar vídeos com voz seca e
+     reduzir risco de reprovação por conteúdo repetitivo.
 4. **Imagens** - gere a imagem de cada cena com a ferramenta de geração de imagem do ambiente, a partir do
    `visual_prompt` da cena:
    - vertical 9:16, assunto principal no centro (o render corta as bordas);
