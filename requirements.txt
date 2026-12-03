@@ -1,5 +1,6 @@
-# Dependências 100% gratuitas para narração neural, animação Image-to-Video e upload oficial no YouTube
+# Dependências 100% gratuitas para narração neural, animação Image-to-Video (ZeroGPU Spaces) e upload oficial no YouTube
 edge-tts>=6.1.12
+gradio_client>=1.5.0
 huggingface_hub>=0.26.0
 google-api-python-client>=2.149.0
 google-auth-oauthlib>=1.2.1

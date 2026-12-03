@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-Animador automático de cenas (Image-to-Video) via Hugging Face Inference (HF_TOKEN gratuito).
-Converte cada scene.image de um project.json em um clipe animado .mp4 (personagens 3D se movendo)
-e grava um project_animated.json pronto para o render_short.py.
-Se alguma cena falhar por fila/cota gratuita, faz fallback silencioso para a imagem estática (Ken Burns).
+Animador automático de cenas (Image-to-Video) via Hugging Face ZeroGPU Spaces GRATUITOS (gradio_client + HF_TOKEN).
+Evita Inference Providers pagos (402 Payment Required) chamando diretamente Spaces gratuitos Running on Zero.
+Se alguma cena bater cota diária do ZeroGPU ou fila, faz fallback seguro para Ken Burns na imagem estática.
 """
 
 from __future__ import annotations
@@ -11,31 +10,95 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
 
-DEFAULT_MODEL = "Wan-AI/Wan2.1-I2V-14B-480P"
+DEFAULT_SPACES = [
+    "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+    "r3gm/wan2-2-fp8da-aoti-preview2",
+    "prithivMLmods/Wan2.2-Fast",
+]
+
+
+def _extract_video_path(result: Any) -> Path | None:
+    if isinstance(result, str) and Path(result).exists():
+        return Path(result)
+    if isinstance(result, dict):
+        for key in ("video", "path", "url", "value"):
+            val = result.get(key)
+            found = _extract_video_path(val)
+            if found:
+                return found
+    if isinstance(result, (list, tuple)):
+        for item in result:
+            found = _extract_video_path(item)
+            if found:
+                return found
+    return None
+
+
+def _call_zerogpu_space(space_id: str, img_path: Path, prompt: str, hf_token: str) -> Path | None:
+    from gradio_client import Client, handle_file  # type: ignore
+
+    client = Client(space_id, hf_token=hf_token)
+    api = client.view_api(return_format="dict")
+    named = api.get("named_endpoints", {})
+
+    # Procura o endpoint principal de geração de vídeo (com parâmetro de imagem + prompt)
+    target_ep = None
+    target_params: list[dict[str, Any]] = []
+    for ep_name, ep_info in named.items():
+        params = ep_info.get("parameters", [])
+        param_names = [str(p.get("parameter_name", "")).lower() for p in params]
+        has_img = any("image" in n or "img" in n for n in param_names)
+        has_prompt = any("prompt" in n for n in param_names)
+        if has_img and has_prompt:
+            target_ep = ep_name
+            target_params = params
+            break
+
+    if not target_ep:
+        raise RuntimeError(f"Endpoint image-to-video não encontrado em {space_id}: {list(named.keys())}")
+
+    kwargs: dict[str, Any] = {}
+    for p in target_params:
+        pname = str(p.get("parameter_name", ""))
+        low = pname.lower()
+        if ("input_image" in low or low == "image" or ("image" in low and "last" not in low and "end" not in low)):
+            kwargs[pname] = handle_file(str(img_path))
+        elif "negative" in low:
+            kwargs[pname] = "blurry, distorted, low quality, text artifacts, watermark"
+        elif "prompt" in low:
+            kwargs[pname] = prompt
+        elif "duration" in low:
+            kwargs[pname] = 3.5
+        elif "step" in low:
+            kwargs[pname] = 4
+        elif p.get("parameter_has_default"):
+            kwargs[pname] = p.get("parameter_default")
+
+    result = client.predict(api_name=target_ep, **kwargs)
+    return _extract_video_path(result)
 
 
 def animate_project(
     project_path: Path,
     out_project_path: Path,
-    model: str,
+    spaces: list[str],
     hf_token: str,
 ) -> int:
-    from huggingface_hub import InferenceClient  # type: ignore
-
     data: dict[str, Any] = json.loads(project_path.read_text(encoding="utf-8"))
     project_dir = project_path.parent
     clips_dir = project_dir / "assets" / "animated"
     clips_dir.mkdir(parents=True, exist_ok=True)
 
-    client = InferenceClient(provider="auto", api_key=hf_token)
     animated_count = 0
 
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         if scene.get("video") and (project_dir / scene["video"]).exists():
+            animated_count += 1
             continue
         img_rel = scene.get("image")
         if not img_rel:
@@ -52,32 +115,41 @@ def animate_project(
 
         prompt = (
             scene.get("motion_prompt")
-            or f"Smooth lively 3D Roblox game character animation, subtle walking and expressive hand gestures, dynamic camera, crisp lighting. {scene.get('caption', '')}"
+            or f"Smooth lively 3D Roblox game animation, characters walking, talking and gesturing expressively, subtle cinematic camera motion. {scene.get('caption', '')}"
         )
-        print(f"[animate] Cena {idx}: gerando vídeo via {model}...")
-        try:
-            video_bytes = client.image_to_video(
-                image=img_path.read_bytes(),
-                prompt=prompt,
-                model=model,
-            )
-            out_clip.write_bytes(video_bytes)
-            scene["video"] = str(out_clip.relative_to(project_dir))
-            animated_count += 1
-            print(f"[ok] Cena {idx} animada em {out_clip.name}")
-        except Exception as exc:
-            print(f"[aviso] Cena {idx} caiu no fallback Ken Burns ({exc})", file=sys.stderr)
+
+        success = False
+        for space_id in spaces:
+            print(f"[animate] Cena {idx}: tentando ZeroGPU Space gratuito '{space_id}'...")
+            try:
+                generated = _call_zerogpu_space(space_id, img_path, prompt, hf_token)
+                if generated and generated.exists() and generated.stat().st_size > 10_000:
+                    shutil.copy2(generated, out_clip)
+                    scene["video"] = str(out_clip.relative_to(project_dir))
+                    animated_count += 1
+                    success = True
+                    print(f"[ok] Cena {idx} animada via {space_id} -> {out_clip.name}")
+                    break
+            except Exception as exc:
+                print(f"[aviso] Space '{space_id}' falhou na cena {idx}: {exc}", file=sys.stderr)
+
+        if not success:
+            print(f"[aviso] Cena {idx} mantida com Ken Burns (fallback seguro).", file=sys.stderr)
 
     out_project_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[ok] Animação concluída: {animated_count}/{len(data.get('scenes', []))} cenas animadas.")
+    print(f"[ok] Animação ZeroGPU concluída: {animated_count}/{len(data.get('scenes', []))} cenas animadas.")
     return 0
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Anima cenas de um project.json via Hugging Face Image-to-Video.")
+    parser = argparse.ArgumentParser(description="Anima cenas via Hugging Face ZeroGPU Spaces gratuitos.")
     parser.add_argument("--project", required=True, help="Caminho do project.json original")
     parser.add_argument("--out-project", required=True, help="Caminho do project.json de saída com clipes .mp4")
-    parser.add_argument("--model", default=os.environ.get("HF_I2V_MODEL", DEFAULT_MODEL))
+    parser.add_argument(
+        "--spaces",
+        default=os.environ.get("HF_ZEROGPU_SPACES", ",".join(DEFAULT_SPACES)),
+        help="Lista de Spaces separados por vírgula",
+    )
     args = parser.parse_args()
 
     hf_token = os.environ.get("HF_TOKEN", "").strip()
@@ -86,7 +158,8 @@ def main() -> int:
         Path(args.out_project).write_text(Path(args.project).read_text(encoding="utf-8"), encoding="utf-8")
         return 0
 
-    return animate_project(Path(args.project).resolve(), Path(args.out_project).resolve(), args.model, hf_token)
+    spaces = [s.strip() for s in args.spaces.split(",") if s.strip()]
+    return animate_project(Path(args.project).resolve(), Path(args.out_project).resolve(), spaces, hf_token)
 
 
 if __name__ == "__main__":
