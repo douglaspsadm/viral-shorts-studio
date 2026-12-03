@@ -6,7 +6,7 @@ hf_token.txt
 .env
 .env.*
 
-# --- substituir o bloco de vídeos por este ---
+
 output/
 renders/
 *.mp4
@@ -17,6 +17,7 @@ renders/
 *.ass
 project.animated.json
 repo_consolidado*.txt
+
 
 
 # Python / Node

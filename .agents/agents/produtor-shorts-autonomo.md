@@ -24,8 +24,11 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    `projects/<slug>/project.json` (slug em kebab-case, sem acento) com `"status": "draft"`,
    caminhos sempre com `/`, `youtube.made_for_kids` declarado (na dúvida, `true`) e
    `youtube.contains_synthetic_media` quando houver imagem realista gerada por IA.
-4. **Imagens** - toda cena precisa de `image` existente em `projects/<slug>/assets/`.
-   Sem gerador disponível, **pare com erro** (`status` continua `draft`). Nunca publique cor lisa.
+4. Imagens - para cada cena, gere a imagem com a ferramenta de geração de imagem do ambiente (Antigravity), usando o visual_prompt da cena. Regras:
+formato vertical 9:16; assunto principal no centro (o render corta as bordas);
+sem texto, letreiro ou marca d'água dentro da imagem (a legenda é queimada pelo render);
+mesmo estilo, paleta e personagem em todas as cenas (repita as palavras de identidade);
+salve como projects/<slug>/assets/cena_01.png, cena_02.png... e confira se o arquivo existe. Se a ferramenta de imagem não estiver disponível, pare com erro (status continua draft). Imagem realista de pessoa ou lugar gerada por IA → youtube.contains_synthetic_media: true.
 5. **Validação e render**
    ```bash
    python scripts/render_short.py --project projects/<slug>/project.json --validate-only --strict

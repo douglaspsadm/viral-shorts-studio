@@ -26,7 +26,7 @@ EXCLUDED_DIRS = {
     ".git", ".idea", ".vscode", "__pycache__", ".venv", "venv", "env",
     "node_modules", ".pytest_cache", ".mypy_cache",
     "credentials", "secrets", ".secrets",
-    "renders", "output", "dist", "build",
+    "renders", "output", "dist", "build","_arquivo"
 }
 
 # Comparado com o NOME do arquivo (minúsculo)
