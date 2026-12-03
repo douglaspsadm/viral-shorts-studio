@@ -338,7 +338,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
         raise ValueError("Projeto inválido:\n- " + "\n- ".join(errors))
 
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
-        raise RuntimeError("FFmpeg/ffprobe não encontrados no PATH. Instale com: sudo apt-get install -y ffmpeg")
+        raise RuntimeError("FFmpeg/ffprobe não encontrados no PATH. Windows: winget install --id Gyan.FFmpeg -e | Linux: sudo apt-get install -y ffmpeg")
 
     voice = data.get("voice", "pt-BR-AntonioNeural")
     rate = data.get("voice_rate", "+0%")
@@ -395,7 +395,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
 
         bgm_rel = data.get("bgm")
         bgm_path = (project_dir / bgm_rel).resolve() if bgm_rel else None
-        ass_escaped = str(ass_path).replace(":", r"\:")
+        ass_escaped = ass_path.as_posix().replace(":", r"\:")
 
         if bgm_path and bgm_path.exists():
             run_cmd(

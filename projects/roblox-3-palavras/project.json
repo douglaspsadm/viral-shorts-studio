@@ -13,37 +13,43 @@
       "image": "assets/cena_01.jpg",
       "narration": "Nesta cidade do Roblox, você só pode falar três palavras por dia. Se falar quatro, o prefeito cobra um milhão.",
       "caption": "SÓ 3 PALAVRAS POR DIA",
-      "motion": "zoom_in"
+      "motion": "zoom_in",
+      "video": "assets\\animated\\cena_01.mp4"
     },
     {
       "image": "assets/cena_02.jpg",
       "narration": "Todo mundo vivia em silêncio absoluto. Menos o prefeito, que ria da nossa cara falando sem parar na TV.",
       "caption": "O PREFEITO NÃO CALAVA A BOCA",
-      "motion": "pan_right"
+      "motion": "pan_right",
+      "video": "assets\\animated\\cena_02.mp4"
     },
     {
       "image": "assets/cena_03.jpg",
       "narration": "Mas ele esqueceu da letra miúda da própria lei. Se você não falar nada, suas palavras acumulam, e você pode transferir a regra.",
       "caption": "ELE NÃO LEU A PRÓPRIA LEI",
-      "motion": "zoom_in"
+      "motion": "zoom_in",
+      "video": "assets\\animated\\cena_03.mp4"
     },
     {
       "image": "assets/cena_04.jpg",
       "narration": "Eu fiquei mudo o mês inteiro. Hoje, ao vivo na praça, ele me desafiou com um contrato para falar na frente de todos.",
       "caption": "MUDO O MÊS INTEIRO",
-      "motion": "zoom_out"
+      "motion": "zoom_out",
+      "video": "assets\\animated\\cena_04.mp4"
     },
     {
       "image": "assets/cena_05.jpg",
       "narration": "Eu olhei para as câmeras e usei só três palavras: Agora é você. O contador vermelho pulou direto para a cabeça dele.",
       "caption": "AGORA É VOCÊ",
-      "motion": "zoom_in"
+      "motion": "zoom_in",
+      "video": "assets\\animated\\cena_05.mp4"
     },
     {
       "image": "assets/cena_06.jpg",
       "narration": "O prefeito gritou: Isso é impossível, eu sou o prefeito! Sete palavras. Ele ficou devendo quatro milhões... e hoje varre a praça.",
       "caption": "SETE PALAVRAS. QUATRO MILHÕES.",
-      "motion": "pan_left"
+      "motion": "pan_left",
+      "video": "assets\\animated\\cena_06.mp4"
     }
   ],
   "youtube": {

@@ -2,6 +2,7 @@
 credentials/
 client_secret*.json
 youtube_token.json
+hf_token.txt
 .env
 .env.*
 
