@@ -20,6 +20,9 @@ from typing import Any
 
 REQUIRED_TOP_KEYS = ("title", "voice", "scenes")
 VALID_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "static"}
+REPO_ROOT = Path(__file__).resolve().parent.parent
+FONTS_DIR = REPO_ROOT / "assets" / "fonts"  # opcional: coloque aqui .ttf/.otf para legenda idêntica em Windows e Linux
+CMD_TIMEOUT_SEC = 900
 
 
 def validate_project(data: dict[str, Any]) -> list[str]:
@@ -47,6 +50,29 @@ def validate_project(data: dict[str, Any]) -> list[str]:
                 errors.append(f"Cena {idx} tem duration_sec inválido: {duration}")
 
     return errors
+
+
+def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
+    """Aceita caminhos com '\\' (Windows) ou '/' e resolve igual em Windows e Linux (GitHub Actions)."""
+    if not rel:
+        return None
+    return (project_dir / str(rel).replace("\\", "/")).resolve()
+
+
+def check_assets(data: dict[str, Any], project_dir: Path) -> list[str]:
+    missing: list[str] = []
+    for idx, scene in enumerate(data.get("scenes", []), start=1):
+        img = resolve_asset(project_dir, scene.get("image"))
+        vid = resolve_asset(project_dir, scene.get("video"))
+        # Vídeo tem prioridade; a imagem só é obrigatória se não houver vídeo válido.
+        if vid is not None and not vid.exists():
+            missing.append(f"Cena {idx}: 'video' não encontrado -> {vid}")
+        if img is not None and not img.exists() and not (vid and vid.exists()):
+            missing.append(f"Cena {idx}: 'image' não encontrado -> {img}")
+    bgm = resolve_asset(project_dir, data.get("bgm"))
+    if bgm is not None and not bgm.exists():
+        missing.append(f"bgm não encontrado -> {bgm}")
+    return missing
 
 
 def format_ass_time(seconds: float) -> str:
@@ -90,11 +116,12 @@ def wrap_subtitle_lines(text: str, max_chars: int = 16) -> str:
 
 
 def build_ass_subtitles(
-    word_timings: list[tuple[float, float, str]],
+    scene_word_timings: list[list[tuple[float, float, str]]],
     out_path: Path,
     words_per_block: int = 3,
+    font_name: str = "Arial",
 ) -> None:
-    header = """[Script Info]
+    header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -103,16 +130,18 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Viral,Arial,74,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,430,1
+Style: Viral,{font_name},74,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = [header]
-    i = 0
-    while i < len(word_timings):
-        group = word_timings[i : i + words_per_block]
-        i += words_per_block
+    # Agrupa sem misturar palavras de cenas diferentes (evita bloco "DIA. TODO MUNDO" na troca de cena).
+    groups: list[list[tuple[float, float, str]]] = []
+    for scene_words in scene_word_timings:
+        for i in range(0, len(scene_words), words_per_block):
+            groups.append(scene_words[i : i + words_per_block])
+    for group in groups:
         if not group:
             continue
         c_start = group[0][0]
@@ -141,27 +170,27 @@ def fallback_word_timings(text: str, duration: float) -> list[tuple[float, float
     return out
 
 
-def run_cmd(cmd: list[str]) -> None:
-    proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+def run_cmd(cmd: list[str], cwd: Path | None = None) -> None:
+    if cmd and cmd[0] == "ffmpeg":
+        cmd = [cmd[0], "-hide_banner", *cmd[1:]]
+    try:
+        proc = subprocess.run(
+            cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+            encoding="utf-8", errors="replace", cwd=cwd, timeout=CMD_TIMEOUT_SEC,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise RuntimeError(f"Comando excedeu {CMD_TIMEOUT_SEC}s: {' '.join(cmd)}") from exc
     if proc.returncode != 0:
-        raise RuntimeError(f"Comando falhou ({proc.returncode}): {' '.join(cmd)}\n{proc.stderr[-1000:]}")
+        raise RuntimeError(f"Comando falhou ({proc.returncode}): {' '.join(cmd)}\n{proc.stderr[-1500:]}")
 
 
 def probe_duration(media_path: Path) -> float:
     proc = subprocess.run(
         [
-            "ffprobe",
-            "-v",
-            "error",
-            "-show_entries",
-            "format=duration",
-            "-of",
-            "default=noprint_wrappers=1:nokey=1",
-            str(media_path),
+            "ffprobe", "-v", "error", "-show_entries", "format=duration",
+            "-of", "default=noprint_wrappers=1:nokey=1", str(media_path),
         ],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
     )
     if proc.returncode != 0:
         raise RuntimeError(f"ffprobe falhou para {media_path}: {proc.stderr}")
@@ -193,6 +222,11 @@ async def synthesize_edge_tts(
     return timings
 
 
+# Áudio intermediário em WAV (PCM): sem perda e sem o atraso de "priming" do AAC,
+# então a soma das durações bate exatamente com o áudio concatenado (legenda não escorrega).
+PCM_ARGS = ["-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le"]
+
+
 def synthesize_audio(
     text: str,
     voice: str,
@@ -201,45 +235,39 @@ def synthesize_audio(
     rate: str,
     pitch: str,
     fallback_sec: float,
+    strict: bool = False,
 ) -> tuple[float, list[tuple[float, float, str]]]:
     if engine == "edge":
-        try:
-            mp3_tmp = out_audio.with_suffix(".mp3")
-            timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate, pitch=pitch))
-            run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), "-c:a", "aac", "-b:a", "192k", str(out_audio)])
-            dur = probe_duration(out_audio)
-            if not timings:
-                timings = fallback_word_timings(text, dur)
-            return dur, timings
-        except Exception as exc:
-            print(f"[aviso] edge-tts indisponível ({exc}); tentando fallback offline...", file=sys.stderr)
+        last_exc: Exception | None = None
+        for attempt in range(1, 4):  # edge-tts às vezes falha por rede; tenta 3x
+            try:
+                mp3_tmp = out_audio.with_suffix(".mp3")
+                timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate, pitch=pitch))
+                run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), *PCM_ARGS, str(out_audio)])
+                dur = probe_duration(out_audio)
+                if not timings:
+                    timings = fallback_word_timings(text, dur)
+                return dur, timings
+            except Exception as exc:
+                last_exc = exc
+                print(f"[aviso] edge-tts tentativa {attempt}/3 falhou: {exc}", file=sys.stderr)
+        if strict:
+            raise RuntimeError(f"edge-tts indisponível e --strict ativo (não gera vídeo mudo): {last_exc}")
+        print("[aviso] edge-tts indisponível; tentando fallback offline...", file=sys.stderr)
 
-    # Fallback offline: espeak-ng se instalado, senão silêncio cronometrado para preview visual
     if shutil.which("espeak-ng"):
-        wav_tmp = out_audio.with_suffix(".wav")
+        wav_tmp = out_audio.with_name(out_audio.stem + "_espeak.wav")
         run_cmd(["espeak-ng", "-v", "pt-br", "-w", str(wav_tmp), text])
-        run_cmd(["ffmpeg", "-y", "-i", str(wav_tmp), "-c:a", "aac", "-b:a", "128k", str(out_audio)])
+        run_cmd(["ffmpeg", "-y", "-i", str(wav_tmp), *PCM_ARGS, str(out_audio)])
         dur = probe_duration(out_audio)
         return dur, fallback_word_timings(text, dur)
 
+    if strict:
+        raise RuntimeError("Nenhum TTS disponível e --strict ativo (não gera vídeo mudo).")
+
     dur = max(2.0, fallback_sec)
-    run_cmd(
-        [
-            "ffmpeg",
-            "-y",
-            "-f",
-            "lavfi",
-            "-i",
-            "anullsrc=r=44100:cl=stereo",
-            "-t",
-            f"{dur:.2f}",
-            "-c:a",
-            "aac",
-            "-b:a",
-            "128k",
-            str(out_audio),
-        ]
-    )
+    run_cmd(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+             "-t", f"{dur:.2f}", *PCM_ARGS, str(out_audio)])
     return dur, fallback_word_timings(text, dur)
 
 
@@ -255,28 +283,11 @@ def render_scene_clip(
     frames = max(1, int(math.ceil(duration * fps)))
     if video_path and video_path.exists():
         vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={fps},format=yuv420p"
-        run_cmd(
-            [
-                "ffmpeg",
-                "-y",
-                "-stream_loop",
-                "-1",
-                "-i",
-                str(video_path),
-                "-t",
-                f"{duration:.3f}",
-                "-an",
-                "-vf",
-                vf,
-                "-c:v",
-                "libx264",
-                "-preset",
-                "veryfast",
-                "-pix_fmt",
-                "yuv420p",
-                str(out_mp4),
-            ]
-        )
+        run_cmd([
+            "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(video_path),
+            "-t", f"{duration:.3f}", "-an", "-vf", vf,
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+        ])
     elif image_path and image_path.exists():
         if motion == "zoom_out":
             zp = f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
@@ -289,61 +300,46 @@ def render_scene_clip(
         else:  # zoom_in
             zp = f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={fps}"
 
-        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},format=yuv420p"
-        run_cmd(
-            [
-                "ffmpeg",
-                "-y",
-                "-loop",
-                "1",
-                "-i",
-                str(image_path),
-                "-t",
-                f"{duration:.3f}",
-                "-vf",
-                vf,
-                "-c:v",
-                "libx264",
-                "-preset",
-                "veryfast",
-                "-pix_fmt",
-                "yuv420p",
-                str(out_mp4),
-            ]
-        )
+        # Escala 2x antes do zoompan: elimina o "tremido" (jitter) do Ken Burns,
+        # que acontece porque o zoompan arredonda x/y para pixels inteiros.
+        vf = f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,{zp},format=yuv420p"
+        run_cmd([
+            "ffmpeg", "-y", "-loop", "1", "-i", str(image_path),
+            "-t", f"{duration:.3f}", "-vf", vf,
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+        ])
     else:
-        run_cmd(
-            [
-                "ffmpeg",
-                "-y",
-                "-f",
-                "lavfi",
-                "-i",
-                f"color=c={bg_color}:s=1080x1920:r={fps}:d={duration:.3f}",
-                "-c:v",
-                "libx264",
-                "-preset",
-                "veryfast",
-                "-pix_fmt",
-                "yuv420p",
-                str(out_mp4),
-            ]
-        )
+        run_cmd([
+            "ffmpeg", "-y", "-f", "lavfi",
+            "-i", f"color=c={bg_color}:s=1080x1920:r={fps}:d={duration:.3f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+        ])
 
 
-def render_project(project_path: Path, output_path: Path, tts_engine: str) -> None:
+def render_project(project_path: Path, output_path: Path, tts_engine: str, strict: bool = False) -> dict[str, Any]:
     data = json.loads(project_path.read_text(encoding="utf-8"))
     errors = validate_project(data)
     if errors:
         raise ValueError("Projeto inválido:\n- " + "\n- ".join(errors))
 
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
-        raise RuntimeError("FFmpeg/ffprobe não encontrados no PATH. Windows: winget install --id Gyan.FFmpeg -e | Linux: sudo apt-get install -y ffmpeg")
+        raise RuntimeError(
+            "FFmpeg/ffprobe não encontrados no PATH. "
+            "Windows: winget install --id Gyan.FFmpeg -e | Linux: sudo apt-get install -y ffmpeg"
+        )
+
+    project_dir = project_path.parent
+    missing = check_assets(data, project_dir)
+    if missing:
+        msg = "Assets ausentes:\n- " + "\n- ".join(missing)
+        if strict:
+            raise FileNotFoundError(msg)
+        print(f"[aviso] {msg}\n(as cenas sem asset viram fundo liso)", file=sys.stderr)
 
     voice = data.get("voice", "pt-BR-AntonioNeural")
     rate = data.get("voice_rate", "+0%")
     pitch = data.get("voice_pitch", "+0Hz")
-    project_dir = project_path.parent
+    font_name = data.get("caption_font", "Arial")
     palette = ["#0F172A", "#1E1B4B", "#172554", "#1F2937", "#31102F", "#111827"]
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -352,7 +348,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
         tmp_dir = Path(tmp)
         video_clips: list[Path] = []
         audio_clips: list[Path] = []
-        all_word_timings: list[tuple[float, float, str]] = []
+        all_word_timings: list[list[tuple[float, float, str]]] = []
         cursor = 0.0
 
         for idx, scene in enumerate(data["scenes"], start=1):
@@ -360,111 +356,81 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
             motion = scene.get("motion", "zoom_in")
             est_sec = float(scene.get("duration_sec") or max(2.5, len(narration.split()) / 2.6))
 
-            audio_path = tmp_dir / f"scene_{idx:02d}.m4a"
-            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, pitch, est_sec)
+            audio_path = tmp_dir / f"scene_{idx:02d}.wav"
+            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, pitch, est_sec, strict)
 
-            img_rel = scene.get("image")
-            vid_rel = scene.get("video")
-            img_path = (project_dir / img_rel).resolve() if img_rel else None
-            vid_path = (project_dir / vid_rel).resolve() if vid_rel else None
+            img_path = resolve_asset(project_dir, scene.get("image"))
+            vid_path = resolve_asset(project_dir, scene.get("video"))
             clip_path = tmp_dir / f"scene_{idx:02d}.mp4"
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
             render_scene_clip(img_path, vid_path, dur, motion, bg, clip_path)
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
-            for w_start, w_end, word in word_timings:
-                all_word_timings.append((cursor + w_start, cursor + w_end, word))
+            all_word_timings.append([(cursor + ws, cursor + we, w) for ws, we, w in word_timings])
             cursor += dur
 
         if cursor > 60.0:
-            print(f"[aviso] Duração total {cursor:.1f}s ultrapassa 60s (limite clássico de Shorts).", file=sys.stderr)
+            print(f"[aviso] Duração total {cursor:.1f}s ultrapassa 60s.", file=sys.stderr)
 
         v_list = tmp_dir / "v_concat.txt"
         a_list = tmp_dir / "a_concat.txt"
-        v_list.write_text("".join(f"file '{p}'\n" for p in video_clips), encoding="utf-8")
-        a_list.write_text("".join(f"file '{p}'\n" for p in audio_clips), encoding="utf-8")
+        v_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in video_clips), encoding="utf-8")
+        a_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in audio_clips), encoding="utf-8")
 
         merged_v = tmp_dir / "merged_v.mp4"
-        merged_a = tmp_dir / "merged_a.m4a"
+        merged_a = tmp_dir / "merged_a.wav"
         run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(v_list), "-c", "copy", str(merged_v)])
-        run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(a_list), "-c:a", "aac", "-b:a", "192k", str(merged_a)])
+        run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(a_list), "-c", "copy", str(merged_a)])
 
         ass_path = tmp_dir / "subtitles.ass"
-        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3)
+        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3, font_name=font_name)
 
-        bgm_rel = data.get("bgm")
-        bgm_path = (project_dir / bgm_rel).resolve() if bgm_rel else None
-        ass_escaped = ass_path.as_posix().replace(":", r"\:")
+        # Legenda por caminho RELATIVO (cwd=tmp_dir): elimina todo o problema de escape de "C:\" no filtro ass.
+        ass_filter = "ass=subtitles.ass"
+        if FONTS_DIR.is_dir() and any(FONTS_DIR.iterdir()):
+            shutil.copytree(FONTS_DIR, tmp_dir / "fonts")
+            ass_filter += ":fontsdir=fonts"
 
+        # Normaliza volume para o padrão do YouTube (~ -14 LUFS).
+        loudnorm = "loudnorm=I=-14:TP=-1.5:LRA=11"
+
+        bgm_path = resolve_asset(project_dir, data.get("bgm"))
         if bgm_path and bgm_path.exists():
-            run_cmd(
-                [
-                    "ffmpeg",
-                    "-y",
-                    "-i",
-                    str(merged_v),
-                    "-i",
-                    str(merged_a),
-                    "-stream_loop",
-                    "-1",
-                    "-i",
-                    str(bgm_path),
-                    "-filter_complex",
-                    f"[0:v]ass='{ass_escaped}'[v];[2:a]volume=0.14[bg];[1:a][bg]amix=inputs=2:duration=first:dropout_transition=2[a]",
-                    "-map",
-                    "[v]",
-                    "-map",
-                    "[a]",
-                    "-c:v",
-                    "libx264",
-                    "-preset",
-                    "medium",
-                    "-crf",
-                    "20",
-                    "-c:a",
-                    "aac",
-                    "-b:a",
-                    "192k",
-                    "-shortest",
-                    "-movflags",
-                    "+faststart",
-                    str(output_path),
-                ]
-            )
+            cmd = [
+                "ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a),
+                "-stream_loop", "-1", "-i", str(bgm_path),
+                "-filter_complex",
+                f"[0:v]{ass_filter}[v];[2:a]volume=0.14[bg];"
+                f"[1:a][bg]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,{loudnorm}[a]",
+                "-map", "[v]", "-map", "[a]",
+            ]
         else:
-            run_cmd(
-                [
-                    "ffmpeg",
-                    "-y",
-                    "-i",
-                    str(merged_v),
-                    "-i",
-                    str(merged_a),
-                    "-vf",
-                    f"ass='{ass_escaped}'",
-                    "-map",
-                    "0:v:0",
-                    "-map",
-                    "1:a:0",
-                    "-c:v",
-                    "libx264",
-                    "-preset",
-                    "medium",
-                    "-crf",
-                    "20",
-                    "-c:a",
-                    "aac",
-                    "-b:a",
-                    "192k",
-                    "-shortest",
-                    "-movflags",
-                    "+faststart",
-                    str(output_path),
-                ]
-            )
+            cmd = [
+                "ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a),
+                "-vf", ass_filter, "-af", loudnorm,
+                "-map", "0:v:0", "-map", "1:a:0",
+            ]
+        cmd += [
+            "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+            "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+            "-shortest", "-movflags", "+faststart", str(output_path),
+        ]
+        run_cmd(cmd, cwd=tmp_dir)
 
-    print(f"[ok] Short renderizado em: {output_path} ({cursor:.1f}s, 1080x1920, zero créditos OpenArt)")
+    final_dur = probe_duration(output_path)
+    result = {
+        "ok": True,
+        "project": str(project_path),
+        "output": str(output_path),
+        "duration_sec": round(final_dur, 2),
+        "scenes": len(data["scenes"]),
+        "missing_assets": missing,
+    }
+    # Sidecar para o agente/workflow ler sem precisar parsear stdout.
+    output_path.with_suffix(".render.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[ok] Short renderizado em: {output_path} ({final_dur:.1f}s, 1080x1920)")
+    return result
 
 
 def main() -> int:
@@ -473,6 +439,8 @@ def main() -> int:
     parser.add_argument("--output", default="output/short.mp4", help="Caminho do vídeo .mp4 de saída")
     parser.add_argument("--tts-engine", choices=["edge", "offline"], default="edge", help="Motor de narração (edge ou offline)")
     parser.add_argument("--validate-only", action="store_true", help="Valida apenas o JSON sem renderizar vídeo")
+    parser.add_argument("--strict", action="store_true",
+                        help="Modo automação: falha se faltar asset ou se não houver TTS (nunca gera vídeo mudo/fundo liso)")
     args = parser.parse_args()
 
     project_path = Path(args.project).resolve()
@@ -482,17 +450,23 @@ def main() -> int:
 
     data = json.loads(project_path.read_text(encoding="utf-8"))
     errors = validate_project(data)
+    if args.strict:
+        errors += check_assets(data, project_path.parent)
     if errors:
         print("[erro] Falha na validação do projeto:", file=sys.stderr)
         for err in errors:
-            print(f"  - {err}", file=sys.stderr)
+            print(f" - {err}", file=sys.stderr)
         return 1
 
     if args.validate_only:
         print(f"[ok] Manifesto válido: '{data['title']}' ({len(data['scenes'])} cenas, voz={data['voice']})")
         return 0
 
-    render_project(project_path, Path(args.output).resolve(), args.tts_engine)
+    try:
+        render_project(project_path, Path(args.output).resolve(), args.tts_engine, args.strict)
+    except Exception as exc:
+        print(f"[erro] {exc}", file=sys.stderr)
+        return 2
     return 0
 
 
