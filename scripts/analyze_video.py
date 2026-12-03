@@ -47,6 +47,37 @@ def analyze_transcript_pacing(transcript: str, duration_sec: float | None = None
     }
 
 
+def _vtt_to_text(vtt: str) -> str:
+    lines: list[str] = []
+    for line in vtt.splitlines():
+        line = line.strip()
+        if not line or line.startswith(("WEBVTT", "Kind:", "Language:", "NOTE")) or "-->" in line or line.isdigit():
+            continue
+        line = re.sub(r"<[^>]+>", "", line)  # remove tags de tempo por palavra
+        if not lines or lines[-1] != line:  # auto-legendas repetem a linha anterior
+            lines.append(line)
+    return " ".join(lines)
+
+
+def fetch_subtitles(url: str) -> str:
+    """Baixa legenda (manual ou automática) PT/EN via yt-dlp e devolve texto puro."""
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as tmp:
+        proc = subprocess.run(
+            ["yt-dlp", "--skip-download", "--write-subs", "--write-auto-subs",
+             "--sub-langs", "pt.*,pt,en.*,en", "--sub-format", "vtt",
+             "--no-warnings", "-o", str(Path(tmp) / "sub"), url],
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=120,
+        )
+        if proc.returncode != 0:
+            return ""
+        subs = sorted(Path(tmp).glob("sub*.vtt"), key=lambda p: (not p.name.split(".")[-2].startswith("pt"), p.name))
+        if not subs:
+            return ""
+        return _vtt_to_text(subs[0].read_text(encoding="utf-8", errors="ignore"))
+
+
 def analyze_youtube_url(url: str) -> dict[str, Any]:
     vid = extract_youtube_id(url)
     report: dict[str, Any] = {
@@ -65,6 +96,7 @@ def analyze_youtube_url(url: str) -> dict[str, Any]:
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
             text=True,
+            timeout=120,
         )
         if proc.returncode == 0 and proc.stdout.strip():
             info = json.loads(proc.stdout)
@@ -84,6 +116,11 @@ def analyze_youtube_url(url: str) -> dict[str, Any]:
                 report["channel"] = data.get("author_name", "")
         except Exception as exc:
             report["warning"] = f"Não foi possível consultar oEmbed ({exc}). Instale yt-dlp para extração completa."
+
+    if shutil.which("yt-dlp"):
+        report["transcript"] = fetch_subtitles(url)
+        if not report["transcript"]:
+            report["warning"] = "Vídeo sem legenda/auto-legenda disponível; ritmo calculado sem transcrição."
 
     report["pacing"] = analyze_transcript_pacing(report.get("transcript", ""), report.get("duration_sec"))
     return report
@@ -181,3 +218,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+

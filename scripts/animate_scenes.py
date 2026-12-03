@@ -15,6 +15,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
+PREDICT_TIMEOUT_SEC = int(os.environ.get("HF_PREDICT_TIMEOUT", "420"))
+
 DEFAULT_SPACES = [
     "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
     "r3gm/wan2-2-fp8da-aoti-preview2",
@@ -86,8 +88,15 @@ def _call_zerogpu_space(space_id: str, img_path: Path, prompt: str, hf_token: st
         elif p.get("parameter_has_default"):
             kwargs[pname] = p.get("parameter_default")
 
-    result = client.predict(api_name=target_ep, **kwargs)
+    # submit + timeout: fila do ZeroGPU pode travar o job do Actions por horas sem isso
+    job = client.submit(api_name=target_ep, **kwargs)
+    result = job.result(timeout=PREDICT_TIMEOUT_SEC)
     return _extract_video_path(result)
+
+
+def _rel(path: str) -> str:
+    """Normaliza caminhos do project.json para '/' (funciona em Windows e no Linux do Actions)."""
+    return str(path).replace("\\", "/")
 
 
 def animate_project(
@@ -104,25 +113,25 @@ def animate_project(
     animated_count = 0
 
     for idx, scene in enumerate(data.get("scenes", []), start=1):
-        if scene.get("video") and (project_dir / scene["video"]).exists():
+        if scene.get("video") and (project_dir / _rel(scene["video"])).exists():
             animated_count += 1
             continue
         img_rel = scene.get("image")
         if not img_rel:
             continue
-        img_path = (project_dir / img_rel).resolve()
+        img_path = (project_dir / _rel(img_rel)).resolve()
         if not img_path.exists():
             continue
 
         out_clip = clips_dir / f"cena_{idx:02d}.mp4"
         if out_clip.exists() and out_clip.stat().st_size > 10_000:
-            scene["video"] = str(out_clip.relative_to(project_dir))
+            scene["video"] = out_clip.relative_to(project_dir).as_posix()
             animated_count += 1
             continue
 
         prompt = (
             scene.get("motion_prompt")
-            or f"Smooth lively 3D Roblox game animation, characters walking, talking and gesturing expressively, subtle cinematic camera motion. {scene.get('caption', '')}"
+            or f"Smooth natural animation of this exact image, subtle cinematic camera motion, keep style and composition. {scene.get('visual_prompt', '')}"
         )
 
         success = False
@@ -132,7 +141,7 @@ def animate_project(
                 generated = _call_zerogpu_space(space_id, img_path, prompt, hf_token)
                 if generated and generated.exists() and generated.stat().st_size > 10_000:
                     shutil.copy2(generated, out_clip)
-                    scene["video"] = str(out_clip.relative_to(project_dir))
+                    scene["video"] = out_clip.relative_to(project_dir).as_posix()
                     animated_count += 1
                     success = True
                     print(f"[ok] Cena {idx} animada via {space_id} -> {out_clip.name}")
@@ -181,3 +190,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+

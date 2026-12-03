@@ -1,163 +1,278 @@
 #!/usr/bin/env python3
 """
-Uploader automático para YouTube Shorts via YouTube Data API v3 (OAuth 2.0 gratuito).
-Suporta --dry-run, privacidade (private/unlisted/public) e agendamento (--publish-at).
+Uploader automático para YouTube Shorts via YouTube Data API v3 (OAuth 2.0).
+
+Novidades para rodar em agente / GitHub Actions:
+  - Credenciais podem vir de variáveis de ambiente (YOUTUBE_CLIENT_SECRET / YOUTUBE_TOKEN, conteúdo JSON),
+    sem gravar nada em disco.
+  - Modo não interativo (--non-interactive ou CI=true): nunca abre navegador; falha com mensagem clara.
+  - Controle de duplicidade: grava projects/<slug>/upload.json com o videoId e recusa subir de novo (use --force).
+  - Retry com backoff em erros 5xx / rede.
+  - Valida --publish-at (UTC, no futuro) e o vídeo (.render.json do render_short.py, duração <= 180s).
+  - Saída final em JSON numa única linha (fácil de o agente ler).
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
+import random
 import sys
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+RETRIABLE_STATUS = {500, 502, 503, 504}
+MAX_RETRIES = 5
+MAX_SHORT_SEC = 180
 
 
+# ------------------------------------------------------------------ metadados
 def build_metadata(project_data: dict[str, Any], privacy: str, publish_at: str | None) -> dict[str, Any]:
     yt = project_data.get("youtube", {})
     title = str(yt.get("title") or project_data.get("title") or "Short Viral").strip()
-    if "#shorts" not in title.lower():
-        if len(title) + 8 <= 100:
-            title = f"{title} #Shorts"
+    if "#shorts" not in title.lower() and len(title) + 8 <= 100:
+        title = f"{title} #Shorts"
     if len(title) > 100:
         title = title[:97].rstrip() + "..."
 
     description = str(yt.get("description") or "").strip()
     if "#shorts" not in description.lower():
         description = (description + "\n\n#Shorts").strip()
+    description = description[:5000]
 
-    tags = yt.get("tags") or ["shorts", "curiosidades", "viral"]
-    category_id = str(yt.get("category_id") or "22")
-    made_for_kids = bool(yt.get("made_for_kids", False))
+    tags = [str(t).strip() for t in (yt.get("tags") or ["shorts", "curiosidades"]) if str(t).strip()]
+    # A API rejeita o vídeo se a soma dos tags passar de ~500 caracteres
+    trimmed: list[str] = []
+    total = 0
+    for t in tags:
+        if total + len(t) + 1 > 480:
+            break
+        trimmed.append(t)
+        total += len(t) + 1
+
+    if "made_for_kids" not in yt:
+        raise ValueError(
+            "project.json precisa declarar youtube.made_for_kids (true/false). "
+            "É obrigação legal do canal (COPPA); o script não assume valor padrão."
+        )
 
     status: dict[str, Any] = {
         "privacyStatus": "private" if publish_at else privacy,
-        "selfDeclaredMadeForKids": made_for_kids,
+        "selfDeclaredMadeForKids": bool(yt["made_for_kids"]),
     }
+    if "contains_synthetic_media" in yt:
+        status["containsSyntheticMedia"] = bool(yt["contains_synthetic_media"])
     if publish_at:
         status["publishAt"] = publish_at
 
+    lang = yt.get("language", "pt-BR")
     return {
         "snippet": {
             "title": title,
             "description": description,
-            "tags": tags,
-            "categoryId": category_id,
-            "defaultLanguage": yt.get("language", "pt-BR"),
+            "tags": trimmed,
+            "categoryId": str(yt.get("category_id") or "22"),
+            "defaultLanguage": lang,
+            "defaultAudioLanguage": lang,
         },
         "status": status,
     }
 
 
-def upload_video(
-    video_path: Path,
-    body: dict[str, Any],
-    client_secret: Path,
-    token_path: Path,
-) -> str:
+def validate_publish_at(value: str | None) -> str | None:
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError(f"--publish-at inválido '{value}'. Use ISO-8601 UTC, ex.: 2026-12-05T21:00:00Z") from exc
+    if dt.tzinfo is None:
+        raise ValueError("--publish-at precisa de fuso (termine com Z para UTC).")
+    if dt <= datetime.now(timezone.utc):
+        raise ValueError(f"--publish-at está no passado: {value}")
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def check_video(video_path: Path) -> None:
+    sidecar = video_path.with_suffix(".render.json")
+    if not sidecar.exists():
+        print(f"[aviso] {sidecar.name} não encontrado; pulando checagem de qualidade do render.", file=sys.stderr)
+        return
+    info = json.loads(sidecar.read_text(encoding="utf-8"))
+    dur = float(info.get("duration_sec") or 0)
+    if dur <= 0 or dur > MAX_SHORT_SEC:
+        raise ValueError(f"Duração {dur}s fora do limite de Shorts (1..{MAX_SHORT_SEC}s).")
+    if info.get("missing_assets"):
+        raise ValueError(f"Render com assets faltando, não publico: {info['missing_assets']}")
+
+
+# ------------------------------------------------------------------ credenciais
+def _load_json_source(env_name: str, file_path: Path) -> dict[str, Any] | None:
+    raw = os.environ.get(env_name, "").strip()
+    if raw:
+        return json.loads(raw)
+    if file_path.exists():
+        return json.loads(file_path.read_text(encoding="utf-8"))
+    return None
+
+
+def get_credentials(client_secret: Path, token_path: Path, interactive: bool):
     from google.auth.transport.requests import Request  # type: ignore
     from google.oauth2.credentials import Credentials  # type: ignore
+
+    token_info = _load_json_source("YOUTUBE_TOKEN", token_path)
+    creds = Credentials.from_authorized_user_info(token_info, SCOPES) if token_info else None
+
+    if creds and creds.valid:
+        return creds
+    if creds and creds.refresh_token:
+        try:
+            creds.refresh(Request())
+            return creds  # token renovado só em memória; o refresh_token continua o mesmo
+        except Exception as exc:
+            if not interactive:
+                raise RuntimeError(
+                    f"Falha ao renovar o token ({exc}). Se for 'invalid_grant', o refresh token expirou/foi revogado: "
+                    "rode 'python scripts/upload_youtube.py --auth-only' localmente e atualize o secret YOUTUBE_TOKEN. "
+                    "Dica: app OAuth em modo 'Testing' expira o token a cada 7 dias; mude para 'In production'."
+                ) from exc
+
+    if not interactive:
+        raise RuntimeError("Sem token válido e modo não interativo: rode --auth-only localmente.")
+
     from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
+
+    secret_info = _load_json_source("YOUTUBE_CLIENT_SECRET", client_secret)
+    if not secret_info:
+        raise FileNotFoundError(f"Credencial OAuth não encontrada (env YOUTUBE_CLIENT_SECRET ou {client_secret}).")
+    flow = InstalledAppFlow.from_client_config(secret_info, SCOPES)
+    creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
+    token_path.parent.mkdir(parents=True, exist_ok=True)
+    token_path.write_text(creds.to_json(), encoding="utf-8")
+    print(f"[ok] Token OAuth salvo em: {token_path} (cadastre o conteúdo no secret YOUTUBE_TOKEN)")
+    return creds
+
+
+# ------------------------------------------------------------------ upload
+def upload_video(video_path: Path, body: dict[str, Any], creds) -> dict[str, Any]:
     from googleapiclient.discovery import build  # type: ignore
+    from googleapiclient.errors import HttpError  # type: ignore
     from googleapiclient.http import MediaFileUpload  # type: ignore
 
-    creds = None
-    if token_path.exists():
-        creds = Credentials.from_authorized_user_file(str(token_path), SCOPES)
-
-    if not creds or not creds.valid:
-        if creds and creds.expired and creds.refresh_token:
-            creds.refresh(Request())
-        else:
-            if not client_secret.exists():
-                raise FileNotFoundError(
-                    f"Credencial OAuth não encontrada em {client_secret}. "
-                    "Baixe o JSON do Google Cloud Console (YouTube Data API v3) e salve nesse caminho."
-                )
-            flow = InstalledAppFlow.from_client_secrets_file(str(client_secret), SCOPES)
-            creds = flow.run_local_server(port=0)
-        token_path.parent.mkdir(parents=True, exist_ok=True)
-        token_path.write_text(creds.to_json(), encoding="utf-8")
-
-    youtube = build("youtube", "v3", credentials=creds)
-    media = MediaFileUpload(str(video_path), chunksize=-1, resumable=True, mimetype="video/mp4")
+    youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
     request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
 
     response = None
+    retry = 0
     while response is None:
-        status, response = request.next_chunk()
-        if status:
-            print(f"[upload] {int(status.progress() * 100)}%")
+        try:
+            status, response = request.next_chunk()
+            if status:
+                print(f"[upload] {int(status.progress() * 100)}%", file=sys.stderr)
+        except HttpError as exc:
+            if exc.resp.status in RETRIABLE_STATUS and retry < MAX_RETRIES:
+                retry += 1
+            else:
+                reason = ""
+                try:
+                    reason = json.loads(exc.content)["error"]["errors"][0]["reason"]
+                except Exception:
+                    pass
+                if reason in {"quotaExceeded", "uploadLimitExceeded"}:
+                    raise RuntimeError(f"Cota do YouTube esgotada ({reason}). Tente amanhã.") from exc
+                raise
+        except (ConnectionError, TimeoutError, OSError):
+            if retry >= MAX_RETRIES:
+                raise
+            retry += 1
+        else:
+            continue
+        wait = min(60, (2 ** retry) + random.random())
+        print(f"[retry] tentativa {retry}/{MAX_RETRIES} em {wait:.1f}s", file=sys.stderr)
+        time.sleep(wait)
 
-    video_id = response["id"]
-    return f"https://youtube.com/shorts/{video_id}"
+    return response
 
 
+# ------------------------------------------------------------------ main
 def main() -> int:
     parser = argparse.ArgumentParser(description="Upload automático de YouTube Shorts via YouTube Data API v3.")
-    parser.add_argument("--video", required=False, help="Caminho do arquivo .mp4 renderizado")
-    parser.add_argument("--project", required=False, help="Caminho do project.json com metadados")
+    parser.add_argument("--video", help="Caminho do arquivo .mp4 renderizado")
+    parser.add_argument("--project", help="Caminho do project.json com metadados")
     parser.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
-    parser.add_argument("--publish-at", default=None, help="Data/hora ISO-8601 UTC para agendamento (ex: 2026-12-05T21:00:00Z)")
+    parser.add_argument("--publish-at", default=None, help="ISO-8601 UTC (ex: 2026-12-05T21:00:00Z)")
     parser.add_argument("--client-secret", default="credentials/client_secret.json")
     parser.add_argument("--token", default="credentials/youtube_token.json")
-    parser.add_argument("--auth-only", action="store_true", help="Apenas autentica no Google e gera credentials/youtube_token.json")
-    parser.add_argument("--dry-run", action="store_true", help="Valida e imprime payload sem enviar ao YouTube")
+    parser.add_argument("--auth-only", action="store_true", help="Só autentica e gera o token (uso local)")
+    parser.add_argument("--dry-run", action="store_true", help="Valida e imprime o payload sem enviar")
+    parser.add_argument("--force", action="store_true", help="Sobe mesmo se upload.json já existir")
+    parser.add_argument("--non-interactive", action="store_true", help="Nunca abre navegador (padrão quando CI=true)")
     args = parser.parse_args()
 
-    if args.auth_only:
-        from google.auth.transport.requests import Request  # type: ignore
-        from google.oauth2.credentials import Credentials  # type: ignore
-        from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
+    interactive = not (args.non_interactive or os.environ.get("CI") == "true")
 
-        client_secret = Path(args.client_secret)
-        token_path = Path(args.token)
-        if not client_secret.exists():
-            print(f"[erro] Credencial não encontrada em {client_secret}", file=sys.stderr)
-            return 1
-        creds = Credentials.from_authorized_user_file(str(token_path), SCOPES) if token_path.exists() else None
-        if not creds or not creds.valid:
-            if creds and creds.expired and creds.refresh_token:
-                creds.refresh(Request())
-            else:
-                flow = InstalledAppFlow.from_client_secrets_file(str(client_secret), SCOPES)
-                creds = flow.run_local_server(port=0)
-            token_path.parent.mkdir(parents=True, exist_ok=True)
-            token_path.write_text(creds.to_json(), encoding="utf-8")
-        print(f"[ok] Token OAuth salvo em: {token_path}")
+    try:
+        if args.auth_only:
+            get_credentials(Path(args.client_secret), Path(args.token), interactive=True)
+            return 0
+
+        if not args.project:
+            raise ValueError("Informe --project (ou use --auth-only).")
+        project_path = Path(args.project).resolve()
+        if not project_path.exists():
+            raise FileNotFoundError(f"project.json não encontrado: {project_path}")
+
+        record_path = project_path.parent / "upload.json"
+        if record_path.exists() and not args.force:
+            prev = json.loads(record_path.read_text(encoding="utf-8"))
+            print(json.dumps({"ok": True, "skipped": "already_uploaded", **prev}, ensure_ascii=False))
+            return 0
+
+        project_data = json.loads(project_path.read_text(encoding="utf-8"))
+        publish_at = validate_publish_at(args.publish_at)
+        body = build_metadata(project_data, args.privacy, publish_at)
+
+        if args.dry_run:
+            print(json.dumps({"ok": True, "dry_run": True, "body": body}, ensure_ascii=False, indent=2))
+            return 0
+
+        if not args.video:
+            raise ValueError("Informe --video com o caminho do .mp4.")
+        video_path = Path(args.video).resolve()
+        if not video_path.exists():
+            raise FileNotFoundError(f"Vídeo não encontrado: {video_path}")
+        check_video(video_path)
+
+        creds = get_credentials(Path(args.client_secret), Path(args.token), interactive)
+        response = upload_video(video_path, body, creds)
+
+        video_id = response["id"]
+        final_privacy = response.get("status", {}).get("privacyStatus")
+        record = {
+            "video_id": video_id,
+            "url": f"https://youtube.com/shorts/{video_id}",
+            "requested_privacy": body["status"]["privacyStatus"],
+            "returned_privacy": final_privacy,
+            "publish_at": publish_at,
+            "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "title": body["snippet"]["title"],
+        }
+        record_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
+        if args.privacy != "private" and final_privacy == "private" and not publish_at:
+            print("[aviso] YouTube devolveu o vídeo como PRIVADO. Projeto de API não auditado pode travar uploads em privado.",
+                  file=sys.stderr)
+        print(json.dumps({"ok": True, **record}, ensure_ascii=False))
         return 0
 
-    if not args.project:
-        print("[erro] Informe --project (ou use --auth-only para apenas gerar o token).", file=sys.stderr)
-        return 1
-
-    project_path = Path(args.project).resolve()
-    if not project_path.exists():
-        print(f"[erro] project.json não encontrado: {project_path}", file=sys.stderr)
-        return 1
-
-    project_data = json.loads(project_path.read_text(encoding="utf-8"))
-    body = build_metadata(project_data, args.privacy, args.publish_at)
-
-    if args.dry_run:
-        print("[dry-run] Payload pronto para YouTube Data API v3:")
-        print(json.dumps(body, ensure_ascii=False, indent=2))
-        return 0
-
-    if not args.video:
-        print("[erro] Informe --video com o caminho do .mp4.", file=sys.stderr)
-        return 1
-
-    video_path = Path(args.video).resolve()
-    if not video_path.exists():
-        print(f"[erro] Vídeo não encontrado: {video_path}", file=sys.stderr)
-        return 1
-
-    url = upload_video(video_path, body, Path(args.client_secret), Path(args.token))
-    print(f"[ok] Short enviado com sucesso: {url}")
-    return 0
+    except Exception as exc:
+        print(json.dumps({"ok": False, "error": str(exc)}, ensure_ascii=False))
+        print(f"[erro] {exc}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

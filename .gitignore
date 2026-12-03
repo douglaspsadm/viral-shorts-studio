@@ -6,15 +6,18 @@ hf_token.txt
 .env
 .env.*
 
-# Saídas temporárias de renderização (renders/*.mp4 é versionado para download direto)
+# --- substituir o bloco de vídeos por este ---
 output/
+renders/
 *.mp4
-!renders/*.mp4
 *.mov
 *.m4a
 *.mp3
 *.wav
 *.ass
+project.animated.json
+repo_consolidado*.txt
+
 
 # Python / Node
 __pycache__/

@@ -52,9 +52,13 @@ SECRET_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     # chaves JSON sensíveis: "client_secret": "xxx", "refresh_token": "xxx" ...
     (re.compile(r'("(?:client_secret|refresh_token|access_token|token|id_token|api_key|apikey|password|private_key|private_key_id)"\s*:\s*")[^"]+(")', re.I),
      r"\1***REDACTED***\2"),
-    # atribuições estilo .env / YAML / Python: API_KEY=xxx, token: xxx
-    (re.compile(r'(?im)^(\s*[\w.-]*(?:secret|token|api_?key|password|senha)[\w.-]*\s*[:=]\s*)(["\']?)(?!\$\{\{)(?!\*\*\*)[^\s"\'#]{8,}\2'),
+    # atribuições com valor LITERAL entre aspas: HF_TOKEN = "abc...", token: 'abc...'
+    # (não mexe em código como os.environ.get("HF_TOKEN") nem em ${{ secrets.X }})
+    (re.compile(r'(?im)^(\s*[\w.-]*(?:secret|token|api_?key|password|senha)[\w.-]*\s*[:=]\s*)(["\'])(?!\$\{\{)(?!\*\*\*)[^"\'\s]{8,}\2'),
      r"\1\2***REDACTED***\2"),
+    # .env / .ini sem aspas: API_KEY=abc123... (só valores "limpos", sem parênteses ou espaços)
+    (re.compile(r'(?im)^(\s*[A-Z0-9_]*(?:SECRET|TOKEN|API_?KEY|PASSWORD|SENHA)[A-Z0-9_]*\s*=\s*)(?!\$\{\{)(?!\*\*\*)([A-Za-z0-9_\-./+=]{8,})\s*$'),
+     r"\1***REDACTED***"),
     (re.compile(r"hf_[A-Za-z0-9]{20,}"), "hf_***REDACTED***"),                     # Hugging Face
     (re.compile(r"GOCSPX-[A-Za-z0-9_\-]{10,}"), "GOCSPX-***REDACTED***"),          # Google OAuth secret
     (re.compile(r"ya29\.[A-Za-z0-9_\-\.]{20,}"), "ya29.***REDACTED***"),           # Google access token
@@ -69,7 +73,7 @@ SECRET_PATTERNS: list[tuple[re.Pattern[str], str]] = [
 ]
 
 # Padrões usados na verificação final (se algo passar, a saída é apagada)
-LEAK_CHECK = [p for p, _ in SECRET_PATTERNS[2:]]
+LEAK_CHECK = [p for p, _ in SECRET_PATTERNS[3:]]
 
 
 def is_excluded_file(path: Path) -> bool:
@@ -132,6 +136,7 @@ def main() -> int:
 
     files, skipped = collect_files(root)
     files = [f for f in files if f.resolve() != out]
+    self_path = Path(__file__).resolve()
 
     parts = ["===== ESTRUTURA =====\n"]
     parts += [f"{f.relative_to(root)}\n" for f in files]
@@ -143,7 +148,10 @@ def main() -> int:
             content = f.read_text(encoding="utf-8")
         except UnicodeDecodeError:
             content = f.read_text(encoding="latin-1")
-        content, n = redact(content)
+        if f.resolve() != self_path:
+            content, n = redact(content)
+        else:
+            n = 0
         if n:
             print(f"[mascarado] {f.relative_to(root)}: {n} segredo(s)")
         total_redacted += n
@@ -152,7 +160,8 @@ def main() -> int:
     result = "".join(parts)
 
     # Verificação final: se ainda houver algo com cara de segredo, não grava.
-    leaks = [p.pattern for p in LEAK_CHECK if p.search(result)]
+    body_wo_self = re.sub(r"===== ARQUIVO: [^\n]*rodar\.py =====.*?(?=\n===== ARQUIVO: |\Z)", "", result, flags=re.S)
+    leaks = [p.pattern for p in LEAK_CHECK if p.search(body_wo_self)]
     if leaks:
         print("[ABORTADO] Possível segredo restante na saída. Nada foi gravado.", file=sys.stderr)
         for pat in leaks:

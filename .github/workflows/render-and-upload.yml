@@ -4,144 +4,170 @@ on:
   workflow_dispatch:
     inputs:
       project_path:
-        description: "Caminho do project.json (ex: projects/roblox-3-palavras/project.json)"
-        required: true
-        default: "projects/roblox-3-palavras/project.json"
+        description: "project.json (vazio = próximo da fila: status 'ready' e sem upload.json)"
+        required: false
+        default: ""
       privacy:
-        description: "Privacidade no YouTube (usado apenas se upload=true)"
+        description: "Privacidade no YouTube (usado só se upload=true)"
         required: true
         default: "private"
         type: choice
-        options:
-          - private
-          - unlisted
-          - public
+        options: [private, unlisted, public]
       publish_at:
         description: "Agendamento UTC opcional (ex: 2026-12-05T21:00:00Z)"
         required: false
         default: ""
       animate:
-        description: "Animar imagens 3D com Image-to-Video (usa HF_TOKEN)?"
+        description: "Animar imagens com Image-to-Video (HF ZeroGPU)?"
         required: true
         default: false
         type: boolean
       upload:
-        description: "Subir para o YouTube após renderizar? (padrão: false para não gastar cota diária)"
+        description: "Subir para o YouTube após renderizar?"
         required: true
         default: false
         type: boolean
   push:
-    branches:
-      - main
-    paths:
-      - "projects/**/project.json"
+    branches: [main]
+    paths: ["projects/**/project.json"]   # push = só renderiza para conferência, NUNCA sobe
+  schedule:
+    - cron: "0 20 * * *"                  # 17h de Brasília: publica o próximo da fila
+
+concurrency:
+  group: shorts-pipeline                   # nunca dois jobs ao mesmo tempo (evita upload duplicado)
+  cancel-in-progress: false
 
 jobs:
   render-and-upload:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
 
     steps:
-      - name: Checkout do repositório
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 2
 
-      - name: Configurar Python 3.12
+      - name: Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
-      - name: Instalar FFmpeg e dependências Python
+      - name: FFmpeg + dependências
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q -r requirements.txt
 
-      - name: Resolver project.json alvo
+      - name: Resolver projeto alvo
         id: target
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          PROJECT_PATH=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.project_path }}" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
-          else
+          elif [ "${{ github.event_name }}" = "push" ]; then
             PROJECT_PATH=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
-            if [ -z "$PROJECT_PATH" ]; then
-              PROJECT_PATH=$(ls -t projects/*/project.json 2>/dev/null | head -n 1 || true)
-            fi
-            if [ -z "$PROJECT_PATH" ]; then
-              PROJECT_PATH="examples/exemplo-short-curiosidade/project.json"
-            fi
+          else
+            # Fila: projeto com "status": "ready" e sem upload.json, o mais antigo primeiro (ordem alfabética do slug)
+            PROJECT_PATH=$(python3 - <<'PY'
+          import json, pathlib
+          for p in sorted(pathlib.Path("projects").glob("*/project.json")):
+              if (p.parent / "upload.json").exists():
+                  continue
+              try:
+                  if json.loads(p.read_text(encoding="utf-8")).get("status") == "ready":
+                      print(p.as_posix()); break
+              except Exception:
+                  pass
+          PY
+          )
+          fi
+          if [ -z "$PROJECT_PATH" ]; then
+            echo "::notice::Nenhum projeto para processar."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           SLUG=$(basename "$(dirname "$PROJECT_PATH")")
-          echo "project_path=$PROJECT_PATH" >> "$GITHUB_OUTPUT"
-          echo "output_mp4=renders/${SLUG}.mp4" >> "$GITHUB_OUTPUT"
-          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
-          echo "Target: $PROJECT_PATH -> renders/${SLUG}.mp4"
+          {
+            echo "skip=false"
+            echo "project_path=$PROJECT_PATH"
+            echo "render_project=$PROJECT_PATH"
+            echo "output_mp4=renders/${SLUG}.mp4"
+            echo "slug=$SLUG"
+          } >> "$GITHUB_OUTPUT"
+          # Upload acontece no schedule (sempre) ou no dispatch com upload=true. Push nunca sobe.
+          if [ "${{ github.event_name }}" = "schedule" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "true" ]; }; then
+            echo "do_upload=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "do_upload=false" >> "$GITHUB_OUTPUT"
+          fi
+          echo "Alvo: $PROJECT_PATH"
 
-      - name: Animar cenas 3D via Hugging Face (opcional, quando animate=true)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.animate == true }}
+      - name: Animar cenas (opcional)
+        id: animate
+        if: steps.target.outputs.skip == 'false' && github.event_name == 'workflow_dispatch' && inputs.animate == true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python3 scripts/animate_scenes.py \
-            --project "${{ steps.target.outputs.project_path }}" \
-            --out-project "${{ steps.target.outputs.project_path }}"
+          # Gera um project.animated.json ao lado do original (não sobrescreve o versionado)
+          OUT="$(dirname "${{ steps.target.outputs.project_path }}")/project.animated.json"
+          python3 scripts/animate_scenes.py --project "${{ steps.target.outputs.project_path }}" --out-project "$OUT"
+          echo "render_project=$OUT" >> "$GITHUB_OUTPUT"
 
-      - name: Validar e renderizar Short localmente (zero créditos OpenArt)
+      - name: Validar e renderizar (--strict)
+        if: steps.target.outputs.skip == 'false'
         run: |
+          RP="${{ steps.animate.outputs.render_project || steps.target.outputs.render_project }}"
           mkdir -p renders
-          python3 scripts/render_short.py \
-            --project "${{ steps.target.outputs.project_path }}" \
-            --validate-only
-          python3 scripts/render_short.py \
-            --project "${{ steps.target.outputs.project_path }}" \
-            --output "${{ steps.target.outputs.output_mp4 }}"
+          python3 scripts/render_short.py --project "$RP" --validate-only --strict
+          python3 scripts/render_short.py --project "$RP" --output "${{ steps.target.outputs.output_mp4 }}" --strict
+          cat "renders/${{ steps.target.outputs.slug }}.render.json"
 
-      - name: Salvar vídeo renderizado nos Artifacts
+      - name: Guardar vídeo nos Artifacts
+        if: steps.target.outputs.skip == 'false'
         uses: actions/upload-artifact@v4
         with:
           name: short-${{ steps.target.outputs.slug }}
-          path: ${{ steps.target.outputs.output_mp4 }}
+          path: |
+            ${{ steps.target.outputs.output_mp4 }}
+            renders/${{ steps.target.outputs.slug }}.render.json
           retention-days: 14
 
-      - name: Publicar vídeo renderizado no Git (renders/<slug>.mp4) para download direto
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f "${{ steps.target.outputs.output_mp4 }}"
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(render): atualizar ${{ steps.target.outputs.output_mp4 }} [skip ci]"
-            git push
-          fi
-
-      - name: Upload para YouTube Shorts (somente quando upload=true)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload == true }}
+      - name: Upload para o YouTube
+        id: upload
+        if: steps.target.outputs.skip == 'false' && steps.target.outputs.do_upload == 'true'
         env:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          PRIVACY: ${{ inputs.privacy || vars.SCHEDULE_PRIVACY || 'private' }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
-          if [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_TOKEN" ]; then
-            echo "::notice::Secrets YOUTUBE_CLIENT_SECRET ou YOUTUBE_TOKEN não configurados. Upload pulado."
-            exit 0
+          if [ -z "$YOUTUBE_TOKEN" ]; then
+            echo "::error::Secret YOUTUBE_TOKEN não configurado."
+            exit 1
           fi
-
-          mkdir -p credentials
-          printf '%s' "$YOUTUBE_CLIENT_SECRET" > credentials/client_secret.json
-          printf '%s' "$YOUTUBE_TOKEN" > credentials/youtube_token.json
-
-          PRIVACY="${{ inputs.privacy || 'private' }}"
-          PUBLISH_AT="${{ inputs.publish_at || '' }}"
-
-          CMD=(python3 scripts/upload_youtube.py
-            --video "${{ steps.target.outputs.output_mp4 }}"
-            --project "${{ steps.target.outputs.project_path }}"
-            --privacy "$PRIVACY")
-
-          if [ -n "$PUBLISH_AT" ]; then
-            CMD+=(--publish-at "$PUBLISH_AT")
-          fi
-
+          # Credenciais só em variável de ambiente: nada é gravado em disco
+          CMD=(python3 scripts/upload_youtube.py --non-interactive
+               --video "${{ steps.target.outputs.output_mp4 }}"
+               --project "${{ steps.target.outputs.project_path }}"
+               --privacy "$PRIVACY")
+          [ -n "$PUBLISH_AT" ] && CMD+=(--publish-at "$PUBLISH_AT")
           "${CMD[@]}"
-          rm -rf credentials
+
+      - name: Registrar upload no repositório (upload.json)
+        if: steps.upload.outcome == 'success'
+        run: |
+          REC="$(dirname "${{ steps.target.outputs.project_path }}")/upload.json"
+          [ -f "$REC" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$REC"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(upload): ${{ steps.target.outputs.slug }} publicado [skip ci]"
+            git pull --rebase --quiet
+            git push
+          fi
