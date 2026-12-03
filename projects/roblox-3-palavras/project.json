@@ -1,0 +1,63 @@
+{
+  "title": "Nesta Cidade, Você Só Pode Falar 3 Palavras Por Dia",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+10%",
+  "reference_notes": {
+    "source_url": "https://www.youtube.com/shorts/G3Xsw7HOrxc",
+    "format": "Roblox Storytime / Micro-Ficção com Twist de Justiça Poética",
+    "hook_type": "Mundo de 1 regra absurda + vilão arrogante + virada de lógica + punchline seca"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nesta cidade do Roblox, você só pode falar três palavras por dia. Se falar quatro, o prefeito cobra um milhão.",
+      "caption": "SÓ 3 PALAVRAS POR DIA",
+      "motion": "zoom_in"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo mundo vivia em silêncio absoluto. Menos o prefeito, que ria da nossa cara falando sem parar na TV.",
+      "caption": "O PREFEITO NÃO CALAVA A BOCA",
+      "motion": "pan_right"
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas ele esqueceu da letra miúda da própria lei. Se você não falar nada, suas palavras acumulam, e você pode transferir a regra.",
+      "caption": "ELE NÃO LEU A PRÓPRIA LEI",
+      "motion": "zoom_in"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Eu fiquei mudo o mês inteiro. Hoje, ao vivo na praça, ele me desafiou com um contrato para falar na frente de todos.",
+      "caption": "MUDO O MÊS INTEIRO",
+      "motion": "zoom_out"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu olhei para as câmeras e usei só três palavras: Agora é você. O contador vermelho pulou direto para a cabeça dele.",
+      "caption": "AGORA É VOCÊ",
+      "motion": "zoom_in"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O prefeito gritou: Isso é impossível, eu sou o prefeito! Sete palavras. Ele ficou devendo quatro milhões... e hoje varre a praça.",
+      "caption": "SETE PALAVRAS. QUATRO MILHÕES.",
+      "motion": "pan_left"
+    }
+  ],
+  "youtube": {
+    "title": "Nesta Cidade, Você Só Pode Falar 3 Palavras Por Dia 😱 #roblox #shorts",
+    "description": "Nesta cidade do Roblox, falar mais de 3 palavras por dia custa 1 milhão... até um garoto descobrir a brecha na lei do prefeito!\n\nQual história de Roblox você quer ver no próximo vídeo? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriaRoblox #Viral",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "viral"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false
+  }
+}
