@@ -23,11 +23,9 @@
 - Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `HF_TOKEN` (opcional).
 
 ## Validação
-- `node --test tests/validate.test.mjs` — 8 testes (skills, links, sobras OpenArt, `--validate-only`,
-  `--strict`, `--dry-run`). Compatível com Windows.
+- `node --test tests/validate.test.mjs` — 9 testes (skills, links, sobras OpenArt, `--validate-only`,
+  `--strict`, `--dry-run` e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Pendências
-- Revogar e gerar de novo as credenciais Google e Hugging Face (vazaram em consolidado antigo).
-- App OAuth em "Em produção" (em "Testando" o token expira em 7 dias).
-- Definir `made_for_kids` e `status` do projeto `roblox-3-palavras`.
-- Primeiro upload real como `private` para conferir no YouTube Studio.
+- Revogar e gerar de novo as credenciais Google (`YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`) e Hugging Face (`HF_TOKEN`).
+- Primeiro upload real de `roblox-3-palavras` (`status: "ready"`) como `private` para conferir no YouTube Studio.
