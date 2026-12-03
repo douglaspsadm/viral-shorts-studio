@@ -71,6 +71,24 @@ def split_caption_chunks(text: str, max_words: int = 4) -> list[str]:
     return [" ".join(words[i : i + max_words]) for i in range(0, len(words), max_words)]
 
 
+def wrap_subtitle_lines(text: str, max_chars: int = 16) -> str:
+    words = text.strip().split()
+    if not words:
+        return ""
+    lines: list[str] = []
+    current = ""
+    for w in words:
+        candidate = f"{current} {w}".strip() if current else w
+        if current and len(candidate) > max_chars:
+            lines.append(current)
+            current = w
+        else:
+            current = candidate
+    if current:
+        lines.append(current)
+    return "\n".join(lines)
+
+
 def build_ass_subtitles(
     word_timings: list[tuple[float, float, str]],
     out_path: Path,
@@ -80,12 +98,12 @@ def build_ass_subtitles(
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
-WrapStyle: 2
+WrapStyle: 0
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Viral,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,70,70,430,1
+Style: Viral,Arial,74,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -99,11 +117,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             continue
         c_start = group[0][0]
         c_end = max(c_start + 0.12, group[-1][1])
-        chunk = " ".join(w[2] for w in group).strip()
+        chunk = wrap_subtitle_lines(" ".join(w[2] for w in group).upper(), max_chars=16)
         if not chunk:
             continue
         lines.append(
-            f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk.upper())}\n"
+            f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk)}\n"
         )
     out_path.write_text("".join(lines), encoding="utf-8")
 

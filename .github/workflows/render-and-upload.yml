@@ -20,6 +20,11 @@ on:
         description: "Agendamento UTC opcional (ex: 2026-12-05T21:00:00Z)"
         required: false
         default: ""
+      animate:
+        description: "Animar imagens 3D com Image-to-Video (usa HF_TOKEN)?"
+        required: true
+        default: false
+        type: boolean
       upload:
         description: "Subir para o YouTube após renderizar? (padrão: false para não gastar cota diária)"
         required: true
@@ -74,6 +79,15 @@ jobs:
           echo "output_mp4=renders/${SLUG}.mp4" >> "$GITHUB_OUTPUT"
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
           echo "Target: $PROJECT_PATH -> renders/${SLUG}.mp4"
+
+      - name: Animar cenas 3D via Hugging Face (opcional, quando animate=true)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.animate == true }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 scripts/animate_scenes.py \
+            --project "${{ steps.target.outputs.project_path }}" \
+            --out-project "${{ steps.target.outputs.project_path }}"
 
       - name: Validar e renderizar Short localmente (zero créditos OpenArt)
         run: |
