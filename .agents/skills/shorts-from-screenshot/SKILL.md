@@ -10,8 +10,8 @@ Use esta skill sempre que o usuário enviar um **print (imagem/screenshot)** de 
 ## 1. Leitura Combinada com as Skills Criativas Desacopladas
 
 Antes de escrever o roteiro, combine os princípios das skills locais em `.agents/skills/`:
-- **Ganchos nos primeiros 3s:** `.agents/skills/performance-ads/references/opening-hooks.md` e `.agents/skills/hook-variants/SKILL.md`
-- **Análise de referência visual:** `.agents/skills/shot-plan/references/creative-direction.md` e `.agents/skills/ugc/references/reference-understanding.md`
+- **Ganchos nos primeiros 3s:** `.agents/skills/ganchos-shorts/SKILL.md`
+- **Análise de referência visual:** `.agents/skills/shot-plan/references/creative-direction.md` e `.agents/skills/shot-plan/references/shot-plan.md`
 - **Ritmo e cortes de vídeo curto:** `.agents/skills/shot-plan/references/shot-plan.md` e `.agents/skills/shot-plan/references/script-craft.md`
 
 ## 2. Protocolo de Análise do Print (Engenharia Reversa)
@@ -44,3 +44,4 @@ Para cada print enviado, entregue:
 ## 4. Próximo Passo Automático
 
 Assim que o usuário aprovar o roteiro (ou pedir para gerar direto), acione a skill `local-shorts-render` para renderizar o `.mp4` localmente e, se o usuário autorizar, a skill `youtube-shorts-uploader` para subir no YouTube.
+

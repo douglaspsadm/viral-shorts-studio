@@ -1,109 +1,73 @@
 ---
 name: shot-plan
-description: Plan and generate non-advertising video using the local zero-credit pipeline when no more specific skill fits - short films, short dramas, animation, comedy sketches, music and mood pieces, explainers, personal and occasion videos. Develops a one-line idea or loose brief into a story and script; improves a detailed script, shot list or AI-written draft and lets the user choose between that version and their original; presents a Shot Plan, generates a preview, then the final video. One generation of up to 30 seconds by default; a longer film only when the user asks for a longer length, made as planned segments. Also handles script-only and plan-only requests. Not for advertising - a request to promote or sell a product, brand, service, app, store or event belongs to the matching ad skill (UGC, professional presenter, talking head, brand commercial, performance ads, product listing video, hook variants, ad variation).
+description: Planeja um YouTube Short que não é anúncio (curiosidade, história, mini-drama, explicação, humor, animação) e entrega o roteiro narrado já como projects/<slug>/project.json pronto para o render local. Use quando nenhuma skill mais específica servir. Transforma uma ideia de uma linha, um print ou um rascunho em cenas com narração, visual_prompt e movimento de câmera.
 ---
 
-> **LOCAL ZERO-CREDIT MODE:** Desacoplada do servidor OpenArt. Use toda a direção criativa, roteiro, ganchos e plano de cenas desta skill, mas execute a geração 100% localmente via `scripts/render_short.py` (FFmpeg + TTS gratuito) sem gastar créditos.
+# Shot Plan para Shorts
 
-# OpenArt Shot Plan
+O vídeo se decide no plano. O render só consegue mostrar o que o plano entrega: um motivo para continuar
+assistindo, coisas concretas acontecendo, frases que soam faladas e um final que fecha. Esta skill
+transforma o pedido nesse plano e o grava como `project.json`.
 
-A video is decided in its plan. The model can only render what the plan gives it: a reason to keep watching,
-particular people doing particular things, words that sound spoken, and an ending that lands. This skill
-turns a request into that plan and then makes the video locally (zero credits).
+Execução é sempre local: `scripts/render_short.py` (FFmpeg + edge-tts + legendas `.ass`).
+Detalhes técnicos de render ficam na skill `local-shorts-render`.
 
-It is the general route for video that is not advertising: short films, short dramas, animation, comedy,
-mood pieces, explainers. Talk with the user in their language; write speech and on-screen text in the
-language they want for the video. For installation and deliverables, see [README](README.md).
+## Antes de começar
 
-## Is this an ad?
+- Leia [aprovação e modos](references/generation-approval.md) e decida se está em **modo autônomo** ou
+  **modo interativo**. Em modo autônomo você nunca para para perguntar.
+- Se o objetivo é vender ou promover um produto, não é esta skill. Em modo autônomo, descarte a pauta;
+  em modo interativo, avise que o canal não faz anúncios e pergunte se quer seguir como vídeo comum.
 
-When the purpose of the request is to promote or sell something, it is an ad and belongs to the matching ad
-skill. Hand it over. When no ad skill is available here, tell the user that OpenArt's ad skills carry that
-work and ask whether they still want it made as a general video; continue only if they say so.
+## Entenda a encomenda
 
-Judge by purpose, not by what appears on screen. A short film in which a character drinks a named soda is
-still a short film.
+Defina quatro coisas: quem vai assistir; o que a pessoa deve sentir, lembrar ou fazer no fim; sobre o que
+é o vídeo; e a forma (duração, idioma, tom). Use tudo o que veio junto: print, link, análise de referência.
+Decida o resto você mesmo e registre as suposições em uma linha (`Suposições:` no plano ou em
+`decisions.md` no modo autônomo).
 
-## Read first
+## Limites do formato
 
-- Before interpreting any brief, script or timed draft: [intent and script development](references/intent-and-script-development.md).
-- Before authoring: [shared video experience](references/video-experience.md), and OpenArt execution before
-  fixing references, duration or request counts.
-- Before asking for a generation decision: [generation approval](references/generation-approval.md).
-- For the creative work, in order: [creative direction](references/creative-direction.md),
-  [script craft](references/script-craft.md), [shot plan](references/shot-plan.md).
-- When the user asks for a film longer than one generation: [longer films](references/longer-films.md).
-- Before accepting a result: [review and delivery](references/review-and-delivery.md).
+| Item | Regra |
+| --- | --- |
+| Duração | 20 a 58 s (alvo 35-50 s) |
+| Texto falado | 100 a 140 palavras no total (~2,6 palavras/s com voz neural) |
+| Cenas | 5 a 8; cada cena com 8 a 25 palavras (3 a 9 s) |
+| Formato | 9:16, 1080x1920, PT-BR falado |
+| Gancho | cena 1, até 12 palavras; use a skill `ganchos-shorts` |
 
-The Shot Plan is what the shared workflow calls the Script Plan; its rules for that plan apply here.
+A duração real vem do áudio gerado, não do `duration_sec`. Se o render passar de 58 s, corte narração.
 
-## Understand the commission
+## Escreva roteiro e plano juntos
 
-Settle four things: who will watch; what they should feel, remember or do afterwards; who or what the video
-is about; and its form - length, aspect ratio, platform, language and tone. Use everything the user gave you:
-reference images, links, earlier turns.
+O roteiro decide o que acontece e o que é dito. O plano decide o que se vê em cada trecho. Escreva os dois
+na mesma passada e só depois grave o `project.json`.
 
-Ask only what would change the whole video, and ask related things together. Decide the rest yourself and
-state those assumptions in one line of the plan so the user can correct them.
+- **Ideia de poucas frases:** desenvolva a história você mesmo. É aqui que você mais contribui.
+- **Rascunho detalhado (inclusive escrito por IA):** detalhe não é qualidade. Descubra o que ele tenta dizer
+  e escreva a melhor versão disso. Fatos, nomes, números e frases marcadas como obrigatórias ficam como estão.
+- **Pedido de execução literal ou versão já aprovada:** siga. Uma linha sobre a sua maior ressalva basta.
 
-## Choose the length
+Para a escrita em si: [roteiro](references/script-craft.md), [direção criativa](references/creative-direction.md)
+e [plano de cenas](references/shot-plan.md).
 
-Plan for one generation unless the user asks for more. A single generation holds up to the form's maximum
-duration, currently 30 seconds on Seedance 2.5, and can contain many shots. Inside one generation the people,
-light, voices and performance belong to one take, which separate clips joined afterwards cannot match. A
-film that fits in one generation is therefore made as one generation, with its shots written into that one
-prompt.
+## Regras de conteúdo
 
-When the user names a runtime longer than one generation, such as two or five minutes, follow
-[longer films](references/longer-films.md). When they name no length and the story wants more room, shape it
-to fit one generation.
+- Roteiro original. Não copie frases, personagens, nome de canal ou marca d'água de vídeo de referência.
+- Curiosidade precisa ser verdadeira e verificável. Na dúvida sobre um fato, troque o fato.
+- Nada de pessoa real identificável em situação inventada.
+- `youtube.made_for_kids` sempre declarado. Conteúdo dirigido a crianças (jogos e personagens infantis,
+  linguagem infantil) = `true`. Na dúvida, `true`.
+- `youtube.contains_synthetic_media: true` quando houver imagem gerada por IA com aparência realista.
+- Cada vídeo precisa de roteiro novo. Trocar só o tema ou a voz de um vídeo anterior não é vídeo novo.
 
-## Write the script, the Shot Plan and the prompts together
+## Entrega
 
-These are three views of one version. The script decides what happens and what is said. The Shot Plan decides
-how it is shot. The prompts are the complete text given to the model. Finish all three before showing the
-user anything, and write the prompts from the request and the script themselves, so that they are the
-original authored version and not a later transcription of the plan.
+1. `projects/<slug>/project.json` no formato de [plano de cenas](references/shot-plan.md), com `"status": "draft"`.
+2. Valide: `python scripts/render_short.py --project projects/<slug>/project.json --validate-only`.
+3. Modo interativo: mostre a tabela do plano e siga [aprovação e modos](references/generation-approval.md).
+   Modo autônomo: siga para imagens e render (agente `produtor-shorts-autonomo`).
+4. Antes de aceitar o vídeo renderizado, revise com [revisão e entrega](references/review-and-delivery.md).
 
-- **A few sentences from the user.** Develop the story and the script yourself. This is where you contribute
-  most.
-- **A detailed script, shot list or AI-written draft.** Detail shows effort, not quality. Find what it is
-  trying to express and write the strongest version of that. Facts, names, numbers, wording the user marked
-  as required and anything they locked stay as given; phrasing, beat order and time slices are material to
-  work with.
-- **Word-for-word execution requested, or a version already approved.** Follow it. One line on your largest
-  concern is welcome; the decision is theirs.
-
-## Show the Shot Plan
-
-The user reviews the Shot Plan, in the layout given in [shot plan](references/shot-plan.md). The full prompts
-stay available on request. Everything a viewer will see or hear is in the plan: every spoken line, every
-on-screen word, the music and the ending. What is absent from the plan stays out of the video.
-
-In the same reply give the generation route and its cost. Start with a Seedance 2.5 Draft preview by default;
-when the user asked for a high-quality final, generate it directly at full quality.
-
-## When you changed their draft, let them choose
-
-If your version changes the wording, structure, action, on-screen text or timing the user supplied, end that
-reply with one or two sentences on what you kept, what you changed and why, then ask: this version, or their
-original exactly as written. Generate after they answer. If they choose the original, write its prompts and
-plan faithfully.
-
-A short request with no script of its own has nothing to choose between; review the plan in the normal way.
-
-## Generate, review and deliver
-
-Apply [OpenArt execution](references/local-execution.md), read while planning. Review the preview in full,
-picture and sound, with [review and delivery](references/review-and-delivery.md) before showing it. When the
-user is satisfied, upgrade that same preview through the upgrade its result offers. A change to speech,
-action or any other creative choice makes a new preview, not an upgrade.
-
-A script-only or plan-only request ends at that deliverable and submits no generation.
-
-## Only a new aspect ratio
-
-A request that only changes the aspect ratio of a video the user already has needs no script and no Shot
-Plan. Follow `Aspect ratio versions` in [OpenArt execution](references/local-execution.md): read the
-tool's form, say what a resized version is, quote each ratio and the total, run after approval, and review
-every result in playback.
+Pedido só de roteiro ou só de plano termina no passo 1 e não renderiza nada.
+Pedido só de mudar a proporção de um vídeo pronto vai para a skill `video-resize`.

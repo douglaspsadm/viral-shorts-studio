@@ -20,11 +20,12 @@ Este repositório é uma fábrica **100% local e gratuita (zero créditos OpenAr
 
 | Pedido do Usuário | Skill Principal | Apoio |
 | --- | --- | --- |
-| Analisar vídeo viral completo (URL do YouTube Shorts ou `.mp4`) e criar história original semelhante | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py`, `shot-plan`, `hook-variants` |
+| Analisar vídeo viral completo (URL do YouTube Shorts ou `.mp4`) e criar história original semelhante | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py`, `shot-plan`, `ganchos-shorts` |
 | Pesquisar Shorts mais virais do momento no YouTube para decidir nicho/canal | `youtube-trend-hunter` (`pesquisador-tendencias-shorts`) | `scripts/research_shorts.py` |
-| Mandar print de um Short viral para criar versão semelhante narrada | `shorts-from-screenshot` | `shot-plan`, `hook-variants`, `performance-ads` |
+| Mandar print de um Short viral para criar versão semelhante narrada | `shorts-from-screenshot` | `shot-plan`, `ganchos-shorts` |
 | Renderizar o `.mp4` vertical `1080x1920` narrado e legendado sem créditos | `local-shorts-render` | `scripts/render_short.py` |
 | Subir/agendar automaticamente no YouTube Shorts | `youtube-shorts-uploader` | `scripts/upload_youtube.py` |
-| Criar variações de gancho (primeiros 3 segundos) | `hook-variants` | `shorts-from-screenshot` |
-| Planejar storytelling, curiosidades, comédia ou drama curto | `shot-plan` | `talking-head`, `ugc` |
+| Criar e escolher o gancho (primeiros 3 segundos) | `ganchos-shorts` | `shorts-from-screenshot` |
+| Planejar storytelling, curiosidades, comédia ou drama curto | `shot-plan` | `ganchos-shorts` |
 | Adaptar vídeo existente para 9:16 ou outro formato | `video-resize` | `local-shorts-render` |
+

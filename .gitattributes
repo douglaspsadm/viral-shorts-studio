@@ -1,0 +1,9 @@
+# Mantém LF no repositório (o runner do GitHub Actions é Linux) e evita os avisos de CRLF no Windows
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.mp3 binary
+*.wav binary

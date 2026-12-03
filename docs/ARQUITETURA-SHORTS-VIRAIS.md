@@ -20,19 +20,11 @@ Transformar **prints de YouTube Shorts virais** em uma linha de produção pesso
 | `youtube-shorts-uploader` | Otimiza título/tags/`#Shorts` e sobe/agenda automaticamente via YouTube Data API v3 |
 | `perf-stack` | Economia de tokens e manutenção limpa do repositório |
 
-### B. 11 Skills Separadas de `OpenArt-AI/skills` (Desacopladas do Servidor Pago)
+### B. Skills adaptadas de `OpenArt-AI/skills` (licença MIT, execução 100% local)
 | Skill | Como Aproveitar nos YouTube Shorts |
 | --- | --- |
 | `shot-plan` | **Principal para Shorts não-comerciais:** storytelling, curiosidades, mistérios, comédia, dramas curtos e explicadores |
-| `hook-variants` | Gera múltiplos ganchos de 0–3s mantendo o mesmo corpo do vídeo (teste A/B de retenção) |
-| `talking-head` | Roteiro e direção para apresentador/narrador falando direto para a câmera |
-| `ugc` | Estilo nativo de celular ("gravado por pessoa real"), altíssima retenção em feed vertical |
-| `performance-ads` | Ciência de gancho nos 3 primeiros segundos (`opening-hooks.md`) e ritmo rápido |
-| `ad-variation` | Como adaptar uma referência mudando abertura, B-roll, legendas e som |
-| `ad-remake` | Refazer a estrutura de um vídeo de referência com tema/roteiro totalmente novo |
-| `pgc` | Direção de apresentador estilo estúdio/documentário |
-| `tvc` | Narrativa cinematográfica e sensorial de alto impacto |
-| `product-listing-video` | Demonstração rápida de produtos (ótimo para Shorts de afiliados/achadinhos) |
+| `ganchos-shorts` | Gera 3 ganchos de 0–3s com ângulos diferentes, pontua e escolhe um |
 | `video-resize` | Adaptação de enquadramento para 9:16 (Shorts/Reels/TikTok) |
 
 ---
@@ -53,3 +45,4 @@ Como o `scripts/render_short.py` aceita qualquer imagem local (`scene.image`) ou
 - Cada chamada `videos.insert` custa **1.600 unidades**.
 - Resultado: você consegue subir **até 6 YouTube Shorts por dia automaticamente a custo R\$ 0,00**.
 - Dica importante: para que vídeos subidos via API fiquem públicos imediatamente (sem ficarem travados como privados por projeto não auditado do Google Cloud), use inicialmente `--privacy private` e libere no YouTube Studio, ou solicite a auditoria gratuita do app OAuth no Google Cloud Console quando quiser publicação `public` 100% autônoma.
+

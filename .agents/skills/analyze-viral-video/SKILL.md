@@ -16,8 +16,7 @@ Use esta skill sempre que o usuário enviar um **link de vídeo** (ex.: `https:/
    - Rode `python3 scripts/analyze_video.py --video "<caminho.mp4>" --extract-frames tmp/frames --every-sec 3` para extrair metadados (`ffprobe`) e keyframes a cada 3 segundos (`ffmpeg`) para análise visual frame a frame.
 3. **Combine com o repertório criativo desacoplado:**
    - `.agents/skills/shot-plan/references/script-craft.md` (ritmo de fala e virada seca)
-   - `.agents/skills/performance-ads/references/opening-hooks.md` (gancho 0–3s)
-   - `.agents/skills/hook-variants/SKILL.md` (3 variações de abertura para teste A/B)
+   - `.agents/skills/ganchos-shorts/SKILL.md` (3 ganchos com ângulos diferentes, pontuação e escolha)
 
 ## 2. Anatomia Obrigatória da Análise (6 Blocos)
 
@@ -33,3 +32,4 @@ Para cada vídeo analisado, entregue ao usuário:
 4. **Identidade Visual:** estilo dos personagens (ex.: **avatares Roblox 3D blocky** expressivos, alto contraste, cenários limpos), posição e cor das legendas.
 5. **Regra Anti-Plágio:** replique a **engenharia narrativa e o ritmo**, nunca copie personagens nomeados, diálogos ou a mesma piada exata do vídeo analisado.
 6. **Entrega Acionável:** 3 ideias originais nesse formato + opção de gerar imediatamente o `projects/<slug>/project.json` pronto para o GitHub Actions renderizar e subir.
+

@@ -1,24 +1,44 @@
-# Review and delivery
+# Revisão e entrega
 
-Watch the whole result, picture and sound, not its first frame. Check it against the Shot Plan:
+Revise o vídeo inteiro, imagem e som, e não só o primeiro quadro. Compare com o `project.json`.
 
-- Every spoken line, above all names, numbers and wording the user required.
-- On-screen text: the planned wording, spelled correctly.
-- People, clothing, places and objects holding from shot to shot.
-- Each shot doing what the plan said it was for; the first beat and the ending landing.
-- Music and the layers of sound as planned.
+## Checagens técnicas (automáticas)
 
-For technical facts read the completed resource's `metadata`: `duration`, `width`, `height`, `hasAudio`.
-That is not a playback review.
+Leia `renders/<slug>.render.json`, gerado pelo `render_short.py`:
 
-Whatever this environment cannot watch or hear is reported as unverified, never as passed.
+| Campo | Aceite |
+| --- | --- |
+| `ok` | `true` |
+| `duration_sec` | entre 20 e 58 |
+| `missing_assets` | lista vazia |
 
-When something is wrong, say where and why, correct the affected request within the authorized scope, and
-review again. For a film made in segments, also apply the join review in [longer films](longer-films.md).
+Exit code diferente de 0 = render reprovado.
 
-Deliver:
+## Checagens de conteúdo
 
-- the video, or the segments in order;
-- the Shot Plan in the version that was generated;
-- the prompts, settings and references used;
-- which checks passed, which failed and which are unverified.
+Extraia um quadro do meio de cada cena para olhar a imagem com a legenda queimada:
+```bash
+ffmpeg -y -ss 5 -i renders/<slug>.mp4 -frames:v 1 renders/<slug>_frame_05s.png
+```
+
+- A narração diz exatamente o texto do `project.json`: nomes, números e termos obrigatórios corretos.
+- Legenda legível, sem palavra de uma cena misturada com a da cena seguinte, sem quebra estranha.
+- Personagem, paleta e estilo coerentes de uma cena para outra.
+- A cena 1 mostra o gancho na imagem, não só no áudio.
+- O final responde a pergunta do gancho; não termina com frase cortada.
+- Nenhuma imagem com texto ilegível, mãos deformadas ou marca d'água de terceiros.
+
+O que não puder ser assistido ou ouvido neste ambiente deve ser registrado como **não verificado**, nunca
+como aprovado.
+
+## Quando algo falha
+
+Diga onde e por quê, corrija só a cena afetada (narração, imagem ou movimento), renderize de novo e revise
+outra vez. Máximo de 2 novas tentativas no modo autônomo; depois disso, deixe `"status": "draft"` e
+registre o motivo em `decisions.md`.
+
+## Entrega
+
+- `renders/<slug>.mp4` e `renders/<slug>.render.json`;
+- o `project.json` na versão renderizada;
+- lista do que passou, do que falhou e do que não foi verificado.

@@ -64,6 +64,8 @@ def check_assets(data: dict[str, Any], project_dir: Path) -> list[str]:
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         img = resolve_asset(project_dir, scene.get("image"))
         vid = resolve_asset(project_dir, scene.get("video"))
+        if img is None and vid is None:
+            missing.append(f"Cena {idx}: sem 'image' nem 'video' (viraria fundo liso)")
         # Vídeo tem prioridade; a imagem só é obrigatória se não houver vídeo válido.
         if vid is not None and not vid.exists():
             missing.append(f"Cena {idx}: 'video' não encontrado -> {vid}")

@@ -10,7 +10,7 @@ Analisar vídeos completos de referência (URLs do YouTube Shorts ou arquivos `.
 ## Skills Vinculadas
 - `analyze-viral-video` (`.agents/skills/analyze-viral-video/SKILL.md`)
 - `shot-plan` (`.agents/skills/shot-plan/SKILL.md`)
-- `hook-variants` (`.agents/skills/hook-variants/SKILL.md`)
+- `ganchos-shorts` (`.agents/skills/ganchos-shorts/SKILL.md`)
 - `local-shorts-render` (`.agents/skills/local-shorts-render/SKILL.md`)
 - `youtube-shorts-uploader` (`.agents/skills/youtube-shorts-uploader/SKILL.md`)
 
@@ -19,3 +19,4 @@ Analisar vídeos completos de referência (URLs do YouTube Shorts ou arquivos `.
 2. Execute `scripts/analyze_video.py` (e complemento de busca/transcrição quando for URL do YouTube).
 3. Entregue a **Dissecação em 6 Blocos** (Premissa, Mapa de Batidas, Ritmo, Visual, Por que viraliza, Regra Anti-Plágio).
 4. Proponha **3 histórias 100% originais** no mesmo DNA viral para o usuário escolher — ou já gere o `projects/<slug>/project.json` completo com `scenes`, `visual_prompt` (estilo Roblox 3D), `narration`, `caption` e metadados `youtube`.
+

@@ -6,6 +6,14 @@ import { execFileSync } from 'node:child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SKILLS_DIR = path.join(ROOT, '.agents', 'skills');
+// Windows usa "python"; Linux/GitHub Actions usa "python3"
+const PY = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
+const EXAMPLE = path.join(ROOT, 'examples', 'exemplo-short-curiosidade', 'project.json');
+// Força UTF-8 no stdout do Python (no Windows o padrão é cp1252 e os acentos chegam corrompidos)
+const PY_ENV = { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1' };
+const run = (args, opts = {}) => execFileSync(PY, args, { encoding: 'utf8', env: PY_ENV, ...opts });
+// Lê texto normalizando CRLF (Windows) para LF
+const readText = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 
 function walkMd(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -16,109 +24,107 @@ function walkMd(dir, out = []) {
   return out;
 }
 
-test('todas as 15 skills existem e possuem SKILL.md com frontmatter válido', () => {
-  const expectedSkills = [
-    'ad-remake',
-    'ad-variation',
-    'analyze-viral-video',
-    'hook-variants',
-    'local-shorts-render',
-    'perf-stack',
-    'performance-ads',
-    'pgc',
-    'product-listing-video',
-    'shorts-from-screenshot',
-    'shot-plan',
-    'talking-head',
-    'tvc',
-    'ugc',
-    'video-resize',
-    'youtube-shorts-uploader',
-    'youtube-trend-hunter',
-  ];
+const EXPECTED_SKILLS = [
+  'analyze-viral-video',
+  'ganchos-shorts',
+  'local-shorts-render',
+  'perf-stack',
+  'shorts-from-screenshot',
+  'shot-plan',
+  'video-resize',
+  'youtube-shorts-uploader',
+  'youtube-trend-hunter',
+];
 
+test(`as ${EXPECTED_SKILLS.length} skills ativas existem e têm SKILL.md com frontmatter válido`, () => {
   const found = fs
     .readdirSync(SKILLS_DIR, { withFileTypes: true })
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
     .sort();
+  assert.deepEqual(found, EXPECTED_SKILLS);
 
-  assert.deepEqual(found, expectedSkills);
-
-  for (const name of expectedSkills) {
+  for (const name of EXPECTED_SKILLS) {
     const skillFile = path.join(SKILLS_DIR, name, 'SKILL.md');
     assert.ok(fs.existsSync(skillFile), `Falta SKILL.md em ${name}`);
-    const content = fs.readFileSync(skillFile, 'utf8');
+    const content = readText(skillFile);
     assert.match(content, /^---\s*\n[\s\S]*?name:\s*.+\n[\s\S]*?description:\s*.+\n[\s\S]*?---/m);
   }
+});
 
-  assert.ok(
-    fs.existsSync(path.join(ROOT, '.agents', 'agents', 'pesquisador-tendencias-shorts.md')),
-    'Falta agente pesquisador-tendencias-shorts.md'
-  );
-  assert.ok(
-    fs.existsSync(path.join(ROOT, '.agents', 'agents', 'analisador-videos-virais.md')),
-    'Falta agente analisador-videos-virais.md'
-  );
-  assert.ok(
-    fs.existsSync(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml')),
-    'Falta workflow render-and-upload.yml'
-  );
-  const analyzeHelp = execFileSync(
-    'python3',
-    [path.join(ROOT, 'scripts', 'analyze_video.py'), '--help'],
-    { encoding: 'utf8' }
-  );
+test('agentes e workflow existem', () => {
+  for (const a of ['pesquisador-tendencias-shorts.md', 'analisador-videos-virais.md', 'produtor-shorts-autonomo.md']) {
+    assert.ok(fs.existsSync(path.join(ROOT, '.agents', 'agents', a)), `Falta agente ${a}`);
+  }
+  assert.ok(fs.existsSync(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml')), 'Falta workflow');
+
+  const analyzeHelp = run([path.join(ROOT, 'scripts', 'analyze_video.py'), '--help']);
   assert.match(analyzeHelp, /--url/);
   assert.match(analyzeHelp, /--video/);
 });
 
-test('nenhuma skill referencia servidor pago da OpenArt (.mcp.json ausente e openart-execution.md removido)', () => {
-  assert.equal(fs.existsSync(path.join(ROOT, '.mcp.json')), false, '.mcp.json não deve existir');
+test('links relativos entre os .md das skills apontam para arquivos existentes', () => {
+  for (const file of walkMd(SKILLS_DIR)) {
+    const text = readText(file);
+    for (const m of text.matchAll(/\]\(([^)#\s]+\.md)\)/g)) {
+      const target = path.resolve(path.dirname(file), m[1]);
+      assert.ok(fs.existsSync(target), `Link quebrado em ${path.relative(ROOT, file)} -> ${m[1]}`);
+    }
+  }
+});
 
-  const mdFiles = walkMd(SKILLS_DIR);
-  for (const file of mdFiles) {
+test('caminhos .agents/... citados em skills, agentes e AGENTS.md existem', () => {
+  const files = [...walkMd(SKILLS_DIR), ...walkMd(path.join(ROOT, '.agents', 'agents')), path.join(ROOT, 'AGENTS.md')];
+  for (const file of files) {
+    const text = readText(file);
+    for (const m of text.matchAll(/`(\.agents\/[^`\s]+?\.md)`/g)) {
+      assert.ok(fs.existsSync(path.join(ROOT, m[1])), `Caminho inexistente em ${path.relative(ROOT, file)} -> ${m[1]}`);
+    }
+  }
+});
+
+test('nenhuma skill referencia OpenArt pago nem fluxo Seedance/créditos/aprovação de geração', () => {
+  assert.equal(fs.existsSync(path.join(ROOT, '.mcp.json')), false, '.mcp.json não deve existir');
+  const forbidden = [
+    /https:\/\/mcp\.openart\.ai\/mcp/,
+    /\bopenart_(generate|model|upload|tool|creation|project)_[a-z_]+\b/,
+    /Seedance/i,
+    /Draft preview/i,
+    /quote (the|each) (cost|ratio)/i,
+    /\bcredits\b/i,
+  ];
+  for (const file of walkMd(SKILLS_DIR)) {
     assert.notEqual(path.basename(file), 'openart-execution.md', `Arquivo pago encontrado: ${file}`);
-    const text = fs.readFileSync(file, 'utf8');
-    assert.equal(text.includes('https://mcp.openart.ai/mcp'), false, `URL MCP encontrada em ${file}`);
-    assert.equal(/\bopenart_(generate|model|upload|tool|creation|project)_[a-z_]+\b/.test(text), false, `Chamada openart_* encontrada em ${file}`);
+    const text = readText(file);
+    for (const re of forbidden) {
+      assert.equal(re.test(text), false, `Sobra do fluxo OpenArt (${re}) em ${path.relative(ROOT, file)}`);
+    }
   }
 });
 
 test('render_short.py valida o projeto de exemplo sem erros', () => {
-  const out = execFileSync(
-    'python3',
-    [
-      path.join(ROOT, 'scripts', 'render_short.py'),
-      '--project',
-      path.join(ROOT, 'examples', 'exemplo-short-curiosidade', 'project.json'),
-      '--validate-only',
-    ],
-    { encoding: 'utf8' }
-  );
+  const out = run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', EXAMPLE, '--validate-only']);
   assert.match(out, /\[ok\] Manifesto válido/);
 });
 
+test('render_short.py --strict recusa projeto com cena sem imagem/vídeo', () => {
+  let failed = false;
+  try {
+    run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', EXAMPLE, '--validate-only', '--strict'], { stdio: 'pipe' });
+  } catch (err) {
+    failed = true;
+    assert.match(String(err.stderr), /sem 'image' nem 'video'/);
+  }
+  assert.ok(failed, '--strict deveria falhar no exemplo (cenas sem imagem)');
+});
+
 test('upload_youtube.py executa --dry-run e suporta --auth-only', () => {
-  const helpOut = execFileSync(
-    'python3',
-    [path.join(ROOT, 'scripts', 'upload_youtube.py'), '--help'],
-    { encoding: 'utf8' }
-  );
+  const helpOut = run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--help']);
   assert.match(helpOut, /--auth-only/);
 
-  const out = execFileSync(
-    'python3',
-    [
-      path.join(ROOT, 'scripts', 'upload_youtube.py'),
-      '--video',
-      'output/fake.mp4',
-      '--project',
-      path.join(ROOT, 'examples', 'exemplo-short-curiosidade', 'project.json'),
-      '--dry-run',
-    ],
-    { encoding: 'utf8' }
-  );
-  assert.match(out, /\[dry-run\] Payload pronto/);
-  assert.match(out, /#Shorts/);
+  const out = run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--project', EXAMPLE, '--dry-run']);
+  const payload = JSON.parse(out);
+  assert.equal(payload.dry_run, true);
+  assert.match(payload.body.snippet.title + payload.body.snippet.description, /#Shorts/);
+  assert.equal(typeof payload.body.status.selfDeclaredMadeForKids, 'boolean');
 });
