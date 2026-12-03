@@ -87,7 +87,14 @@ test('render_short.py valida o projeto de exemplo sem erros', () => {
   assert.match(out, /\[ok\] Manifesto válido/);
 });
 
-test('upload_youtube.py executa --dry-run e gera payload válido com #Shorts', () => {
+test('upload_youtube.py executa --dry-run e suporta --auth-only', () => {
+  const helpOut = execFileSync(
+    'python3',
+    [path.join(ROOT, 'scripts', 'upload_youtube.py'), '--help'],
+    { encoding: 'utf8' }
+  );
+  assert.match(helpOut, /--auth-only/);
+
   const out = execFileSync(
     'python3',
     [

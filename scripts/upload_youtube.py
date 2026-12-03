@@ -103,8 +103,35 @@ def main() -> int:
     parser.add_argument("--publish-at", default=None, help="Data/hora ISO-8601 UTC para agendamento (ex: 2026-12-05T21:00:00Z)")
     parser.add_argument("--client-secret", default="credentials/client_secret.json")
     parser.add_argument("--token", default="credentials/youtube_token.json")
+    parser.add_argument("--auth-only", action="store_true", help="Apenas autentica no Google e gera credentials/youtube_token.json")
     parser.add_argument("--dry-run", action="store_true", help="Valida e imprime payload sem enviar ao YouTube")
     args = parser.parse_args()
+
+    if args.auth_only:
+        from google.auth.transport.requests import Request  # type: ignore
+        from google.oauth2.credentials import Credentials  # type: ignore
+        from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
+
+        client_secret = Path(args.client_secret)
+        token_path = Path(args.token)
+        if not client_secret.exists():
+            print(f"[erro] Credencial não encontrada em {client_secret}", file=sys.stderr)
+            return 1
+        creds = Credentials.from_authorized_user_file(str(token_path), SCOPES) if token_path.exists() else None
+        if not creds or not creds.valid:
+            if creds and creds.expired and creds.refresh_token:
+                creds.refresh(Request())
+            else:
+                flow = InstalledAppFlow.from_client_secrets_file(str(client_secret), SCOPES)
+                creds = flow.run_local_server(port=0)
+            token_path.parent.mkdir(parents=True, exist_ok=True)
+            token_path.write_text(creds.to_json(), encoding="utf-8")
+        print(f"[ok] Token OAuth salvo em: {token_path}")
+        return 0
+
+    if not args.project:
+        print("[erro] Informe --project (ou use --auth-only para apenas gerar o token).", file=sys.stderr)
+        return 1
 
     project_path = Path(args.project).resolve()
     if not project_path.exists():
@@ -118,6 +145,10 @@ def main() -> int:
         print("[dry-run] Payload pronto para YouTube Data API v3:")
         print(json.dumps(body, ensure_ascii=False, indent=2))
         return 0
+
+    if not args.video:
+        print("[erro] Informe --video com o caminho do .mp4.", file=sys.stderr)
+        return 1
 
     video_path = Path(args.video).resolve()
     if not video_path.exists():
