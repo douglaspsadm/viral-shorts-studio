@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       project_path:
-        description: "Caminho do project.json (ex: projects/roblox-01/project.json)"
+        description: "Caminho do project.json (ex: projects/roblox-3-palavras/project.json)"
         required: true
-        default: "examples/exemplo-short-curiosidade/project.json"
+        default: "projects/roblox-3-palavras/project.json"
       privacy:
-        description: "Privacidade no YouTube"
+        description: "Privacidade no YouTube (usado apenas se upload=true)"
         required: true
         default: "private"
         type: choice
@@ -21,9 +21,9 @@ on:
         required: false
         default: ""
       upload:
-        description: "Subir para o YouTube após renderizar?"
+        description: "Subir para o YouTube após renderizar? (padrão: false para não gastar cota diária)"
         required: true
-        default: true
+        default: false
         type: boolean
   push:
     branches:
@@ -35,7 +35,7 @@ jobs:
   render-and-upload:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
 
     steps:
       - name: Checkout do repositório
@@ -71,11 +71,13 @@ jobs:
           fi
           SLUG=$(basename "$(dirname "$PROJECT_PATH")")
           echo "project_path=$PROJECT_PATH" >> "$GITHUB_OUTPUT"
-          echo "output_mp4=output/${SLUG}.mp4" >> "$GITHUB_OUTPUT"
-          echo "Target: $PROJECT_PATH -> output/${SLUG}.mp4"
+          echo "output_mp4=renders/${SLUG}.mp4" >> "$GITHUB_OUTPUT"
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          echo "Target: $PROJECT_PATH -> renders/${SLUG}.mp4"
 
       - name: Validar e renderizar Short localmente (zero créditos OpenArt)
         run: |
+          mkdir -p renders
           python3 scripts/render_short.py \
             --project "${{ steps.target.outputs.project_path }}" \
             --validate-only
@@ -83,21 +85,31 @@ jobs:
             --project "${{ steps.target.outputs.project_path }}" \
             --output "${{ steps.target.outputs.output_mp4 }}"
 
-      - name: Salvar vídeo renderizado nos Artifacts (para revisão)
+      - name: Salvar vídeo renderizado nos Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: short-renderizado
+          name: short-${{ steps.target.outputs.slug }}
           path: ${{ steps.target.outputs.output_mp4 }}
           retention-days: 14
 
-      - name: Upload automático para YouTube Shorts
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.upload == true) }}
+      - name: Publicar vídeo renderizado no Git (renders/<slug>.mp4) para download direto
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f "${{ steps.target.outputs.output_mp4 }}"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(render): atualizar ${{ steps.target.outputs.output_mp4 }} [skip ci]"
+            git push
+          fi
+
+      - name: Upload para YouTube Shorts (somente quando upload=true)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload == true }}
         env:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
         run: |
           if [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_TOKEN" ]; then
-            echo "::notice::Secrets YOUTUBE_CLIENT_SECRET ou YOUTUBE_TOKEN ainda não configurados. Upload pulado (vídeo disponível nos Artifacts)."
+            echo "::notice::Secrets YOUTUBE_CLIENT_SECRET ou YOUTUBE_TOKEN não configurados. Upload pulado."
             exit 0
           fi
 

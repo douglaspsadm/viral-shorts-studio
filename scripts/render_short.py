@@ -71,7 +71,11 @@ def split_caption_chunks(text: str, max_words: int = 4) -> list[str]:
     return [" ".join(words[i : i + max_words]) for i in range(0, len(words), max_words)]
 
 
-def build_ass_subtitles(scene_timings: list[tuple[float, float, str]], out_path: Path) -> None:
+def build_ass_subtitles(
+    word_timings: list[tuple[float, float, str]],
+    out_path: Path,
+    words_per_block: int = 3,
+) -> None:
     header = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -81,25 +85,42 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Viral,Arial,78,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,420,1
+Style: Viral,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,70,70,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = [header]
-    for start, end, text in scene_timings:
-        chunks = split_caption_chunks(text, max_words=4)
-        if not chunks:
+    i = 0
+    while i < len(word_timings):
+        group = word_timings[i : i + words_per_block]
+        i += words_per_block
+        if not group:
             continue
-        span = max(0.2, end - start)
-        step = span / len(chunks)
-        for i, chunk in enumerate(chunks):
-            c_start = start + i * step
-            c_end = min(end, start + (i + 1) * step)
-            lines.append(
-                f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk.upper())}\n"
-            )
+        c_start = group[0][0]
+        c_end = max(c_start + 0.12, group[-1][1])
+        chunk = " ".join(w[2] for w in group).strip()
+        if not chunk:
+            continue
+        lines.append(
+            f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk.upper())}\n"
+        )
     out_path.write_text("".join(lines), encoding="utf-8")
+
+
+def fallback_word_timings(text: str, duration: float) -> list[tuple[float, float, str]]:
+    words = text.strip().split()
+    if not words:
+        return []
+    weights = [max(2, len(w)) for w in words]
+    total_w = sum(weights)
+    cursor = 0.0
+    out: list[tuple[float, float, str]] = []
+    for word, weight in zip(words, weights):
+        span = duration * (weight / total_w)
+        out.append((cursor, cursor + span, word))
+        cursor += span
+    return out
 
 
 def run_cmd(cmd: list[str]) -> None:
@@ -129,18 +150,47 @@ def probe_duration(media_path: Path) -> float:
     return float(proc.stdout.strip())
 
 
-async def synthesize_edge_tts(text: str, voice: str, out_mp3: Path, rate: str = "+5%") -> None:
+async def synthesize_edge_tts(
+    text: str,
+    voice: str,
+    out_mp3: Path,
+    rate: str = "+2%",
+) -> list[tuple[float, float, str]]:
     import edge_tts  # type: ignore
 
     communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
-    await communicate.save(str(out_mp3))
+    timings: list[tuple[float, float, str]] = []
+    with out_mp3.open("wb") as f:
+        async for chunk in communicate.stream():
+            ctype = chunk.get("type")
+            if ctype == "audio":
+                f.write(chunk["data"])
+            elif ctype == "WordBoundary":
+                start = chunk["offset"] / 10_000_000.0
+                end = (chunk["offset"] + chunk["duration"]) / 10_000_000.0
+                word = str(chunk.get("text", "")).strip()
+                if word:
+                    timings.append((start, end, word))
+    return timings
 
 
-def synthesize_audio(text: str, voice: str, out_audio: Path, engine: str, rate: str, fallback_sec: float) -> float:
+def synthesize_audio(
+    text: str,
+    voice: str,
+    out_audio: Path,
+    engine: str,
+    rate: str,
+    fallback_sec: float,
+) -> tuple[float, list[tuple[float, float, str]]]:
     if engine == "edge":
         try:
-            asyncio.run(synthesize_edge_tts(text, voice, out_audio, rate=rate))
-            return probe_duration(out_audio)
+            mp3_tmp = out_audio.with_suffix(".mp3")
+            timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate))
+            run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), "-c:a", "aac", "-b:a", "192k", str(out_audio)])
+            dur = probe_duration(out_audio)
+            if not timings:
+                timings = fallback_word_timings(text, dur)
+            return dur, timings
         except Exception as exc:
             print(f"[aviso] edge-tts indisponível ({exc}); tentando fallback offline...", file=sys.stderr)
 
@@ -149,7 +199,8 @@ def synthesize_audio(text: str, voice: str, out_audio: Path, engine: str, rate: 
         wav_tmp = out_audio.with_suffix(".wav")
         run_cmd(["espeak-ng", "-v", "pt-br", "-w", str(wav_tmp), text])
         run_cmd(["ffmpeg", "-y", "-i", str(wav_tmp), "-c:a", "aac", "-b:a", "128k", str(out_audio)])
-        return probe_duration(out_audio)
+        dur = probe_duration(out_audio)
+        return dur, fallback_word_timings(text, dur)
 
     dur = max(2.0, fallback_sec)
     run_cmd(
@@ -169,7 +220,7 @@ def synthesize_audio(text: str, voice: str, out_audio: Path, engine: str, rate: 
             str(out_audio),
         ]
     )
-    return dur
+    return dur, fallback_word_timings(text, dur)
 
 
 def render_scene_clip(
@@ -255,17 +306,16 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
         tmp_dir = Path(tmp)
         video_clips: list[Path] = []
         audio_clips: list[Path] = []
-        scene_timings: list[tuple[float, float, str]] = []
+        all_word_timings: list[tuple[float, float, str]] = []
         cursor = 0.0
 
         for idx, scene in enumerate(data["scenes"], start=1):
             narration = scene["narration"].strip()
-            caption = scene.get("caption", narration).strip()
             motion = scene.get("motion", "zoom_in")
             est_sec = float(scene.get("duration_sec") or max(2.5, len(narration.split()) / 2.6))
 
             audio_path = tmp_dir / f"scene_{idx:02d}.m4a"
-            dur = synthesize_audio(narration, voice, audio_path, tts_engine, rate, est_sec)
+            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, est_sec)
 
             img_rel = scene.get("image")
             img_path = (project_dir / img_rel).resolve() if img_rel else None
@@ -275,7 +325,8 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
-            scene_timings.append((cursor, cursor + dur, caption))
+            for w_start, w_end, word in word_timings:
+                all_word_timings.append((cursor + w_start, cursor + w_end, word))
             cursor += dur
 
         if cursor > 60.0:
@@ -292,7 +343,7 @@ def render_project(project_path: Path, output_path: Path, tts_engine: str) -> No
         run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(a_list), "-c:a", "aac", "-b:a", "192k", str(merged_a)])
 
         ass_path = tmp_dir / "subtitles.ass"
-        build_ass_subtitles(scene_timings, ass_path)
+        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3)
 
         bgm_rel = data.get("bgm")
         bgm_path = (project_dir / bgm_rel).resolve() if bgm_rel else None

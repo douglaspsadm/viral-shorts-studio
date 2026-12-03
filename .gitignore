@@ -5,9 +5,10 @@ youtube_token.json
 .env
 .env.*
 
-# Saídas de renderização e temporários
+# Saídas temporárias de renderização (renders/*.mp4 é versionado para download direto)
 output/
 *.mp4
+!renders/*.mp4
 *.mov
 *.m4a
 *.mp3
