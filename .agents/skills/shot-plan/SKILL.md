@@ -62,6 +62,7 @@ e [plano de cenas](references/shot-plan.md).
   `"made_for_kids": true` apenas para conteúdo estritamente pré-escolar ou com linguagem/estética infantilizada.
 - `youtube.contains_synthetic_media: true` quando houver imagem gerada por IA com aparência realista.
 - Cada vídeo precisa de roteiro novo. Trocar só o tema ou a voz de um vídeo anterior não é vídeo novo.
+- Nunca falar a palavra "Roblox" na narração (`narration`) dos roteiros — use "nessa cidade", "nesse servidor", "nesse mundo" ou "nesse jogo".
 
 ## Entrega
 

@@ -57,3 +57,4 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 - Ler, imprimir ou commitar arquivo de `credentials/` ou variável com TOKEN/SECRET.
 - Reproduzir vídeo de terceiros, usar nome/imagem de pessoa real ou afirmar fato sem fonte.
 - Variações mínimas do mesmo vídeo (troca só de tema/voz). Cada short precisa de roteiro novo.
+- Falar a palavra "Roblox" na narração (`narration`) dos roteiros — use termos como "nessa cidade", "nesse servidor", "nesse mundo" ou "nesse jogo".
