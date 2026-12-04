@@ -18,9 +18,9 @@ on:
         required: false
         default: ""
       animate:
-        description: "Animar imagens com Image-to-Video (HF ZeroGPU)?"
+        description: "Animar imagens com Image-to-Video (HF ZeroGPU)? Fallback automático sem animação se acabar a cota"
         required: true
-        default: false
+        default: true
         type: boolean
       upload:
         description: "Subir para o YouTube após renderizar?"
@@ -107,16 +107,20 @@ jobs:
           fi
           echo "Alvo: $PROJECT_PATH"
 
-      - name: Animar cenas (opcional)
+      - name: Animar cenas (padrão no cron/dispatch, com fallback sem animação)
         id: animate
-        if: steps.target.outputs.skip == 'false' && github.event_name == 'workflow_dispatch' && inputs.animate == true
+        if: steps.target.outputs.skip == 'false' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.animate == true))
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          # Gera um project.animated.json ao lado do original (não sobrescreve o versionado)
+          # Gera um project.animated.json ao lado do original (não sobrescreve o versionado).
+          # Se acabar o limite do Hugging Face ZeroGPU (ou ocorrer erro), cai para o project.json sem animação (Ken Burns).
           OUT="$(dirname "${{ steps.target.outputs.project_path }}")/project.animated.json"
-          python3 scripts/animate_scenes.py --project "${{ steps.target.outputs.project_path }}" --out-project "$OUT"
-          echo "render_project=$OUT" >> "$GITHUB_OUTPUT"
+          if python3 scripts/animate_scenes.py --project "${{ steps.target.outputs.project_path }}" --out-project "$OUT"; then
+            echo "render_project=$OUT" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Animação HF ZeroGPU falhou ou atingiu limite de cota; seguindo render sem animação (Ken Burns)."
+          fi
 
       - name: Validar e renderizar (--strict)
         if: steps.target.outputs.skip == 'false'

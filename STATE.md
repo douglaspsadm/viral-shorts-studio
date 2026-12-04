@@ -8,9 +8,10 @@
    `projects/<slug>/project.json`, imagens (ferramenta de imagem do ambiente), render `--strict` e marca
    `"status": "ready"`. Commit só de `projects/<slug>/`.
 2. **Publicação (GitHub Actions):** cron diário 20:00 UTC (17h Brasília) pega o próximo projeto `ready` sem
-   `upload.json`, renderiza com `--strict`, sobe via YouTube Data API e commita `upload.json`.
-   Push em `project.json` só renderiza para conferência. Dispatch manual permite escolher projeto, privacidade,
-   agendamento, animação (HF ZeroGPU) e upload.
+   `upload.json`, anima as cenas via HF ZeroGPU por padrão (com fallback automático para Ken Burns se acabar
+   o limite do Hugging Face), renderiza com `--strict`, sobe via YouTube Data API e commita `upload.json`.
+   Push em `project.json` só renderiza para conferência (sem gastar cota HF). Dispatch manual permite escolher
+   projeto, privacidade, agendamento, animação (`true` por padrão) e upload.
 
 ## Componentes
 - Skills ativas (9): `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`, `perf-stack`,
