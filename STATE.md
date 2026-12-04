@@ -1,17 +1,20 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-03
+- **Última atualização:** 2026-12-04
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
-   `projects/<slug>/project.json`, imagens (ferramenta de imagem do ambiente), render `--strict` e marca
-   `"status": "ready"`. Commit só de `projects/<slug>/`.
-2. **Publicação (GitHub Actions):** cron diário 20:00 UTC (17h Brasília) pega o próximo projeto `ready` sem
-   `upload.json`, anima as cenas via HF ZeroGPU por padrão (com fallback automático para Ken Burns se acabar
-   o limite do Hugging Face), renderiza com `--strict`, sobe via YouTube Data API e commita `upload.json`.
-   Push em `project.json` só renderiza para conferência (sem gastar cota HF). Dispatch manual permite escolher
-   projeto, privacidade, agendamento, animação (`true` por padrão) e upload.
+   `projects/<slug>/project.json` (com `"aspect": "9:16"` ou `"16:9"` e `"animate"` intercalado), imagens
+   (orçamento rígido de **máx. 12 imagens novas/dia**: 2 Shorts × 6 cenas de Seg a Sáb, ou 1 Vídeo Longo
+   `16:9` aos Domingos), render `--strict` e marca `"status": "ready"`. Commit só de `projects/<slug>/`.
+2. **Publicação (GitHub Actions):** publicação automática como **`public`** (`made_for_kids: false`):
+   - **Seg–Sáb:** 2 Shorts `9:16` por dia às 12h00 BRT (`0 15 * * 1-6`) e 18h00 BRT (`0 21 * * 1-6`), com
+     `--max-clips 3` no HF ZeroGPU.
+   - **Domingo:** 1 Vídeo Longo `16:9` às 10h00 BRT (`0 13 * * 0`, fallback para `9:16` se não houver longo),
+     com `--max-clips 6` no HF ZeroGPU.
+   - Fallback automático para Ken Burns se acabar a cota do Hugging Face. Push em `project.json` só renderiza
+     para conferência (sem gastar cota HF e sem subir).
 
 ## Componentes
 - Skills ativas (9): `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`, `perf-stack`,
@@ -19,7 +22,7 @@
 - Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
 - Scripts: `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
-  anti-duplicidade, `made_for_kids` obrigatório), `animate_scenes.py` (opcional, HF ZeroGPU),
+  anti-duplicidade, `made_for_kids` obrigatório), `animate_scenes.py` (HF ZeroGPU com campo `animate` por cena e `--max-clips`),
   `research_shorts.py`, `analyze_video.py` (legendas via yt-dlp).
 - Regras e assets: regra `made_for_kids: false` para Roblox Storytime (9–18+) e proibição de falar a palavra "Roblox" na narração (`narration`) em `produtor-shorts-autonomo.md` e `shot-plan/SKILL.md`; pasta compartilhada documentada em `assets/bgm/README.md`; `projects/roblox-3-palavras/project.json` limpo de `#Viral`/`"viral"`.
 - Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `HF_TOKEN` (opcional).

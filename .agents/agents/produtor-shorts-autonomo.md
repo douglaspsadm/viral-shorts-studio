@@ -21,9 +21,21 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    estrutura (não o texto). Escolha 1 tema. Descarte se já existir projeto com tema parecido em
    `projects/*/project.json` (compare `title` e a cena 1). Se tudo for repetido, mude o ângulo.
 2. **Gancho** - skill `ganchos-shorts`: 3 ganchos, pontuação, escolha registrada.
-3. **Roteiro e project.json** - skill `shot-plan`: 5-8 cenas, 100-140 palavras, crie
-   `projects/<slug>/project.json` (slug em kebab-case, sem acento) com `"status": "draft"`,
-   caminhos sempre com `/`.
+3. **Roteiro e project.json** - skill `shot-plan`: crie `projects/<slug>/project.json` (slug em
+   kebab-case, sem acento) com `"status": "draft"`, caminhos sempre com `/` e `"aspect"` sempre declarado
+   (`"9:16"` para Shorts; `"16:9"` para Vídeos Longos):
+   - **Orçamento diário rígido (máx. 12 imagens novas/dia):**
+     - **Segunda a Sábado (2 Shorts/dia, `9:16`):** exatamente **6 cenas** por Short (6 × 2 = 12 imagens/dia),
+       100–140 palavras. Marque `"animate": true` em apenas **3 cenas intercaladas** (ex.: cenas 1, 3 e 5 —
+       gancho, virada e clímax) e `"animate": false` nas outras 3 (usando Ken Burns variado: `zoom_in`,
+       `zoom_out`, `pan_left`, `pan_right`).
+     - **Domingo (1 Vídeo Longo `16:9` de 8–10 min):** respeite o teto de **12 imagens novas** no dia:
+       - *Modo preferencial (Compilado Expandido / Continuação):* reaproveite assets de 3 a 4 Shorts já
+         publicados da semana com o mesmo tema + gere até 12 imagens novas para introdução, transições e
+         capítulo final inédito.
+       - *Modo história original longa:* gere até 12 imagens-chave e intercale cenas animadas
+         (`"animate": true`, máx. 6 cenas no vídeo) com cenas estáticas de Ken Burns variado, sem repetir o
+         mesmo movimento em duas cenas estáticas seguidas.
    - `youtube.made_for_kids`: sempre declarado. Histórias ficcionais de Roblox com conflito, mistério,
      regras absurdas ou reviravoltas (Roblox Storytime) têm público-alvo infantojuvenil e público geral
      (9–18+) e devem usar `"made_for_kids": false` (mantendo anúncios personalizados e comentários ativos).
@@ -33,23 +45,25 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
      `"bgm": "assets/bgm/suspense.mp3"`), sempre preencha o campo para evitar vídeos com voz seca e
      reduzir risco de reprovação por conteúdo repetitivo.
 4. **Imagens** - gere a imagem de cada cena com a ferramenta de geração de imagem do ambiente, a partir do
-   `visual_prompt` da cena:
-   - vertical 9:16, assunto principal no centro (o render corta as bordas);
+   `visual_prompt` da cena (respeitando o teto de 12 imagens novas/dia):
+   - proporção conforme `"aspect"` (`9:16` vertical para Shorts; `16:9` horizontal para Longos), assunto
+     principal no centro (o render corta as bordas);
    - sem texto, letreiro ou marca d'água dentro da imagem (a legenda é queimada pelo render);
    - mesmo estilo, paleta e personagem em todas as cenas (repita as palavras de identidade no prompt);
-   - salve em `projects/<slug>/assets/cena_01.png`, `cena_02.png`... e confira que o arquivo existe;
+   - salve em `projects/<slug>/assets/cena_01.jpg`, `cena_02.jpg`... e confira que o arquivo existe;
    - imagem realista de pessoa ou lugar gerada por IA → `youtube.contains_synthetic_media: true`.
    Sem ferramenta de imagem disponível, **pare com erro** (`status` continua `draft`). Nunca publique cor lisa.
 5. **Validação e render**
    ```bash
-   python scripts/render_short.py --project projects/<slug>/project.json --validate-only --strict
-   python scripts/render_short.py --project projects/<slug>/project.json --output renders/<slug>.mp4 --strict
+   python scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --validate-only --strict
+   python scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --output renders/<slug>.mp4 --strict
    ```
-   Revise com `shot-plan/references/review-and-delivery.md`. Duração acima de 58 s: corte narração e
-   renderize de novo (máx. 2 tentativas).
+   Revise com `shot-plan/references/review-and-delivery.md`. Em Shorts (`9:16`), duração acima de 58 s:
+   corte narração e renderize de novo (máx. 2 tentativas).
 6. **Fila** - aprovado, mude `"status"` para `"ready"`, faça commit **apenas** de `projects/<slug>/`
    (`project.json`, `decisions.md`, `assets/`; nunca `renders/`, `credentials/`, `.env`) e push.
-   O workflow agendado publica o próximo da fila, um por dia.
+   O workflow agendado publica automaticamente como **`public`** (com `"made_for_kids": false`): 2 Shorts/dia
+   de Seg a Sáb (12h e 18h BRT) e 1 Vídeo Longo `16:9` aos Domingos (10h BRT).
 7. **Relatório** - responda só com: slug, título, duração, gancho escolhido e decisões tomadas.
 
 ## Proibido

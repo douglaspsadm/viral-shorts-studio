@@ -99,20 +99,45 @@ def _rel(path: str) -> str:
     return str(path).replace("\\", "/")
 
 
+def select_animated_indices(scenes: list[dict[str, Any]], max_clips: int = 0) -> set[int]:
+    """Define quais cenas (índices 0-based) devem ser animadas no ZeroGPU.
+    - Se alguma cena declarar 'animate' (bool), respeita explicitamente animate=False e anima as demais (até max_clips se > 0).
+    - Se nenhuma cena declarar 'animate' e max_clips > 0, seleciona até max_clips cenas intercaladas (começando pela cena 1).
+    """
+    n = len(scenes)
+    if n == 0:
+        return set()
+    has_explicit = any(isinstance(s.get("animate"), bool) for s in scenes)
+    if has_explicit:
+        eligible = [i for i, s in enumerate(scenes) if s.get("animate") is not False]
+        if max_clips > 0:
+            eligible = eligible[:max_clips]
+        return set(eligible)
+    if max_clips <= 0 or max_clips >= n:
+        return set(range(n))
+    return {(i * n) // max_clips for i in range(max_clips)}
+
+
 def animate_project(
     project_path: Path,
     out_project_path: Path,
     spaces: list[str],
     hf_token: str,
+    max_clips: int = 0,
 ) -> int:
     data: dict[str, Any] = json.loads(project_path.read_text(encoding="utf-8"))
     project_dir = project_path.parent
     clips_dir = project_dir / "assets" / "animated"
     clips_dir.mkdir(parents=True, exist_ok=True)
 
+    scenes = data.get("scenes", [])
+    selected = select_animated_indices(scenes, max_clips=max_clips)
     animated_count = 0
 
-    for idx, scene in enumerate(data.get("scenes", []), start=1):
+    for idx, scene in enumerate(scenes, start=1):
+        if (idx - 1) not in selected:
+            print(f"[info] Cena {idx}: mantida com Ken Burns (animate=false ou fora do limite --max-clips).")
+            continue
         if scene.get("video") and (project_dir / _rel(scene["video"])).exists():
             animated_count += 1
             continue
@@ -153,7 +178,7 @@ def animate_project(
             print(f"[aviso] Cena {idx} mantida com Ken Burns (fallback seguro).", file=sys.stderr)
 
     out_project_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[ok] Animação ZeroGPU concluída: {animated_count}/{len(data.get('scenes', []))} cenas animadas.")
+    print(f"[ok] Animação ZeroGPU concluída: {animated_count}/{len(scenes)} cenas animadas (alvo={len(selected)}).")
     return 0
 
 
@@ -171,6 +196,12 @@ def main() -> int:
         default="credentials/hf_token.txt",
         help="Arquivo local contendo o HF_TOKEN (fallback quando HF_TOKEN não está no ambiente)",
     )
+    parser.add_argument(
+        "--max-clips",
+        type=int,
+        default=0,
+        help="Limite máximo de cenas animadas no ZeroGPU (0 = sem limite; intercala cenas se 'animate' não estiver definido)",
+    )
     args = parser.parse_args()
 
     hf_token = os.environ.get("HF_TOKEN", "").strip()
@@ -185,7 +216,13 @@ def main() -> int:
         return 0
 
     spaces = [s.strip() for s in args.spaces.split(",") if s.strip()]
-    return animate_project(Path(args.project).resolve(), Path(args.out_project).resolve(), spaces, hf_token)
+    return animate_project(
+        Path(args.project).resolve(),
+        Path(args.out_project).resolve(),
+        spaces,
+        hf_token,
+        max_clips=max(0, args.max_clips),
+    )
 
 
 if __name__ == "__main__":

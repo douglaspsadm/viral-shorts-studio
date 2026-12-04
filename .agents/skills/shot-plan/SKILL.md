@@ -28,15 +28,17 @@ Decida o resto você mesmo e registre as suposições em uma linha (`Suposiçõe
 
 ## Limites do formato
 
-| Item | Regra |
-| --- | --- |
-| Duração | 20 a 58 s (alvo 35-50 s) |
-| Texto falado | 100 a 140 palavras no total (~2,6 palavras/s com voz neural) |
-| Cenas | 5 a 8; cada cena com 8 a 25 palavras (3 a 9 s) |
-| Formato | 9:16, 1080x1920, PT-BR falado |
-| Gancho | cena 1, até 12 palavras; use a skill `ganchos-shorts` |
+| Item | Regra (Shorts `9:16`) | Regra (Vídeo Longo `16:9`) |
+| --- | --- | --- |
+| Campo `aspect` | `"aspect": "9:16"` (obrigatório) | `"aspect": "16:9"` (obrigatório) |
+| Duração | 20 a 58 s (alvo 35–50 s) | 8 a 10 min |
+| Texto falado | 100 a 140 palavras (~2,6 palavras/s) | 1.300 a 1.800 palavras |
+| Cenas e imagens | **Exatamente 6 cenas** (2 Shorts/dia = 12 imagens/dia) | Máx. **12 imagens novas/dia** (preferencial: compilado reaproveitando 3–4 Shorts + até 12 novas; ou história original com até 12 imagens-chave) |
+| Animação (`animate`) | `"animate": true` em **3 cenas intercaladas** (ex.: 1, 3, 5); `false` nas outras 3 com Ken Burns variado | `"animate": true` em no máx. **6 cenas intercaladas**; demais com Ken Burns variado (sem repetir movimento seguido) |
+| Gancho | cena 1, até 12 palavras; use `ganchos-shorts` | conflito nos primeiros 15 s |
+| Publicação da fila | Automática como **`public`**, `made_for_kids: false` (Seg–Sáb, 12h e 18h BRT) | Automática como **`public`**, `made_for_kids: false` (Domingo, 10h BRT) |
 
-A duração real vem do áudio gerado, não do `duration_sec`. Se o render passar de 58 s, corte narração.
+A duração real vem do áudio gerado, não do `duration_sec`. Em Shorts (`9:16`), se o render passar de 58 s, corte narração.
 
 ## Escreva roteiro e plano juntos
 

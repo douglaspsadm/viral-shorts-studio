@@ -10,7 +10,7 @@ on:
       privacy:
         description: "Privacidade no YouTube (usado só se upload=true)"
         required: true
-        default: "private"
+        default: "public"
         type: choice
         options: [private, unlisted, public]
       publish_at:
@@ -31,7 +31,9 @@ on:
     branches: [main]
     paths: ["projects/**/project.json"]   # push = só renderiza para conferência, NUNCA sobe
   schedule:
-    - cron: "0 20 * * *"                  # 17h de Brasília: publica o próximo da fila
+    - cron: "0 15 * * 1-6"                # 12h00 BRT (Seg-Sáb): Short 1 (9:16)
+    - cron: "0 21 * * 1-6"                # 18h00 BRT (Seg-Sáb): Short 2 (9:16)
+    - cron: "0 13 * * 0"                  # 10h00 BRT (Domingo): Vídeo Longo (16:9)
 
 concurrency:
   group: shorts-pipeline                   # nunca dois jobs ao mesmo tempo (evita upload duplicado)
@@ -67,22 +69,39 @@ jobs:
         shell: bash
         run: |
           PROJECT_PATH=""
+          DOW_UTC=$(date -u +%u)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.project_path }}" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
           elif [ "${{ github.event_name }}" = "push" ]; then
             PROJECT_PATH=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
           else
-            # Fila: projeto com "status": "ready" e sem upload.json, o mais antigo primeiro (ordem alfabética do slug)
-            PROJECT_PATH=$(python3 - <<'PY'
-          import json, pathlib
+            # Fila mista: Domingo (DOW=7) prioriza 16:9 com fallback para 9:16; Seg-Sáb seleciona 9:16 (ou sem aspect).
+            PROJECT_PATH=$(DOW_UTC="$DOW_UTC" EVENT_NAME="${{ github.event_name }}" python3 - <<'PY'
+          import json, os, pathlib
+
+          is_sunday_schedule = os.environ.get("EVENT_NAME") == "schedule" and os.environ.get("DOW_UTC") == "7"
+          longs, shorts = [], []
           for p in sorted(pathlib.Path("projects").glob("*/project.json")):
               if (p.parent / "upload.json").exists():
                   continue
               try:
-                  if json.loads(p.read_text(encoding="utf-8")).get("status") == "ready":
-                      print(p.as_posix()); break
+                  data = json.loads(p.read_text(encoding="utf-8"))
+                  if data.get("status") != "ready":
+                      continue
+                  aspect = data.get("aspect") or "9:16"
+                  if aspect == "16:9":
+                      longs.append(p.as_posix())
+                  else:
+                      shorts.append(p.as_posix())
               except Exception:
                   pass
+
+          if is_sunday_schedule:
+              chosen = longs[0] if longs else (shorts[0] if shorts else "")
+          else:
+              chosen = shorts[0] if shorts else ""
+          if chosen:
+              print(chosen)
           PY
           )
           fi
@@ -92,12 +111,23 @@ jobs:
             exit 0
           fi
           SLUG=$(basename "$(dirname "$PROJECT_PATH")")
+          ASPECT=$(PROJECT_PATH="$PROJECT_PATH" python3 - <<'PY'
+          import json, os, pathlib
+          data = json.loads(pathlib.Path(os.environ["PROJECT_PATH"]).read_text(encoding="utf-8"))
+          aspect = data.get("aspect") or "9:16"
+          print(aspect if aspect in ("9:16", "16:9") else "9:16")
+          PY
+          )
+          MAX_CLIPS=3
+          [ "$ASPECT" = "16:9" ] && MAX_CLIPS=6
           {
             echo "skip=false"
             echo "project_path=$PROJECT_PATH"
             echo "render_project=$PROJECT_PATH"
             echo "output_mp4=renders/${SLUG}.mp4"
             echo "slug=$SLUG"
+            echo "aspect=$ASPECT"
+            echo "max_clips=$MAX_CLIPS"
           } >> "$GITHUB_OUTPUT"
           # Upload acontece no schedule (sempre) ou no dispatch com upload=true. Push nunca sobe.
           if [ "${{ github.event_name }}" = "schedule" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "true" ]; }; then
@@ -105,7 +135,7 @@ jobs:
           else
             echo "do_upload=false" >> "$GITHUB_OUTPUT"
           fi
-          echo "Alvo: $PROJECT_PATH"
+          echo "Alvo: $PROJECT_PATH (aspect=$ASPECT, max_clips=$MAX_CLIPS)"
 
       - name: Animar cenas (padrão no cron/dispatch, com fallback sem animação)
         id: animate
@@ -116,7 +146,7 @@ jobs:
           # Gera um project.animated.json ao lado do original (não sobrescreve o versionado).
           # Se acabar o limite do Hugging Face ZeroGPU (ou ocorrer erro), cai para o project.json sem animação (Ken Burns).
           OUT="$(dirname "${{ steps.target.outputs.project_path }}")/project.animated.json"
-          if python3 scripts/animate_scenes.py --project "${{ steps.target.outputs.project_path }}" --out-project "$OUT"; then
+          if python3 scripts/animate_scenes.py --project "${{ steps.target.outputs.project_path }}" --out-project "$OUT" --max-clips "${{ steps.target.outputs.max_clips }}"; then
             echo "render_project=$OUT" >> "$GITHUB_OUTPUT"
           else
             echo "::warning::Animação HF ZeroGPU falhou ou atingiu limite de cota; seguindo render sem animação (Ken Burns)."
@@ -127,8 +157,8 @@ jobs:
         run: |
           RP="${{ steps.animate.outputs.render_project || steps.target.outputs.render_project }}"
           mkdir -p renders
-          python3 scripts/render_short.py --project "$RP" --validate-only --strict
-          python3 scripts/render_short.py --project "$RP" --output "${{ steps.target.outputs.output_mp4 }}" --strict
+          python3 scripts/render_short.py --project "$RP" --aspect "${{ steps.target.outputs.aspect }}" --validate-only --strict
+          python3 scripts/render_short.py --project "$RP" --aspect "${{ steps.target.outputs.aspect }}" --output "${{ steps.target.outputs.output_mp4 }}" --strict
           cat "renders/${{ steps.target.outputs.slug }}.render.json"
 
       - name: Guardar vídeo nos Artifacts
@@ -147,7 +177,7 @@ jobs:
         env:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-          PRIVACY: ${{ inputs.privacy || vars.SCHEDULE_PRIVACY || 'private' }}
+          PRIVACY: ${{ inputs.privacy || vars.SCHEDULE_PRIVACY || 'public' }}
           PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
           if [ -z "$YOUTUBE_TOKEN" ]; then
