@@ -152,3 +152,19 @@ test('projetos reais com status "ready" passam em --strict e upload --dry-run', 
   }
 });
 
+test('upload_facebook.py executa --dry-run para Reel (9:16) e Vídeo Longo (16:9)', () => {
+  const reelOut = JSON.parse(
+    run([path.join(ROOT, 'scripts', 'upload_facebook.py'), '--project', EXAMPLE, '--aspect', '9:16', '--dry-run', '--force']),
+  );
+  assert.equal(reelOut.ok, true);
+  assert.equal(reelOut.dry_run, true);
+  assert.equal(reelOut.kind, 'reel');
+  assert.match(reelOut.meta.description, /#Reels/);
+
+  const longOut = JSON.parse(
+    run([path.join(ROOT, 'scripts', 'upload_facebook.py'), '--project', EXAMPLE, '--aspect', '16:9', '--dry-run', '--force']),
+  );
+  assert.equal(longOut.ok, true);
+  assert.equal(longOut.kind, 'video');
+});
+
