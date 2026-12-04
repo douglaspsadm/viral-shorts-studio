@@ -1,0 +1,77 @@
+{
+  "title": "A Cidade Real Onde É Proibido Morrer Desde 1950",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real Bizarra em Estética 3D Blocky",
+    "hook_type": "Afirmação surpreendente com ano específico — Longyearbyen (Svalbard, Noruega)"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma cidade real onde é proibido morrer desde 1950.",
+      "caption": "PROIBIDO MORRER DESDE 1950",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic icy blue Arctic lighting, colorful wooden Scandinavian houses buried in deep snow under glowing green northern lights with a blocky explorer avatar in a red winter parka and goggles looking shocked at a frozen snow-covered iron gate, centered composition, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Longyearbyen e fica no Ártico, na Noruega. O frio lá é tão extremo que o chão nunca descongela.",
+      "caption": "LONGYEARBYEN NO ÁRTICO",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, bright crisp Arctic daylight, wide scenic view of a small colorful Nordic town nestled between massive snow-covered blocky mountains and frozen ice fjords while the blocky explorer avatar in a red winter parka stands on a snowy ridge pointing toward the frozen ground, centered composition, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Em 1950, cientistas abriram o cemitério local e levaram um susto: os corpos enterrados décadas antes estavam perfeitamente congelados.",
+      "caption": "CORPOS CONGELADOS NO GELO",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic cold blue and lantern lighting, two blocky scientists in heavy white arctic winter coats with headlamps examining thick crystalline blue permafrost ice layers in a snowy excavation trench with amazed expressions, centered framing, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "O solo congelado impediu a decomposição e preservou até amostras vivas do vírus da gripe de 1918 debaixo da neve.",
+      "caption": "VÍRUS DE 1918 PRESERVADO",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, high-contrast scientific laboratory lighting inside an Arctic research station, blocky scientist avatar in white coat looking through a microscope while a glowing translucent green microscopic virus hologram floats suspended inside a block of blue ice on the table, centered composition, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Para evitar uma nova epidemia, a prefeitura fechou o cemitério para sempre. Quem fica muito doente precisa pegar um avião para o continente.",
+      "caption": "CEMITÉRIO FECHADO PARA SEMPRE",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic twilight snowstorm lighting, a small propeller rescue airplane taking off from a snowy Arctic runway with glowing runway lights while a blocky town mayor in heavy winter coat locks a snowy wooden cemetery gate with a giant golden padlock in the foreground, centered composition, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Lá também é proibido ter gatos e todos andam preparados contra ursos polares. Você teria coragem de morar nessa cidade?",
+      "caption": "URSOS POLARES NA RUA",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, bright dramatic Arctic sunlight, blocky explorer avatar in red winter parka standing alert on a snowy road as a huge majestic blocky white polar bear walks calmly across the snowy street in the background with colorful wooden houses behind, centered composition, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cidade Real Onde É Proibido Morrer Desde 1950 ❄️ #curiosidades #shorts",
+    "description": "Em Longyearbyen, no Ártico da Noruega, o solo congelado fez a prefeitura fechar o cemitério para sempre em 1950!\n\nVocê teria coragem de morar nessa cidade gelada? Comenta aí!\n\n#Shorts #Curiosidades #FatosReais #Geografia",
+    "tags": [
+      "curiosidades",
+      "shorts",
+      "fatos reais",
+      "longyearbyen",
+      "geografia"
+    ],
+    "category_id": "24",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

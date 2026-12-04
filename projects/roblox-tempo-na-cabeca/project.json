@@ -1,0 +1,77 @@
+{
+  "title": "O Milionário Que Roubou Meus Últimos 10 Segundos",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky / Micro-Ficção com Twist de Justiça Poética",
+    "hook_type": "Consequência primeiro — milionário rouba últimos 10 segundos e perde tudo"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O milionário roubou meus últimos dez segundos e perdeu tudo.",
+      "caption": "ROUBOU MEUS 10 SEGUNDOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast lighting, arrogant billionaire blocky avatar wearing a sleek black tuxedo and gold sunglasses looking horrified as a glowing red digital hologram clock above his head drops to 00:00:00 in a futuristic city plaza, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nesse mundo, um relógio flutuante controla quanto tempo você pode ficar rico. Quem zera o contador perde a casa na hora.",
+      "caption": "O RELÓGIO ACIMA DA CABEÇA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant neon city street, young blocky boy avatar with dark curly hair, green jacket and white sneakers walking among blocky citizens who each have glowing cyan or yellow digital timer bars floating above their heads, a luxury house fading into blue holographic particles in the background, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O dono do banco comprava horas dos moradores por moedas e já tinha cem anos brilhando em dourado sobre a cabeça.",
+      "caption": "CEM ANOS EM DOURADO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden lighting inside a grand marble bank hall, arrogant billionaire blocky avatar in sleek black tuxedo and gold sunglasses laughing smugly with a massive glowing golden clock aura floating above his head while tossing silver coins to nervous blocky citizens below, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quando meu relógio bateu dez segundos, ele me cercou com um contrato. Queria comprar meu resto de tempo só para me humilhar.",
+      "caption": "O CONTRATO DO MILIONÁRIO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, tense sunset plaza lighting, young blocky boy avatar with dark curly hair and green jacket with a tiny flashing red timer glowing above his head surrounded by the arrogant billionaire in black tuxedo and gold sunglasses holding out a glowing golden contract and pen smugly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu assinei sorrindo e apontei para a cláusula escondida: quem compra o último segundo de alguém herda toda a dívida do antigo dono.",
+      "caption": "A CLÁUSULA ESCONDIDA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic close-up high contrast, young blocky boy avatar with dark curly hair and green jacket smiling calmly while pointing at a glowing red fine-print seal at the bottom of a golden contract as golden energy bolts start shooting from the shocked billionaire avatar in black tuxedo toward the boy, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O relógio dourado dele zerou em um segundo, as cem horas vieram para mim, e ele terminou o dia dormindo no banco da praça.",
+      "caption": "ZEROU EM UM SEGUNDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny comedic justice lighting in a city park, young blocky boy avatar with dark curly hair and green jacket smiling proudly with a massive bright golden timer halo above his head in front of a grand mansion while the billionaire in wrinkled black tuxedo sits grumpily on a wooden park bench with a dim red zeroed timer above his head, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Milionário Roubou Meus Últimos 10 Segundos 😱 #roblox #shorts",
+    "description": "Nesse mundo, quem zera o relógio sobre a cabeça perde tudo... até o milionário assinar o contrato errado!\n\nVocê venderia seu tempo por dinheiro nesse servidor? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
