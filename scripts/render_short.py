@@ -57,10 +57,18 @@ def validate_project(data: dict[str, Any]) -> list[str]:
 
 
 def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
-    """Aceita caminhos com '\\' (Windows) ou '/' e resolve igual em Windows e Linux (GitHub Actions)."""
+    """Aceita caminhos com '\\' (Windows) ou '/' e resolve igual em Windows e Linux (GitHub Actions).
+    Se não existir em project_dir, faz fallback para REPO_ROOT (permite compilados reaproveitarem assets de Shorts)."""
     if not rel:
         return None
-    return (project_dir / str(rel).replace("\\", "/")).resolve()
+    norm = str(rel).replace("\\", "/")
+    local = (project_dir / norm).resolve()
+    if local.exists():
+        return local
+    shared = (REPO_ROOT / norm).resolve()
+    if shared.exists():
+        return shared
+    return local
 
 
 def resolve_bgm(project_dir: Path, rel: str | None) -> Path | None:
@@ -297,6 +305,35 @@ def synthesize_audio(
     return dur, fallback_word_timings(text, dur)
 
 
+def probe_dimensions(media_path: Path) -> tuple[int, int] | None:
+    """Retorna (width, height) da imagem/vídeo via ffprobe, ou None se não conseguir ler."""
+    proc = subprocess.run(
+        [
+            "ffprobe", "-v", "error", "-select_streams", "v:0",
+            "-show_entries", "stream=width,height", "-of", "csv=s=x:p=0", str(media_path),
+        ],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+    )
+    if proc.returncode != 0:
+        return None
+    parts = proc.stdout.strip().splitlines()[0].split("x") if proc.stdout.strip() else []
+    if len(parts) == 2 and parts[0].isdigit() and parts[1].isdigit():
+        return int(parts[0]), int(parts[1])
+    return None
+
+
+def _build_zoompan(motion: str, frames: int, out_w: int, out_h: int, fps: int) -> str:
+    if motion == "zoom_out":
+        return f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    if motion == "pan_left":
+        return f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    if motion == "pan_right":
+        return f"zoompan=z='1.12':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    if motion == "static":
+        return f"zoompan=z='1.0':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    return f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+
+
 def render_scene_clip(
     image_path: Path | None,
     video_path: Path | None,
@@ -312,32 +349,58 @@ def render_scene_clip(
     sw, sh = w * 2, h * 2
     frames = max(1, int(math.ceil(duration * fps)))
     if video_path and video_path.exists():
-        vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},format=yuv420p"
-        run_cmd([
-            "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(video_path),
-            "-t", f"{duration:.3f}", "-an", "-vf", vf,
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
-        ])
+        dims = probe_dimensions(video_path)
+        is_vertical_in_landscape = aspect == "16:9" and dims is not None and dims[1] > dims[0]
+        if is_vertical_in_landscape:
+            fc = (
+                f"[0:v]fps={fps},split=2[bg_in][fg_in];"
+                f"[bg_in]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                f"gblur=sigma=28,eq=brightness=-0.12:saturation=0.85[bg];"
+                f"[fg_in]scale=-2:{h}:force_original_aspect_ratio=decrease[fg];"
+                f"[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p[out]"
+            )
+            run_cmd([
+                "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(video_path),
+                "-t", f"{duration:.3f}", "-an", "-filter_complex", fc, "-map", "[out]",
+                "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+            ])
+        else:
+            vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},format=yuv420p"
+            run_cmd([
+                "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(video_path),
+                "-t", f"{duration:.3f}", "-an", "-vf", vf,
+                "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+            ])
     elif image_path and image_path.exists():
-        if motion == "zoom_out":
-            zp = f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
-        elif motion == "pan_left":
-            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
-        elif motion == "pan_right":
-            zp = f"zoompan=z='1.12':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
-        elif motion == "static":
-            zp = f"zoompan=z='1.0':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
-        else:  # zoom_in
-            zp = f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}"
-
-        # Escala 2x antes do zoompan: elimina o "tremido" (jitter) do Ken Burns,
-        # que acontece porque o zoompan arredonda x/y para pixels inteiros.
-        vf = f"scale={sw}:{sh}:force_original_aspect_ratio=increase,crop={sw}:{sh},{zp},format=yuv420p"
-        run_cmd([
-            "ffmpeg", "-y", "-loop", "1", "-i", str(image_path),
-            "-t", f"{duration:.3f}", "-vf", vf,
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
-        ])
+        dims = probe_dimensions(image_path)
+        is_vertical_in_landscape = aspect == "16:9" and dims is not None and dims[1] > dims[0]
+        if is_vertical_in_landscape:
+            # Quadro 9:16 centralizado (608x1080) com Ken Burns suave sobre fundo 16:9 desfocado e escurecido.
+            fg_w, fg_h = 608, h
+            zp = _build_zoompan(motion, frames, fg_w, fg_h, fps)
+            fc = (
+                f"[0:v]split=2[bg_in][fg_in];"
+                f"[bg_in]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                f"gblur=sigma=28,eq=brightness=-0.12:saturation=0.85,fps={fps}[bg];"
+                f"[fg_in]scale={fg_w * 2}:{fg_h * 2}:force_original_aspect_ratio=increase,"
+                f"crop={fg_w * 2}:{fg_h * 2},{zp}[fg];"
+                f"[bg][fg]overlay=(W-w)/2:(H-h)/2:shortest=1,format=yuv420p[out]"
+            )
+            run_cmd([
+                "ffmpeg", "-y", "-loop", "1", "-i", str(image_path),
+                "-t", f"{duration:.3f}", "-filter_complex", fc, "-map", "[out]",
+                "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+            ])
+        else:
+            zp = _build_zoompan(motion, frames, w, h, fps)
+            # Escala 2x antes do zoompan: elimina o "tremido" (jitter) do Ken Burns,
+            # que acontece porque o zoompan arredonda x/y para pixels inteiros.
+            vf = f"scale={sw}:{sh}:force_original_aspect_ratio=increase,crop={sw}:{sh},{zp},format=yuv420p"
+            run_cmd([
+                "ffmpeg", "-y", "-loop", "1", "-i", str(image_path),
+                "-t", f"{duration:.3f}", "-vf", vf,
+                "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
+            ])
     else:
         run_cmd([
             "ffmpeg", "-y", "-f", "lavfi",
