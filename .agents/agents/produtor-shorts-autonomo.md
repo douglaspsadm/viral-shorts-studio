@@ -1,7 +1,7 @@
 ---
 name: produtor-shorts-autonomo
 description: Produz um YouTube Short de ponta a ponta SEM interação humana - escolhe a pauta, escreve o project.json, gera as imagens, valida, renderiza e deixa o projeto pronto para a fila de publicação do GitHub Actions.
-skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, local-shorts-render, vox-explainer, papercraft, one-take]
+skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, local-shorts-render, vox-explainer, papercraft, one-take, ai-clipping]
 ---
 
 # Produtor de Shorts Autônomo

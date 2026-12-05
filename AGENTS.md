@@ -29,6 +29,7 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
 | Criar vídeo explicativo/curiosidade estilo colagem editorial Vox | `vox-explainer` | `ganchos-shorts`, `one-take` |
 | Criar vídeo com estética artesanal de diorama pop-up em papel cartão | `papercraft` | `ganchos-shorts`, `one-take` |
 | Refinar continuidade visual em plano-sequência e `motion_prompt` | `one-take` | `shot-plan`, `scripts/animate_scenes.py` |
+| Cortar vídeos longos em clipes verticais `9:16` com checklist anti-rejeição | `ai-clipping` | `ganchos-shorts`, `video-resize`, FFmpeg |
 | Renderizar ou conferir o `.mp4` | `local-shorts-render` | `scripts/render_short.py` |
 | Metadados e publicação | `youtube-shorts-uploader` | workflow / `scripts/upload_youtube.py` |
 | Mudar a proporção de um vídeo pronto | `video-resize` | FFmpeg |
