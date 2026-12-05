@@ -6,9 +6,9 @@
   "voice_rate": "+0%",
   "voice_pitch": "+6Hz",
   "reference_notes": {
-    "format": "Curiosidade Real em estilo Vox Explainer (colagem editorial em papel rasgado)",
-    "skills_used": ["vox-explainer", "one-take", "ctas-shorts", "ganchos-shorts"],
-    "pending_assets": "Gerar cena_02.jpg a cena_06.jpg quando a cota de imagem resetar"
+    "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
+    "skills_used": ["papercraft", "one-take", "ctas-shorts", "ganchos-shorts"],
+    "pending_assets": "cena_01.jpg e cena_06.jpg prontas; gerar cena_02.jpg a cena_05.jpg quando a cota de imagem resetar"
   },
   "scenes": [
     {
