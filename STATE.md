@@ -1,7 +1,7 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-04
+- **Última atualização:** 2026-12-05
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
@@ -9,16 +9,17 @@
    (orçamento rígido de **máx. 12 imagens novas/dia**: 2 Shorts × 6 cenas de Seg a Sáb, ou 1 Vídeo Longo
    `16:9` aos Domingos), render `--strict` e marca `"status": "ready"`. Commit só de `projects/<slug>/`.
 2. **Publicação (GitHub Actions):** publicação automática como **`public`** (`made_for_kids: false`):
-   - **Seg–Sáb:** 2 Shorts `9:16` por dia às 12h00 BRT (`0 15 * * 1-6`) e 18h00 BRT (`0 21 * * 1-6`), com
+   - **Seg–Sáb:** 2 Shorts `9:16` por dia às 12h17 BRT (`17 15 * * 1-6`) e 18h17 BRT (`17 21 * * 1-6`), com
      `--max-clips 3` no HF ZeroGPU.
-   - **Domingo:** 1 Vídeo Longo `16:9` às 10h00 BRT (`0 13 * * 0`, fallback para `9:16` se não houver longo),
+   - **Domingo:** 1 Vídeo Longo `16:9` às 10h17 BRT (`17 13 * * 0`, fallback para `9:16` se não houver longo),
      com `--max-clips 6` no HF ZeroGPU.
    - Fallback automático para Ken Burns se acabar a cota do Hugging Face. Push em `project.json` só renderiza
      para conferência (sem gastar cota HF e sem subir).
 
 ## Componentes
-- Skills ativas (9): `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`, `perf-stack`,
-  `shorts-from-screenshot`, `shot-plan`, `video-resize`, `youtube-shorts-uploader`, `youtube-trend-hunter`.
+- Skills ativas (12): `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`, `one-take`, `papercraft`,
+  `perf-stack`, `shorts-from-screenshot`, `shot-plan`, `video-resize`, `vox-explainer`,
+  `youtube-shorts-uploader`, `youtube-trend-hunter`.
 - Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
 - Scripts: `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`

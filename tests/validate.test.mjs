@@ -28,10 +28,13 @@ const EXPECTED_SKILLS = [
   'analyze-viral-video',
   'ganchos-shorts',
   'local-shorts-render',
+  'one-take',
+  'papercraft',
   'perf-stack',
   'shorts-from-screenshot',
   'shot-plan',
   'video-resize',
+  'vox-explainer',
   'youtube-shorts-uploader',
   'youtube-trend-hunter',
 ];
