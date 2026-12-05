@@ -33,9 +33,9 @@
   `--strict`, `--dry-run` YouTube + Facebook e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
-- Fila pronta (`status: "ready"` sem `upload.json`, ordem alfabética do agendador):
-  1. `projects/curiosidade-ilha-proibida-cobras/` (42.2s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
-  2. `projects/roblox-pensamentos-visiveis/` (43.3s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
-  3. `projects/roblox-tempo-na-cabeca/` (44.0s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
-- Publicados (YouTube + Facebook): `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
-- Opcional: adicionar trilhas livres de direitos (`.mp3` da YouTube Audio Library) em `assets/bgm/` (`suspense.mp3`, `epico.mp3`, `comedia.mp3`).
+- **Fila Domingo (`16:9`):** `projects/especial-domingo-regras-absurdas-01/` (31 cenas, ~8.9 min, 4 histórias + capítulo final inédito em Papercraft, `animate` em 6 cenas, validado `--strict`).
+- **Fila Shorts (`9:16`):**
+  1. `projects/roblox-pensamentos-visiveis/` (43.3s, 6 cenas, `animate` em 1/3/5)
+  2. `projects/roblox-tempo-na-cabeca/` (44.0s, 6 cenas, `animate` em 1/3/5)
+- **Rascunho (`draft`, aguardando reset de cota de imagem):** `projects/curiosidade-vox-cofre-artico/` (`vox-explainer`, `cena_01.jpg` pronta; gerar `cena_02..06.jpg`).
+- **Publicados:** `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`, `roblox-3-palavras`.

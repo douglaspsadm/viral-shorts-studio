@@ -33,14 +33,15 @@ MAX_SHORT_SEC = 180
 # ------------------------------------------------------------------ metadados
 def build_metadata(project_data: dict[str, Any], privacy: str, publish_at: str | None) -> dict[str, Any]:
     yt = project_data.get("youtube", {})
+    is_short = (project_data.get("aspect") or "9:16") == "9:16"
     title = str(yt.get("title") or project_data.get("title") or "Short Viral").strip()
-    if "#shorts" not in title.lower() and len(title) + 8 <= 100:
+    if is_short and "#shorts" not in title.lower() and len(title) + 8 <= 100:
         title = f"{title} #Shorts"
     if len(title) > 100:
         title = title[:97].rstrip() + "..."
 
     description = str(yt.get("description") or "").strip()
-    if "#shorts" not in description.lower():
+    if is_short and "#shorts" not in description.lower():
         description = (description + "\n\n#Shorts").strip()
     description = description[:5000]
 
@@ -104,7 +105,8 @@ def check_video(video_path: Path) -> None:
         return
     info = json.loads(sidecar.read_text(encoding="utf-8"))
     dur = float(info.get("duration_sec") or 0)
-    if dur <= 0 or dur > MAX_SHORT_SEC:
+    is_short = (info.get("aspect") or "9:16") == "9:16"
+    if dur <= 0 or (is_short and dur > MAX_SHORT_SEC):
         raise ValueError(f"Duração {dur}s fora do limite de Shorts (1..{MAX_SHORT_SEC}s).")
     if info.get("missing_assets"):
         raise ValueError(f"Render com assets faltando, não publico: {info['missing_assets']}")

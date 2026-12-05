@@ -1,0 +1,81 @@
+{
+  "title": "O Cofre do Fim do Mundo Escondido no Gelo do Ártico",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em estilo Vox Explainer (colagem editorial em papel rasgado)",
+    "skills_used": ["vox-explainer", "one-take", "ctas-shorts", "ganchos-shorts"],
+    "pending_assets": "Gerar cena_02.jpg a cena_06.jpg quando a cota de imagem resetar"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe um cofre no Ártico feito para salvar a humanidade inteira.",
+      "caption": "O COFRE DO FIM DO MUNDO",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, concrete triangular vault entrance jutting out of a snowy Arctic mountain cliff with a red padlock collage overlay, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Subtle stop-motion paper collage animation, gentle parallax drift of layered paper cutouts, smooth camera push"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele fica escondido em Svalbard, perto do Polo Norte, onde o frio mantém tudo congelado mesmo se a energia acabar.",
+      "caption": "ESCONDIDO EM SVALBARD",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, torn-paper map of Northern Europe and Svalbard pinned with a red paper pushpin, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O túnel entra cento e vinte metros montanha adentro, atrás de portas blindadas feitas para resistir a terremotos e explosões.",
+      "caption": "120 METROS NA MONTANHA",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, cutaway cross-section paper collage of a deep underground frozen tunnel leading to steel blast doors, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Subtle stop-motion paper collage animation, smooth pull-back revealing the layered mountain rock cutouts"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Lá dentro não existe ouro nem dinheiro: são mais de um milhão de amostras de sementes de quase todos os países.",
+      "caption": "MAIS DE 1 MILHÃO DE SEMENTES",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, rows of colorful metallic storage boxes filled with glowing wheat, corn and rice seeds in paper collage, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Se uma guerra, incêndio ou praga destruir as plantações de um país, esse cofre devolve as sementes originais intactas.",
+      "caption": "O BACKUP DO PLANETA",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, split collage showing wildfire on one side and safe frozen sprouts glowing warmly inside the vault on the other, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Subtle stop-motion paper collage animation, gentle push-in toward the warm glowing paper sprouts"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "E isso já aconteceu de verdade na Síria em 2015. Manda esse vídeo para quem nunca ouviu falar desse cofre.",
+      "caption": "JÁ FOI USADO EM 2015",
+      "visual_prompt": "Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, symbolic collage of a silver seed packet traveling across a paper globe toward blooming golden crops, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Cofre do Fim do Mundo Escondido no Ártico ❄️ #curiosidades #shorts",
+    "description": "Escondido 120 metros dentro de uma montanha congelada no Ártico, o Cofre Global de Sementes guarda o backup da alimentação humana!\n\nVocê já conhecia esse lugar? Manda pra quem ama curiosidades reais!\n\n#Shorts #Curiosidades #FatosReais #Geografia",
+    "tags": [
+      "curiosidades",
+      "shorts",
+      "fatos reais",
+      "svalbard",
+      "geografia"
+    ],
+    "category_id": "24",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

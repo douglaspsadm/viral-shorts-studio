@@ -1,0 +1,254 @@
+{
+  "title": "5 Cidades Com Regras Absurdas (O Final de Papel É o Melhor)",
+  "status": "ready",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+4Hz",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo (Compilado Expandido + Capítulo Final Inédito em Papercraft)",
+    "skills_used": ["papercraft", "one-take", "ctas-shorts", "ganchos-shorts"],
+    "hook_type": "Promessa explícita de que a 5ª história (inédita em Papercraft) é a melhor de todas"
+  },
+  "scenes": [
+    {
+      "image": "assets/papercraft_01.jpg",
+      "narration": "Cinco mundos onde uma única regra absurda pode destruir quem quebra a lei, e eu já te aviso logo de cara: fique até o final, porque a quinta história é completamente inédita, acontece numa cidade feita inteira de papel dobrado e tem a maior virada de todas.",
+      "caption": "O FINAL DE PAPEL É O MELHOR",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro tilt-shift push-in toward the unfolding golden paper palace, subtle paper hinge sway, dead-matte lighting preserved"
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_01.jpg",
+      "narration": "A nossa primeira parada é uma cidade onde você só pode pronunciar exatamente três palavras por dia. Se você escapar uma quarta palavra por descuido, o contador vermelho pisca acima da sua cabeça e o prefeito cobra na mesma hora uma multa de um milhão de moedas.",
+      "caption": "HISTÓRIA 1: SÓ 3 PALAVRAS POR DIA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_02.jpg",
+      "narration": "Por causa dessa lei absurda, a cidade inteira vivia em silêncio absoluto. As pessoas se comunicavam por sinais nas ruas, morrendo de medo de espirrar ou responder bom dia. Enquanto isso, o prefeito ria da cara de todo mundo falando sem parar nos telões da praça.",
+      "caption": "O PREFEITO NÃO CALAVA A BOCA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_03.jpg",
+      "narration": "O que o prefeito arrogante esqueceu foi de ler as letras miúdas do próprio decreto que ele tinha assinado. Na cláusula final estava escrito que, se um morador não falasse absolutamente nada, as palavras economizadas acumulavam e davam o direito de transferir a regra para outra pessoa.",
+      "caption": "A LETRA MIÚDA DA LEI",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_04.jpg",
+      "narration": "Eu decidi testar a brecha e passei um mês inteiro sem abrir a boca. Trinta dias de silêncio total até que, ao vivo no centro da praça, o prefeito me cercou com câmeras e um contrato na mão, me desafiando a falar na frente da cidade inteira.",
+      "caption": "MUDO POR UM MÊS INTEIRO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_05.jpg",
+      "narration": "Com todas as lentes apontadas para mim, eu olhei bem nos olhos dele e usei exatamente três palavras: agora é você. No instante seguinte, o contador vermelho brilhante se soltou da minha cabeça e pousou direto em cima da cartola do prefeito.",
+      "caption": "AGORA É VOCÊ",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-3-palavras/assets/cena_06.jpg",
+      "narration": "Sem pensar duas vezes, ele gritou desesperado diante das câmeras: isso é impossível, eu sou o prefeito! Sete palavras inteiras de uma vez só. A dívida de quatro milhões zerou a conta dele na hora, e hoje ele varre a praça em silêncio absoluto.",
+      "caption": "SETE PALAVRAS, QUATRO MILHÕES",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_01.jpg",
+      "narration": "Se você achou que perder tudo por falar demais já era loucura, espere até conhecer a nossa segunda história, onde um bilionário contou uma única mentira ao vivo e terminou espremido dentro de uma caixa de madeira no meio da rua.",
+      "caption": "HISTÓRIA 2: A CASA QUE ENCOLHE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_02.jpg",
+      "narration": "Nesse segundo servidor, existe uma regra automática que ninguém consegue desligar: toda vez que você mente, a sua casa diminui exatamente pela metade. Em compensação, quem passa semanas falando apenas a verdade vê sua casa crescer até virar uma mansão reluzente.",
+      "caption": "MENTIU, DIMINUI PELA METADE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_03.jpg",
+      "narration": "O dono do condomínio tinha o maior palácio dourado do mapa inteiro. Mas ele não era honesto nem um pouco: o segredo sujo dele era pagar moedas aos vizinhos desesperados para que mentissem no lugar dele, enquanto o palácio continuava intacto.",
+      "caption": "O SEGREDO DO CONDOMÍNIO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_04.jpg",
+      "narration": "O problema começou quando ele decidiu me usar de bode expiatório e me acusou ao vivo de ter arrombado o cofre dele. Se eu tentasse me defender nervoso, a plateia não acreditaria. Foi aí que eu respirei fundo e enxerguei a brecha perfeita.",
+      "caption": "ACUSADO AO VIVO NA PRAÇA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_05.jpg",
+      "narration": "Em vez de negar, eu peguei o microfone, sorri para as câmeras e fiz uma única pergunta bem alto para o mapa inteiro ouvir: você já trapaceou neste servidor? Confiante demais, ele soltou uma gargalhada e respondeu no microfone: nunca na vida.",
+      "caption": "NUNCA NA VIDA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_06.jpg",
+      "narration": "Raios vermelhos riscaram o céu no mesmo segundo. O palácio dourado dele encolheu tanto que virou uma caixa do tamanho de um sapato bem em cima da cabeça dele, e o sistema do servidor transferiu a chave da mansão nova direto para a minha mão.",
+      "caption": "VIROU UMA CAIXA DE SAPATO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_01.jpg",
+      "narration": "Mas nem sempre o vilão cai por falar demais ou mentir. Na nossa terceira história, o que manda na cidade inteira não são palavras, mas sim os segundos contados num relógio luminoso que flutua acima da cabeça de cada morador.",
+      "caption": "HISTÓRIA 3: O RELÓGIO NA CABEÇA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_02.jpg",
+      "narration": "Nesse mundo futurista, o seu tempo no relógio controla tudo o que você possui. Enquanto o contador estiver alto, você mantém sua casa, seus bens e sua posição na cidade. Mas no segundo em que o visor chega a zero, tudo o que é seu desaparece em partículas.",
+      "caption": "ZEROU O RELÓGIO, PERDEU TUDO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_03.jpg",
+      "narration": "O dono do banco central tinha descoberto como explorar o desespero das pessoas. Ele comprava horas inteiras dos moradores em troca de poucas moedas de prata e já acumulava cem anos brilhando em dourado acima da própria cabeça.",
+      "caption": "CEM ANOS EM DOURADO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_04.jpg",
+      "narration": "Quando o meu relógio finalmente chegou aos últimos dez segundos, piscando em vermelho, o banqueiro apareceu na praça com um sorriso convencido e um contrato dourado na mão. Ele queria comprar o meu resto de tempo só para assistir minha derrota de camarote.",
+      "caption": "OS ÚLTIMOS DEZ SEGUNDOS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_05.jpg",
+      "narration": "Para surpresa dele, eu assinei o papel sem hesitar e apontei o dedo para o selo vermelho escondido no rodapé do contrato. Ali estava a regra esquecida do banco: quem compra o último segundo de alguém herda automaticamente toda a dívida do antigo dono.",
+      "caption": "A CLÁUSULA ESCONDIDA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tempo-na-cabeca/assets/cena_06.jpg",
+      "narration": "Uma descarga dourada atravessou o salão na hora. O relógio dele despencou para zero em um piscar de olhos, o tempo inteiro foi transferido para cima da minha cabeça, e o antigo bilionário terminou a tarde sentado emburrado num banco de madeira da praça.",
+      "caption": "O BANCO DA PRAÇA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_01.jpg",
+      "narration": "Antes de entrarmos na nossa quinta e última história inédita no mundo de papel dobrado, existe uma quarta cidade onde guardar um segredo é fisicamente impossível — e um diretor descobriu isso da pior maneira possível na frente da escola inteira.",
+      "caption": "HISTÓRIA 4: PENSAMENTOS NO AR",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_02.jpg",
+      "narration": "Nos corredores dessa escola, cada aluno carrega um balão luminoso flutuando acima da cabeça que exibe em tempo real exatamente o que está passando pela mente da pessoa. Quem pensa em pizza, prova de matemática ou videogame não consegue esconder nada de ninguém.",
+      "caption": "SEM SEGREDOS NO CORREDOR",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_03.jpg",
+      "narration": "A única pessoa imune a essa regra era o diretor. Ele andava pelos corredores usando um capacete dourado pesado que criava um escudo invisível e bloqueava o próprio balão, enquanto distribuía suspensões injustas para qualquer aluno que cruzasse o caminho dele.",
+      "caption": "O CAPACETE BLOQUEADOR",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_04.jpg",
+      "narration": "Certa manhã, o troféu dourado da escola sumiu da vitrine do pátio. Sem perder um segundo, o diretor me cercou na frente de todos os estudantes, apontou o dedo na minha cara e ordenou que todo mundo olhasse para o meu pensamento para provar minha culpa.",
+      "caption": "O TROFÉU DESAPARECIDO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_05.jpg",
+      "narration": "Eu nem perdi tempo discutindo. Apenas dei dois passos para o lado, abri a janela do laboratório de ciências e puxei a alavanca do eletroímã gigante preso na parede. Com um estalo elétrico, o capacete metálico dourado voou direto da cabeça do diretor para o alto.",
+      "caption": "O ELETROÍMÃ DO LABORATÓRIO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-pensamentos-visiveis/assets/cena_06.jpg",
+      "narration": "Sem o escudo, um balão vermelho gigante acendeu instantaneamente sobre a cabeça dele mostrando o troféu escondido no porta-malas do próprio carro. A escola inteira explodiu em aplausos, e o diretor passou o resto do dia cabisbaixo sentado na escada do pátio.",
+      "caption": "DESMASCARADO NO PÁTIO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/papercraft_01.jpg",
+      "narration": "E agora sim, chegamos à quinta e mais absurda história deste especial — uma novidade que nunca apareceu nos vídeos curtos. Bem-vindo à Cidade de Papel, um mundo inteiro construído como um livro pop-up gigante onde quem rasga uma regra desaparece do mapa.",
+      "caption": "HISTÓRIA 5 (INÉDITA): A CIDADE DE PAPEL",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/papercraft_02.jpg",
+      "narration": "Nessa cidade artesanal, cada árvore, cada calçada e cada casa foi dobrada em papel cartão fosco sobre uma única folha-base. Eu vivia tranquilo na minha casinha simples de telhado vermelho e, de tanto caminhar por aquelas ruas, conhecia cada dobra e cada vinco do chão de cor.",
+      "caption": "UM MUNDO DOBRADO À MÃO",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, subtle paper hinge sway on folded pastel houses and cross-card trees, smooth macro tilt-shift tracking shot along the cream paper road"
+    },
+    {
+      "image": "assets/papercraft_03.jpg",
+      "narration": "No ponto mais alto da maquete morava o arquiteto dourado, cercado por torres altíssimas de cartão amarelo. Ele era o único habitante que tinha uma tesoura gigante de papelão e usava essa ameaça para cobrar impostos impossíveis, recortando a casa de quem atrasava um único dia.",
+      "caption": "O ARQUITETO DA TESOURA",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back macro camera from the towering golden folded paper castle, subtle warm side-light shift, dead-matte cardstock texture"
+    },
+    {
+      "image": "assets/papercraft_04.jpg",
+      "narration": "Na manhã seguinte, o arquiteto marchou até a minha rua com a tesoura aberta, rindo e pronto para cortar minha casinha vermelha ao meio. Todos os vizinhos prenderam a respiração, mas eu não fugi nem implorei. Eu apenas olhei para baixo, onde havia uma aba pontilhada escondida na base da folha.",
+      "caption": "A ABA ESCONDIDA NO CHÃO",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Tense handcrafted papercraft diorama animation, slow lateral macro camera glide toward the dotted fold tab on the printed paper ground while giant cardboard scissors hover slightly"
+    },
+    {
+      "image": "assets/papercraft_05.jpg",
+      "narration": "O arquiteto se achava invencível, mas esqueceu a lei mais simples de qualquer livro pop-up: o castelo dourado dele estava colado na mesma dobradiça principal da cidade. Quando eu segurei a aba vermelha e puxei com força, o palácio inteiro começou a se dobrar plano em camadas debaixo dos pés dele.",
+      "caption": "PUXANDO A DOBRADIÇA PRINCIPAL",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, continuous macro push-in as the red paper pull-tab slides and the layered golden paper palace folds flat like a pop-up book mechanism"
+    },
+    {
+      "image": "assets/papercraft_06.jpg",
+      "narration": "Em questão de segundos, o castelo arrogante virou um barquinho de origami levando o arquiteto furioso embora pelo rio de papel, enquanto uma casa nova se erguia no centro da praça para os moradores. Agora me conta: qual dessas cinco histórias foi a mais absurda? Comenta o número de um a cinco e já se inscreve para o especial do próximo domingo!",
+      "caption": "QUAL FOI A MAIS ABSURDA? (1 A 5)",
+      "motion": "static",
+      "animate": true,
+      "motion_prompt": "Warm comedic handcrafted papercraft diorama animation, gentle ripple sway on the origami paper boat drifting down the blue paper river while tiny paper neighbors cheer in the sunlit town"
+    }
+  ],
+  "youtube": {
+    "title": "5 Cidades Com Regras Absurdas (O Final de Papel É o Melhor!) 🤯",
+    "description": "Cinco mundos onde uma única regra absurda muda tudo — incluindo uma história 100% INÉDITA no final feita em mundo de papel pop-up!\n\nQual dessas cinco histórias foi a mais absurda? Comenta o número de 1 a 5 aí embaixo!\n\n#Historias #Storytime #Papercraft #RobloxBrasil",
+    "tags": [
+      "historias",
+      "storytime",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "compilado"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
