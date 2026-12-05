@@ -27,6 +27,7 @@ function walkMd(dir, out = []) {
 const EXPECTED_SKILLS = [
   'ai-clipping',
   'analyze-viral-video',
+  'ctas-shorts',
   'ganchos-shorts',
   'local-shorts-render',
   'one-take',

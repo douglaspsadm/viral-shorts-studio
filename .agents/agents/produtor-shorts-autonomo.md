@@ -1,7 +1,7 @@
 ---
 name: produtor-shorts-autonomo
 description: Produz um YouTube Short de ponta a ponta SEM interação humana - escolhe a pauta, escreve o project.json, gera as imagens, valida, renderiza e deixa o projeto pronto para a fila de publicação do GitHub Actions.
-skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, local-shorts-render, vox-explainer, papercraft, one-take, ai-clipping]
+skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, ctas-shorts, local-shorts-render, vox-explainer, papercraft, one-take, ai-clipping]
 ---
 
 # Produtor de Shorts Autônomo
@@ -20,7 +20,8 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    Com URL ou print de referência, use `analyze-viral-video` / `shorts-from-screenshot` para extrair a
    estrutura (não o texto). Escolha 1 tema. Descarte se já existir projeto com tema parecido em
    `projects/*/project.json` (compare `title` e a cena 1). Se tudo for repetido, mude o ângulo.
-2. **Gancho** - skill `ganchos-shorts`: 3 ganchos, pontuação, escolha registrada.
+2. **Gancho e CTA** - skill `ganchos-shorts` (3 ganchos, pontuação, escolha registrada) e skill `ctas-shorts`
+   (1 único CTA falado integrado à cena final, sem *engagement bait*, alinhado ao formato).
 3. **Roteiro e project.json** - skill `shot-plan`: crie `projects/<slug>/project.json` (slug em
    kebab-case, sem acento) com `"status": "draft"`, caminhos sempre com `/` e `"aspect"` sempre declarado
    (`"9:16"` para Shorts; `"16:9"` para Vídeos Longos):

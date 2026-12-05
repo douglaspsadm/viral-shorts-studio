@@ -17,9 +17,9 @@
      para conferência (sem gastar cota HF e sem subir).
 
 ## Componentes
-- Skills ativas (13): `ai-clipping`, `analyze-viral-video`, `ganchos-shorts`, `local-shorts-render`,
-  `one-take`, `papercraft`, `perf-stack`, `shorts-from-screenshot`, `shot-plan`, `video-resize`,
-  `vox-explainer`, `youtube-shorts-uploader`, `youtube-trend-hunter`.
+- Skills ativas (14): `ai-clipping`, `analyze-viral-video`, `ctas-shorts`, `ganchos-shorts`,
+  `local-shorts-render`, `one-take`, `papercraft`, `perf-stack`, `shorts-from-screenshot`, `shot-plan`,
+  `video-resize`, `vox-explainer`, `youtube-shorts-uploader`, `youtube-trend-hunter`.
 - Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
 - Scripts: `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
