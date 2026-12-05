@@ -33,8 +33,8 @@
 
 ## Fila / Pendências
 - Fila pronta (`status: "ready"` sem `upload.json`, ordem alfabética do agendador):
-  1. `projects/curiosidade-cidade-proibido-morrer/` (50.0s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
-  2. `projects/roblox-casa-encolhe/` (48.6s, 6 cenas, validado `--strict`)
+  1. `projects/curiosidade-ilha-proibida-cobras/` (42.2s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
+  2. `projects/roblox-pensamentos-visiveis/` (43.3s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
   3. `projects/roblox-tempo-na-cabeca/` (44.0s, 6 cenas, `animate` em 1/3/5, validado `--strict`)
-- Publicado: `projects/roblox-3-palavras/` (`upload.json` registrado).
-- Opcional: adicionar trilhas livres de direitos (`.mp3` da YouTube Audio Library) em `assets/bgm/` (`suspense.mp3`, `epico.mp3`, `comedia.mp3`) e configurar `FB_PAGE_ID` / `FB_PAGE_ACCESS_TOKEN` para espelhar no Facebook.
+- Publicados (YouTube + Facebook): `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
+- Opcional: adicionar trilhas livres de direitos (`.mp3` da YouTube Audio Library) em `assets/bgm/` (`suspense.mp3`, `epico.mp3`, `comedia.mp3`).

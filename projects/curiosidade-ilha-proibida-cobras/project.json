@@ -1,0 +1,77 @@
+{
+  "title": "A Ilha no Brasil Onde Ninguém Pode Pisar Por Lei",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real Bizarra em Estética 3D Blocky",
+    "hook_type": "Afirmação surpreendente sobre o Brasil — Ilha da Queimada Grande (SP)"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma ilha no Brasil onde ninguém pode pisar por lei.",
+      "caption": "PROIBIDO PISAR POR LEI",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic tropical storm lighting over deep blue ocean, rugged green Brazilian rocky island rising from crashing waves with a red warning buoy and wooden pier in front while a blocky explorer avatar in a yellow raincoat looks stunned from a small wooden boat, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela fica a apenas trinta e cinco quilômetros da costa de São Paulo e se chama Ilha da Queimada Grande.",
+      "caption": "ILHA DA QUEIMADA GRANDE",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, bright sunny aerial tropical view, lush green blocky mountain island surrounded by turquoise Atlantic ocean waves with a distant modern coastal city skyline on the far horizon, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Há onze mil anos, o nível do mar subiu e isolou milhares de cobras lá dentro, sem nenhum predador natural.",
+      "caption": "ISOLADAS HÁ 11 MIL ANOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, atmospheric misty jungle lighting, rising ancient ocean waves covering a sunken stone land bridge isolating a dense emerald tropical forest island full of glowing golden-yellow blocky snakes slithering among mossy rocks, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Sem presas no chão, a jararaca-ilhoa evoluiu para caçar pássaros nas árvores com um veneno cinco vezes mais forte que o normal.",
+      "caption": "VENENO 5X MAIS FORTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic high-contrast jungle canopy close-up, bright golden-yellow blocky viper snake coiled gracefully on a mossy tropical tree branch watching colorful tropical blocky birds perched nearby, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Antigamente existia até um farol habitado lá, mas a Marinha automatizou tudo e proibiu qualquer turista de chegar perto da praia.",
+      "caption": "BLOQUEADA PELA MARINHA",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, dramatic sunset lighting on a rocky Brazilian island hilltop, an old white automated blocky lighthouse glowing brightly on the cliff while a grey navy patrol boat blocks the rocky shoreline below with flashing blue lights, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Hoje só cientistas autorizados podem entrar, sempre acompanhados de um médico. Você encararia passar uma noite nessa ilha?",
+      "caption": "SÓ COM MÉDICO AUTORIZADO",
+      "visual_prompt": "Vertical 9:16, 3D blocky game aesthetic, bright tropical daylight on a jungle trail, two blocky scientists wearing heavy protective boots and khaki gear walking carefully alongside a blocky medic carrying a first-aid kit while golden blocky snakes rest in the branches, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Ilha no Brasil Onde É Proibido Pisar Por Lei 🐍 #curiosidades #shorts",
+    "description": "A apenas 35 km de São Paulo, a Ilha da Queimada Grande é controlada pela Marinha e abriga uma serpente que só existe lá no mundo inteiro!\n\nVocê teria coragem de visitar essa ilha com autorização? Comenta aí!\n\n#Shorts #Curiosidades #Brasil #FatosReais",
+    "tags": [
+      "curiosidades",
+      "shorts",
+      "brasil",
+      "ilha das cobras",
+      "fatos reais"
+    ],
+    "category_id": "24",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

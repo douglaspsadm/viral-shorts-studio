@@ -1,0 +1,78 @@
+{
+  "title": "O Diretor Tentou Me Expulsar e o Segredo Dele Apareceu no Ar",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "source_trend": "https://www.youtube.com/shorts/9fdatJUfNbY (2.1M views em 3 sem — conceito de cidade/escola sem segredos)",
+    "format": "Storytime 3D Blocky / Micro-Ficção com Twist de Justiça Poética",
+    "hook_type": "Consequência primeiro — diretor tenta expulsar aluno e tem o segredo exposto no ar"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O diretor tentou me expulsar e o segredo dele apareceu no ar.",
+      "caption": "O SEGREDO APARECEU NO AR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast school courtyard lighting, arrogant blocky school principal avatar in dark blue suit and red tie looking horrified as a giant glowing red thought cloud holographic bubble floats above his head showing a shiny golden trophy inside a car trunk, shocked students watching, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa escola, um balão brilhante mostra em cima da sua cabeça exatamente o que você está pensando naquele segundo.",
+      "caption": "PENSAMENTOS VISÍVEIS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny school hallway, blocky student boy avatar with glasses, red varsity jacket and black backpack walking past other blocky students who each have glowing translucent cyan thought cloud bubbles floating above their heads, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só o diretor usava um capacete dourado que bloqueava o balão. Ele vivia multando alunos sem ninguém saber o verdadeiro motivo.",
+      "caption": "O CAPACETE BLOQUEADOR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic school hallway lighting, arrogant blocky school principal avatar in dark blue suit and red tie wearing a shiny golden metallic helmet with a faint golden shield aura blocking any thought bubble while handing pink detention slips to sad blocky students, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Hoje ele me acusou no pátio de sumir com o troféu da escola e mandou todo mundo olhar meu pensamento.",
+      "caption": "ACUSADO NO PÁTIO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, tense sunlit school courtyard, arrogant blocky principal in dark blue suit and red tie pointing an accusing finger at the blocky student boy with glasses and red varsity jacket in front of an empty glass trophy case while students gather around, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu não discuti. Apenas liguei o ímã do laboratório de ciências atrás dele e puxei o capacete dourado para o teto.",
+      "caption": "O ÍMÃ DO LABORATÓRIO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic action lighting in a school courtyard near an open science lab window, blocky student boy with glasses and red varsity jacket flipping a red switch on a giant red horseshoe electromagnet pulling the golden helmet off the shocked principal's head with blue sparks, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Na mesma hora, o balão dele acendeu gigante no pátio mostrando o troféu escondido no próprio carro. O pátio inteiro aplaudiu.",
+      "caption": "O PÁTIO INTEIRO APLAUDIU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny victorious comedy lighting in the school courtyard, blocky student boy with glasses and red varsity jacket holding up the shiny golden trophy while cheering students clap around him and the defeated principal sits embarrassed on the school steps, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Escola Todo Pensamento Aparece no Ar 😳 #roblox #shorts",
+    "description": "Nessa escola, ninguém consegue esconder segredos... menos o diretor, até um aluno ligar o ímã do laboratório!\n\nVocê sobreviveria um dia nessa escola sem esconder nenhum pensamento? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
