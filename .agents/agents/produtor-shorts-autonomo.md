@@ -45,6 +45,9 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    - `bgm` (opcional, recomendado): se houver arquivo de trilha disponível em `assets/bgm/` (ex.:
      `"bgm": "assets/bgm/suspense.mp3"`), sempre preencha o campo para evitar vídeos com voz seca e
      reduzir risco de reprovação por conteúdo repetitivo.
+   - `youtube` (metadados alinhados ao algoritmo do canal): mantenha `category_id: "20"`, `#roblox #shorts`
+     no título de Shorts e `#Shorts #Roblox #RobloxBrasil` na descrição **mesmo nos vídeos de curiosidade**
+     (preservando o cluster de audiência do canal — mantendo a proibição de falar "Roblox" na narração).
 4. **Imagens** - gere a imagem de cada cena com a ferramenta de geração de imagem do ambiente, a partir do
    `visual_prompt` da cena (respeitando o teto de 12 imagens novas/dia):
    - proporção conforme `"aspect"` (`9:16` vertical para Shorts; `16:9` horizontal para Longos), assunto

@@ -20,9 +20,51 @@
       "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro tilt-shift push-in toward the unfolding golden paper palace, subtle paper hinge sway, dead-matte lighting preserved"
     },
     {
+      "image": "projects/roblox-casa-encolhe/assets/cena_01.jpg",
+      "narration": "A nossa primeira parada é a história que mais deixou o público chocado esta semana: um bilionário contou uma única mentira ao vivo e terminou espremido dentro de uma caixa de madeira no meio da rua.",
+      "caption": "HISTÓRIA 1: A CASA QUE ENCOLHE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_02.jpg",
+      "narration": "Nesse servidor, existe uma regra automática que ninguém consegue desligar: toda vez que você mente, a sua casa diminui exatamente pela metade. Em compensação, quem passa semanas falando apenas a verdade vê sua casa crescer até virar uma mansão reluzente.",
+      "caption": "MENTIU, DIMINUI PELA METADE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_03.jpg",
+      "narration": "O dono do condomínio tinha o maior palácio dourado do mapa inteiro. Mas ele não era honesto nem um pouco: o segredo sujo dele era pagar moedas aos vizinhos desesperados para que mentissem no lugar dele, enquanto o palácio continuava intacto.",
+      "caption": "O SEGREDO DO CONDOMÍNIO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_04.jpg",
+      "narration": "O problema começou quando ele decidiu me usar de bode expiatório e me acusou ao vivo de ter arrombado o cofre dele. Se eu tentasse me defender nervoso, a plateia não acreditaria. Foi aí que eu respirei fundo e enxerguei a brecha perfeita.",
+      "caption": "ACUSADO AO VIVO NA PRAÇA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_05.jpg",
+      "narration": "Em vez de negar, eu peguei o microfone, sorri para as câmeras e fiz uma única pergunta bem alto para o mapa inteiro ouvir: você já trapaceou neste servidor? Confiante demais, ele soltou uma gargalhada e respondeu no microfone: nunca na vida.",
+      "caption": "NUNCA NA VIDA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-casa-encolhe/assets/cena_06.jpg",
+      "narration": "Raios vermelhos riscaram o céu no mesmo segundo. O palácio dourado dele encolheu tanto que virou uma caixa do tamanho de um sapato bem em cima da cabeça dele, e o sistema do servidor transferiu a chave da mansão nova direto para a minha mão.",
+      "caption": "VIROU UMA CAIXA DE SAPATO",
+      "motion": "static",
+      "animate": false
+    },
+    {
       "image": "projects/roblox-3-palavras/assets/cena_01.jpg",
-      "narration": "A nossa primeira parada é uma cidade onde você só pode pronunciar exatamente três palavras por dia. Se você escapar uma quarta palavra por descuido, o contador vermelho pisca acima da sua cabeça e o prefeito cobra na mesma hora uma multa de um milhão de moedas.",
-      "caption": "HISTÓRIA 1: SÓ 3 PALAVRAS POR DIA",
+      "narration": "Se você achou que perder a mansão por uma mentira já era loucura, espere até conhecer a nossa segunda cidade, onde você só pode pronunciar exatamente três palavras por dia. Se escapar uma quarta palavra, o prefeito cobra na hora um milhão de moedas.",
+      "caption": "HISTÓRIA 2: SÓ 3 PALAVRAS POR DIA",
       "motion": "zoom_in",
       "animate": false
     },
@@ -58,48 +100,6 @@
       "image": "projects/roblox-3-palavras/assets/cena_06.jpg",
       "narration": "Sem pensar duas vezes, ele gritou desesperado diante das câmeras: isso é impossível, eu sou o prefeito! Sete palavras inteiras de uma vez só. A dívida de quatro milhões zerou a conta dele na hora, e hoje ele varre a praça em silêncio absoluto.",
       "caption": "SETE PALAVRAS, QUATRO MILHÕES",
-      "motion": "static",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_01.jpg",
-      "narration": "Se você achou que perder tudo por falar demais já era loucura, espere até conhecer a nossa segunda história, onde um bilionário contou uma única mentira ao vivo e terminou espremido dentro de uma caixa de madeira no meio da rua.",
-      "caption": "HISTÓRIA 2: A CASA QUE ENCOLHE",
-      "motion": "zoom_in",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_02.jpg",
-      "narration": "Nesse segundo servidor, existe uma regra automática que ninguém consegue desligar: toda vez que você mente, a sua casa diminui exatamente pela metade. Em compensação, quem passa semanas falando apenas a verdade vê sua casa crescer até virar uma mansão reluzente.",
-      "caption": "MENTIU, DIMINUI PELA METADE",
-      "motion": "pan_right",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_03.jpg",
-      "narration": "O dono do condomínio tinha o maior palácio dourado do mapa inteiro. Mas ele não era honesto nem um pouco: o segredo sujo dele era pagar moedas aos vizinhos desesperados para que mentissem no lugar dele, enquanto o palácio continuava intacto.",
-      "caption": "O SEGREDO DO CONDOMÍNIO",
-      "motion": "zoom_out",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_04.jpg",
-      "narration": "O problema começou quando ele decidiu me usar de bode expiatório e me acusou ao vivo de ter arrombado o cofre dele. Se eu tentasse me defender nervoso, a plateia não acreditaria. Foi aí que eu respirei fundo e enxerguei a brecha perfeita.",
-      "caption": "ACUSADO AO VIVO NA PRAÇA",
-      "motion": "pan_left",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_05.jpg",
-      "narration": "Em vez de negar, eu peguei o microfone, sorri para as câmeras e fiz uma única pergunta bem alto para o mapa inteiro ouvir: você já trapaceou neste servidor? Confiante demais, ele soltou uma gargalhada e respondeu no microfone: nunca na vida.",
-      "caption": "NUNCA NA VIDA",
-      "motion": "zoom_in",
-      "animate": false
-    },
-    {
-      "image": "projects/roblox-casa-encolhe/assets/cena_06.jpg",
-      "narration": "Raios vermelhos riscaram o céu no mesmo segundo. O palácio dourado dele encolheu tanto que virou uma caixa do tamanho de um sapato bem em cima da cabeça dele, e o sistema do servidor transferiu a chave da mansão nova direto para a minha mão.",
-      "caption": "VIROU UMA CAIXA DE SAPATO",
       "motion": "static",
       "animate": false
     },
