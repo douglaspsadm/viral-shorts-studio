@@ -73,7 +73,19 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.project_path }}" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
           elif [ "${{ github.event_name }}" = "push" ]; then
-            PROJECT_PATH=$(git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -E '^projects/.+/project\.json$' | head -n 1 || true)
+            PROJECT_PATH=$(python3 - <<'PY'
+          import json, pathlib, subprocess
+          out = subprocess.check_output(["git", "diff", "--name-only", "HEAD~1", "HEAD"], text=True)
+          for line in out.splitlines():
+              p = pathlib.Path(line.strip())
+              if p.name == "project.json" and len(p.parts) == 3 and p.parts[0] == "projects" and p.exists():
+                  try:
+                      if json.loads(p.read_text(encoding="utf-8")).get("status") == "ready":
+                          print(p.as_posix()); break
+                  except Exception:
+                      pass
+          PY
+          )
           else
             # Fila mista: Domingo (DOW=7) prioriza 16:9 com fallback para 9:16; Seg-Sáb seleciona 9:16 (ou sem aspect).
             PROJECT_PATH=$(DOW_UTC="$DOW_UTC" EVENT_NAME="${{ github.event_name }}" python3 - <<'PY'
