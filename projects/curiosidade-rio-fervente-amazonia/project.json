@@ -1,0 +1,82 @@
+{
+  "title": "O Rio Secreto na Amazônia Onde a Água Ferve de Verdade",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
+    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "hook_type": "Fato impossível — existe um rio real na Amazônia tão quente que cozinha um ovo em minutos"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe um rio real na Amazônia tão quente que a água ferve mesmo sem nenhum vulcão por perto.",
+      "caption": "UM RIO QUE FERVE DE VERDADE",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm misty lighting, lush layered emerald-green folded paper Amazon rainforest parting around a bright turquoise folded cardstock river rising with layered white cut-paper steam clouds, a tiny blocky red-shirt paper explorer staring in awe from a wooden paper bank, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the steaming turquoise folded paper river surrounded by layered jungle leaves"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele fica escondido na floresta do Peru e se chama Shanay-timpishka, que na língua indígena significa fervido pelo calor do sol.",
+      "caption": "ESCONDIDO NA FLORESTA DO PERU",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, miniature folded paper topographic map of the Peruvian Amazon jungle with layered green paper canopy hills and a winding glowing turquoise-and-amber paper river marked by a tiny red cardstock pin, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Durante décadas, cientistas disseram que esse rio era só lenda, porque o vulcão mais próximo fica a mais de setecentos quilômetros dali.",
+      "caption": "700 KM LONGE DE VULCÕES",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, split-scale folded paper landscape showing a tiny blocky red-shirt explorer with a paper compass beside the steaming jungle river while a distant miniature grey cardstock volcano sits far across folded mountain ridges, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the vast distance between the steaming paper jungle river and distant cardstock mountains"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Até um pesquisador seguir a fumaça na mata e descobrir falhas fundas na terra que aquecem a água da chuva lá no subsolo e devolvem ela pelando.",
+      "caption": "AQUECIDO NO SUBSOLO DA TERRA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, cutaway cross-section folded paper jungle showing blue paper rain sinking through brown layered cardstock rock cracks down to glowing orange-red folded geothermal paper vents and shooting back up into the steaming river, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Em alguns pontos a água passa de noventa graus. Ela cozinha um ovo em poucos minutos e nenhum animal consegue nadar ali dentro.",
+      "caption": "PASSA DE 90 GRAUS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, close-up of the steaming turquoise folded paper river bubbling with tiny cut-paper white foam rings while the tiny blocky red-shirt explorer holds a miniature folded paper thermometer glowing bright vermilion red on the riverbank, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth push-in on the bubbling turquoise paper water and swirling cut-paper steam wisps"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mesmo assim, uma comunidade local protege o rio há gerações. Manda esse vídeo para quem nunca imaginou um rio fervendo na Amazônia!",
+      "caption": "PROTEGIDO HÁ GERAÇÕES",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, golden-hour sunlit folded paper Amazon jungle canopy overlooking the peacefully steaming turquoise river with small folded warm-toned cardstock huts nestled respectfully among the tall green paper trees, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Rio Secreto na Amazônia Onde a Água Ferve de Verdade 🔥 #roblox #shorts",
+    "description": "Escondido na Amazônia peruana, o rio Shanay-timpishka chega perto de 100 graus mesmo a 700 km de distância de qualquer vulcão!\n\nManda esse vídeo para quem nunca imaginou um rio fervendo na Amazônia!\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "curiosidades",
+      "amazonia",
+      "papercraft"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

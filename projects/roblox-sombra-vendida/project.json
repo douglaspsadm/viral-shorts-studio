@@ -1,0 +1,82 @@
+{
+  "title": "O Colecionador Que Comprou Minha Sombra e Perdeu Tudo",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
+    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "hook_type": "Consequência primeiro — ele comprou minha sombra para me prender no escuro e perdeu a mansão inteira"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele comprou minha sombra para me prender no escuro e perdeu a mansão inteira.",
+      "caption": "COMPROU MINHA SOMBRA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber-violet shadows, a smug tall blocky paper villain in a purple top hat holding a glowing glass paper jar containing a dark folded silhouette shadow while a tiny blocky yellow-hoodie paper hero stands calmly outside a grand folded cardstock mansion, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the glowing paper jar holding the folded shadow, subtle lantern flicker"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa cidade de papel dobrado, quem vende a própria sombra fica rico na hora, mas nunca mais pode pisar na luz do sol.",
+      "caption": "PROIBIDO PISAR NA LUZ",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, bustling layered folded paper town square bathed in warm golden paper sunlight where blocky paper citizens cast crisp dark paper shadows on cream cardstock streets while shadowless figures hide under folded blue paper awnings, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O colecionador de cartola roxa já tinha trancado centenas de sombras em potes de vidro na sala dele e riu quando aceitei o baú de ouro.",
+      "caption": "CENTENAS DE SOMBRAS PRESAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, inside a towering dark-indigo folded paper mansion hall with shelves of miniature glowing paper jars trapping tiny folded black paper shadows, the purple-top-hat blocky villain laughing beside an open paper chest of folded golden coins, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the towering cardstock shelves filled with trapped paper shadows"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele mandou fechar todas as cortinas para me trancar ali para sempre. Só que ele esqueceu o que acontece quando a luz vem de todos os lados.",
+      "caption": "ELE ESQUECEU UM DETALHE",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, close-up of the tiny blocky yellow-hoodie paper hero standing in the center of the dark folded paper hall calmly holding up a single miniature folded red-and-gold paper matchstick surrounded by tall paper mirrors, dramatic warm glow, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu risquei um único fósforo no meio dos espelhos dele. Sem sombra nenhuma nas paredes, todos os potes estouraram ao mesmo tempo.",
+      "caption": "TODOS OS POTES ESTOURARAM",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, dazzling burst of layered warm yellow and white cut-paper light beams bouncing across folded silver cardstock mirrors as dozens of paper jars pop open and joyful dark cut-paper shadows swirl upward into the air, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth push-in as bright folded paper light rays expand and swirling paper shadows burst free"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "As sombras libertadas desmontaram a mansão dele folha por folha. E você, venderia sua sombra por uma fortuna ou ficaria com ela? Comenta aí!",
+      "caption": "DESMONTARAM A MANSÃO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny cream-and-gold paper morning as the blocky yellow-hoodie hero walks away reunited with his crisp dark paper shadow while the purple-top-hat villain sits stunned on a flat folded pile of collapsed cardstock mansion walls, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Colecionador Que Comprou Minha Sombra e Perdeu Tudo 😱 #roblox #shorts",
+    "description": "Nessa cidade de papel dobrado, quem vende a própria sombra fica rico na hora — mas o colecionador de cartola roxa escolheu o alvo errado!\n\nE você, venderia sua sombra por uma fortuna ou ficaria com ela? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

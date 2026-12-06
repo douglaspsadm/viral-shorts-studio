@@ -1,0 +1,82 @@
+{
+  "title": "Nessa Escola, Cada Mentira Faz Você Flutuar Mais Alto",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
+    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "hook_type": "Consequência primeiro — o garoto mais popular inventou uma mentira e saiu voando pelo teto da escola"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O garoto mais popular inventou uma mentira na sala e saiu voando pelo teto da escola.",
+      "caption": "SAIU VOANDO PELO TETO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and bright warm daylight shadows, inside a colorful folded cardstock classroom where a shocked blocky paper bully wearing a blue varsity jacket and golden paper crown floats near the ceiling above amazed blocky paper students at folded desks, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in as the blocky blue-jacket paper student bobs upward toward the folded ceiling"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa escola feita de papel dobrado, cada mentira tira um pedaço da sua gravidade. Quem conta uma mentirinha já começa a flutuar.",
+      "caption": "CADA MENTIRA TIRA A GRAVIDADE",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, wide cutaway of a miniature folded paper school hallway with pastel cardstock lockers and chalkboards where one nervous blocky paper student hovers two inches above the tiled paper floor clutching a folded paper backpack, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O veterano da coroa dourada adorava inventar que tinha vencido um dragão no telhado, sempre usando botas de chumbo escondidas para não subir.",
+      "caption": "USAVA BOTAS DE CHUMBO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, smug blocky blue-jacket paper bully with a tiny golden paper crown bragging at the front of the classroom while a subtle cutaway shows heavy grey folded metallic-cardstock lead boots strapped to his paper feet, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the proud blocky bully standing in heavy grey folded cardstock boots"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quando ele tentou me culpar por quebrar o troféu da turma, eu só levantei a mão e fiz três perguntas simples sobre a história do dragão.",
+      "caption": "SÓ FIZ TRÊS PERGUNTAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, calm blocky paper student in a green sweater raising one paper hand from a folded wooden desk beside a tiny glued cardstock trophy while the blue-jacket bully sweats nervous cut-paper drops, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Ele inventou três mentiras gigantes seguidas para não perder a pose. As botas pesadas soltaram do pé dele e a claraboia de papel abriu em cima.",
+      "caption": "AS BOTAS SOLTARAM",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, dramatic upward angle inside the folded paper classroom as heavy grey paper boots drop to the floor and the blue-jacket bully rockets skyward through an open folded skylight toward layered white cardstock clouds, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth upward push-in as the paper skylight flaps open and the blocky bully floats into paper clouds"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O diretor teve que buscar ele de escada lá em cima das nuvens. Qual mentira faria você sair voando na hora? Comenta aí!",
+      "caption": "PAROU NAS NUVENS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny blue cardstock sky above the miniature folded school roof where the blue-jacket bully clings awkwardly to a puffy folded white paper cloud while a tiny paper principal climbs a comically tall folded paper ladder, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Escola, Cada Mentira Faz Você Flutuar Mais Alto 😱 #roblox #shorts",
+    "description": "Nessa escola de papel dobrado, cada mentira tira a sua gravidade — e o garoto mais popular descobriu que nem botas de chumbo seguram três mentiras seguidas!\n\nQual mentira faria você sair voando na hora? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
