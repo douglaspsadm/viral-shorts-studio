@@ -1,0 +1,76 @@
+{
+  "title": "A Cidade de Papel Onde Quem Rasga a Regra Desaparece",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up (teste de aceitação no Shorts/Reels)",
+    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts"],
+    "hook_type": "Consequência primeiro — arquiteto dourado tentou cortar minha casa e o palácio dele virou barquinho de papel"
+  },
+  "scenes": [
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_01.jpg",
+      "narration": "Ele tentou cortar minha casa com uma tesoura e perdeu o palácio inteiro.",
+      "caption": "PERDEU O PALÁCIO INTEIRO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the unfolding golden paper palace, dead-matte cardstock texture"
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_02.jpg",
+      "narration": "Nessa cidade feita inteira de papel dobrado, cada casa e cada rua ficam presas na mesma folha gigante.",
+      "caption": "UMA CIDADE DE PAPEL DOBRADO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_03.jpg",
+      "narration": "Só o arquiteto dourado tinha uma tesoura gigante e recortava a casa de quem atrasava os impostos absurdos dele.",
+      "caption": "O ARQUITETO DA TESOURA",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back from the towering golden folded paper castle, subtle warm side lighting"
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_04.jpg",
+      "narration": "Hoje ele chegou rindo na minha porta pronto para me apagar do mapa. Mas eu apenas apontei para uma aba pontilhada no chão.",
+      "caption": "A ABA ESCONDIDA NO CHÃO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_05.jpg",
+      "narration": "O palácio dele estava colado na mesma dobradiça da cidade. Quando eu puxei a aba vermelha, o castelo inteiro desdobrou debaixo dele.",
+      "caption": "O CASTELO DESDOBROU",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth macro push-in as the red paper pull-tab slides and the golden paper palace folds flat"
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_06.jpg",
+      "narration": "O palácio virou um barquinho de papel levando ele pelo rio. Qual regra você criaria nessa Cidade de Papel? Comenta aí!",
+      "caption": "VIROU BARQUINHO DE PAPEL",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cidade de Papel Onde Quem Rasga a Regra Desaparece 😱 #roblox #shorts",
+    "description": "Nessa cidade feita inteira de papel dobrado, o arquiteto dourado tentou cortar a casa errada e viu seu palácio virar um barquinho de origami!\n\nQual regra você criaria nessa Cidade de Papel? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

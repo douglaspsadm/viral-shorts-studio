@@ -69,7 +69,7 @@ jobs:
         shell: bash
         run: |
           PROJECT_PATH=""
-          DOW_UTC=$(date -u +%u)
+          DOW_BRT=$(TZ=America/Sao_Paulo date +%u)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.project_path }}" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
           elif [ "${{ github.event_name }}" = "push" ]; then
@@ -87,11 +87,11 @@ jobs:
           PY
           )
           else
-            # Fila mista: Domingo (DOW=7) prioriza 16:9 com fallback para 9:16; Seg-Sáb seleciona 9:16 (ou sem aspect).
-            PROJECT_PATH=$(DOW_UTC="$DOW_UTC" EVENT_NAME="${{ github.event_name }}" python3 - <<'PY'
+            # Fila mista: Domingo BRT (DOW=7) prioriza 16:9 com fallback para 9:16; Seg-Sáb seleciona 9:16 (ou sem aspect).
+            PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" python3 - <<'PY'
           import json, os, pathlib
 
-          is_sunday_schedule = os.environ.get("EVENT_NAME") == "schedule" and os.environ.get("DOW_UTC") == "7"
+          is_sunday_schedule = os.environ.get("EVENT_NAME") == "schedule" and os.environ.get("DOW_BRT") == "7"
           longs, shorts = [], []
           for p in sorted(pathlib.Path("projects").glob("*/project.json")):
               if (p.parent / "upload.json").exists():

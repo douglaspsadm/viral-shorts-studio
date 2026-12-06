@@ -33,9 +33,7 @@
   `--strict`, `--dry-run` YouTube + Facebook e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
-- **Fila Domingo (`16:9`):** `projects/especial-domingo-regras-absurdas-01/` (31 cenas, ~8.9 min, 4 histórias + capítulo final inédito em Papercraft, `animate` em 6 cenas, validado `--strict`).
-- **Fila Shorts (`9:16`):**
-  1. `projects/roblox-pensamentos-visiveis/` (43.3s, 6 cenas, `animate` em 1/3/5)
-  2. `projects/roblox-tempo-na-cabeca/` (44.0s, 6 cenas, `animate` em 1/3/5)
-- **Rascunho (`draft`, aguardando reset de cota de imagem):** `projects/curiosidade-vox-cofre-artico/` (`vox-explainer`, `cena_01.jpg` pronta; gerar `cena_02..06.jpg`).
-- **Publicados:** `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`, `roblox-3-palavras`.
+- **Fila Shorts (`9:16`):** `projects/papercraft-cidade-de-papel/` (6 cenas, Papercraft + Blocky, `animate` em 1/3/5, CTA falado na cena 6, validado `--strict`).
+- **Rascunho (`draft`, aguardando reset de cota de imagem ~33h):** `projects/curiosidade-vox-cofre-artico/` (`papercraft` + blocky, `cena_01`, `cena_02` e `cena_06` prontas; faltam `cena_03..05.jpg`).
+- **Publicados (YouTube + Facebook):** `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
+- **Correção CI:** detecção de domingo no `render-and-upload.yml` usa `TZ=America/Sao_Paulo date +%u` (evita que atraso do cron de sábado à noite dispare o vídeo de domingo).
