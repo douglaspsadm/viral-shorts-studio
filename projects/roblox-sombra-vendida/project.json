@@ -1,13 +1,19 @@
 {
   "title": "O Colecionador Que Comprou Minha Sombra e Perdeu Tudo",
-  "status": "draft",
+  "status": "ready",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
   "voice_rate": "+0%",
   "voice_pitch": "+6Hz",
   "reference_notes": {
     "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
-    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
     "hook_type": "Consequência primeiro — ele comprou minha sombra para me prender no escuro e perdeu a mansão inteira"
   },
   "scenes": [
