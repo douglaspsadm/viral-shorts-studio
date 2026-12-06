@@ -173,3 +173,12 @@ test('upload_facebook.py executa --dry-run para Reel (9:16) e Vídeo Longo (16:9
   assert.equal(longOut.kind, 'video');
 });
 
+test('generate_images.py executa --dry-run sem erros', () => {
+  const out = JSON.parse(
+    run([path.join(ROOT, 'scripts', 'generate_images.py'), '--project', EXAMPLE, '--dry-run']),
+  );
+  assert.equal(out.ok, true);
+  assert.equal(out.dry_run, true);
+  assert.equal(out.aspect, '9:16');
+});
+

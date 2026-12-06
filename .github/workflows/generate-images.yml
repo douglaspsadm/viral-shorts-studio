@@ -1,0 +1,78 @@
+name: Generate Images (HF ZeroGPU)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_path:
+        description: "Caminho do project.json (ex: projects/curiosidade-vox-cofre-artico/project.json)"
+        required: true
+        type: string
+      mark_ready:
+        description: "Marcar status='ready' após gerar todas as imagens e validar --strict?"
+        required: true
+        default: true
+        type: boolean
+
+concurrency:
+  group: hf-image-gen
+  cancel-in-progress: false
+
+jobs:
+  generate-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependências
+        run: |
+          pip install -q -r requirements.txt pillow
+
+      - name: Gerar imagens ausentes via Hugging Face ZeroGPU
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 scripts/generate_images.py --project "${{ inputs.project_path }}"
+
+      - name: Validar --strict e marcar status=ready
+        run: |
+          PROJ="${{ inputs.project_path }}"
+          ASPECT=$(PROJ="$PROJ" python3 - <<'PY'
+          import json, os, pathlib
+          d = json.loads(pathlib.Path(os.environ["PROJ"]).read_text(encoding="utf-8"))
+          print(d.get("aspect") or "9:16")
+          PY
+          )
+          python3 scripts/render_short.py --project "$PROJ" --aspect "$ASPECT" --validate-only --strict
+          if [ "${{ inputs.mark_ready }}" = "true" ]; then
+            PROJ="$PROJ" python3 - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path(os.environ["PROJ"])
+          d = json.loads(p.read_text(encoding="utf-8"))
+          d["status"] = "ready"
+          p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
+          fi
+
+      - name: Commitar imagens e project.json
+        run: |
+          DIR="$(dirname "${{ inputs.project_path }}")"
+          SLUG="$(basename "$DIR")"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DIR"
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(assets): gerar imagens via HF ZeroGPU para ${SLUG}"
+            git pull --rebase --quiet
+            git push
+          fi
