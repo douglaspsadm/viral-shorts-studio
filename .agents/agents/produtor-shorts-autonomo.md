@@ -50,15 +50,16 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
      (preservando o cluster de audiência do canal — mantendo a proibição de falar "Roblox" na narração).
    - **Estética padrão para curiosidades:** use a skill `papercraft` combinada com design 3D blocky (maquete
      pop-up artesanal em papel cartão com avatares blocky dobrados em papel).
-4. **Imagens** - gere a imagem de cada cena com a ferramenta de geração de imagem do ambiente, a partir do
-   `visual_prompt` da cena (respeitando o teto de 12 imagens novas/dia):
+4. **Imagens** - gere as imagens ausentes usando preferencialmente `python3 scripts/generate_images.py --project projects/<slug>/project.json`
+   (que usa Cloudflare Workers AI grátis `flux-2-klein-4b`, com fallback NVIDIA NIM / AI Horde — sem gastar cota do chat nem do HF ZeroGPU)
+   ou, se necessário, a ferramenta de imagem do ambiente, a partir do `visual_prompt` da cena:
    - proporção conforme `"aspect"` (`9:16` vertical para Shorts; `16:9` horizontal para Longos), assunto
      principal no centro (o render corta as bordas);
    - sem texto, letreiro ou marca d'água dentro da imagem (a legenda é queimada pelo render);
    - mesmo estilo, paleta e personagem em todas as cenas (repita as palavras de identidade no prompt);
    - salve em `projects/<slug>/assets/cena_01.jpg`, `cena_02.jpg`... e confira que o arquivo existe;
    - imagem realista de pessoa ou lugar gerada por IA → `youtube.contains_synthetic_media: true`.
-   Sem ferramenta de imagem disponível, **pare com erro** (`status` continua `draft`). Nunca publique cor lisa.
+   Sem provedor de imagem disponível, **pare com erro** (`status` continua `draft`). Nunca publique cor lisa.
 5. **Validação e render**
    ```bash
    python scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --validate-only --strict

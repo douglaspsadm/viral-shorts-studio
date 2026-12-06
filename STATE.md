@@ -1,13 +1,14 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-05
+- **Última atualização:** 2026-12-06
 
 ## Fluxo atual
-1. **Produção (máquina local, Antigravity):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
-   `projects/<slug>/project.json` (com `"aspect": "9:16"` ou `"16:9"` e `"animate"` intercalado), imagens
-   (orçamento rígido de **máx. 12 imagens novas/dia**: 2 Shorts × 6 cenas de Seg a Sáb, ou 1 Vídeo Longo
-   `16:9` aos Domingos), render `--strict` e marca `"status": "ready"`. Commit só de `projects/<slug>/`.
+1. **Produção (máquina local, Antigravity ou GitHub Actions):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
+   `projects/<slug>/project.json` (com `"aspect": "9:16"` ou `"16:9"` e `"animate"` intercalado), gera imagens ausentes via
+   `scripts/generate_images.py` (Cloudflare Workers AI `@cf/black-forest-labs/flux-2-klein-4b` grátis 10k Neurons/dia,
+   com fallback NVIDIA NIM e AI Horde — poupando o `HF_TOKEN` só para animação), render `--strict` e marca `"status": "ready"`.
+   Commit só de `projects/<slug>/`.
 2. **Publicação (GitHub Actions):** publicação automática como **`public`** (`made_for_kids: false`):
    - **Seg–Sáb:** 2 Shorts `9:16` por dia às 12h17 BRT (`17 15 * * 1-6`) e 18h17 BRT (`17 21 * * 1-6`), com
      `--max-clips 3` no HF ZeroGPU.
@@ -22,11 +23,11 @@
   `video-resize`, `vox-explainer`, `youtube-shorts-uploader`, `youtube-trend-hunter`.
 - Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
-- Scripts: `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
+- Scripts: `generate_images.py` (multi-provedor gratuito: Cloudflare Workers AI `flux-2-klein-4b`, NVIDIA NIM opcional, AI Horde fallback sem conta, HF ZeroGPU só sob demanda), `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
   anti-duplicidade, `made_for_kids` obrigatório), `upload_facebook.py` (opcional, Meta Graph API v21.0 — Reels `9:16` e Vídeo `16:9`, `facebook_upload.json`), `animate_scenes.py` (HF ZeroGPU com campo `animate` por cena e `--max-clips`),
   `research_shorts.py`, `analyze_video.py` (legendas via yt-dlp).
 - Regras e assets: regra `made_for_kids: false` para Roblox Storytime (9–18+) e proibição de falar a palavra "Roblox" na narração (`narration`) em `produtor-shorts-autonomo.md` e `shot-plan/SKILL.md`; pasta compartilhada documentada em `assets/bgm/README.md`; `projects/roblox-3-palavras/project.json` limpo de `#Viral`/`"viral"`.
-- Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `HF_TOKEN` (opcional), `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN` (opcionais para Facebook).
+- Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (imagens grátis), `NVIDIA_API_KEY` (opcional), `AI_HORDE_API_KEY` (opcional), `HF_TOKEN` (animação ZeroGPU), `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN` (opcionais para Facebook).
 
 ## Validação
 - `node --test tests/validate.test.mjs` — 10 testes (skills, links, sobras OpenArt, `--validate-only`,

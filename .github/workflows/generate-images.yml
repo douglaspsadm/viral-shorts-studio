@@ -1,4 +1,4 @@
-name: Generate Images (HF ZeroGPU)
+name: Generate Images (Cloudflare / Free APIs)
 
 on:
   workflow_dispatch:
@@ -7,6 +7,17 @@ on:
         description: "Caminho do project.json (ex: projects/curiosidade-vox-cofre-artico/project.json)"
         required: true
         type: string
+      provider:
+        description: "Provedor de imagem (auto = cloudflare -> nvidia -> aihorde)"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - cloudflare
+          - nvidia
+          - aihorde
+          - hf
       mark_ready:
         description: "Marcar status='ready' após gerar todas as imagens e validar --strict?"
         required: true
@@ -14,7 +25,7 @@ on:
         type: boolean
 
 concurrency:
-  group: hf-image-gen
+  group: image-gen
   cancel-in-progress: false
 
 jobs:
@@ -38,11 +49,17 @@ jobs:
         run: |
           pip install -q -r requirements.txt pillow
 
-      - name: Gerar imagens ausentes via Hugging Face ZeroGPU
+      - name: Gerar imagens ausentes via API gratuita
         env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          AI_HORDE_API_KEY: ${{ secrets.AI_HORDE_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          python3 scripts/generate_images.py --project "${{ inputs.project_path }}"
+          python3 scripts/generate_images.py \
+            --project "${{ inputs.project_path }}" \
+            --provider "${{ inputs.provider }}"
 
       - name: Validar --strict e marcar status=ready
         run: |
@@ -72,7 +89,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$DIR"
           if ! git diff --cached --quiet; then
-            git commit -m "feat(assets): gerar imagens via HF ZeroGPU para ${SLUG}"
+            git commit -m "feat(assets): gerar imagens (${{ inputs.provider }}) para ${SLUG}"
             git pull --rebase --quiet
             git push
           fi

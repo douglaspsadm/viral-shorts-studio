@@ -1,22 +1,40 @@
 #!/usr/bin/env python3
 """
-Gerador automático de imagens ausentes de um project.json via Hugging Face ZeroGPU Spaces GRATUITOS
-(gradio_client + HF_TOKEN). Não usa Inference Providers pagos (evita 402 Payment Required).
+Gerador automático de imagens ausentes de um project.json usando APIs GRATUITAS
+(multi-provedor com fallback em cascata):
+
+  1. Cloudflare Workers AI (padrão: @cf/black-forest-labs/flux-2-klein-4b) — 10.000 Neurons/dia grátis
+  2. NVIDIA NIM (opcional, se NVIDIA_API_KEY estiver configurada) — free tier por rate limit
+  3. AI Horde (rede comunitária gratuita, funciona até sem conta com chave anônima)
+  4. Hugging Face ZeroGPU Spaces (somente se explicitamente incluído em --provider/--providers,
+     para poupar a cota do HF_TOKEN usada na animação de vídeo em animate_scenes.py)
+
 Pula cenas cuja imagem já exista no disco.
 """
 
 from __future__ import annotations
 
 import argparse
+import base64
 import inspect
+import io
 import json
 import os
 import shutil
 import sys
+import time
+import urllib.error
+import urllib.request
+import uuid
 from pathlib import Path
 from typing import Any
 
-PREDICT_TIMEOUT_SEC = int(os.environ.get("HF_IMAGE_TIMEOUT", "180"))
+PREDICT_TIMEOUT_SEC = int(os.environ.get("IMAGE_GEN_TIMEOUT", os.environ.get("HF_IMAGE_TIMEOUT", "180")))
+AI_HORDE_TIMEOUT_SEC = int(os.environ.get("AI_HORDE_TIMEOUT", "240"))
+
+DEFAULT_CF_MODEL = os.environ.get("CLOUDFLARE_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
+DEFAULT_NVIDIA_MODEL = os.environ.get("NVIDIA_IMAGE_MODEL", "black-forest-labs/flux.1-schnell")
+DEFAULT_AI_HORDE_KEY = "0000000000"
 
 DEFAULT_IMAGE_SPACES = [
     "black-forest-labs/FLUX.1-schnell",
@@ -24,10 +42,259 @@ DEFAULT_IMAGE_SPACES = [
     "multimodalart/FLUX.1-merged",
 ]
 
+VALID_PROVIDERS = ("cloudflare", "nvidia", "aihorde", "hf")
+
 ASPECT_DIMS = {
     "9:16": (768, 1344),
     "16:9": (1344, 768),
 }
+
+# Dimensões menores (múltiplos de 64) para o tier anônimo do AI Horde não exigir kudos extras
+AI_HORDE_ANON_DIMS = {
+    "9:16": (576, 1024),
+    "16:9": (1024, 576),
+}
+
+
+def _read_secret(env_var: str, fallback_file: str) -> str:
+    val = os.environ.get(env_var, "").strip()
+    if val:
+        return val
+    p = Path(fallback_file)
+    if p.exists():
+        return p.read_text(encoding="utf-8").strip()
+    return ""
+
+
+def _save_bytes_as_target(raw: bytes, dst: Path) -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        from PIL import Image  # type: ignore
+
+        with Image.open(io.BytesIO(raw)) as im:
+            if dst.suffix.lower() in (".jpg", ".jpeg"):
+                im.convert("RGB").save(dst, format="JPEG", quality=92)
+            elif dst.suffix.lower() == ".png":
+                im.save(dst, format="PNG")
+            else:
+                im.convert("RGB").save(dst, quality=92)
+        return
+    except Exception:
+        dst.write_bytes(raw)
+
+
+def _save_path_as_target(src: Path, dst: Path) -> None:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if src.suffix.lower() == dst.suffix.lower():
+        shutil.copy2(src, dst)
+        return
+    try:
+        from PIL import Image  # type: ignore
+
+        with Image.open(src) as im:
+            im.convert("RGB").save(dst, quality=92)
+    except Exception:
+        shutil.copy2(src, dst)
+
+
+def _encode_multipart(fields: dict[str, str]) -> tuple[bytes, str]:
+    boundary = f"----ViralShortsBoundary{uuid.uuid4().hex}"
+    chunks: list[bytes] = []
+    for name, value in fields.items():
+        chunks.append(f"--{boundary}\r\n".encode("utf-8"))
+        chunks.append(f'Content-Disposition: form-data; name="{name}"\r\n\r\n'.encode("utf-8"))
+        chunks.append(f"{value}\r\n".encode("utf-8"))
+    chunks.append(f"--{boundary}--\r\n".encode("utf-8"))
+    return b"".join(chunks), f"multipart/form-data; boundary={boundary}"
+
+
+def _decode_base64_image(b64_text: str) -> bytes:
+    cleaned = b64_text.strip()
+    if cleaned.startswith("data:") and "," in cleaned:
+        cleaned = cleaned.split(",", 1)[1]
+    return base64.b64decode(cleaned)
+
+
+def _call_cloudflare(
+    prompt: str,
+    width: int,
+    height: int,
+    account_id: str,
+    api_token: str,
+    model: str,
+) -> bytes:
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
+    headers = {
+        "Authorization": f"Bearer {api_token}",
+        "User-Agent": "viral-shorts-studio/1.0",
+    }
+
+    # Modelos FLUX.2 (flux-2-klein-4b, flux-2-klein-9b, flux-2-dev) exigem multipart/form-data
+    is_multipart = "flux-2-" in model.lower()
+    if is_multipart:
+        body, content_type = _encode_multipart({
+            "prompt": prompt,
+            "width": str(width),
+            "height": str(height),
+        })
+        headers["Content-Type"] = content_type
+    else:
+        payload: dict[str, Any] = {"prompt": prompt}
+        if "flux-1-schnell" in model.lower():
+            payload["steps"] = 4
+        else:
+            payload["width"] = width
+            payload["height"] = height
+        body = json.dumps(payload).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+
+    req = urllib.request.Request(url, data=body, headers=headers, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=PREDICT_TIMEOUT_SEC) as resp:
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            raw = resp.read()
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(f"Cloudflare HTTP {exc.code}: {err_body}") from exc
+
+    if ctype.startswith("image/"):
+        return raw
+
+    parsed = json.loads(raw.decode("utf-8"))
+    if parsed.get("success") is False:
+        raise RuntimeError(f"Cloudflare erro: {parsed.get('errors')}")
+
+    result = parsed.get("result") or parsed
+    b64_img = result.get("image") if isinstance(result, dict) else None
+    if not b64_img:
+        raise RuntimeError(f"Resposta Cloudflare sem campo 'image': chaves={list(parsed.keys())}")
+    return _decode_base64_image(str(b64_img))
+
+
+def _call_nvidia(
+    prompt: str,
+    width: int,
+    height: int,
+    api_key: str,
+    model: str,
+) -> bytes:
+    url = f"https://ai.api.nvidia.com/v1/genai/{model}"
+    payload: dict[str, Any] = {
+        "prompt": prompt,
+        "width": width,
+        "height": height,
+        "seed": 0,
+        "steps": 4 if "schnell" in model.lower() else 20,
+    }
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "User-Agent": "viral-shorts-studio/1.0",
+    }
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=PREDICT_TIMEOUT_SEC) as resp:
+            raw = resp.read()
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(f"NVIDIA NIM HTTP {exc.code}: {err_body}") from exc
+
+    parsed = json.loads(raw.decode("utf-8"))
+    if isinstance(parsed.get("artifacts"), list) and parsed["artifacts"]:
+        b64_img = parsed["artifacts"][0].get("base64")
+        if b64_img:
+            return _decode_base64_image(str(b64_img))
+    if parsed.get("image"):
+        return _decode_base64_image(str(parsed["image"]))
+    raise RuntimeError(f"Resposta NVIDIA NIM sem imagem: chaves={list(parsed.keys())}")
+
+
+def _call_aihorde(
+    prompt: str,
+    aspect: str,
+    width: int,
+    height: int,
+    api_key: str,
+) -> bytes:
+    # No tier anônimo, reduzimos resolução para evitar rejeição por limite de kudos
+    if api_key == DEFAULT_AI_HORDE_KEY:
+        width, height = AI_HORDE_ANON_DIMS.get(aspect, (576, 1024))
+    else:
+        width = max(512, (width // 64) * 64)
+        height = max(512, (height // 64) * 64)
+
+    headers = {
+        "apikey": api_key,
+        "Client-Agent": "viral-shorts-studio:1.0:github",
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+    }
+    payload: dict[str, Any] = {
+        "prompt": f"{prompt} ### text, watermark, logo, blurry, low quality",
+        "params": {
+            "width": width,
+            "height": height,
+            "steps": 20,
+            "cfg_scale": 7,
+            "sampler_name": "k_euler",
+            "n": 1,
+        },
+        "nsfw": False,
+        "censor_nsfw": True,
+        "r2": True,
+        "shared": False,
+    }
+    custom_models = [m.strip() for m in os.environ.get("AI_HORDE_MODELS", "").split(",") if m.strip()]
+    if custom_models:
+        payload["models"] = custom_models
+
+    submit_req = urllib.request.Request(
+        "https://aihorde.net/api/v2/generate/async",
+        data=json.dumps(payload).encode("utf-8"),
+        headers=headers,
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(submit_req, timeout=30) as resp:
+            submit_data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(f"AI Horde submit HTTP {exc.code}: {err_body}") from exc
+
+    job_id = submit_data.get("id")
+    if not job_id:
+        raise RuntimeError(f"AI Horde sem job id: {submit_data}")
+
+    deadline = time.monotonic() + AI_HORDE_TIMEOUT_SEC
+    check_url = f"https://aihorde.net/api/v2/generate/check/{job_id}"
+    while time.monotonic() < deadline:
+        time.sleep(5)
+        check_req = urllib.request.Request(check_url, headers={"Client-Agent": headers["Client-Agent"]})
+        with urllib.request.urlopen(check_req, timeout=30) as resp:
+            chk = json.loads(resp.read().decode("utf-8"))
+        if chk.get("faulted"):
+            raise RuntimeError(f"AI Horde job {job_id} falhou na fila.")
+        if chk.get("done"):
+            break
+    else:
+        raise RuntimeError(f"AI Horde timeout após {AI_HORDE_TIMEOUT_SEC}s (job {job_id}).")
+
+    status_url = f"https://aihorde.net/api/v2/generate/status/{job_id}"
+    status_req = urllib.request.Request(status_url, headers={"Client-Agent": headers["Client-Agent"]})
+    with urllib.request.urlopen(status_req, timeout=30) as resp:
+        status_data = json.loads(resp.read().decode("utf-8"))
+
+    gens = status_data.get("generations") or []
+    if not gens or not gens[0].get("img"):
+        raise RuntimeError(f"AI Horde sem imagem no resultado do job {job_id}.")
+
+    img_ref = str(gens[0]["img"])
+    if img_ref.startswith("http://") or img_ref.startswith("https://"):
+        img_req = urllib.request.Request(img_ref, headers={"User-Agent": "viral-shorts-studio/1.0"})
+        with urllib.request.urlopen(img_req, timeout=60) as resp:
+            return resp.read()
+    return _decode_base64_image(img_ref)
 
 
 def _extract_image_path(result: Any) -> Path | None:
@@ -97,24 +364,31 @@ def _call_zerogpu_image_space(space_id: str, prompt: str, width: int, height: in
     return _extract_image_path(result)
 
 
-def _save_as_target(src: Path, dst: Path) -> None:
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    if src.suffix.lower() == dst.suffix.lower():
-        shutil.copy2(src, dst)
-        return
-    try:
-        from PIL import Image  # type: ignore
+def resolve_provider_chain(provider_arg: str, creds: dict[str, str]) -> list[str]:
+    if provider_arg == "auto":
+        chain: list[str] = []
+        if creds["cf_account_id"] and creds["cf_api_token"]:
+            chain.append("cloudflare")
+        if creds["nvidia_api_key"]:
+            chain.append("nvidia")
+        # AI Horde funciona mesmo sem chave (usa chave anônima como fallback gratuito)
+        chain.append("aihorde")
+        return chain
 
-        with Image.open(src) as im:
-            im.convert("RGB").save(dst, quality=92)
-    except Exception:
-        shutil.copy2(src, dst)
+    chosen = [p.strip().lower() for p in provider_arg.split(",") if p.strip()]
+    for p in chosen:
+        if p not in VALID_PROVIDERS:
+            raise ValueError(f"Provedor inválido '{p}'. Use: auto ou lista de {', '.join(VALID_PROVIDERS)}")
+    return chosen
 
 
 def generate_missing_images(
     project_path: Path,
+    providers: list[str],
+    creds: dict[str, str],
+    cf_model: str,
+    nvidia_model: str,
     spaces: list[str],
-    hf_token: str,
     dry_run: bool = False,
 ) -> int:
     data: dict[str, Any] = json.loads(project_path.read_text(encoding="utf-8"))
@@ -143,6 +417,9 @@ def generate_missing_images(
             "dry_run": True,
             "aspect": aspect,
             "dimensions": [width, height],
+            "providers": providers,
+            "cloudflare_model": cf_model,
+            "nvidia_model": nvidia_model,
             "missing_count": len(missing_jobs),
             "missing_scenes": [j[0] for j in missing_jobs],
         }, ensure_ascii=False, indent=2))
@@ -155,20 +432,71 @@ def generate_missing_images(
     generated_count = 0
     for idx, target, prompt in missing_jobs:
         ok = False
-        for space_id in spaces:
-            print(f"[image] Cena {idx}: gerando {width}x{height} via ZeroGPU Space '{space_id}'...")
+        for provider in providers:
             try:
-                out_img = _call_zerogpu_image_space(space_id, prompt, width, height, hf_token)
-                if out_img and out_img.exists() and out_img.stat().st_size > 10_000:
-                    _save_as_target(out_img, target)
-                    generated_count += 1
-                    ok = True
-                    print(f"[ok] Cena {idx} salva em {target.name} via {space_id}")
-                    break
+                if provider == "cloudflare":
+                    if not (creds["cf_account_id"] and creds["cf_api_token"]):
+                        print(f"[aviso] Pulando cloudflare na cena {idx}: CLOUDFLARE_ACCOUNT_ID/CLOUDFLARE_API_TOKEN ausentes.", file=sys.stderr)
+                        continue
+                    print(f"[image] Cena {idx}: gerando {width}x{height} via Cloudflare Workers AI ({cf_model})...")
+                    img_bytes = _call_cloudflare(
+                        prompt, width, height, creds["cf_account_id"], creds["cf_api_token"], cf_model
+                    )
+                    if len(img_bytes) > 10_000:
+                        _save_bytes_as_target(img_bytes, target)
+                        generated_count += 1
+                        ok = True
+                        print(f"[ok] Cena {idx} salva em {target.name} via cloudflare ({cf_model})")
+                        break
+
+                elif provider == "nvidia":
+                    if not creds["nvidia_api_key"]:
+                        print(f"[aviso] Pulando nvidia na cena {idx}: NVIDIA_API_KEY ausente.", file=sys.stderr)
+                        continue
+                    print(f"[image] Cena {idx}: gerando {width}x{height} via NVIDIA NIM ({nvidia_model})...")
+                    img_bytes = _call_nvidia(prompt, width, height, creds["nvidia_api_key"], nvidia_model)
+                    if len(img_bytes) > 10_000:
+                        _save_bytes_as_target(img_bytes, target)
+                        generated_count += 1
+                        ok = True
+                        print(f"[ok] Cena {idx} salva em {target.name} via nvidia ({nvidia_model})")
+                        break
+
+                elif provider == "aihorde":
+                    horde_key = creds["ai_horde_api_key"] or DEFAULT_AI_HORDE_KEY
+                    mode = "cadastrada" if horde_key != DEFAULT_AI_HORDE_KEY else "anônima"
+                    print(f"[image] Cena {idx}: gerando via AI Horde (chave {mode})...")
+                    img_bytes = _call_aihorde(prompt, aspect, width, height, horde_key)
+                    if len(img_bytes) > 10_000:
+                        _save_bytes_as_target(img_bytes, target)
+                        generated_count += 1
+                        ok = True
+                        print(f"[ok] Cena {idx} salva em {target.name} via aihorde")
+                        break
+
+                elif provider == "hf":
+                    if not creds["hf_token"]:
+                        print(f"[aviso] Pulando hf na cena {idx}: HF_TOKEN ausente.", file=sys.stderr)
+                        continue
+                    for space_id in spaces:
+                        print(f"[image] Cena {idx}: gerando {width}x{height} via ZeroGPU Space '{space_id}'...")
+                        try:
+                            out_img = _call_zerogpu_image_space(space_id, prompt, width, height, creds["hf_token"])
+                            if out_img and out_img.exists() and out_img.stat().st_size > 10_000:
+                                _save_path_as_target(out_img, target)
+                                generated_count += 1
+                                ok = True
+                                print(f"[ok] Cena {idx} salva em {target.name} via hf ({space_id})")
+                                break
+                        except Exception as exc:
+                            print(f"[aviso] Space '{space_id}' falhou na cena {idx}: {exc}", file=sys.stderr)
+                    if ok:
+                        break
             except Exception as exc:
-                print(f"[aviso] Space '{space_id}' falhou na cena {idx}: {exc}", file=sys.stderr)
+                print(f"[aviso] Provedor '{provider}' falhou na cena {idx}: {exc}", file=sys.stderr)
+
         if not ok:
-            print(f"[erro] Não foi possível gerar a imagem da cena {idx} em nenhum Space.", file=sys.stderr)
+            print(f"[erro] Não foi possível gerar a imagem da cena {idx} em nenhum provedor ({providers}).", file=sys.stderr)
             return 2
 
     print(f"[ok] Imagens geradas: {generated_count}/{len(missing_jobs)} ({width}x{height}).")
@@ -176,15 +504,24 @@ def generate_missing_images(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Gera imagens ausentes de um project.json via Hugging Face ZeroGPU Spaces.")
+    parser = argparse.ArgumentParser(
+        description="Gera imagens ausentes de um project.json via APIs gratuitas (Cloudflare Workers AI, NVIDIA NIM, AI Horde, HF ZeroGPU)."
+    )
     parser.add_argument("--project", required=True, help="Caminho do project.json")
+    parser.add_argument(
+        "--provider",
+        default=os.environ.get("IMAGE_PROVIDER", "auto"),
+        help="Provedor ou lista separada por vírgula: auto (padrão: cloudflare->nvidia->aihorde), cloudflare, nvidia, aihorde, hf",
+    )
+    parser.add_argument("--cf-model", default=DEFAULT_CF_MODEL, help="Modelo Cloudflare Workers AI")
+    parser.add_argument("--nvidia-model", default=DEFAULT_NVIDIA_MODEL, help="Modelo NVIDIA NIM")
     parser.add_argument(
         "--spaces",
         default=os.environ.get("HF_IMAGE_SPACES", ",".join(DEFAULT_IMAGE_SPACES)),
-        help="Lista de Spaces text-to-image separados por vírgula",
+        help="Lista de Spaces HF text-to-image separados por vírgula (usado apenas se --provider incluir hf)",
     )
     parser.add_argument("--token-file", default="credentials/hf_token.txt", help="Fallback local para HF_TOKEN")
-    parser.add_argument("--dry-run", action="store_true", help="Lista cenas sem imagem sem chamar a API")
+    parser.add_argument("--dry-run", action="store_true", help="Lista cenas sem imagem e provedores ativos sem chamar APIs")
     args = parser.parse_args()
 
     project_path = Path(args.project).resolve()
@@ -192,20 +529,30 @@ def main() -> int:
         print(f"[erro] Arquivo não encontrado: {project_path}", file=sys.stderr)
         return 1
 
-    if args.dry_run:
-        return generate_missing_images(project_path, [], "", dry_run=True)
+    creds = {
+        "cf_account_id": _read_secret("CLOUDFLARE_ACCOUNT_ID", "credentials/cloudflare_account_id.txt"),
+        "cf_api_token": _read_secret("CLOUDFLARE_API_TOKEN", "credentials/cloudflare_api_token.txt"),
+        "nvidia_api_key": _read_secret("NVIDIA_API_KEY", "credentials/nvidia_api_key.txt"),
+        "ai_horde_api_key": _read_secret("AI_HORDE_API_KEY", "credentials/ai_horde_api_key.txt"),
+        "hf_token": _read_secret("HF_TOKEN", args.token_file),
+    }
 
-    hf_token = os.environ.get("HF_TOKEN", "").strip()
-    if not hf_token:
-        tf = Path(args.token_file)
-        if tf.exists():
-            hf_token = tf.read_text(encoding="utf-8").strip()
-    if not hf_token:
-        print(f"[erro] HF_TOKEN não definido (nem em {args.token_file}).", file=sys.stderr)
+    try:
+        providers = resolve_provider_chain(args.provider, creds)
+    except ValueError as exc:
+        print(f"[erro] {exc}", file=sys.stderr)
         return 1
 
     spaces = [s.strip() for s in args.spaces.split(",") if s.strip()]
-    return generate_missing_images(project_path, spaces, hf_token, dry_run=False)
+    return generate_missing_images(
+        project_path=project_path,
+        providers=providers,
+        creds=creds,
+        cf_model=args.cf_model,
+        nvidia_model=args.nvidia_model,
+        spaces=spaces,
+        dry_run=args.dry_run,
+    )
 
 
 if __name__ == "__main__":
