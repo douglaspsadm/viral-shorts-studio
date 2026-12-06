@@ -1,13 +1,19 @@
 {
   "title": "Nessa Escola, Cada Mentira Faz Você Flutuar Mais Alto",
-  "status": "draft",
+  "status": "ready",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
   "voice_rate": "+0%",
   "voice_pitch": "+6Hz",
   "reference_notes": {
     "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
-    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
     "hook_type": "Consequência primeiro — o garoto mais popular inventou uma mentira e saiu voando pelo teto da escola"
   },
   "scenes": [
