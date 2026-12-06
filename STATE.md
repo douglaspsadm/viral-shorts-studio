@@ -34,7 +34,11 @@
   `--strict`, `--dry-run` YouTube + Facebook e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
-- **Fila Shorts (`9:16`):** `projects/papercraft-cidade-de-papel/` (6 cenas, Papercraft + Blocky, `animate` em 1/3/5, CTA falado na cena 6, validado `--strict`).
-- **Rascunho (`draft`, aguardando reset de cota de imagem ~33h):** `projects/curiosidade-vox-cofre-artico/` (`papercraft` + blocky, `cena_01`, `cena_02` e `cena_06` prontas; faltam `cena_03..05.jpg`).
+- **Fila Shorts (`9:16`, todos validados `--strict` e `"status": "ready"`):**
+  - `projects/papercraft-cidade-de-papel/` (6 cenas, Papercraft + Blocky)
+  - `projects/curiosidade-vox-cofre-artico/` (6 cenas, Papercraft + Vox, imagens concluídas via Cloudflare Workers AI)
+  - `projects/roblox-sombra-vendida/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+  - `projects/roblox-gravidade-mentira/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+  - `projects/curiosidade-rio-fervente-amazonia/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
 - **Publicados (YouTube + Facebook):** `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
 - **Correção CI:** detecção de domingo no `render-and-upload.yml` usa `TZ=America/Sao_Paulo date +%u` (evita que atraso do cron de sábado à noite dispare o vídeo de domingo).
