@@ -155,6 +155,9 @@ def _call_cloudflare(
             raw = resp.read()
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")[:400]
+        if exc.code == 400 and "3030" in err_body and "whimsical miniature tabletop paper craft" not in prompt:
+            safer_prompt = f"Whimsical miniature tabletop paper craft toy diorama, {prompt}"
+            return _call_cloudflare(safer_prompt, width, height, account_id, api_token, model)
         raise RuntimeError(f"Cloudflare HTTP {exc.code}: {err_body}") from exc
 
     if ctype.startswith("image/"):
@@ -227,6 +230,7 @@ def _call_aihorde(
     headers = {
         "apikey": api_key,
         "Client-Agent": "viral-shorts-studio:1.0:github",
+        "User-Agent": "viral-shorts-studio/1.0",
         "Content-Type": "application/json",
         "Accept": "application/json",
     }
@@ -268,9 +272,13 @@ def _call_aihorde(
 
     deadline = time.monotonic() + AI_HORDE_TIMEOUT_SEC
     check_url = f"https://aihorde.net/api/v2/generate/check/{job_id}"
+    poll_headers = {
+        "Client-Agent": headers["Client-Agent"],
+        "User-Agent": headers["User-Agent"],
+    }
     while time.monotonic() < deadline:
         time.sleep(5)
-        check_req = urllib.request.Request(check_url, headers={"Client-Agent": headers["Client-Agent"]})
+        check_req = urllib.request.Request(check_url, headers=poll_headers)
         with urllib.request.urlopen(check_req, timeout=30) as resp:
             chk = json.loads(resp.read().decode("utf-8"))
         if chk.get("faulted"):
@@ -281,7 +289,7 @@ def _call_aihorde(
         raise RuntimeError(f"AI Horde timeout após {AI_HORDE_TIMEOUT_SEC}s (job {job_id}).")
 
     status_url = f"https://aihorde.net/api/v2/generate/status/{job_id}"
-    status_req = urllib.request.Request(status_url, headers={"Client-Agent": headers["Client-Agent"]})
+    status_req = urllib.request.Request(status_url, headers=poll_headers)
     with urllib.request.urlopen(status_req, timeout=30) as resp:
         status_data = json.loads(resp.read().decode("utf-8"))
 
