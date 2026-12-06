@@ -1,13 +1,19 @@
 {
   "title": "O Rio Secreto na Amazônia Onde a Água Ferve de Verdade",
-  "status": "draft",
+  "status": "ready",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
   "voice_rate": "+0%",
   "voice_pitch": "+6Hz",
   "reference_notes": {
     "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
-    "skills_used": ["papercraft", "one-take", "ganchos-shorts", "ctas-shorts", "shot-plan"],
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
     "hook_type": "Fato impossível — existe um rio real na Amazônia tão quente que cozinha um ovo em minutos"
   },
   "scenes": [
