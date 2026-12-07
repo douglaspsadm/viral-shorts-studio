@@ -1,7 +1,7 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-06
+- **Última atualização:** 2026-12-07
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity ou GitHub Actions):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
@@ -30,15 +30,15 @@
 - Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (imagens grátis), `NVIDIA_API_KEY` (opcional), `AI_HORDE_API_KEY` (opcional), `HF_TOKEN` (animação ZeroGPU), `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN` (opcionais para Facebook).
 
 ## Validação
-- `node --test tests/validate.test.mjs` — 10 testes (skills, links, sobras OpenArt, `--validate-only`,
-  `--strict`, `--dry-run` YouTube + Facebook e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
+- `node --test tests/validate.test.mjs` — 11 testes (skills, links, sobras OpenArt, `--validate-only`,
+  `--strict`, `--dry-run` YouTube + Facebook, `generate_images.py --dry-run` e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
-- **Fila Shorts (`9:16`, todos validados `--strict` e `"status": "ready"`):**
-  - `projects/papercraft-cidade-de-papel/` (6 cenas, Papercraft + Blocky)
-  - `projects/curiosidade-vox-cofre-artico/` (6 cenas, Papercraft + Vox, imagens concluídas via Cloudflare Workers AI)
-  - `projects/roblox-sombra-vendida/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+- **Fila Shorts (`9:16`, todos validados `--strict` e `"status": "ready"` — 4 na fila):**
+  - `projects/curiosidade-caverna-floresta-vietna/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+  - `projects/roblox-furar-fila-envelhece/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
   - `projects/roblox-gravidade-mentira/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
-  - `projects/curiosidade-rio-fervente-amazonia/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
-- **Publicados (YouTube + Facebook):** `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
+  - `projects/roblox-sombra-vendida/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+- **Fila Vídeo Longo (`16:9`, domingo):** vazia (0 projetos prontos).
+- **Publicados (YouTube + Facebook):** `curiosidade-rio-fervente-amazonia`, `curiosidade-vox-cofre-artico`, `papercraft-cidade-de-papel`, `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
 - **Correção CI:** detecção de domingo no `render-and-upload.yml` usa `TZ=America/Sao_Paulo date +%u` (evita que atraso do cron de sábado à noite dispare o vídeo de domingo).
