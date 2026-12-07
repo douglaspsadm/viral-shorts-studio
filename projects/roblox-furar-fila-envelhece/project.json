@@ -1,0 +1,88 @@
+{
+  "title": "Nessa Cidade, Cada Vez Que Você Fura a Fila Você Envelhece 10 Anos",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — ele furou a fila do lanche e virou vovô em cinco segundos"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele furou a fila do lanche e virou vovô em cinco segundos.",
+      "caption": "VIROU VOVÔ EM 5 SEGUNDOS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, miniature folded paper town square snack booth with a neat line of colorful blocky paper toy figurines while one surprised blocky figurine in a red racing jacket suddenly has folded white paper hair and a tiny cardstock cane at the front of the queue, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the startled red-jacket blocky paper figurine turning white-haired at the front of the folded paper queue"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa cidade feita de papel dobrado, existe uma regra sagrada: cada pessoa que você passa para trás soma dez anos na sua idade.",
+      "caption": "CADA FURADA SOMA 10 ANOS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, wide miniature folded paper plaza with pastel cardstock buildings and a tall golden folded clock tower overlooking an orderly winding queue of tiny blocky paper figurines waiting patiently along a cream paper path, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O garoto da jaqueta vermelha achava que a regra era lenda e empurrou sete pessoas de uma vez na fila do ingresso dourado.",
+      "caption": "PASSOU 7 PESSOAS DE UMA VEZ",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, cheeky young blocky paper toy figurine in a bright red racing jacket stepping past seven startled blocky paper figurines waiting in a straight line toward a miniature golden-ticket folded cardstock booth, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the red-jacket blocky figurine cutting past the long line of seven blocky paper figurines toward the golden booth"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "No primeiro passo, o cabelo dele ficou branco. No terceiro, a jaqueta ficou larga e uma bengala de papelão apareceu na mão dele.",
+      "caption": "CABELO BRANCO E BENGALA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, mid-shot along the folded paper queue showing the blocky figurine in an oversized loose red paper jacket with newly white folded cardstock hair and a small brown folded cardboard walking cane appearing in its paper hand as nearby figurines gasp, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Quando ele chegou no balcão, já estava com oitenta e cinco anos, sem fôlego e esqueceu até o que tinha ido comprar.",
+      "caption": "CHEGOU COM 85 ANOS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, close-up at the miniature golden-ticket folded cardstock counter where the hunched elderly blocky paper figurine in the oversized red jacket with a folded white paper beard leans on its cardboard cane looking bewildered across at the calm paper clerk, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in on the hunched white-bearded red-jacket blocky figurine leaning on its paper cane in confusion at the golden counter"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Para voltar ao normal, teve que ir pro fim da fila e esperar tudo de novo. Manda pro amigo que nunca respeita fila!",
+      "caption": "VOLTOU PRO FIM DA FILA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colored shadows, wide view of the very back of the long folded paper queue in the pastel cardstock plaza where the young-again red-jacket blocky figurine stands humbly last in line holding a small folded white flag while everyone ahead smiles, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade, Furar a Fila Faz Você Envelhecer 10 Anos 😱 #roblox #shorts",
+    "description": "Nessa cidade de papel dobrado, cada pessoa que você passa para trás soma dez anos na sua idade — e o garoto da jaqueta vermelha aprendeu da pior forma!\n\nManda pro amigo que nunca respeita fila!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

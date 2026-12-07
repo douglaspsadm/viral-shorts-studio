@@ -1,0 +1,88 @@
+{
+  "title": "A Caverna no Vietnã Tão Gigante Que Tem Floresta e Nuvens Lá Dentro",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Afirmação surpreendente — existe uma caverna tão gigante que tem floresta e nuvens lá dentro"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma caverna tão gigante que tem floresta e nuvens lá dentro.",
+      "caption": "FLORESTA E NUVENS NA CAVERNA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft cool-teal ambient cave shadows, cutaway of a colossal dark slate-grey folded cardstock cavern with a bright sunlit skylight opening in the roof illuminating a lush layered emerald-green folded paper jungle on the cavern floor and puffy white cut-paper clouds floating below the ceiling, a tiny blocky explorer figurine in a yellow helmet staring upward in awe, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in into the colossal folded paper cavern where cut-paper white clouds drift above the miniature sunlit jungle"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela fica escondida no Vietnã e se chama Son Doong. A entrada ficou oculta pela mata por séculos até um lenhador ouvir vento saindo das pedras.",
+      "caption": "ESCONDIDA NO VIETNÃ",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm misty forest shadows, miniature folded paper mountain ridge covered in dense layered green cardstock jungle trees hiding a narrow dark folded limestone cave mouth with wispy white paper wind ribbons swirling outward while a tiny blocky yellow-helmet explorer parts the paper vines, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Lá dentro, o salão principal tem duzentos metros de altura. É espaço suficiente para colocar um prédio de quarenta andares de pé sem encostar no teto.",
+      "caption": "200 METROS DE ALTURA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool slate-blue cavern shadows, dramatic scale cutaway inside the towering folded limestone paper cavern showing a miniature pale-cream folded cardstock skyscraper standing easily upright with room to spare beneath the arched cavern ceiling while the tiny blocky yellow-helmet explorer stands beside its base, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the immense height of the folded cardstock cavern arching over the miniature paper skyscraper"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Há milhares de anos, parte do teto desabou e abriu um buraco para o sol. A luz entrou e fez nascer uma selva inteira no fundo da rocha.",
+      "caption": "O TETO DESABOU E NASCEU UMA SELVA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunbeam contrast, giant circular collapsed opening in the layered grey cardstock cave ceiling pouring a golden folded-paper light beam onto a thriving miniature emerald jungle of layered paper ferns and palms growing over fallen folded rock slabs, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Um rio subterrâneo corta toda a caverna, e a umidade que sobe cria nuvens de verdade flutuando perto do teto escuro.",
+      "caption": "TEM RIO E NUVENS PRÓPRIAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool teal-and-amber shadows, winding bright turquoise folded paper underground river cutting past layered limestone cardstock stalagmites with rising white cut-paper mist curls forming miniature clouds near the vaulted dark paper ceiling while the tiny blocky yellow-helmet explorer watches from a rock ledge, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth push-in along the turquoise folded paper underground river as cut-paper mist rises into drifting clouds"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Hoje só cerca de mil pessoas podem entrar por ano para proteger o lugar. Você encararia acampar nessa caverna? Comenta aí!",
+      "caption": "SÓ 1.000 VISITANTES POR ANO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm lantern-glow shadows, peaceful sandy folded paper beach inside the giant sunlit cavern with two tiny glowing orange folded cardstock expedition tents pitched beside the turquoise paper river and the tiny blocky yellow-helmet explorer sitting peacefully looking out at the underground jungle, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Caverna Tão Gigante Que Tem Floresta e Nuvens Lá Dentro 🤯 #roblox #shorts",
+    "description": "Escondida no Vietnã, a caverna Son Doong tem 200 metros de altura, rio subterrâneo, selva própria e até nuvens se formando lá dentro!\n\nVocê encararia acampar nessa caverna? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "curiosidades",
+      "caverna",
+      "papercraft"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
