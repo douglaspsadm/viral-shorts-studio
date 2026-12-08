@@ -211,15 +211,18 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
           if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
             echo "::notice::FB_PAGE_ID/FB_PAGE_ACCESS_TOKEN não configurados; pulando upload no Facebook."
             exit 0
           fi
-          python3 scripts/upload_facebook.py \
-            --video "${{ steps.target.outputs.output_mp4 }}" \
-            --project "${{ steps.target.outputs.project_path }}" \
-            --aspect "${{ steps.target.outputs.aspect }}"
+          CMD=(python3 scripts/upload_facebook.py
+               --video "${{ steps.target.outputs.output_mp4 }}"
+               --project "${{ steps.target.outputs.project_path }}"
+               --aspect "${{ steps.target.outputs.aspect }}")
+          [ -n "$PUBLISH_AT" ] && CMD+=(--publish-at "$PUBLISH_AT")
+          "${CMD[@]}"
 
       - name: Registrar upload no repositório (upload.json / facebook_upload.json)
         if: steps.upload.outcome == 'success' || steps.upload_fb.outcome == 'success'

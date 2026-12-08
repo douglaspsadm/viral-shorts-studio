@@ -91,7 +91,34 @@ def build_facebook_metadata(project_data: dict[str, Any], aspect: str) -> dict[s
     return {"title": title[:255], "description": desc[:2200]}
 
 
-def upload_reel(page_id: str, token: str, video_path: Path, description: str) -> dict[str, Any]:
+def validate_publish_at(value: str | None, aspect: str) -> tuple[str, int] | tuple[None, None]:
+    if not value:
+        return None, None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError(f"--publish-at inválido '{value}'. Use ISO-8601 UTC, ex.: 2026-12-08T21:17:00Z") from exc
+    if dt.tzinfo is None:
+        raise ValueError("--publish-at precisa de fuso (termine com Z para UTC).")
+    now = datetime.now(timezone.utc)
+    delta_sec = (dt - now).total_seconds()
+    # Meta Graph API exige mínimo de 10 minutos no futuro (usamos margem de 600s)
+    if delta_sec < 600:
+        raise ValueError(f"--publish-at precisa estar pelo menos 10 minutos no futuro para o Facebook: {value}")
+    max_days = 29 if aspect == "9:16" else 180
+    if delta_sec > max_days * 86400:
+        raise ValueError(f"--publish-at excede o limite de {max_days} dias do Facebook ({aspect}): {value}")
+    dt_utc = dt.astimezone(timezone.utc)
+    return dt_utc.strftime("%Y-%m-%dT%H:%M:%SZ"), int(dt_utc.timestamp())
+
+
+def upload_reel(
+    page_id: str,
+    token: str,
+    video_path: Path,
+    description: str,
+    scheduled_ts: int | None = None,
+) -> dict[str, Any]:
     size = video_path.stat().st_size
     start = _post_form(
         f"{GRAPH_BASE}/{page_id}/video_reels",
@@ -112,25 +139,34 @@ def upload_reel(page_id: str, token: str, video_path: Path, description: str) ->
         },
     )
 
-    finish = _post_form(
-        f"{GRAPH_BASE}/{page_id}/video_reels",
-        {
-            "upload_phase": "finish",
-            "video_id": video_id,
-            "video_state": "PUBLISHED",
-            "description": description,
-            "access_token": token,
-        },
-    )
+    finish_fields: dict[str, Any] = {
+        "upload_phase": "finish",
+        "video_id": video_id,
+        "video_state": "SCHEDULED" if scheduled_ts else "PUBLISHED",
+        "description": description,
+        "access_token": token,
+    }
+    if scheduled_ts:
+        finish_fields["scheduled_publish_time"] = scheduled_ts
+
+    finish = _post_form(f"{GRAPH_BASE}/{page_id}/video_reels", finish_fields)
     return {
         "video_id": video_id,
         "post_id": str(finish.get("post_id") or ""),
         "url": f"https://www.facebook.com/reel/{video_id}",
         "kind": "reel",
+        "video_state": finish_fields["video_state"],
     }
 
 
-def upload_long_video(page_id: str, token: str, video_path: Path, title: str, description: str) -> dict[str, Any]:
+def upload_long_video(
+    page_id: str,
+    token: str,
+    video_path: Path,
+    title: str,
+    description: str,
+    scheduled_ts: int | None = None,
+) -> dict[str, Any]:
     size = video_path.stat().st_size
     endpoint = f"{GRAPH_VIDEO_BASE}/{page_id}/videos"
     start = _post_form(
@@ -163,21 +199,23 @@ def upload_long_video(page_id: str, token: str, video_path: Path, title: str, de
             start_offset = int(resp.get("start_offset", end_offset))
             end_offset = int(resp.get("end_offset", end_offset))
 
-    _post_form(
-        endpoint,
-        {
-            "upload_phase": "finish",
-            "upload_session_id": session_id,
-            "title": title,
-            "description": description,
-            "published": "true",
-            "access_token": token,
-        },
-    )
+    finish_fields: dict[str, Any] = {
+        "upload_phase": "finish",
+        "upload_session_id": session_id,
+        "title": title,
+        "description": description,
+        "published": "false" if scheduled_ts else "true",
+        "access_token": token,
+    }
+    if scheduled_ts:
+        finish_fields["scheduled_publish_time"] = scheduled_ts
+
+    _post_form(endpoint, finish_fields)
     return {
         "video_id": video_id,
         "url": f"https://www.facebook.com/{page_id}/videos/{video_id}",
         "kind": "video",
+        "published": finish_fields["published"] == "true",
     }
 
 
@@ -186,6 +224,7 @@ def main() -> int:
     parser.add_argument("--project", required=True, help="Caminho do project.json")
     parser.add_argument("--video", help="Caminho do .mp4 renderizado")
     parser.add_argument("--aspect", choices=["9:16", "16:9"], default=None, help="Sobrescreve o aspect do project.json")
+    parser.add_argument("--publish-at", default=None, help="Agendamento ISO-8601 UTC (>= 10 min no futuro, ex: 2026-12-08T21:17:00Z)")
     parser.add_argument("--dry-run", action="store_true", help="Valida e imprime o payload sem chamar a Meta API")
     parser.add_argument("--force", action="store_true", help="Publica mesmo se facebook_upload.json já existir")
     args = parser.parse_args()
@@ -206,11 +245,25 @@ def main() -> int:
         if aspect not in ("9:16", "16:9"):
             aspect = "9:16"
 
+        publish_at_iso, scheduled_ts = validate_publish_at(args.publish_at, aspect)
         meta = build_facebook_metadata(project_data, aspect)
         kind = "reel" if aspect == "9:16" else "video"
 
         if args.dry_run:
-            print(json.dumps({"ok": True, "dry_run": True, "aspect": aspect, "kind": kind, "meta": meta}, ensure_ascii=False, indent=2))
+            payload: dict[str, Any] = {
+                "ok": True,
+                "dry_run": True,
+                "aspect": aspect,
+                "kind": kind,
+                "meta": meta,
+                "publish_at": publish_at_iso,
+                "scheduled_publish_time": scheduled_ts,
+            }
+            if kind == "reel":
+                payload["video_state"] = "SCHEDULED" if scheduled_ts else "PUBLISHED"
+            else:
+                payload["published"] = not bool(scheduled_ts)
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
 
         page_id = os.environ.get("FB_PAGE_ID", "").strip()
@@ -225,14 +278,15 @@ def main() -> int:
             raise FileNotFoundError(f"Vídeo inválido ou não encontrado: {video_path}")
 
         if aspect == "9:16":
-            res = upload_reel(page_id, token, video_path, meta["description"])
+            res = upload_reel(page_id, token, video_path, meta["description"], scheduled_ts=scheduled_ts)
         else:
-            res = upload_long_video(page_id, token, video_path, meta["title"], meta["description"])
+            res = upload_long_video(page_id, token, video_path, meta["title"], meta["description"], scheduled_ts=scheduled_ts)
 
         record = {
             **res,
             "aspect": aspect,
             "title": meta["title"],
+            "publish_at": publish_at_iso,
             "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         record_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")

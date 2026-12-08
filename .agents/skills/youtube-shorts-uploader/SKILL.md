@@ -7,12 +7,19 @@ description: Prepara os metadados de publicação (título com #Shorts, descriç
 
 ## Quem publica
 
-No fluxo automático **quem sobe o vídeo é o workflow** `render-and-upload.yml` (cron diário), pegando o próximo
-projeto com `"status": "ready"` e sem `upload.json`. Agentes **não** rodam o upload; só deixam o `project.json`
-pronto.
+Quem executa o upload é sempre o workflow `render-and-upload.yml` (onde ficam os secrets de YouTube e Facebook).
+Agentes **nunca** rodam `upload_youtube.py` / `upload_facebook.py` com credenciais locais, mas **disparam o
+workflow via `gh workflow run`** sempre que o usuário pedir para gerar vídeos:
 
-Depois do upload o workflow grava `projects/<slug>/upload.json` com o `video_id`. Esse arquivo impede subir o
-mesmo vídeo de novo.
+1. **1 vídeo postado na hora:** `upload=true`, `privacy=public`, `animate=true` (sem `publish_at`).
+2. **Demais vídeos da fila agendados nativamente:** `upload=true`, `privacy=public`, `animate=true` e
+   `publish_at=<ISO-8601 UTC>` nos próximos horários livres (Seg–Sáb `12h17`/`18h17` BRT = `15:17Z`/`21:17Z`;
+   Domingo `10h17` BRT = `13:17Z`). Tanto YouTube (`publishAt`) quanto Facebook (`scheduled_publish_time`)
+   publicam no horário exato sem depender do cron do GitHub Actions.
+3. O cron diário segue como fallback para projetos `"status": "ready"` que ainda estejam sem `upload.json`.
+
+Depois do upload o workflow grava `projects/<slug>/upload.json` (e `facebook_upload.json`) com `video_id` e
+`publish_at`, impedindo duplicidade.
 
 ## Bloco `youtube` do project.json
 

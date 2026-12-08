@@ -11,7 +11,17 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
   `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (com fallback de busca web se a rede
   bloquear) e registre as referências encontradas e o padrão viral escolhido em `projects/<slug>/decisions.md`.
   Nunca crie `project.json` sem essa pesquisa registrada.
-- Agente **não publica**: quem sobe vídeo é o workflow `.github/workflows/render-and-upload.yml` (cron diário).
+- **Publicação híbrida garantida (sem depender só do cron do Actions):** o agente **nunca** executa
+  `upload_youtube.py` / `upload_facebook.py` localmente com credenciais; quem faz upload é sempre o workflow
+  `.github/workflows/render-and-upload.yml`. Porém, sempre que o usuário pedir para gerar vídeos:
+  1. **Poste 1 vídeo NA HORA** disparando `render-and-upload.yml` (`upload=true`, `privacy=public`,
+     `animate=true`, sem `publish_at`) para o próximo projeto pronto sem `upload.json`.
+  2. **Agende nativamente os demais vídeos prontos** (YouTube `publishAt` + Facebook `scheduled_publish_time`)
+     disparando `render-and-upload.yml` com `upload=true`, `privacy=public`, `animate=true` e `publish_at`
+     nos próximos horários livres da grade (Seg–Sáb `12h17` = `15:17Z` e `18h17` = `21:17Z` BRT para Shorts
+     `9:16`; Domingo `10h17` = `13:17Z` BRT para Vídeo Longo `16:9`), respeitando o teto diário de 4–5
+     uploads na API do YouTube e conferindo `projects/*/upload.json` para não colidir horários.
+  3. O cron diário do workflow permanece ativo como rede de segurança para eventuais projetos não agendados.
 - Nunca leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 
 ## 2. Início e fim de sessão

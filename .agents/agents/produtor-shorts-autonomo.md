@@ -71,14 +71,26 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    ```
    Revise com `shot-plan/references/review-and-delivery.md`. Em Shorts (`9:16`), duração acima de 58 s:
    corte narração e renderize de novo (máx. 2 tentativas).
-6. **Fila** - aprovado, mude `"status"` para `"ready"`, faça commit **apenas** de `projects/<slug>/`
-   (`project.json`, `decisions.md`, `assets/`; nunca `renders/`, `credentials/`, `.env`) e push.
-   O workflow agendado publica automaticamente como **`public`** (com `"made_for_kids": false`): 2 Shorts/dia
-   de Seg a Sáb (12h e 18h BRT) e 1 Vídeo Longo `16:9` aos Domingos (10h BRT).
-7. **Relatório** - responda só com: slug, título, duração, gancho escolhido e decisões tomadas.
+6. **Fila, publicação imediata e agendamento nativo** - aprovado, mude `"status"` para `"ready"`, faça commit
+   **apenas** de `projects/<slug>/` (`project.json`, `decisions.md`, `assets/`; nunca `renders/`, `credentials/`,
+   `.env`) e push. Em seguida, para contornar falhas/atrasos do cron do GitHub Actions, dispare
+   `.github/workflows/render-and-upload.yml` via `gh workflow run`:
+   - **1 vídeo NA HORA:** pegue o primeiro projeto `"status": "ready"` sem `upload.json` e dispare
+     `upload=true`, `privacy=public`, `animate=true` (sem `publish_at`).
+   - **Demais vídeos prontos da fila agendados nativamente:** dispare `upload=true`, `privacy=public`,
+     `animate=true` com `publish_at` (ISO-8601 UTC) nos próximos horários livres da grade — conferindo
+     `projects/*/upload.json` para não repetir horário:
+     - **Seg–Sáb (Shorts `9:16`):** `12h17 BRT` (`15:17:00Z`) e `18h17 BRT` (`21:17:00Z`).
+     - **Domingo (Vídeo Longo `16:9`):** `10h17 BRT` (`13:17:00Z`).
+     - Respeite o limite seguro de até **4–5 uploads/dia** na cota da YouTube Data API (10.000 unidades/dia).
+     - O YouTube (`publishAt`) e o Facebook (`scheduled_publish_time`) publicam automaticamente na hora exata;
+       o cron do workflow continua como fallback para qualquer projeto que fique sem `upload.json`.
+7. **Relatório** - responda só com: slug, título, duração, gancho escolhido, decisões tomadas, qual vídeo foi
+   postado na hora e os horários agendados dos demais.
 
 ## Proibido
-- Rodar `upload_youtube.py` diretamente (publicação é do workflow).
+- Rodar `upload_youtube.py` ou `upload_facebook.py` diretamente com credenciais locais (upload é sempre via
+  workflow `.github/workflows/render-and-upload.yml`).
 - Ler, imprimir ou commitar arquivo de `credentials/` ou variável com TOKEN/SECRET.
 - Reproduzir vídeo de terceiros, usar nome/imagem de pessoa real ou afirmar fato sem fonte.
 - Variações mínimas do mesmo vídeo (troca só de tema/voz). Cada short precisa de roteiro novo.

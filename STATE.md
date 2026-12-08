@@ -9,13 +9,12 @@
    `scripts/generate_images.py` (Cloudflare Workers AI `@cf/black-forest-labs/flux-2-klein-4b` grátis 10k Neurons/dia,
    com fallback NVIDIA NIM e AI Horde — poupando o `HF_TOKEN` só para animação), render `--strict` e marca `"status": "ready"`.
    Commit só de `projects/<slug>/`.
-2. **Publicação (GitHub Actions):** publicação automática como **`public`** (`made_for_kids: false`):
-   - **Seg–Sáb:** 2 Shorts `9:16` por dia às 12h17 BRT (`17 15 * * 1-6`) e 18h17 BRT (`17 21 * * 1-6`), com
-     `--max-clips 3` no HF ZeroGPU.
-   - **Domingo:** 1 Vídeo Longo `16:9` às 10h17 BRT (`17 13 * * 0`, fallback para `9:16` se não houver longo),
-     com `--max-clips 6` no HF ZeroGPU.
-   - Fallback automático para Ken Burns se acabar a cota do Hugging Face. Push em `project.json` só renderiza
-     para conferência (sem gastar cota HF e sem subir).
+2. **Publicação (GitHub Actions — imediata + agendamento nativo + cron fallback):** publicação como **`public`** (`made_for_kids: false`):
+   - **Sempre que o usuário pedir para gerar vídeos:** o agente dispara `render-and-upload.yml` via `gh workflow run`:
+     - **1 vídeo na hora** (`upload=true`, `privacy=public`, `animate=true`, sem `publish_at`).
+     - **Demais vídeos prontos agendados nativamente** (`publish_at` UTC no YouTube `publishAt` + Facebook `scheduled_publish_time`) nos próximos horários livres da grade (Seg–Sáb `12h17`/`18h17` BRT = `15:17Z`/`21:17Z`; Domingo `10h17` BRT = `13:17Z`), respeitando até 4–5 uploads/dia na API do YouTube.
+   - **Cron fallback:** Seg–Sáb às 12h17 BRT (`17 15 * * 1-6`) e 18h17 BRT (`17 21 * * 1-6`, `--max-clips 3`), Domingo às 10h17 BRT (`17 13 * * 0`, `16:9` com `--max-clips 6`, fallback `9:16`), pegando apenas projetos sem `upload.json`.
+   - Fallback automático para Ken Burns se acabar a cota do Hugging Face. Push em `project.json` só renderiza para conferência (sem gastar cota HF e sem subir).
 
 ## Componentes
 - Skills ativas (14): `ai-clipping`, `analyze-viral-video`, `ctas-shorts`, `ganchos-shorts`,
@@ -24,7 +23,7 @@
 - Agentes: `produtor-shorts-autonomo`, `pesquisador-tendencias-shorts`, `analisador-videos-virais`.
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
 - Scripts: `generate_images.py` (multi-provedor gratuito: Cloudflare Workers AI `flux-2-klein-4b`, NVIDIA NIM opcional, AI Horde fallback sem conta, HF ZeroGPU só sob demanda), `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
-  anti-duplicidade, `made_for_kids` obrigatório), `upload_facebook.py` (opcional, Meta Graph API v21.0 — Reels `9:16` e Vídeo `16:9`, `facebook_upload.json`), `animate_scenes.py` (HF ZeroGPU com campo `animate` por cena e `--max-clips`),
+  anti-duplicidade, `--publish-at`, `made_for_kids` obrigatório), `upload_facebook.py` (opcional, Meta Graph API v21.0 — Reels `9:16` e Vídeo `16:9`, `--publish-at` com `video_state=SCHEDULED`/`published=false` + `scheduled_publish_time`, `facebook_upload.json`), `animate_scenes.py` (HF ZeroGPU com campo `animate` por cena e `--max-clips`),
   `research_shorts.py` (busca pública atualizada para `shortsLockupViewModel`, `reelItemRenderer` e `videoRenderer` com filtros oficiais de Shorts + `--days` sem API key), `analyze_video.py` (legendas via yt-dlp).
 - Regras e assets: busca obrigatória de tendências (`research_shorts.py` + `## Pesquisa de tendências` em `decisions.md`) antes de gerar qualquer vídeo em `AGENTS.md`, `produtor-shorts-autonomo.md` e `youtube-trend-hunter/SKILL.md`; regra `made_for_kids: false` para Roblox Storytime (9–18+) e proibição de falar a palavra "Roblox" na narração (`narration`) em `produtor-shorts-autonomo.md` e `shot-plan/SKILL.md`; pasta compartilhada documentada em `assets/bgm/README.md`; `projects/roblox-3-palavras/project.json` limpo de `#Viral`/`"viral"`.
 - Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (imagens grátis), `NVIDIA_API_KEY` (opcional), `AI_HORDE_API_KEY` (opcional), `HF_TOKEN` (animação ZeroGPU), `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN` (opcionais para Facebook).

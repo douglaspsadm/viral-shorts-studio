@@ -157,20 +157,58 @@ test('projetos reais com status "ready" passam em --strict e upload --dry-run', 
   }
 });
 
-test('upload_facebook.py executa --dry-run para Reel (9:16) e Vídeo Longo (16:9)', () => {
+test('upload_facebook.py executa --dry-run para Reel (9:16) e Vídeo Longo (16:9), imediato e agendado', () => {
   const reelOut = JSON.parse(
     run([path.join(ROOT, 'scripts', 'upload_facebook.py'), '--project', EXAMPLE, '--aspect', '9:16', '--dry-run', '--force']),
   );
   assert.equal(reelOut.ok, true);
   assert.equal(reelOut.dry_run, true);
   assert.equal(reelOut.kind, 'reel');
+  assert.equal(reelOut.video_state, 'PUBLISHED');
   assert.match(reelOut.meta.description, /#Reels/);
+
+  const futureIso = new Date(Date.now() + 2 * 3600 * 1000).toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const reelSched = JSON.parse(
+    run([
+      path.join(ROOT, 'scripts', 'upload_facebook.py'),
+      '--project',
+      EXAMPLE,
+      '--aspect',
+      '9:16',
+      '--publish-at',
+      futureIso,
+      '--dry-run',
+      '--force',
+    ]),
+  );
+  assert.equal(reelSched.ok, true);
+  assert.equal(reelSched.video_state, 'SCHEDULED');
+  assert.equal(reelSched.publish_at, futureIso);
+  assert.equal(typeof reelSched.scheduled_publish_time, 'number');
 
   const longOut = JSON.parse(
     run([path.join(ROOT, 'scripts', 'upload_facebook.py'), '--project', EXAMPLE, '--aspect', '16:9', '--dry-run', '--force']),
   );
   assert.equal(longOut.ok, true);
   assert.equal(longOut.kind, 'video');
+  assert.equal(longOut.published, true);
+
+  const longSched = JSON.parse(
+    run([
+      path.join(ROOT, 'scripts', 'upload_facebook.py'),
+      '--project',
+      EXAMPLE,
+      '--aspect',
+      '16:9',
+      '--publish-at',
+      futureIso,
+      '--dry-run',
+      '--force',
+    ]),
+  );
+  assert.equal(longSched.ok, true);
+  assert.equal(longSched.published, false);
+  assert.equal(longSched.publish_at, futureIso);
 });
 
 test('generate_images.py executa --dry-run sem erros e resolve provedores', () => {
