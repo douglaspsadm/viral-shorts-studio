@@ -1,0 +1,88 @@
+{
+  "title": "Nessa Cidade, Quem Pega Sem Pedir Fica Grudado no Objeto Para Sempre",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — ele roubou um anel e saiu arrastando a loja inteira"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele roubou um anel e saiu arrastando a loja inteira.",
+      "caption": "ARRASTOU A LOJA INTEIRA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber daylight colored shadows, a panicked blocky paper toy villain in a dark-teal trench coat running along a cream cardstock plaza street with one paper hand firmly stuck to a glittering folded golden paper ring attached to an entire tilted pastel-mint folded cardstock jewelry shop dragging behind him while tiny blocky paper townsfolk stare in shock, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the panicked dark-teal trench-coat blocky paper villain pulling the tilted folded cardstock jewelry shop behind him"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa cidade feita de papel dobrado, existe uma lei invisível: tudo que você pega sem permissão gruda na sua mão como cola eterna.",
+      "caption": "TUDO QUE PEGA SEM PEDIR GRUDA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shadows, wide miniature folded paper town square with pastel cardstock storefronts and a charming pastel-mint folded paper jewelry shop in the center while polite blocky paper toy citizens exchange folded paper coins cleanly at open market stalls, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O vigarista de sobretudo azul achou que era blefe. Entrou na joalheria usando luvas grossas e agarrou o anel mais caro da vitrine.",
+      "caption": "USOU LUVAS GROSSAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool evening indigo colored shadows with warm display glow, cutaway interior of the pastel-mint folded cardstock jewelry shop where the smug blocky paper villain in a dark-teal trench coat wearing chunky folded brown paper gloves reaches onto a red velvet-paper counter to grab a glittering folded golden paper ring from its stand, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the dark-teal trench-coat blocky villain in thick brown paper gloves grabbing the golden folded paper ring inside the jewelry shop"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A luva rasgou no primeiro toque. O anel colou no dedo, o dedo colou no balcão, e o balcão puxou as paredes da loja.",
+      "caption": "COLOU NO BALCÃO E NAS PAREDES",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber-blue shadows, close-up cutaway inside the pastel-mint folded cardstock jewelry shop showing the dark-teal trench-coat blocky villain with torn brown paper glove scraps pulling backward in alarm as the golden folded paper ring fuses his hand to the red paper display counter and lifts the folded mint cardstock shop walls off the cream paper base, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Quando ele tentou fugir correndo pela praça, arrastou a joalheria inteira nas costas como um casco de tartaruga na frente da cidade toda.",
+      "caption": "UM CASCO DE TARTARUGA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm morning colored shadows, hilarious wide view of the folded cardstock town square where the dark-teal trench-coat blocky villain scrambles down the cream paper road carrying the entire pastel-mint folded cardstock jewelry shop tilted over his back like a giant turtle shell while a crowd of tiny blocky paper citizens point and laugh, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth macro push-in following the dark-teal trench-coat blocky villain waddling across the paper square under the tilted folded cardstock jewelry shop"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Só soltou quando devolveu tudo e pediu desculpas ao dono. Qual objeto já teria grudado na sua mão nessa cidade? Comenta aí!",
+      "caption": "TEVE QUE DEVOLVER TUDO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colored shadows, calm view in front of the upright pastel-mint folded cardstock jewelry shop back on its base as the humbled dark-teal trench-coat blocky villain bows respectfully handing the folded golden paper ring back to a smiling blocky shopkeeper in a brown apron while his hands are finally free, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade, Quem Rouba Gruda no Objeto Para Sempre 😱 #roblox #shorts",
+    "description": "Nessa cidade de papel dobrado, tudo que você pega sem permissão gruda na sua mão — e esse vigarista aprendeu do jeito mais difícil!\n\nQual objeto já teria grudado na sua mão nessa cidade? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

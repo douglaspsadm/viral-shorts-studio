@@ -1,0 +1,88 @@
+{
+  "title": "A Estrada na França Que Desaparece Debaixo do Mar Todo Dia",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Afirmação surpreendente — existe uma estrada na França que some debaixo do mar todo dia"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma estrada na França que some debaixo do mar todo dia.",
+      "caption": "A ESTRADA QUE SOME NO MAR",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool coastal blue-amber shadows, a narrow grey folded cardstock causeway stretching across layered turquoise and white cut-paper ocean waves that begin rolling over the road edges while a tiny folded red paper car speeds ahead and a tiny blocky paper explorer in a yellow raincoat watches from a tall red-and-white striped paper rescue tower, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in along the grey folded cardstock causeway as layered turquoise cut-paper waves gently rise around the speeding miniature red paper car"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Passage du Gois, tem quatro quilômetros e liga o continente à ilha de Noirmoutier direto pelo fundo da baía.",
+      "caption": "4 KM PELO FUNDO DA BAÍA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft warm daylight coastal shadows, wide miniature folded paper coastline connecting a cream cardstock mainland village to a charming green folded paper island via a long straight grey cobblestone cardstock road across exposed wet-beige folded paper sandflats with tiny paper seashells and the tiny blocky yellow-raincoat explorer holding folded binoculars, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Os carros só podem cruzar por cerca de três horas na maré baixa. Fora dessa janela, o oceano volta rápido e cobre tudo.",
+      "caption": "SÓ 3 HORAS NA MARÉ BAIXA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and crisp coastal side lighting with blue-grey shadows, miniature folded paper causeway at low tide lined with tiny colorful folded cardstock cars driving briskly across wet grey paper pavement while layered curling turquoise-blue cut-paper ocean ridges advance swiftly from both sides toward the road, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back showing layered turquoise folded paper tide ridges closing in from both sides of the busy miniature cardstock road"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na maré alta, a pista inteira fica debaixo de até quatro metros de água salgada, e as ondas apagam qualquer sinal do asfalto.",
+      "caption": "4 METROS DEBAIXO D'ÁGUA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and deep slate-teal ambient shadows, dramatic ocean cutaway of layered translucent-looking cobalt and turquoise cardstock waves completely submerging the grey folded paper road deep underneath while tiny folded white paper foam crests roll across the surface and only the tops of roadside poles poke above the water, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Por isso existem nove torres de resgate ao longo do caminho. Quem perde a hora abandona o carro e sobe ali para esperar.",
+      "caption": "9 TORRES DE RESGATE NO MEIO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic slate-blue and warm beacon shadows, tall red-and-white striped folded cardstock refuge tower rising out of swirling layered turquoise cut-paper tidewater where the tiny blocky yellow-raincoat paper explorer stands safely on the top miniature platform waving down at a half-submerged folded red paper car on the flooded road below, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the tiny blocky yellow-raincoat explorer perched atop the striped folded paper rescue tower above swirling cardstock waves"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Hoje já existe uma ponte normal, mas milhares ainda preferem o desafio. Manda pro amigo que encararia dirigir nessa estrada!",
+      "caption": "MILHARES AINDA ENCARAM",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunset coral-and-teal shadows, scenic miniature folded paper bay showing an arched cream cardstock highway bridge calmly spanning the water in the background while in the foreground the wet grey folded paper causeway gleams at low tide as the tiny folded red paper car crosses cleanly and the blocky yellow-raincoat explorer gives a cheerful wave from the shore, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Estrada na França Que Desaparece Debaixo do Mar Todo Dia 🌊 #roblox #shorts",
+    "description": "A Passage du Gois, na França, tem 4 km e desaparece debaixo de até 4 metros de mar duas vezes por dia — com torres de resgate no meio!\n\nManda pro amigo que encararia dirigir nessa estrada!\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "curiosidades",
+      "estrada",
+      "papercraft"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
