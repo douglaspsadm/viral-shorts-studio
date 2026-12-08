@@ -196,3 +196,66 @@ test('generate_images.py executa --dry-run sem erros e resolve provedores', () =
   assert.match(explicit.cloudflare_model, /flux-2-klein-4b/);
 });
 
+test('research_shorts.py faz parse de shortsLockupViewModel, reelItemRenderer, videoRenderer e views PT/EN', () => {
+  const helpOut = run([path.join(ROOT, 'scripts', 'research_shorts.py'), '--help']);
+  assert.match(helpOut, /--query/);
+  assert.match(helpOut, /--days/);
+
+  const pyCheck = `
+import json, sys
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import research_shorts as rs
+
+assert rs.parse_compact_views("424\\xa0mil visualizações") == 424000
+assert rs.parse_compact_views("1,5 mi visualizações") == 1500000
+assert rs.parse_compact_views("1.5M views") == 1500000
+assert rs.parse_compact_views("6.8K views") == 6800
+assert rs.parse_compact_views("12.345 visualizações") == 12345
+
+sample = {
+    "contents": [
+        {
+            "shortsLockupViewModel": {
+                "entityId": "shorts-shelf-item-AbCdEfGhIjK",
+                "onTap": {"innertubeCommand": {"reelWatchEndpoint": {"videoId": "AbCdEfGhIjK"}}},
+                "overlayMetadata": {
+                    "primaryText": {"content": "Short Novo Viral"},
+                    "secondaryText": {"content": "424\\xa0mil visualizações · há 15 h"},
+                },
+            }
+        },
+        {
+            "reelItemRenderer": {
+                "videoId": "LmNoPqRsTuV",
+                "headline": {"simpleText": "Reel Antigo"},
+                "viewCountText": {"simpleText": "1.2M views"},
+            }
+        },
+        {
+            "videoRenderer": {
+                "videoId": "WxYz0123456",
+                "title": {"runs": [{"text": "Video Classico"}]},
+                "ownerText": {"runs": [{"text": "Canal Teste"}]},
+                "viewCountText": {"simpleText": "59 mil visualizações"},
+                "publishedTimeText": {"simpleText": "há 2 dias"},
+            }
+        },
+    ]
+}
+items = rs.extract_items_from_yt_data(sample)
+print(json.dumps(items, ensure_ascii=False))
+`;
+  const parsed = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(parsed.length, 3);
+  assert.equal(parsed[0].id, 'AbCdEfGhIjK');
+  assert.equal(parsed[0].views, 424000);
+  assert.equal(parsed[0].published_at, 'há 15 h');
+  assert.equal(parsed[0].renderer, 'shortsLockupViewModel');
+  assert.equal(parsed[1].id, 'LmNoPqRsTuV');
+  assert.equal(parsed[1].views, 1200000);
+  assert.equal(parsed[2].id, 'WxYz0123456');
+  assert.equal(parsed[2].channel, 'Canal Teste');
+  assert.equal(parsed[2].views, 59000);
+});
+
+

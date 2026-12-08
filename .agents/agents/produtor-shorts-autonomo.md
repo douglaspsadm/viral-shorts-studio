@@ -16,10 +16,14 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 
 ## Protocolo (execute em ordem; não pule etapas)
 
-1. **Pauta** - rode `python scripts/research_shorts.py --query "<NICHO>" --json`.
-   Com URL ou print de referência, use `analyze-viral-video` / `shorts-from-screenshot` para extrair a
-   estrutura (não o texto). Escolha 1 tema. Descarte se já existir projeto com tema parecido em
-   `projects/*/project.json` (compare `title` e a cena 1). Se tudo for repetido, mude o ângulo.
+1. **Pauta (OBRIGATÓRIO — nunca pule)** - rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json`
+   para levantar o que está viralizando agora no YouTube Shorts (se retornar vazio por restrição de rede,
+   complemente com busca web em `youtube.com/shorts`). Com URL ou print de referência, use
+   `analyze-viral-video` / `shorts-from-screenshot` para extrair a estrutura (não o texto). Registre
+   obrigatoriamente em `projects/<slug>/decisions.md` uma seção `## Pesquisa de tendências` com pelo menos
+   3 vídeos recentes encontrados (título, views, data/link) e o padrão viral escolhido. Escolha 1 tema e
+   descarte se já existir projeto com tema parecido em `projects/*/project.json` (compare `title` e a cena 1).
+   Se tudo for repetido, mude o ângulo.
 2. **Gancho e CTA** - skill `ganchos-shorts` (3 ganchos, pontuação, escolha registrada) e skill `ctas-shorts`
    (1 único CTA falado integrado à cena final, sem *engagement bait*, alinhado ao formato).
 3. **Roteiro e project.json** - skill `shot-plan`: crie `projects/<slug>/project.json` (slug em
@@ -79,3 +83,4 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 - Reproduzir vídeo de terceiros, usar nome/imagem de pessoa real ou afirmar fato sem fonte.
 - Variações mínimas do mesmo vídeo (troca só de tema/voz). Cada short precisa de roteiro novo.
 - Falar a palavra "Roblox" na narração (`narration`) dos roteiros — use termos como "nessa cidade", "nesse servidor", "nesse mundo" ou "nesse jogo".
+- Criar qualquer `project.json` sem rodar antes `scripts/research_shorts.py` (ou busca web de fallback) e registrar `## Pesquisa de tendências` em `decisions.md`.

@@ -25,13 +25,13 @@
 - Arquivadas em `_arquivo/skills/`: `hook-variants` e as 8 skills de anúncio/produto.
 - Scripts: `generate_images.py` (multi-provedor gratuito: Cloudflare Workers AI `flux-2-klein-4b`, NVIDIA NIM opcional, AI Horde fallback sem conta, HF ZeroGPU só sob demanda), `render_short.py` (`--strict`, `--aspect 9:16|16:9`, fallback de `bgm` compartilhada em `assets/bgm/`, pillarbox desfocado automático para mídia vertical `9:16` em saída `16:9`, fallback `REPO_ROOT` em `resolve_asset` para compilados, `.render.json` com `aspect`), `upload_youtube.py` (env vars, `upload.json`
   anti-duplicidade, `made_for_kids` obrigatório), `upload_facebook.py` (opcional, Meta Graph API v21.0 — Reels `9:16` e Vídeo `16:9`, `facebook_upload.json`), `animate_scenes.py` (HF ZeroGPU com campo `animate` por cena e `--max-clips`),
-  `research_shorts.py`, `analyze_video.py` (legendas via yt-dlp).
-- Regras e assets: regra `made_for_kids: false` para Roblox Storytime (9–18+) e proibição de falar a palavra "Roblox" na narração (`narration`) em `produtor-shorts-autonomo.md` e `shot-plan/SKILL.md`; pasta compartilhada documentada em `assets/bgm/README.md`; `projects/roblox-3-palavras/project.json` limpo de `#Viral`/`"viral"`.
+  `research_shorts.py` (busca pública atualizada para `shortsLockupViewModel`, `reelItemRenderer` e `videoRenderer` com filtros oficiais de Shorts + `--days` sem API key), `analyze_video.py` (legendas via yt-dlp).
+- Regras e assets: busca obrigatória de tendências (`research_shorts.py` + `## Pesquisa de tendências` em `decisions.md`) antes de gerar qualquer vídeo em `AGENTS.md`, `produtor-shorts-autonomo.md` e `youtube-trend-hunter/SKILL.md`; regra `made_for_kids: false` para Roblox Storytime (9–18+) e proibição de falar a palavra "Roblox" na narração (`narration`) em `produtor-shorts-autonomo.md` e `shot-plan/SKILL.md`; pasta compartilhada documentada em `assets/bgm/README.md`; `projects/roblox-3-palavras/project.json` limpo de `#Viral`/`"viral"`.
 - Secrets do GitHub: `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (imagens grátis), `NVIDIA_API_KEY` (opcional), `AI_HORDE_API_KEY` (opcional), `HF_TOKEN` (animação ZeroGPU), `FB_PAGE_ID` e `FB_PAGE_ACCESS_TOKEN` (opcionais para Facebook).
 
 ## Validação
-- `node --test tests/validate.test.mjs` — 11 testes (skills, links, sobras OpenArt, `--validate-only`,
-  `--strict`, `--dry-run` YouTube + Facebook, `generate_images.py --dry-run` e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
+- `node --test tests/validate.test.mjs` — 12 testes (skills, links, sobras OpenArt, `--validate-only`,
+  `--strict`, `--dry-run` YouTube + Facebook, `generate_images.py --dry-run`, `research_shorts.py` parse de renderers/views PT-EN e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
 - **Fila Shorts (`9:16`, todos validados `--strict` e `"status": "ready"` — 4 na fila):**

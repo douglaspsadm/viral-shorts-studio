@@ -7,6 +7,10 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
 - **NUNCA** conecte `https://mcp.openart.ai/mcp` nem chame ferramentas `openart_*`. As skills adaptadas de
   `OpenArt-AI/skills` (licença MIT em `THIRD_PARTY_LICENSES/OPENART-SKILLS-MIT.txt`) foram reescritas para o
   fluxo local; as que não servem ao canal estão em `_arquivo/` e não devem ser usadas.
+- **SEMPRE pesquise o que está funcionando agora antes de gerar qualquer vídeo:** rode
+  `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (com fallback de busca web se a rede
+  bloquear) e registre as referências encontradas e o padrão viral escolhido em `projects/<slug>/decisions.md`.
+  Nunca crie `project.json` sem essa pesquisa registrada.
 - Agente **não publica**: quem sobe vídeo é o workflow `.github/workflows/render-and-upload.yml` (cron diário).
 - Nunca leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 
