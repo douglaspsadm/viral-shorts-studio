@@ -1,0 +1,90 @@
+{
+  "title": "A Cratera no Deserto Que Queima Sem Parar Há Mais de 50 Anos",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em modelo Papercraft + design 3D blocky",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — eles acenderam um buraco por dias e o fogo durou cinquenta anos"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Eles acenderam um buraco por dias e o fogo durou cinquenta anos.",
+      "caption": "50 ANOS PEGANDO FOGO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and deep indigo night shadows warmed by glowing amber firelight, a huge circular stepped terracotta and ochre folded cardstock crater in the middle of a cream-sand layered paper desert filled with dramatic layered orange, vermilion, and golden cut-paper flames rising from the pit while a tiny blocky paper explorer in a khaki vest holding a steel-blue paper lantern stands amazed at the rim, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the glowing circular folded cardstock desert crater as layered orange and red cut-paper flames flicker gently beside the tiny blocky khaki-vest paper explorer"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "No deserto de Karakum, no Turcomenistão, existe a Cratera de Darvaza: um buraco de setenta metros de largura e trinta de fundo.",
+      "caption": "70 METROS NO DESERTO DE KARAKUM",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm late-afternoon amber-violet shadows, wide miniature folded paper desert landscape of rolling cream and sand-colored layered cardstock dunes with the giant circular Darvaza crater cut deep into stacked terracotta paper rings at the center glowing with layered orange paper flames while the tiny blocky paper explorer in a khaki vest measures the rim beside folded paper shrubs and a tiny beige desert jeep, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Em 1971, geólogos perfuravam o solo buscando gás quando o chão desabou sobre uma caverna subterrânea e engoliu os equipamentos.",
+      "caption": "O CHÃO DESABOU EM 1971",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm dusty daylight shadows, dramatic cutaway papercraft diorama of the sand-colored folded cardstock desert surface cracking and collapsing into a dark layered brown-and-slate underground paper gas cavern while a miniature folded steel-grey paper drilling rig tilts downward into the pit and tiny blocky paper geologists in yellow hard hats scramble safely back to the rim, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the folded cardstock desert floor collapsing around the tilting grey paper drilling rig above the layered underground cavern"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Para evitar que o gás metano espalhasse risco pelas aldeias vizinhas, decidiram atear fogo achando que tudo acabaria em poucos dias.",
+      "caption": "ACHARAM QUE APAGARIA EM DIAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and twilight cobalt-blue shadows contrasting warm orange spark light, miniature folded paper desert rim where tiny blocky paper scientists in khaki coats hold a small folded paper flare over the circular terracotta cardstock crater as pale swirling cut-paper gas wisps ignite into the first burst of layered orange and yellow cut-paper flames while distant tiny cream folded paper village huts rest safely far behind, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que o reservatório era gigantesco. A cratera ganhou o apelido de Porta do Inferno e brilhou no deserto por mais de meio século.",
+      "caption": "A FAMOSA PORTA DO INFERNO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic midnight navy shadows illuminated by intense vermilion and amber glow, cutaway view showing the blazing circular folded cardstock crater roaring with tall multi-layered orange and crimson cut-paper flames fed from deep underground glowing teal-and-amber paper gas pockets while the tiny blocky paper explorer in a khaki vest with a steel-blue lantern watches from a small folded paper desert camp tent near the edge, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth macro push-in over the glowing folded cardstock flames of the desert crater as subtle paper glow pulses across the midnight sand dunes"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Hoje, novos poços desviam o gás e as chamas já caíram mais de setenta por cento. Você acamparia na borda antes de apagar?",
+      "caption": "O FOGO ESTÁ DIMINUINDO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and calm dawn rose-and-indigo colored shadows, peaceful wide miniature diorama of the Darvaza folded terracotta cardstock crater now glowing with much smaller scattered pockets of gentle orange cut-paper embers surrounded by neat miniature steel-blue folded paper extraction pipes in the sand while the tiny blocky paper explorer in a khaki vest sits calmly beside a cream folded paper tent on the rim, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cratera no Deserto Que Queima Sem Parar Há 50 Anos 🔥 #roblox #shorts",
+    "description": "Em 1971, acenderam a Cratera de Darvaza achando que o fogo duraria dias — mas a Porta do Inferno no deserto arde há mais de 50 anos!\n\nVocê acamparia na borda antes de o fogo apagar de vez?\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "curiosidades",
+      "porta do inferno",
+      "darvaza",
+      "papercraft"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

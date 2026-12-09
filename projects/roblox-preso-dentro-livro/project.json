@@ -1,0 +1,89 @@
+{
+  "title": "Nessa Biblioteca, Quem Rasga um Livro Fica Preso Dentro da História",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Storytime 3D Blocky em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — ele rasgou meu caderno na biblioteca e caiu dentro da própria página"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele rasgou meu caderno na biblioteca e caiu dentro da própria página.",
+      "caption": "CAIU DENTRO DA PRÓPRIA PÁGINA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber library shadows with cobalt-blue ink glow, a panicked blocky paper toy bully in a purple jacket tumbling headfirst into an oversized open red folded cardstock notebook whose pop-up cream paper pages rise into a towering miniature maze lined with glowing cobalt-blue ink paths on a wooden-paper library table while a calm blocky protagonist in a mustard-yellow sweater watches holding a folded yellow paper pencil, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the open red folded cardstock notebook as pop-up cream maze walls rise around the falling purple-jacket blocky paper bully"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa biblioteca feita de papel dobrado, existe uma regra sagrada: quem destrói a história de alguém é puxado para dentro dela.",
+      "caption": "QUEM RASGA VIRA PERSONAGEM",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunlit library dust shadows, wide miniature grand folded cardstock library with tall layered cream and oak-brown paper bookshelves packed with tiny colorful folded paper books while polite blocky paper students read quietly at neat cardstock desks and the mustard-yellow sweater blocky protagonist carefully sketches a maze inside a bright red folded paper notebook, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O valentão de jaqueta roxa riu do meu caderno vermelho sobre um labirinto sem saída e arrancou a página do meio.",
+      "caption": "ARRANCOU A PÁGINA DO MEIO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and tense cool-amber library side lighting, medium view over the folded cardstock reading table where the smug blocky paper bully in a purple jacket grabs the bright red folded paper notebook from the startled mustard-yellow sweater blocky protagonist and rips a cream cardstock sheet covered in cobalt-blue maze lines right out of the center spine, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow pull-back revealing the purple-jacket blocky paper bully ripping the blue-ink maze sheet from the red folded cardstock notebook at the library desk"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "No mesmo segundo, o papel no chão dobrou para cima, abriu um portal de tinta azul e engoliu o valentão inteiro.",
+      "caption": "O PAPEL ABRIU UM PORTAL",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic cobalt-blue and warm amber colored shadows, the torn cream cardstock page lying on the folded paper library floor folding sharply upward like an origami vortex with swirling layered cobalt-blue cut-paper ink ribbons pulling the flailing purple-jacket blocky paper bully straight down into the glowing flat sheet while other blocky paper students gasp behind bookshelves, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Ele gritava preso entre muralhas de papelão enquanto eu desenhava a única saída: uma porta onde só passa quem pede desculpas.",
+      "caption": "A ÚNICA SAÍDA NO LABIRINTO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft warm desk-lamp shadows with crisp cobalt accents, top-down macro view into the open red folded cardstock notebook where the miniature purple-jacket blocky paper bully stands tiny and stranded between towering cream folded cardstock pop-up maze walls looking up as the giant mustard-yellow sweater blocky protagonist leans calmly over the book edge using a folded paper pencil to sketch a bright golden cut-paper exit doorway at the end of the corridor, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic handcrafted papercraft diorama animation, smooth macro push-in over the towering pop-up cardstock maze inside the red notebook toward the tiny purple-jacket blocky bully facing the freshly drawn golden paper exit door"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ele devolveu a página colada e nunca mais rasgou nada. Em qual livro você nunca iria querer cair preso? Comenta aí!",
+      "caption": "DEVOLVEU A PÁGINA COLADA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden afternoon library shadows, calm sunlit scene beside the folded cardstock library desk where the humbled purple-jacket blocky paper bully now back at normal size bows sheepishly handing back the neatly taped bright red folded paper notebook with its restored cream page to the smiling mustard-yellow sweater blocky protagonist as the pop-up maze lies peacefully flat, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Ele Rasgou Meu Livro e Ficou Preso Dentro da História 😱 #roblox #shorts",
+    "description": "Nessa biblioteca de papel dobrado, quem rasga a história de alguém cai preso dentro da própria página — e o valentão aprendeu a lição!\n\nEm qual livro você nunca iria querer cair preso? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "papercraft",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
