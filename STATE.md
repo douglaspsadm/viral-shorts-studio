@@ -1,7 +1,7 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-08
+- **Última atualização:** 2026-12-09
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity ou GitHub Actions):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
@@ -33,11 +33,11 @@
   `--strict`, `--dry-run` YouTube + Facebook, `generate_images.py --dry-run`, `research_shorts.py` parse de renderers/views PT-EN e validação `--strict` + `--dry-run` de todo projeto `"status": "ready"`). Compatível com Windows.
 
 ## Fila / Pendências
-- **Fila Shorts (`9:16`, todos validados `--strict` e `"status": "ready"` — 4 na fila):**
-  - `projects/curiosidade-estrada-some-no-mar/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
-  - `projects/roblox-gravidade-mentira/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
-  - `projects/roblox-roubou-anel-grudou/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
-  - `projects/roblox-sombra-vendida/` (6 cenas, Papercraft + Blocky, 6 imagens via Cloudflare Workers AI)
+- **Fila Shorts (`9:16`, sem `upload.json`):** vazia (0 projetos pendentes).
+- **Agendados nativamente (YouTube `publishAt` + Facebook `scheduled_publish_time`):**
+  - `projects/roblox-sombra-vendida/` → **09/12/2026 às 18h17 BRT** (`2026-12-09T21:17:00Z`)
+  - `projects/curiosidade-cratera-fogo-deserto/` → **10/12/2026 às 12h17 BRT** (`2026-12-10T15:17:00Z`, 48,73 s, 6 cenas Papercraft + Blocky)
+  - `projects/roblox-preso-dentro-livro/` → **10/12/2026 às 18h17 BRT** (`2026-12-10T21:17:00Z`, 44,17 s, 6 cenas Papercraft + Blocky)
 - **Fila Vídeo Longo (`16:9`, domingo):** vazia (0 projetos prontos).
-- **Publicados (YouTube + Facebook):** `curiosidade-caverna-floresta-vietna`, `roblox-furar-fila-envelhece`, `curiosidade-rio-fervente-amazonia`, `curiosidade-vox-cofre-artico`, `papercraft-cidade-de-papel`, `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
+- **Publicados (YouTube + Facebook):** `roblox-roubou-anel-grudou`, `roblox-gravidade-mentira`, `curiosidade-estrada-some-no-mar`, `curiosidade-caverna-floresta-vietna`, `roblox-furar-fila-envelhece`, `curiosidade-rio-fervente-amazonia`, `curiosidade-vox-cofre-artico`, `papercraft-cidade-de-papel`, `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
 - **Correção CI:** detecção de domingo no `render-and-upload.yml` usa `TZ=America/Sao_Paulo date +%u` (evita que atraso do cron de sábado à noite dispare o vídeo de domingo).
