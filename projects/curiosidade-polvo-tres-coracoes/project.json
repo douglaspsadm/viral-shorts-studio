@@ -1,0 +1,90 @@
+{
+  "title": "O Bicho Com 3 Corações e Sangue Azul",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real em Papercraft + blocky",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ],
+    "hook_type": "Lista de fatos impossíveis"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Esse bicho tem três corações, sangue azul e nove cérebros.",
+      "caption": "3 CORAÇÕES, SANGUE AZUL",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, a large coral-orange layered cardstock octopus on a teal paper seabed with three small glowing paper hearts and blue paper blood swirls, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle papercraft animation, slow push-in on the orange paper octopus as paper hearts pulse softly"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "É o polvo. Dois corações bombeiam sangue para as brânquias e um terceiro para o resto do corpo.",
+      "caption": "DOIS PARA AS BRÂNQUIAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, papercraft cutaway of an octopus with three paper hearts, two near cut-paper gills and one central, blue paper vessels, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O sangue é azul porque usa cobre, a hemocianina, em vez do ferro que deixa o nosso vermelho.",
+      "caption": "COBRE EM VEZ DE FERRO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, macro papercraft scene of blue paper blood cells with copper-colored metallic paper flecks beside red paper cells with grey iron pieces, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Slow pull-back revealing blue paper blood flowing past copper paper flecks"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "E o terceiro coração para quando ele nada, por isso o polvo prefere rastejar e se cansa rápido.",
+      "caption": "NADAR CANSA O POLVO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, papercraft diorama of an octopus crawling on a paper rocky seabed while another tired octopus swims above with a limp paper heart, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Já os nove cérebros: um central e um minicérebro em cada um dos oito braços.",
+      "caption": "UM CÉREBRO POR BRAÇO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, close papercraft view of an octopus with a central paper brain and eight arms each with a tiny glowing paper brain, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle push-in as tiny paper brains glow along each tentacle"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Seus braços decidem muita coisa sozinhos. Qual desses fatos mais te surpreendeu?",
+      "caption": "BRAÇOS COM MENTE PRÓPRIA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, calm dawn papercraft seabed with an octopus resting among corals, rose and indigo light, diver watching, tiny blocky paper diver in a khaki vest with a steel-blue lantern, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Bicho Com 3 Corações e Sangue Azul 🐙 #roblox #shorts",
+    "description": "O polvo tem três corações, sangue azul à base de cobre e um minicérebro em cada braço.\n\nQual fato te surpreendeu mais?\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "curiosidades",
+      "polvo",
+      "animais",
+      "papercraft"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
