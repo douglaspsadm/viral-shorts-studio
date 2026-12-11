@@ -1,0 +1,425 @@
+{
+  "title": "9 Lugares Reais Que Parecem Impossíveis (Mas Existem)",
+  "status": "ready",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+4Hz",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — compilado de curiosidades reais em papercraft",
+    "skills_used": [
+      "papercraft",
+      "one-take",
+      "ganchos-shorts",
+      "ctas-shorts"
+    ],
+    "hook_type": "Promessa de segredo final + lista numerada"
+  },
+  "scenes": [
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg",
+      "narration": "Nove lugares e criaturas que parecem inventados por um roteirista maluco, mas são cem por cento reais. Tem ilha proibida por lei, cratera que pega fogo há cinquenta anos, rio que ferve no meio da floresta e uma estrada que o mar engole todo dia. Fique até o final, porque o último segredo vai mudar o que você pensa sobre um dos bichos mais inteligentes do planeta.",
+      "caption": "9 LUGARES REAIS IMPOSSÍVEIS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg",
+      "narration": "Número 1. Existe uma ilha no Brasil onde ninguém pode pisar por lei.",
+      "caption": "PROIBIDO PISAR POR LEI",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_02.jpg",
+      "narration": "Ela fica a apenas trinta e cinco quilômetros da costa de São Paulo e se chama Ilha da Queimada Grande.",
+      "caption": "ILHA DA QUEIMADA GRANDE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_03.jpg",
+      "narration": "Há onze mil anos, o nível do mar subiu e isolou milhares de cobras lá dentro, sem nenhum predador natural.",
+      "caption": "ISOLADAS HÁ 11 MIL ANOS",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_04.jpg",
+      "narration": "Sem presas no chão, a jararaca-ilhoa evoluiu para caçar pássaros nas árvores com um veneno cinco vezes mais forte que o normal.",
+      "caption": "VENENO 5X MAIS FORTE",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_05.jpg",
+      "narration": "Antigamente existia até um farol habitado lá, mas a Marinha automatizou tudo e proibiu qualquer turista de chegar perto da praia.",
+      "caption": "BLOQUEADA PELA MARINHA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-ilha-proibida-cobras/assets/cena_06.jpg",
+      "narration": "Hoje só cientistas autorizados podem entrar, sempre acompanhados de um médico. Mas o próximo é ainda mais estranho.",
+      "caption": "SÓ COM MÉDICO AUTORIZADO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_01.jpg",
+      "narration": "Número 2. Eles acenderam um buraco por dias e o fogo durou cinquenta anos.",
+      "caption": "50 ANOS PEGANDO FOGO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the glowing circular folded cardstock desert crater as layered orange and red cut-paper flames flicker gently beside the tiny blocky khaki-vest paper explorer"
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_02.jpg",
+      "narration": "No deserto de Karakum, no Turcomenistão, existe a Cratera de Darvaza: um buraco de setenta metros de largura e trinta de fundo.",
+      "caption": "70 METROS NO DESERTO DE KARAKUM",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_03.jpg",
+      "narration": "Em 1971, geólogos perfuravam o solo buscando gás quando o chão desabou sobre uma caverna subterrânea e engoliu os equipamentos.",
+      "caption": "O CHÃO DESABOU EM 1971",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_04.jpg",
+      "narration": "Para evitar que o gás metano espalhasse risco pelas aldeias vizinhas, decidiram atear fogo achando que tudo acabaria em poucos dias.",
+      "caption": "ACHARAM QUE APAGARIA EM DIAS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_05.jpg",
+      "narration": "Só que o reservatório era gigantesco. A cratera ganhou o apelido de Porta do Inferno e brilhou no deserto por mais de meio século.",
+      "caption": "A FAMOSA PORTA DO INFERNO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cratera-fogo-deserto/assets/cena_06.jpg",
+      "narration": "Hoje, novos poços desviam o gás e as chamas já caíram mais de setenta por cento. Mas o próximo é ainda mais estranho.",
+      "caption": "O FOGO ESTÁ DIMINUINDO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_01.jpg",
+      "narration": "Número 3. Existe um rio real na Amazônia tão quente que a água ferve mesmo sem nenhum vulcão por perto.",
+      "caption": "UM RIO QUE FERVE DE VERDADE",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the steaming turquoise folded paper river surrounded by layered jungle leaves"
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_02.jpg",
+      "narration": "Ele fica escondido na floresta do Peru e se chama Shanay-timpishka, que na língua indígena significa fervido pelo calor do sol.",
+      "caption": "ESCONDIDO NA FLORESTA DO PERU",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_03.jpg",
+      "narration": "Durante décadas, cientistas disseram que esse rio era só lenda, porque o vulcão mais próximo fica a mais de setecentos quilômetros dali.",
+      "caption": "700 KM LONGE DE VULCÕES",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_04.jpg",
+      "narration": "Até um pesquisador seguir a fumaça na mata e descobrir falhas fundas na terra que aquecem a água da chuva lá no subsolo e devolvem ela pelando.",
+      "caption": "AQUECIDO NO SUBSOLO DA TERRA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_05.jpg",
+      "narration": "Em alguns pontos a água passa de noventa graus. Ela cozinha um ovo em poucos minutos e nenhum animal consegue nadar ali dentro.",
+      "caption": "PASSA DE 90 GRAUS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-rio-fervente-amazonia/assets/cena_06.jpg",
+      "narration": "Mesmo assim, uma comunidade local protege o rio há gerações. Mas o próximo é ainda mais estranho.",
+      "caption": "PROTEGIDO HÁ GERAÇÕES",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_01.jpg",
+      "narration": "Número 4. Existe uma estrada na França que some debaixo do mar todo dia.",
+      "caption": "A ESTRADA QUE SOME NO MAR",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in along the grey folded cardstock causeway as layered turquoise cut-paper waves gently rise around the speeding miniature red paper car"
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_02.jpg",
+      "narration": "Ela se chama Passage du Gois, tem quatro quilômetros e liga o continente à ilha de Noirmoutier direto pelo fundo da baía.",
+      "caption": "4 KM PELO FUNDO DA BAÍA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_03.jpg",
+      "narration": "Os carros só podem cruzar por cerca de três horas na maré baixa. Fora dessa janela, o oceano volta rápido e cobre tudo.",
+      "caption": "SÓ 3 HORAS NA MARÉ BAIXA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_04.jpg",
+      "narration": "Na maré alta, a pista inteira fica debaixo de até quatro metros de água salgada, e as ondas apagam qualquer sinal do asfalto.",
+      "caption": "4 METROS DEBAIXO D'ÁGUA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_05.jpg",
+      "narration": "Por isso existem nove torres de resgate ao longo do caminho. Quem perde a hora abandona o carro e sobe ali para esperar.",
+      "caption": "9 TORRES DE RESGATE NO MEIO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-estrada-some-no-mar/assets/cena_06.jpg",
+      "narration": "Hoje já existe uma ponte normal, mas milhares ainda preferem o desafio. Mas o próximo é ainda mais estranho.",
+      "caption": "MILHARES AINDA ENCARAM",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_01.jpg",
+      "narration": "Número 5. Um lago inteiro rosa chiclete, e a água não é pintada.",
+      "caption": "LAGO 100% ROSA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle papercraft animation, slow push-in over the pink paper lake with soft ripples"
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_02.jpg",
+      "narration": "Ele se chama Lago Hillier e fica numa ilha da Austrália, o único lugar do mundo com esse tom tão forte.",
+      "caption": "LAGO HILLIER, AUSTRÁLIA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_03.jpg",
+      "narration": "Cientistas acharam a causa: uma alga e microrganismos que adoram sal produzem um pigmento vermelho.",
+      "caption": "ALGA QUE ADORA SAL",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_04.jpg",
+      "narration": "Quanto mais salgada a água, mais forte fica o rosa, e o lago tem sal quase como o Mar Morto.",
+      "caption": "MAIS SAL, MAIS ROSA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_05.jpg",
+      "narration": "O mais curioso: se você encher um balde, a água continua rosa. É a cor do próprio pigmento.",
+      "caption": "O BALDE CONTINUA ROSA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-lago-rosa-hillier/assets/cena_06.jpg",
+      "narration": "Estudos indicam que é seguro tocar na água. Mas o próximo é ainda mais estranho.",
+      "caption": "SERIA SEGURO NADAR?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_01.jpg",
+      "narration": "Número 6. Existe uma cidade real onde é proibido morrer desde 1950.",
+      "caption": "PROIBIDO MORRER DESDE 1950",
+      "motion": "zoom_in",
+      "animate": true
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_02.jpg",
+      "narration": "Ela se chama Longyearbyen e fica no Ártico, na Noruega. O frio lá é tão extremo que o chão nunca descongela.",
+      "caption": "LONGYEARBYEN NO ÁRTICO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_03.jpg",
+      "narration": "Em 1950, cientistas abriram o cemitério local e levaram um susto: os corpos enterrados décadas antes estavam perfeitamente congelados.",
+      "caption": "CORPOS CONGELADOS NO GELO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_04.jpg",
+      "narration": "O solo congelado impediu a decomposição e preservou até amostras vivas do vírus da gripe de 1918 debaixo da neve.",
+      "caption": "VÍRUS DE 1918 PRESERVADO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_05.jpg",
+      "narration": "Para evitar uma nova epidemia, a prefeitura fechou o cemitério para sempre. Quem fica muito doente precisa pegar um avião para o continente.",
+      "caption": "CEMITÉRIO FECHADO PARA SEMPRE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-cidade-proibido-morrer/assets/cena_06.jpg",
+      "narration": "Lá também é proibido ter gatos e todos andam preparados contra ursos polares. Mas o próximo é ainda mais estranho.",
+      "caption": "URSOS POLARES NA RUA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_01.jpg",
+      "narration": "Número 7. Existe um cofre no Ártico feito para salvar a humanidade inteira.",
+      "caption": "O COFRE DO FIM DO MUNDO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_02.jpg",
+      "narration": "Ele fica escondido em Svalbard, perto do Polo Norte, onde o frio mantém tudo congelado mesmo se a energia acabar.",
+      "caption": "ESCONDIDO EM SVALBARD",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_03.jpg",
+      "narration": "O túnel entra cento e vinte metros montanha adentro, atrás de portas blindadas feitas para resistir a terremotos e explosões.",
+      "caption": "120 METROS NA MONTANHA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_04.jpg",
+      "narration": "Lá dentro não existe ouro nem dinheiro: são mais de um milhão de amostras de sementes de quase todos os países.",
+      "caption": "MAIS DE 1 MILHÃO DE SEMENTES",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_05.jpg",
+      "narration": "Se uma guerra, incêndio ou praga destruir as plantações de um país, esse cofre devolve as sementes originais intactas.",
+      "caption": "O BACKUP DO PLANETA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-vox-cofre-artico/assets/cena_06.jpg",
+      "narration": "E isso já aconteceu de verdade na Síria em 2015. Mas o próximo é ainda mais estranho.",
+      "caption": "JÁ FOI USADO EM 2015",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_01.jpg",
+      "narration": "Número 8. Existe uma caverna tão gigante que tem floresta e nuvens lá dentro.",
+      "caption": "FLORESTA E NUVENS NA CAVERNA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_02.jpg",
+      "narration": "Ela fica escondida no Vietnã e se chama Son Doong. A entrada ficou oculta pela mata por séculos até um lenhador ouvir vento saindo das pedras.",
+      "caption": "ESCONDIDA NO VIETNÃ",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_03.jpg",
+      "narration": "Lá dentro, o salão principal tem duzentos metros de altura. É espaço suficiente para colocar um prédio de quarenta andares de pé sem encostar no teto.",
+      "caption": "200 METROS DE ALTURA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_04.jpg",
+      "narration": "Há milhares de anos, parte do teto desabou e abriu um buraco para o sol. A luz entrou e fez nascer uma selva inteira no fundo da rocha.",
+      "caption": "O TETO DESABOU E NASCEU UMA SELVA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_05.jpg",
+      "narration": "Um rio subterrâneo corta toda a caverna, e a umidade que sobe cria nuvens de verdade flutuando perto do teto escuro.",
+      "caption": "TEM RIO E NUVENS PRÓPRIAS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-caverna-floresta-vietna/assets/cena_06.jpg",
+      "narration": "Hoje só cerca de mil pessoas podem entrar por ano para proteger o lugar. Comenta aí! Mas o próximo é ainda mais estranho.",
+      "caption": "SÓ 1.000 VISITANTES POR ANO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_01.jpg",
+      "narration": "Número 9. Esse bicho tem três corações, sangue azul e nove cérebros.",
+      "caption": "3 CORAÇÕES, SANGUE AZUL",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_02.jpg",
+      "narration": "É o polvo. Dois corações bombeiam sangue para as brânquias e um terceiro para o resto do corpo.",
+      "caption": "DOIS PARA AS BRÂNQUIAS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_03.jpg",
+      "narration": "O sangue é azul porque usa cobre, a hemocianina, em vez do ferro que deixa o nosso vermelho.",
+      "caption": "COBRE EM VEZ DE FERRO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_04.jpg",
+      "narration": "E o terceiro coração para quando ele nada, por isso o polvo prefere rastejar e se cansa rápido.",
+      "caption": "NADAR CANSA O POLVO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_05.jpg",
+      "narration": "Já os nove cérebros: um central e um minicérebro em cada um dos oito braços.",
+      "caption": "UM CÉREBRO POR BRAÇO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-polvo-tres-coracoes/assets/cena_06.jpg",
+      "narration": "Seus braços decidem muita coisa sozinhos. E aí, qual desses nove lugares você visitaria primeiro? Comenta o número e se inscreve para o próximo compilado!",
+      "caption": "QUAL VOCÊ VISITARIA? (1 A 9)",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "9 Lugares Reais Que Parecem Impossíveis (Mas Existem) 🤯",
+    "description": "Ilha proibida por lei, cratera em chamas há 50 anos, rio que ferve na Amazônia, estrada que some no mar, lago rosa, cofre do fim do mundo e mais. Nove curiosidades reais em um só vídeo!\n\nQual você visitaria primeiro? Comenta o número de 1 a 9!\n\n#Curiosidades #LugaresIncriveis #Papercraft",
+    "tags": [
+      "curiosidades",
+      "lugares incríveis",
+      "fatos reais",
+      "compilado",
+      "papercraft",
+      "você sabia"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

@@ -41,3 +41,5 @@
 - **Fila Vídeo Longo (`16:9`, domingo):** vazia (0 projetos prontos).
 - **Publicados (YouTube + Facebook):** `curiosidade-polvo-tres-coracoes` (11/12, na hora), `curiosidade-lago-rosa-hillier` (10/12, na hora), `roblox-roubou-anel-grudou`, `roblox-gravidade-mentira`, `curiosidade-estrada-some-no-mar`, `curiosidade-caverna-floresta-vietna`, `roblox-furar-fila-envelhece`, `curiosidade-rio-fervente-amazonia`, `curiosidade-vox-cofre-artico`, `papercraft-cidade-de-papel`, `especial-domingo-regras-absurdas-01` (`16:9`), `roblox-tempo-na-cabeca`, `roblox-pensamentos-visiveis`, `curiosidade-ilha-proibida-cobras`, `curiosidade-cidade-proibido-morrer`, `roblox-casa-encolhe`; YouTube: `roblox-3-palavras`.
 - **Correção CI:** detecção de domingo no `render-and-upload.yml` usa `TZ=America/Sao_Paulo date +%u` (evita que atraso do cron de sábado à noite dispare o vídeo de domingo).
+
+- **2026-12-11:** criado vídeo longo `longo-9-lugares-reais-impossiveis` (16:9, compilado de 9 curiosidades, 55 cenas, ~7,5 min, 0 imagens novas); disparado no Actions para upload público.
