@@ -48,3 +48,18 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
 | Renderizar ou conferir o `.mp4` | `local-shorts-render` | `scripts/render_short.py` |
 | Metadados e publicação | `youtube-shorts-uploader` | workflow / `scripts/upload_youtube.py` |
 | Mudar a proporção de um vídeo pronto | `video-resize` | FFmpeg |
+
+<!-- orbita-governance:start -->
+## ORBITA Governance Addendum (STANDARD Level)
+
+> Existing project domain rules above remain fully in force.
+> **Authority hierarchy:** Human Owner > this `AGENTS.md` > `.agents/rules/*` > `.agents/skills/*`.
+> **Language policy:** All internal governance artifacts (`HANDOFF.md`, `.agents/rules/*`, `scripts/governance/*`, commit messages, PRs) MUST be written in **English**. User-facing responses MAY be in **Portuguese (PT-BR)**.
+
+- **Session handoff:** read and update `HANDOFF.md` at session start/end (validated by `node scripts/governance/check-handoff.mjs`).
+- **Mandatory governance check:** run `node scripts/governance/check-all.mjs` (zero-deps Node 22+) before committing.
+- **On-demand Skills (§2.2.1):** consult `.agents/skills-catalog.json` and `.agents/rules/skills-governance.md` before loading any `SKILL.md`; never delete Skills without approval; simple tasks use no Skills.
+- **Modular rules:** `.agents/rules/risk-and-gates.md` (N1/N2/N3 & stop limits), `.agents/rules/git-and-security.md` (branches, secrets, barriers).
+- **Git & N3 safety:** work on a dedicated branch; never commit/push secrets; merging to `main`, force-pushing, rewriting shared history, or deleting Skills require explicit Human Owner approval (N3).
+- **Loop limits:** stop and escalate after 2 identical failures, 2 rounds without verifiable progress, or 5 iterations.
+<!-- orbita-governance:end -->

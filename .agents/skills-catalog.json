@@ -1,0 +1,501 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "douglaspsadm/viral-shorts-studio",
+  "policy_ref": ".agents/rules/skills-governance.md",
+  "total_skills": 14,
+  "total_bytes": 43399,
+  "skills": [
+    {
+      "id": "ai-clipping",
+      "name": "ai-clipping",
+      "path": ".agents/skills/ai-clipping/SKILL.md",
+      "description": "Corta vídeos longos (entrevistas, podcasts, gameplays ou seus próprios vídeos 16:9) em clipes verticais 9:16 (Shorts/Reels/TikTok) com pontuação de gancho/payoff, área segura, legendas e checklist de conformidade anti-rejeição (inclusive para campanhas de Content Rewards / Whop). Adaptada sob licença MIT de social-media-skills/ai-clipping-skill para o pipeline local gratuito com FFmpeg.",
+      "purpose": "Corta vídeos longos (entrevistas, podcasts, gameplays ou seus próprios vídeos 16:9) em clipes verticais 9:16 (Shorts/Reels/TikTok) com pontuação de gancho/payoff, área segura, legendas e checklist de conformidade anti-rejeição (inclusive para campanhas de Content Rewards / Whop). Adaptada sob licença MIT de social-media-skills/ai-clipping-skill para o pipeline local gratuito com FFmpeg.",
+      "use_when": [
+        "Task specifically requires the 'ai-clipping' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/ai-clipping/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'ai-clipping' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/ai-clipping; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3528,
+      "line_count": 42,
+      "extra_resources": []
+    },
+    {
+      "id": "analyze-viral-video",
+      "name": "analyze-viral-video",
+      "path": ".agents/skills/analyze-viral-video/SKILL.md",
+      "description": "Analisa vídeos completos de referência (URLs do YouTube Shorts/Reels/TikTok ou arquivos .mp4 locais) — não apenas prints. Extrai estrutura narrativa, gancho dos primeiros 3 segundos, ritmo de cortes, batidas de história (incluindo micro-ficção estilo Roblox Storytime), virada final e gera um roteiro 100% original + project.json pronto para renderizar e subir sem créditos OpenArt.",
+      "purpose": "Analisa vídeos completos de referência (URLs do YouTube Shorts/Reels/TikTok ou arquivos .mp4 locais) — não apenas prints. Extrai estrutura narrativa, gancho dos primeiros 3 segundos, ritmo de cortes, batidas de história (incluindo micro-ficção estilo Roblox Storytime), virada final e gera um roteiro 100% original + project.json pronto para renderizar e subir sem créditos OpenArt.",
+      "use_when": [
+        "Task specifically requires the 'analyze-viral-video' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/analyze-viral-video/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'analyze-viral-video' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/analyze-viral-video; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 2959,
+      "line_count": 36,
+      "extra_resources": []
+    },
+    {
+      "id": "ctas-shorts",
+      "name": "ctas-shorts",
+      "path": ".agents/skills/ctas-shorts/SKILL.md",
+      "description": "Cria CTAs falados, de descrição e de comentário fixado de alta retenção para YouTube Shorts, Facebook Reels e Vídeos Longos sem cair em engagement bait (adaptada sob licença MIT de vyralcontent/content-skills/viral-captions-and-ctas). Use na cena final de todo project.json.",
+      "purpose": "Cria CTAs falados, de descrição e de comentário fixado de alta retenção para YouTube Shorts, Facebook Reels e Vídeos Longos sem cair em engagement bait (adaptada sob licença MIT de vyralcontent/content-skills/viral-captions-and-ctas). Use na cena final de todo project.json.",
+      "use_when": [
+        "Task specifically requires the 'ctas-shorts' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/ctas-shorts/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'ctas-shorts' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/ctas-shorts; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3470,
+      "line_count": 44,
+      "extra_resources": []
+    },
+    {
+      "id": "ganchos-shorts",
+      "name": "ganchos-shorts",
+      "path": ".agents/skills/ganchos-shorts/SKILL.md",
+      "description": "Cria e escolhe o gancho (primeira frase e primeira imagem) de um YouTube Short. Gera 3 ganchos com ângulos realmente diferentes, pontua cada um por critérios objetivos e escolhe um sem precisar perguntar. Use ao escrever a cena 1 de qualquer project.json.",
+      "purpose": "Cria e escolhe o gancho (primeira frase e primeira imagem) de um YouTube Short. Gera 3 ganchos com ângulos realmente diferentes, pontua cada um por critérios objetivos e escolhe um sem precisar perguntar. Use ao escrever a cena 1 de qualquer project.json.",
+      "use_when": [
+        "Task specifically requires the 'ganchos-shorts' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/ganchos-shorts/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'ganchos-shorts' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/ganchos-shorts; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 2381,
+      "line_count": 52,
+      "extra_resources": []
+    },
+    {
+      "id": "local-shorts-render",
+      "name": "local-shorts-render",
+      "path": ".agents/skills/local-shorts-render/SKILL.md",
+      "description": "Renderiza um project.json em YouTube Short vertical (1080x1920, 9:16) 100% local com scripts/render_short.py - narração edge-tts, Ken Burns nas imagens (ou clipe animado), legendas .ass queimadas e volume normalizado. Use para gerar ou conferir o .mp4 antes da fila de publicação.",
+      "purpose": "Renderiza um project.json em YouTube Short vertical (1080x1920, 9:16) 100% local com scripts/render_short.py - narração edge-tts, Ken Burns nas imagens (ou clipe animado), legendas .ass queimadas e volume normalizado. Use para gerar ou conferir o .mp4 antes da fila de publicação.",
+      "use_when": [
+        "Task specifically requires the 'local-shorts-render' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/local-shorts-render/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'local-shorts-render' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/local-shorts-render; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 2482,
+      "line_count": 65,
+      "extra_resources": []
+    },
+    {
+      "id": "one-take",
+      "name": "one-take",
+      "path": ".agents/skills/one-take/SKILL.md",
+      "description": "Direção de continuidade visual em plano-sequência para Shorts e Vídeos Longos no viral-shorts-studio — evita sensação de \"slides soltos\" conectando cada cena à anterior por elemento-âncora, direção de câmera e alternância de movimento com pausas secas (static) no project.json e nos motion_prompt do ZeroGPU.",
+      "purpose": "Direção de continuidade visual em plano-sequência para Shorts e Vídeos Longos no viral-shorts-studio — evita sensação de \"slides soltos\" conectando cada cena à anterior por elemento-âncora, direção de câmera e alternância de movimento com pausas secas (static) no project.json e nos motion_prompt do ZeroGPU.",
+      "use_when": [
+        "Task specifically requires the 'one-take' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/one-take/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'one-take' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/one-take; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3974,
+      "line_count": 45,
+      "extra_resources": []
+    },
+    {
+      "id": "papercraft",
+      "name": "papercraft",
+      "path": ".agents/skills/papercraft/SKILL.md",
+      "description": "Aplica a estética artesanal de diorama pop-up em papel cartão (folhas foscas, bordas cortadas com sombra colorida, lente macro tilt-shift e escala de maquete) na direção visual e geração de cenas em projects/<slug>/project.json (9:16 ou 16:9). Adaptada sob licença MIT de xikhar/papercraft para o pipeline local gratuito.",
+      "purpose": "Aplica a estética artesanal de diorama pop-up em papel cartão (folhas foscas, bordas cortadas com sombra colorida, lente macro tilt-shift e escala de maquete) na direção visual e geração de cenas em projects/<slug>/project.json (9:16 ou 16:9). Adaptada sob licença MIT de xikhar/papercraft para o pipeline local gratuito.",
+      "use_when": [
+        "Task specifically requires the 'papercraft' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/papercraft/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'papercraft' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/papercraft; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 4033,
+      "line_count": 46,
+      "extra_resources": []
+    },
+    {
+      "id": "perf-stack",
+      "name": "perf-stack",
+      "path": ".agents/skills/perf-stack/SKILL.md",
+      "description": "Stack de performance e economia de tokens em 5 frentes para o OpenClaude: Ponytail (código mínimo e respostas diretas), RTK (comandos comprimidos), Graphify (grafo AST de código), Context Mode (saídas gigantes isoladas) e Headroom (compressão de contexto/tráfego). Deve ser garantida e executada em toda tarefa de código.",
+      "purpose": "Stack de performance e economia de tokens em 5 frentes para o OpenClaude: Ponytail (código mínimo e respostas diretas), RTK (comandos comprimidos), Graphify (grafo AST de código), Context Mode (saídas gigantes isoladas) e Headroom (compressão de contexto/tráfego). Deve ser garantida e executada em toda tarefa de código.",
+      "use_when": [
+        "Task specifically requires the 'perf-stack' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/perf-stack/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'perf-stack' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/perf-stack; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 1806,
+      "line_count": 37,
+      "extra_resources": []
+    },
+    {
+      "id": "shorts-from-screenshot",
+      "name": "shorts-from-screenshot",
+      "path": ".agents/skills/shorts-from-screenshot/SKILL.md",
+      "description": "Recebe um print (screenshot) de um YouTube Short, TikTok ou Reel de referência, faz engenharia reversa da mecânica viral (gancho, ritmo, estilo de legenda, estrutura de retenção) e gera um Short original narrado em PT-BR como projects/<slug>/project.json, usando shot-plan e ganchos-shorts.",
+      "purpose": "Recebe um print (screenshot) de um YouTube Short, TikTok ou Reel de referência, faz engenharia reversa da mecânica viral (gancho, ritmo, estilo de legenda, estrutura de retenção) e gera um Short original narrado em PT-BR como projects/<slug>/project.json, usando shot-plan e ganchos-shorts.",
+      "use_when": [
+        "Task specifically requires the 'shorts-from-screenshot' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/shorts-from-screenshot/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'shorts-from-screenshot' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/shorts-from-screenshot; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 1965,
+      "line_count": 36,
+      "extra_resources": []
+    },
+    {
+      "id": "shot-plan",
+      "name": "shot-plan",
+      "path": ".agents/skills/shot-plan/SKILL.md",
+      "description": "Planeja um YouTube Short que não é anúncio (curiosidade, história, mini-drama, explicação, humor, animação) e entrega o roteiro narrado já como projects/<slug>/project.json pronto para o render local. Use quando nenhuma skill mais específica servir. Transforma uma ideia de uma linha, um print ou um rascunho em cenas com narração, visual_prompt e movimento de câmera.",
+      "purpose": "Planeja um YouTube Short que não é anúncio (curiosidade, história, mini-drama, explicação, humor, animação) e entrega o roteiro narrado já como projects/<slug>/project.json pronto para o render local. Use quando nenhuma skill mais específica servir. Transforma uma ideia de uma linha, um print ou um rascunho em cenas com narração, visual_prompt e movimento de câmera.",
+      "use_when": [
+        "Task specifically requires the 'shot-plan' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/shot-plan/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'shot-plan' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/shot-plan; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 5475,
+      "line_count": 79,
+      "extra_resources": [
+        "references"
+      ]
+    },
+    {
+      "id": "video-resize",
+      "name": "video-resize",
+      "path": ".agents/skills/video-resize/SKILL.md",
+      "description": "Muda a proporção de um vídeo que já existe (ex.: 16:9 para 9:16 de Shorts, ou 9:16 para 16:9) usando FFmpeg local. Não precisa de roteiro nem de plano de cenas.",
+      "purpose": "Muda a proporção de um vídeo que já existe (ex.: 16:9 para 9:16 de Shorts, ou 9:16 para 16:9) usando FFmpeg local. Não precisa de roteiro nem de plano de cenas.",
+      "use_when": [
+        "Task specifically requires the 'video-resize' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/video-resize/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'video-resize' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/video-resize; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 1607,
+      "line_count": 38,
+      "extra_resources": []
+    },
+    {
+      "id": "vox-explainer",
+      "name": "vox-explainer",
+      "path": ".agents/skills/vox-explainer/SKILL.md",
+      "description": "Cria vídeos explicativos e de curiosidades no estilo Vox (colagem editorial em papel rasgado, recortes gráficos e ritmo jornalístico) já como projects/<slug>/project.json pronto para o pipeline local gratuito (render_short.py + animate_scenes.py). Adaptada sob licença MIT de Anil-matcha/vox-ai-motion-graphics-generator para execução 100% local sem APIs pagas.",
+      "purpose": "Cria vídeos explicativos e de curiosidades no estilo Vox (colagem editorial em papel rasgado, recortes gráficos e ritmo jornalístico) já como projects/<slug>/project.json pronto para o pipeline local gratuito (render_short.py + animate_scenes.py). Adaptada sob licença MIT de Anil-matcha/vox-ai-motion-graphics-generator para execução 100% local sem APIs pagas.",
+      "use_when": [
+        "Task specifically requires the 'vox-explainer' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/vox-explainer/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'vox-explainer' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/vox-explainer; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3881,
+      "line_count": 48,
+      "extra_resources": []
+    },
+    {
+      "id": "youtube-shorts-uploader",
+      "name": "youtube-shorts-uploader",
+      "path": ".agents/skills/youtube-shorts-uploader/SKILL.md",
+      "description": "Prepara os metadados de publicação (título com #Shorts, descrição, tags, made_for_kids, conteúdo sintético) no bloco youtube do project.json e explica como o upload acontece - pelo workflow agendado do GitHub Actions ou, manualmente, com scripts/upload_youtube.py.",
+      "purpose": "Prepara os metadados de publicação (título com #Shorts, descrição, tags, made_for_kids, conteúdo sintético) no bloco youtube do project.json e explica como o upload acontece - pelo workflow agendado do GitHub Actions ou, manualmente, com scripts/upload_youtube.py.",
+      "use_when": [
+        "Task specifically requires the 'youtube-shorts-uploader' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/youtube-shorts-uploader/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'youtube-shorts-uploader' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/youtube-shorts-uploader; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3223,
+      "line_count": 58,
+      "extra_resources": []
+    },
+    {
+      "id": "youtube-trend-hunter",
+      "name": "youtube-trend-hunter",
+      "path": ".agents/skills/youtube-trend-hunter/SKILL.md",
+      "description": "Pesquisa no YouTube os Shorts mais virais do momento por nicho ou tema (ex. virais do Roblox, curiosidades, histórias, finanças), analisa padrões de título, gancho e formato, e recomenda os melhores nichos e referências para o usuário decidir qual canal criar.",
+      "purpose": "Pesquisa no YouTube os Shorts mais virais do momento por nicho ou tema (ex. virais do Roblox, curiosidades, histórias, finanças), analisa padrões de título, gancho e formato, e recomenda os melhores nichos e referências para o usuário decidir qual canal criar.",
+      "use_when": [
+        "Task specifically requires the 'youtube-trend-hunter' workflow in viral-shorts-studio"
+      ],
+      "do_not_use_when": [
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Task objective and relevant repository files"
+      ],
+      "dependencies": [],
+      "required_tools": [
+        "read_files"
+      ],
+      "execution_summary": "Load .agents/skills/youtube-trend-hunter/SKILL.md on demand and follow its procedure.",
+      "expected_output": "Verified deliverable matching 'youtube-trend-hunter' and repository checks.",
+      "validation_criteria": [
+        "Repository deterministic checks exit 0"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G)."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/youtube-trend-hunter; Git-tracked)",
+      "category": "project-skill",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 2615,
+      "line_count": 38,
+      "extra_resources": []
+    }
+  ]
+}
