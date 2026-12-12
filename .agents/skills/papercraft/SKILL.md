@@ -11,8 +11,9 @@ Direção visual artesanal que transforma histórias, cenários e curiosidades e
 
 ## Quando usar
 
-- Histórias e curiosidades de lugares reais, cidades, natureza, arquitetura, expedições ou mini-mundos.
+- **Vídeos de Curiosidade (`curiosidade-*`):** histórias e curiosidades de lugares reais, cidades, natureza, ciência, arquitetura, expedições ou mini-mundos.
 - Quando quiser um visual tátil de maquete/livro pop-up que se destaca imediatamente no feed de Shorts (`9:16`) e vídeos longos (`16:9`).
+- **NÃO usar em vídeos de Roblox (`roblox-*` / Roblox Storytime):** vídeos de Roblox devem sempre usar estética **3D blocky estilo jogo Roblox** (`3D blocky Roblox game aesthetic`), nunca papel dobrado ou diorama papercraft.
 
 ## 1. Modelo material obrigatório (o que faz parecer papel de verdade)
 

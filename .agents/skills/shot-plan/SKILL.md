@@ -65,6 +65,7 @@ e [plano de cenas](references/shot-plan.md).
 - `youtube.contains_synthetic_media: true` quando houver imagem gerada por IA com aparência realista.
 - Cada vídeo precisa de roteiro novo. Trocar só o tema ou a voz de um vídeo anterior não é vídeo novo.
 - Nunca falar a palavra "Roblox" na narração (`narration`) dos roteiros — use "nessa cidade", "nesse servidor", "nesse mundo" ou "nesse jogo".
+- **Separação visual obrigatória:** vídeos de **Roblox** (`roblox-*`) DEVEM usar estética **3D blocky estilo jogo Roblox** (`3D blocky Roblox game aesthetic`) — **nunca** `papercraft`. Vídeos de **Curiosidade** (`curiosidade-*`) DEVEM usar estética **Papercraft** (skill `papercraft`).
 
 ## Entrega
 

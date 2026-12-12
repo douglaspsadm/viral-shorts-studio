@@ -1,0 +1,87 @@
+{
+  "title": "Nesse Servidor, Todo Mundo Riu do Meu Nível Zero Até Ele Me Atacar",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Virada de Justiça Poética",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — o valentão nível novecentos bateu num nível zero e voou da arena"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O valentão nível novecentos bateu num nível zero e voou da arena.",
+      "caption": "BATEU NUM NÍVEL ZERO E VOOU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting, dramatic action scene inside a bright sunny Roblox battle arena where an arrogant blocky Roblox bully avatar wearing gleaming golden-red knight armor and spiky black hair is blasted backward through the air by a dazzling cyan mirror-like shockwave rebounding off a calm blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers, glowing energy sparks flying across the blocky stone arena floor, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic smooth push-in camera inside the sunny 3D blocky game arena as the glowing cyan mirror shockwave blasts the golden-armored blocky bully backward in slow motion"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nesse servidor, todo jogador nasce com um número brilhante de poder sobre a cabeça. O meu nasceu zerado e eu virei piada.",
+      "caption": "NASCEU ZERADO E VIROU PIADA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant daylight in a colorful Roblox school plaza, a calm blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers standing in the center with a faint silver glowing aura ring floating above his head while several colorful blocky Roblox student avatars around him point and laugh showing off bright orange and purple glowing power auras above their heads, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O valentão da armadura dourada era o mais forte da praça. Ele me desafiou ao vivo só para mostrar quem mandava ali.",
+      "caption": "DESAFIOU AO VIVO NA PRAÇA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, golden afternoon sunlight in the crowded Roblox town square battle arena, the arrogant blocky Roblox bully avatar wearing gleaming golden-red knight armor and spiky black hair smirks smugly pointing a blazing golden energy sword directly at the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers while a cheering crowd of blocky Roblox avatars watches from the tiered bleachers, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera revealing the gleaming golden-armored blocky bully raising his blazing golden sword across the crowded 3D blocky arena toward the calm cyan-hoodie protagonist"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele carregou o golpe mais pesado do servidor e disparou direto em mim. Todo mundo fechou os olhos achando que tinha acabado.",
+      "caption": "DISPAROU O GOLPE MAIS PESADO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, intense high-contrast battle lighting, the arrogant blocky Roblox bully avatar in gleaming golden-red knight armor unleashing a massive roaring beam of golden-orange energy straight across the blocky stone arena toward the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers who stands completely still with arms relaxed as wind whips his cyan hoodie, shocked blocky spectators covering their faces behind the railing, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o nível zero não era fraqueza. Era um escudo espelho que absorve qualquer ataque e devolve em dobro na mesma hora.",
+      "caption": "ERA UM ESCUDO ESPELHO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, epic glowing neon-cyan and gold contrast lighting, close dramatic angle on the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers smiling calmly behind a huge translucent hexagonal cyan crystal mirror shield that catches the golden energy blast and reflects a double-sized dazzling cyan-gold laser beam straight back across the Roblox arena, glowing particles swirling in midair, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Energetic smooth push-in toward the glowing cyan hexagonal mirror shield as it absorbs the golden blast and fires a bright double-powered beam back across the 3D blocky arena"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A armadura dele rachou inteira e a coroa caiu no meu pé. Qual poder secreto você escolheria nesse servidor? Comenta aí!",
+      "caption": "A COROA CAIU NO MEU PÉ",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright triumphant sunset lighting in the Roblox battle arena, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers standing calmly victorious as a shiny golden crown rests on the blocky stone tiles by his white sneakers while in the background the dazed blocky bully avatar sits tangled in cracked golden-red armor plates outside the arena wall surrounded by cheering blocky Roblox players, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Todo Mundo Riu do Meu Nível Zero Até Ele Me Atacar 😱 #roblox #shorts",
+    "description": "Nesse servidor do Roblox, todo mundo nasce com um nível de poder sobre a cabeça — e o nível zero escondia o poder mais apelão de todos!\n\nQual poder secreto você escolheria nesse servidor? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

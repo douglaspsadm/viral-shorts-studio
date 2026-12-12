@@ -1,0 +1,89 @@
+{
+  "title": "O Único Mar do Planeta Que Não Tem Nenhuma Praia",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real Geográfica em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contradição — existe um mar inteiro na Terra que não encosta em nenhuma praia"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe um mar inteiro na Terra que não encosta em nenhuma praia.",
+      "caption": "UM MAR SEM NENHUMA PRAIA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft warm side lighting with colored cobalt-blue ambient shadows, miniature scale world showing an open deep sapphire layered cardstock ocean with a glowing oval patch of turquoise paper waves and golden folded paper seaweed floating in the center completely surrounded by water with no land anywhere in sight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in over the layered sapphire cardstock ocean waves toward the glowing turquoise center with floating golden paper seaweed, dead-matte lighting preserved"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele se chama Mar de Sargaços e fica solto no meio do Atlântico Norte, sem ilhas nem continentes marcando sua borda.",
+      "caption": "SOLTO NO ATLÂNTICO NORTE",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft warm daylight side lighting with teal-blue ambient shadows, miniature pop-up map diorama of the North Atlantic Ocean made from stacked navy and turquoise paper waves with distant beige folded cardstock coastlines far away on the outer edges while an oval crystal-blue sea sits completely isolated in the middle, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Em vez de areia ou rocha, as fronteiras dele são quatro correntes oceânicas gigantes girando sem parar como paredes de água.",
+      "caption": "CERCADO POR 4 CORRENTES",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft warm side lighting with deep indigo ambient shadows, miniature scale diorama of four swirling ribbon-like folded turquoise and white-foam cardstock ocean currents curving clockwise like sculpted paper walls around a calm oval deep-blue sea in the center, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow macro pull-back showing the four curved layered cardstock ocean current ribbons gently swaying around the calm blue sea center"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Por causa desse redemoinho lento, a água lá dentro é tão transparente que dá para enxergar quase sessenta metros abaixo da superfície.",
+      "caption": "VISIBILIDADE DE 60 METROS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft sunlit side lighting with crisp aqua-blue ambient shadows, cross-section pop-up papercraft diorama of crystal-clear stacked translucent-toned pastel-aqua and deep-blue cardstock water layers with a tiny cream folded paper sailboat floating on top and sunlight paper beams reaching deep down through the clear layers, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Flutuando por cima ficam tapetes dourados de algas que abrigam tartarugas marinhas e viram o único berçário das enguias da Europa e da América.",
+      "caption": "BERÇÁRIO DE TARTARUGAS E ENGUIAS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft golden side lighting with warm turquoise ambient shadows, close-up miniature papercraft ocean surface covered with lush layered ochre-gold folded cardstock seaweed mats where tiny folded green paper sea turtles and delicate silver-blue paper eels weave peacefully through the floating golden paper fronds, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in toward the layered ochre-gold paper seaweed mats swaying softly as tiny folded green paper sea turtles and paper eels glide through"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Um mar inteiro sem um único grão de areia. Você teria coragem de velejar por lá sem terra à vista?",
+      "caption": "VELEJARIA SEM TERRA À VISTA?",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft golden sunset side lighting with deep violet-blue ambient shadows, peaceful wide miniature diorama of a lone cream-and-red folded paper sailboat resting calmly amid golden cardstock seaweed patches on the vast tranquil sapphire paper sea under a warm apricot folded paper sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Único Mar do Planeta Que Não Tem Nenhuma Praia 😱 #roblox #shorts",
+    "description": "O Mar de Sargaços, no Atlântico Norte, é o único mar da Terra sem nenhuma costa ou praia — cercado apenas por quatro correntes oceânicas gigantes!\n\nVocê teria coragem de velejar por lá sem terra à vista? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "curiosidades",
+      "geografia",
+      "mar de sargacos",
+      "shorts",
+      "papercraft",
+      "roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
