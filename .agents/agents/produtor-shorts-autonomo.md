@@ -52,8 +52,9 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    - `youtube` (metadados alinhados ao algoritmo do canal): mantenha `category_id: "20"`, `#roblox #shorts`
      no título de Shorts e `#Shorts #Roblox #RobloxBrasil` na descrição **mesmo nos vídeos de curiosidade**
      (preservando o cluster de audiência do canal — mantendo a proibição de falar "Roblox" na narração).
-   - **Estética padrão para curiosidades:** use a skill `papercraft` combinada com design 3D blocky (maquete
-     pop-up artesanal em papel cartão com avatares blocky dobrados em papel).
+   - **Separação visual obrigatória por nicho (NUNCA misturar):**
+     - **Vídeos de Roblox (`roblox-*` / Roblox Storytime):** DEVEM usar exclusivamente estética **3D blocky estilo jogo Roblox** (`3D blocky Roblox game aesthetic`, avatares e cenários 3D vibrantes do jogo). **PROIBIDO** usar `papercraft`, papel dobrado ou diorama de papel cartão em vídeos de Roblox.
+     - **Vídeos de Curiosidade (`curiosidade-*`):** DEVEM usar a estética **Papercraft** (skill `papercraft`: diorama pop-up artesanal em papel cartão fosco com lente macro *tilt-shift*).
 4. **Imagens** - gere as imagens ausentes usando preferencialmente `python3 scripts/generate_images.py --project projects/<slug>/project.json`
    (que usa Cloudflare Workers AI grátis `flux-2-klein-4b`, com fallback NVIDIA NIM / AI Horde — sem gastar cota do chat nem do HF ZeroGPU)
    ou, se necessário, a ferramenta de imagem do ambiente, a partir do `visual_prompt` da cena:
@@ -96,3 +97,4 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 - Variações mínimas do mesmo vídeo (troca só de tema/voz). Cada short precisa de roteiro novo.
 - Falar a palavra "Roblox" na narração (`narration`) dos roteiros — use termos como "nessa cidade", "nesse servidor", "nesse mundo" ou "nesse jogo".
 - Criar qualquer `project.json` sem rodar antes `scripts/research_shorts.py` (ou busca web de fallback) e registrar `## Pesquisa de tendências` em `decisions.md`.
+- Usar estética `papercraft` (papel dobrado / diorama de papel cartão) em vídeos de Roblox (`roblox-*`) — vídeos de Roblox devem usar sempre estética 3D blocky estilo jogo Roblox (`3D blocky Roblox game aesthetic`).

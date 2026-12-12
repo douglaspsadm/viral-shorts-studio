@@ -22,6 +22,9 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
      `9:16`; Domingo `10h17` = `13:17Z` BRT para Vídeo Longo `16:9`), respeitando o teto diário de 4–5
      uploads na API do YouTube e conferindo `projects/*/upload.json` para não colidir horários.
   3. O cron diário do workflow permanece ativo como rede de segurança para eventuais projetos não agendados.
+- **Separação visual obrigatória:** vídeos de **Roblox** (`roblox-*`) devem usar sempre **imagens 3D blocky
+  estilo jogo Roblox** (`3D blocky Roblox game aesthetic`) — **nunca** `papercraft`. Vídeos de **Curiosidade**
+  (`curiosidade-*`) devem usar a estética **Papercraft** (diorama pop-up em papel cartão da skill `papercraft`).
 - Nunca leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 
 ## 2. Início e fim de sessão
