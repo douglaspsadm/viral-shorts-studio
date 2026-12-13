@@ -1,0 +1,89 @@
+{
+  "title": "Nessa Cidade, Pedir Desculpa É Proibido 😱 #roblox #shorts",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+4Hz",
+  "reference_notes": {
+    "format": "YouTube Short 9:16 — Roblox Storytime em 3D Blocky",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro (pediu desculpa na praça e perdeu a fortuna na hora)"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, dramatic close medium shot in a sleek golden-white blocky city plaza, an arrogant blocky rich kid in a black suit struck by a glowing crimson penalty beam as golden coins explode from his pockets while a calm blocky teen in a dark blue hoodie watches from the foreground, vibrant Roblox Studio lighting, crisp shadows, no text or letters",
+      "narration": "Ele pediu desculpa na praça e perdeu toda a fortuna na hora.",
+      "caption": "PEDIU DESCULPA E PERDEU TUDO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous smooth push-in camera toward the shocked suited blocky rich kid surrounded by a swirling crimson penalty beam and floating golden coins, vibrant 3D blocky game lighting, no hard cuts"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, wide shot of a futuristic white-and-gold blocky city avenue with glowing holographic red warning shields floating overhead, blocky citizens walking carefully with neutral faces keeping distance so they never bump into each other, bright daytime Roblox Studio lighting, no text",
+      "narration": "Nesse servidor, qualquer pedido de desculpas vira confissão automática de culpa e transfere todas as suas moedas para a outra pessoa.",
+      "caption": "PEDIU DESCULPA, PERDEU AS MOEDAS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, dynamic action shot on a blocky city sidewalk where the arrogant blocky rich kid in a black suit smirks while intentionally bumping his coffee cup toward the calm blocky teen in a dark blue hoodie to make him apologize, vibrant 3D game lighting, no text",
+      "narration": "O milionário de terno preto ficava rico armando ciladas na rua. Ele jogou café no meu tênis esperando eu pedir desculpa por reflexo.",
+      "caption": "ELE ARMAVA CILADAS NA RUA",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth continuous pull-back camera revealing the suited rich kid smirking as coffee splashes near the calm blue-hoodie teen, lively 3D blocky plaza background, no hard cuts"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, tense close-up of the calm blocky teen in a dark blue hoodie holding up a glowing golden rare ticket while the greedy suited rich kid reaches for it and accidentally knocks his own smartphone out of his hand, dramatic lighting, no text",
+      "narration": "Eu travei a língua e virei o jogo. Mostrei um ingresso raro, ele esticou a mão apressado e derrubou o próprio celular no chão.",
+      "caption": "VIREI O JOGO CONTRA ELE",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, dramatic low-angle shot of a hovering blocky city security drone shining a bright blue scanner beam onto the panicked suited rich kid as he nervously covers his mouth after blurting out the forbidden word, crowd of blocky avatars gasping behind him, no text",
+      "narration": "Quando o drone de segurança desceu filmando tudo, ele entrou em pânico e soltou alto no microfone: desculpa, foi sem querer.",
+      "caption": "ELE SOLTOU A PALAVRA PROIBIDA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous dramatic push-in toward the panicked suited rich kid under the glowing blue drone scanner beam as the crowd reacts behind him, crisp 3D blocky lighting, no hard cuts"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, vertical 9:16 framing, triumphant victory shot in the golden sunset plaza: the blocky teen in a dark blue hoodie stands smiling surrounded by cheering blocky citizens and glowing golden coins while the humbled rich kid walks away empty-handed in plain grey starter clothes, no text",
+      "narration": "O sistema devolveu toda a fortuna dele para a cidade inteira. Você conseguiria passar um dia inteiro sem pedir desculpa? Comenta aí!",
+      "caption": "VOCÊ PASSARIA 1 DIA SEM PEDIR?",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade, Pedir Desculpa É Proibido 😱 #roblox #shorts",
+    "description": "Nesse servidor, quem pede desculpa perde todas as moedas na hora — até o milionário cair na própria armadilha.\n\nVocê conseguiria passar um dia inteiro sem pedir desculpa? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Storytime",
+    "tags": [
+      "roblox",
+      "roblox brasil",
+      "shorts",
+      "roblox storytime",
+      "historias de roblox",
+      "regras absurdas",
+      "animacao roblox"
+    ],
+    "category_id": "20",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

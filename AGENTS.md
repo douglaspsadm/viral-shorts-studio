@@ -25,6 +25,13 @@ Fábrica **local e gratuita** de YouTube Shorts narrados: pauta → roteiro → 
 - **Separação visual obrigatória:** vídeos de **Roblox** (`roblox-*`) devem usar sempre **imagens 3D blocky
   estilo jogo Roblox** (`3D blocky Roblox game aesthetic`) — **nunca** `papercraft`. Vídeos de **Curiosidade**
   (`curiosidade-*`) devem usar a estética **Papercraft** (diorama pop-up em papel cartão da skill `papercraft`).
+- **Ordem obrigatória de postagem (alternância estrita 1:1):** nos Shorts (`9:16`), siga sempre a sequência
+  **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)**. Nunca publique dois Shorts de Curiosidade seguidos
+  nem dois de Roblox seguidos. Confira sempre o último Short publicado em `STATE.md` e `projects/*/upload.json`
+  antes de produzir/postar o próximo.
+- **Anti-duplicação em PRs:** se o workflow `render-and-upload.yml` for disparado em uma branch de feature,
+  o merge para `main` só deve ocorrer **depois** que o workflow gravar `upload.json` na branch (para evitar
+  que o cron em `main` publique o mesmo vídeo duas vezes).
 - Nunca leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 
 ## 2. Início e fim de sessão

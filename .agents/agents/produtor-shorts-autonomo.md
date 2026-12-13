@@ -55,6 +55,7 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    - **Separação visual obrigatória por nicho (NUNCA misturar):**
      - **Vídeos de Roblox (`roblox-*` / Roblox Storytime):** DEVEM usar exclusivamente estética **3D blocky estilo jogo Roblox** (`3D blocky Roblox game aesthetic`, avatares e cenários 3D vibrantes do jogo). **PROIBIDO** usar `papercraft`, papel dobrado ou diorama de papel cartão em vídeos de Roblox.
      - **Vídeos de Curiosidade (`curiosidade-*`):** DEVEM usar a estética **Papercraft** (skill `papercraft`: diorama pop-up artesanal em papel cartão fosco com lente macro *tilt-shift*).
+   - **Ordem obrigatória de postagem (alternância estrita 1:1):** nos Shorts (`9:16`), alterne sempre **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)**. Nunca publique dois Shorts do mesmo nicho seguidos; confira o último Short publicado em `STATE.md` e `projects/*/upload.json` antes de definir a fila do dia.
 4. **Imagens** - gere as imagens ausentes usando preferencialmente `python3 scripts/generate_images.py --project projects/<slug>/project.json`
    (que usa Cloudflare Workers AI grátis `flux-2-klein-4b`, com fallback NVIDIA NIM / AI Horde — sem gastar cota do chat nem do HF ZeroGPU)
    ou, se necessário, a ferramenta de imagem do ambiente, a partir do `visual_prompt` da cena:
