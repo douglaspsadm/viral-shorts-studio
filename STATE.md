@@ -1,7 +1,7 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-12
+- **Última atualização:** 2026-12-13
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity ou GitHub Actions):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
@@ -44,3 +44,4 @@
 
 - **2026-12-11:** criado vídeo longo `longo-9-lugares-reais-impossiveis` (16:9, compilado de 9 curiosidades, 55 cenas, ~7,5 min, 0 imagens novas); disparado no Actions para upload público.
 - **2026-12-12:** corrigida separação visual obrigatória em `AGENTS.md`, `produtor-shorts-autonomo.md`, `shot-plan/SKILL.md` e `papercraft/SKILL.md` (**Roblox = 3D blocky estilo jogo Roblox, nunca papercraft**; **Curiosidade = Papercraft**). Produzidos e validados os 2 Shorts do dia: `roblox-nivel-zero-espelho` (46,97 s, 6 cenas 3D blocky Roblox — publicação imediata) e `curiosidade-mar-sem-costa-sargacos` (43,37 s, 6 cenas Papercraft — agendado para 12/12/2026 às 18h17 BRT / `2026-12-12T21:17:00Z`).
+- **2026-12-13:** produzido vídeo longo de domingo `especial-domingo-regras-absurdas-02` (`16:9`, 46 cenas, 1.757 palavras, compilado expandido de 6 histórias Roblox da semana + capítulo 7 inédito "Proibido Pedir Desculpa" com 10 imagens novas `3D blocky Roblox game aesthetic` e 6 cenas `animate: true`); disparado no `render-and-upload.yml` para publicação imediata como `public`.
