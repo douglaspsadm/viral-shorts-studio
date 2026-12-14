@@ -1,0 +1,1989 @@
+{
+  "total": 145,
+  "items": [
+    {
+      "path": "assets/bgm/curiosidade_papercraft_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 481115,
+      "tags": [
+        "bgm",
+        "curiosidade",
+        "loop",
+        "papercraft"
+      ],
+      "description": "curiosidade papercraft loop"
+    },
+    {
+      "path": "assets/bgm/especial_longo_ambiente.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 721023,
+      "tags": [
+        "ambiente",
+        "bgm",
+        "especial",
+        "longo"
+      ],
+      "description": "especial longo ambiente"
+    },
+    {
+      "path": "assets/bgm/roblox_tensao_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 481115,
+      "tags": [
+        "bgm",
+        "loop",
+        "roblox",
+        "tensao"
+      ],
+      "description": "roblox tensao loop"
+    },
+    {
+      "path": "assets/sfx/impacto_seco.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 8821,
+      "tags": [
+        "impacto",
+        "seco",
+        "sfx"
+      ],
+      "description": "impacto seco"
+    },
+    {
+      "path": "assets/sfx/pop_virada.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 4641,
+      "tags": [
+        "pop",
+        "sfx",
+        "virada"
+      ],
+      "description": "pop virada"
+    },
+    {
+      "path": "assets/sfx/riser_tensao.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 14672,
+      "tags": [
+        "riser",
+        "sfx",
+        "tensao"
+      ],
+      "description": "riser tensao"
+    },
+    {
+      "path": "assets/sfx/whoosh_suave.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 7149,
+      "tags": [
+        "sfx",
+        "suave",
+        "whoosh"
+      ],
+      "description": "whoosh suave"
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_01.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 165630,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "FLORESTA E NUVENS NA CAVERNA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft cool-teal am"
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_02.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 180829,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "ESCONDIDA NO VIETNÃ Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm misty forest shadows,"
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_03.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 165346,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "200 METROS DE ALTURA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool slate-blue cavern sh"
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_04.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 161708,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "O TETO DESABOU E NASCEU UMA SELVA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunbeam"
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_05.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 194343,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "TEM RIO E NUVENS PRÓPRIAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool teal-and-amber "
+    },
+    {
+      "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_06.jpg",
+      "source": "projects/curiosidade-caverna-floresta-vietna",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 178443,
+      "tags": [
+        "caverna",
+        "curiosidade",
+        "floresta",
+        "vietna"
+      ],
+      "description": "SÓ 1.000 VISITANTES POR ANO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm lantern-glow "
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_01.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 910871,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "PROIBIDO MORRER DESDE 1950 Vertical 9:16, 3D blocky game aesthetic, dramatic icy blue Arctic lighting, colorful wooden Scandinavian houses buried in deep snow under glowing green northern lights with a blocky explorer av"
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_02.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 952797,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "LONGYEARBYEN NO ÁRTICO Vertical 9:16, 3D blocky game aesthetic, bright crisp Arctic daylight, wide scenic view of a small colorful Nordic town nestled between massive snow-covered blocky mountains and frozen ice fjords w"
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_03.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 930216,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "CORPOS CONGELADOS NO GELO Vertical 9:16, 3D blocky game aesthetic, dramatic cold blue and lantern lighting, two blocky scientists in heavy white arctic winter coats with headlamps examining thick crystalline blue permafr"
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_04.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 641163,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "VÍRUS DE 1918 PRESERVADO Vertical 9:16, 3D blocky game aesthetic, high-contrast scientific laboratory lighting inside an Arctic research station, blocky scientist avatar in white coat looking through a microscope while a"
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_05.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 829720,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "CEMITÉRIO FECHADO PARA SEMPRE Vertical 9:16, 3D blocky game aesthetic, dramatic twilight snowstorm lighting, a small propeller rescue airplane taking off from a snowy Arctic runway with glowing runway lights while a bloc"
+    },
+    {
+      "path": "projects/curiosidade-cidade-proibido-morrer/assets/cena_06.jpg",
+      "source": "projects/curiosidade-cidade-proibido-morrer",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 741773,
+      "tags": [
+        "cidade",
+        "curiosidade",
+        "morrer",
+        "proibido"
+      ],
+      "description": "URSOS POLARES NA RUA Vertical 9:16, 3D blocky game aesthetic, bright dramatic Arctic sunlight, blocky explorer avatar in red winter parka standing alert on a snowy road as a huge majestic blocky white polar bear walks ca"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_01.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 110296,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "50 ANOS PEGANDO FOGO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and deep indigo night shadows"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_02.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 116429,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "70 METROS NO DESERTO DE KARAKUM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm late-afte"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_03.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 127994,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "O CHÃO DESABOU EM 1971 Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm dusty daylight sha"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_04.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 104234,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "ACHARAM QUE APAGARIA EM DIAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and twilight cobalt-b"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_05.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 112196,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "A FAMOSA PORTA DO INFERNO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic midnight na"
+    },
+    {
+      "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_06.jpg",
+      "source": "projects/curiosidade-cratera-fogo-deserto",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 99306,
+      "tags": [
+        "cratera",
+        "curiosidade",
+        "deserto",
+        "fogo"
+      ],
+      "description": "O FOGO ESTÁ DIMINUINDO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and calm dawn rose-and-indi"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_01.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 122010,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "A ESTRADA QUE SOME NO MAR Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool coastal blue-am"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_02.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 121920,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "4 KM PELO FUNDO DA BAÍA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft warm daylight coa"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_03.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 154586,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "SÓ 3 HORAS NA MARÉ BAIXA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and crisp coastal side li"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_04.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 103642,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "4 METROS DEBAIXO D'ÁGUA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and deep slate-teal ambien"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_05.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 130679,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "9 TORRES DE RESGATE NO MEIO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic slate-blu"
+    },
+    {
+      "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_06.jpg",
+      "source": "projects/curiosidade-estrada-some-no-mar",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 104700,
+      "tags": [
+        "curiosidade",
+        "estrada",
+        "mar",
+        "some"
+      ],
+      "description": "MILHARES AINDA ENCARAM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunset coral-and-t"
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 958621,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "PROIBIDO PISAR POR LEI Vertical 9:16, 3D blocky game aesthetic, dramatic tropical storm lighting over deep blue ocean, rugged green Brazilian rocky island rising from crashing waves with a red warning buoy and wooden pie"
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_02.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 1119369,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "ILHA DA QUEIMADA GRANDE Vertical 9:16, 3D blocky game aesthetic, bright sunny aerial tropical view, lush green blocky mountain island surrounded by turquoise Atlantic ocean waves with a distant modern coastal city skylin"
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_03.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 929863,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "ISOLADAS HÁ 11 MIL ANOS Vertical 9:16, 3D blocky game aesthetic, atmospheric misty jungle lighting, rising ancient ocean waves covering a sunken stone land bridge isolating a dense emerald tropical forest island full of "
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_04.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 800714,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "VENENO 5X MAIS FORTE Vertical 9:16, 3D blocky game aesthetic, dramatic high-contrast jungle canopy close-up, bright golden-yellow blocky viper snake coiled gracefully on a mossy tropical tree branch watching colorful tro"
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_05.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 949108,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "BLOQUEADA PELA MARINHA Vertical 9:16, 3D blocky game aesthetic, dramatic sunset lighting on a rocky Brazilian island hilltop, an old white automated blocky lighthouse glowing brightly on the cliff while a grey navy patro"
+    },
+    {
+      "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_06.jpg",
+      "source": "projects/curiosidade-ilha-proibida-cobras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 954356,
+      "tags": [
+        "cobras",
+        "curiosidade",
+        "ilha",
+        "proibida"
+      ],
+      "description": "SÓ COM MÉDICO AUTORIZADO Vertical 9:16, 3D blocky game aesthetic, bright tropical daylight on a jungle trail, two blocky scientists wearing heavy protective boots and khaki gear walking carefully alongside a blocky medic"
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_01.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 130584,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "LAGO 100% ROSA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, a vivid b"
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_02.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 105513,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "LAGO HILLIER, AUSTRÁLIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, "
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_03.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 119640,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "ALGA QUE ADORA SAL Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, macro"
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_04.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 84221,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "MAIS SAL, MAIS ROSA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, pape"
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_05.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 135414,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "O BALDE CONTINUA ROSA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, cl"
+    },
+    {
+      "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_06.jpg",
+      "source": "projects/curiosidade-lago-rosa-hillier",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 94859,
+      "tags": [
+        "curiosidade",
+        "hillier",
+        "lago",
+        "rosa"
+      ],
+      "description": "SERIA SEGURO NADAR? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, calm"
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_01.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 798392,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "UM MAR SEM NENHUMA PRAIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage "
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_02.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 690140,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "SOLTO NO ATLÂNTICO NORTE Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage "
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_03.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 686221,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "CERCADO POR 4 CORRENTES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage d"
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_04.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 669724,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "VISIBILIDADE DE 60 METROS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage"
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_05.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 747109,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "BERÇÁRIO DE TARTARUGAS E ENGUIAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper "
+    },
+    {
+      "path": "projects/curiosidade-mar-sem-costa-sargacos/assets/cena_06.jpg",
+      "source": "projects/curiosidade-mar-sem-costa-sargacos",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 767116,
+      "tags": [
+        "costa",
+        "curiosidade",
+        "mar",
+        "sargacos",
+        "sem"
+      ],
+      "description": "VELEJARIA SEM TERRA À VISTA? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper coll"
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_01.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 145473,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "3 CORAÇÕES, SANGUE AZUL Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, "
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_02.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 100365,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "DOIS PARA AS BRÂNQUIAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, p"
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_03.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 144208,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "COBRE EM VEZ DE FERRO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, ma"
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_04.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 163376,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "NADAR CANSA O POLVO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, pape"
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_05.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 121860,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "UM CÉREBRO POR BRAÇO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows, clo"
+    },
+    {
+      "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_06.jpg",
+      "source": "projects/curiosidade-polvo-tres-coracoes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 132196,
+      "tags": [
+        "coracoes",
+        "curiosidade",
+        "polvo",
+        "tres"
+      ],
+      "description": "BRAÇOS COM MENTE PRÓPRIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows,"
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_01.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 158218,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "UM RIO QUE FERVE DE VERDADE Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm misty lightin"
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_02.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 158134,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "ESCONDIDO NA FLORESTA DO PERU Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, miniature folded pa"
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_03.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 156343,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "700 KM LONGE DE VULCÕES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, split-scale folded paper "
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_04.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 171666,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "AQUECIDO NO SUBSOLO DA TERRA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, cutaway cross-sectio"
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_05.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 105926,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "PASSA DE 90 GRAUS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, close-up of the steaming turquo"
+    },
+    {
+      "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_06.jpg",
+      "source": "projects/curiosidade-rio-fervente-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 204547,
+      "tags": [
+        "amazonia",
+        "curiosidade",
+        "fervente",
+        "rio"
+      ],
+      "description": "PROTEGIDO HÁ GERAÇÕES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, golden-hour sunlit folded p"
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_01.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 753907,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "O COFRE DO FIM DO MUNDO Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, concrete triangular vault entrance jut"
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_02.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 751761,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "ESCONDIDO EM SVALBARD Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, torn-paper map of Northern Europe and Sv"
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_03.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 126184,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "120 METROS NA MONTANHA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and cool blue-amber shadows,"
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_04.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 167914,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "MAIS DE 1 MILHÃO DE SEMENTES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and soft cool ambient "
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_05.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 191354,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "O BACKUP DO PLANETA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges, dramatic split-world paper dio"
+    },
+    {
+      "path": "projects/curiosidade-vox-cofre-artico/assets/cena_06.jpg",
+      "source": "projects/curiosidade-vox-cofre-artico",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 874078,
+      "tags": [
+        "artico",
+        "cofre",
+        "curiosidade",
+        "vox"
+      ],
+      "description": "JÁ FOI USADO EM 2015 Vertical 9:16, editorial Vox-style torn-paper collage illustration, cream paper background, deep charcoal ink, warm mustard yellow and vermilion red accents, symbolic collage of a silver seed packet "
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_01.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 854064,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "HISTÓRIA 5 (INÉDITA): A CIDADE DE PAPEL"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_02.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 825580,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "UM MUNDO DOBRADO À MÃO"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_03.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 678310,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "O ARQUITETO DA TESOURA"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_04.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 808833,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "A ABA ESCONDIDA NO CHÃO"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_05.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 799037,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "PUXANDO A DOBRADIÇA PRINCIPAL"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-01/assets/papercraft_06.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-01",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 773712,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "papercraft",
+        "regras"
+      ],
+      "description": "QUAL FOI A MAIS ABSURDA? (1 A 5)"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_01.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 750635,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_02.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 770510,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_03.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 308313,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_04.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 1171963,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_05.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 622381,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/animated/cena_06.mp4",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "video",
+      "bytes": 815755,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "roblox-3-palavras"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_01.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 876182,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "SÓ 3 PALAVRAS POR DIA"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_02.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 912891,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "O PREFEITO NÃO CALAVA A BOCA"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_03.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 642890,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "ELE NÃO LEU A PRÓPRIA LEI"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_04.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 1032312,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "MUDO O MÊS INTEIRO"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_05.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 765864,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "AGORA É VOCÊ"
+    },
+    {
+      "path": "projects/roblox-3-palavras/assets/cena_06.jpg",
+      "source": "projects/roblox-3-palavras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 883193,
+      "tags": [
+        "palavras",
+        "roblox"
+      ],
+      "description": "SETE PALAVRAS. QUATRO MILHÕES."
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_01.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 944451,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "PRESO NUMA CAIXA Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast lighting, rich arrogant Roblox billionaire avatar wearing a shiny purple suit and golden crown trapped squished inside a tiny wooden"
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_02.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 708034,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "MENTIU, A CASA ENCOLHE Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant sunny lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing centered on a suburban sidewalk"
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_03.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 896992,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "O PALÁCIO DO BILIONÁRIO Vertical 9:16, 3D blocky Roblox game aesthetic, golden sunset lighting, arrogant Roblox billionaire avatar wearing shiny purple suit, gold chain and golden crown laughing smugly on the white marbl"
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_04.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 875146,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "ACUSADO AO VIVO Vertical 9:16, 3D blocky Roblox game aesthetic, tense dramatic lighting on a sunny Roblox town plaza, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack surrounded by TV news ca"
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_05.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 829771,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "NUNCA NA VIDA Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast close-up, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack smiling calmly holding a black microphone towar"
+    },
+    {
+      "path": "projects/roblox-casa-encolhe/assets/cena_06.jpg",
+      "source": "projects/roblox-casa-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 819002,
+      "tags": [
+        "casa",
+        "encolhe",
+        "roblox"
+      ],
+      "description": "VIROU UMA CAIXA DE SAPATO Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny comedic justice lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing proudly smiling hold"
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_01.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 142830,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "VIROU VOVÔ EM 5 SEGUNDOS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored"
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_02.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139519,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "CADA FURADA SOMA 10 ANOS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored"
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_03.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 111629,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "PASSOU 7 PESSOAS DE UMA VEZ Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colo"
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_04.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121276,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "CABELO BRANCO E BENGALA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored "
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_05.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 134990,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "CHEGOU COM 85 ANOS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight colored shado"
+    },
+    {
+      "path": "projects/roblox-furar-fila-envelhece/assets/cena_06.jpg",
+      "source": "projects/roblox-furar-fila-envelhece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122172,
+      "tags": [
+        "envelhece",
+        "fila",
+        "furar",
+        "roblox"
+      ],
+      "description": "VOLTOU PRO FIM DA FILA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colore"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_01.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 157562,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "SAIU VOANDO PELO TETO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and bright warm daylight sha"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_02.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 109288,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "CADA MENTIRA TIRA A GRAVIDADE Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, wide cutaway of a m"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_03.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127413,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "USAVA BOTAS DE CHUMBO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, proud blocky blue-jacket pa"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_04.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 144283,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "SÓ FIZ TRÊS PERGUNTAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, calm blocky paper toy figur"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_05.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 132645,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "AS BOTAS SOLTARAM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, dramatic upward angle inside th"
+    },
+    {
+      "path": "projects/roblox-gravidade-mentira/assets/cena_06.jpg",
+      "source": "projects/roblox-gravidade-mentira",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 102679,
+      "tags": [
+        "gravidade",
+        "mentira",
+        "roblox"
+      ],
+      "description": "PAROU NAS NUVENS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny blue cardstock sky above a"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_01.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 818819,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "BATEU NUM NÍVEL ZERO E VOOU Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting, dramatic action scene inside a bright sunny Roblox battle arena where an arrogant blocky Roblox bully avatar we"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_02.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 744331,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "NASCEU ZERADO E VIROU PIADA Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant daylight in a colorful Roblox school plaza, a calm blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sne"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_03.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 867356,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "DESAFIOU AO VIVO NA PRAÇA Vertical 9:16, 3D blocky Roblox game aesthetic, golden afternoon sunlight in the crowded Roblox town square battle arena, the arrogant blocky Roblox bully avatar wearing gleaming golden-red knig"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_04.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 774845,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "DISPAROU O GOLPE MAIS PESADO Vertical 9:16, 3D blocky Roblox game aesthetic, intense high-contrast battle lighting, the arrogant blocky Roblox bully avatar in gleaming golden-red knight armor unleashing a massive roaring"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_05.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 726437,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "ERA UM ESCUDO ESPELHO Vertical 9:16, 3D blocky Roblox game aesthetic, epic glowing neon-cyan and gold contrast lighting, close dramatic angle on the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and wh"
+    },
+    {
+      "path": "projects/roblox-nivel-zero-espelho/assets/cena_06.jpg",
+      "source": "projects/roblox-nivel-zero-espelho",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 731119,
+      "tags": [
+        "espelho",
+        "nivel",
+        "roblox",
+        "zero"
+      ],
+      "description": "A COROA CAIU NO MEU PÉ Vertical 9:16, 3D blocky Roblox game aesthetic, bright triumphant sunset lighting in the Roblox battle arena, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers"
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_01.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 831293,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "O SEGREDO APARECEU NO AR Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast school courtyard lighting, arrogant blocky school principal avatar in dark blue suit and red tie looking horrified as a gian"
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_02.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 748774,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "PENSAMENTOS VISÍVEIS Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny school hallway, blocky student boy avatar with glasses, red varsity jacket and black backpack walking past other blocky students who each "
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_03.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 750485,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "O CAPACETE BLOQUEADOR Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic school hallway lighting, arrogant blocky school principal avatar in dark blue suit and red tie wearing a shiny golden metallic helmet with a "
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_04.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 814998,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "ACUSADO NO PÁTIO Vertical 9:16, 3D blocky Roblox game aesthetic, tense sunlit school courtyard, arrogant blocky principal in dark blue suit and red tie pointing an accusing finger at the blocky student boy with glasses a"
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_05.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 837708,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "O ÍMÃ DO LABORATÓRIO Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic action lighting in a school courtyard near an open science lab window, blocky student boy with glasses and red varsity jacket flipping a red s"
+    },
+    {
+      "path": "projects/roblox-pensamentos-visiveis/assets/cena_06.jpg",
+      "source": "projects/roblox-pensamentos-visiveis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 791903,
+      "tags": [
+        "pensamentos",
+        "roblox",
+        "visiveis"
+      ],
+      "description": "O PÁTIO INTEIRO APLAUDIU Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny victorious comedy lighting in the school courtyard, blocky student boy with glasses and red varsity jacket holding up the shiny golden"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_01.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 172341,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "CAIU DENTRO DA PRÓPRIA PÁGINA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber libra"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_02.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 172781,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "QUEM RASGA VIRA PERSONAGEM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunlit library"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_03.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 166376,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "ARRANCOU A PÁGINA DO MEIO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and tense cool-amber lib"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_04.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 148604,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "O PAPEL ABRIU UM PORTAL Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and dramatic cobalt-blue a"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_05.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119761,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "A ÚNICA SAÍDA NO LABIRINTO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft warm desk-lamp"
+    },
+    {
+      "path": "projects/roblox-preso-dentro-livro/assets/cena_06.jpg",
+      "source": "projects/roblox-preso-dentro-livro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 157526,
+      "tags": [
+        "dentro",
+        "livro",
+        "preso",
+        "roblox"
+      ],
+      "description": "DEVOLVEU A PÁGINA COLADA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden afternoon"
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_01.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 151932,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "ARRASTOU A LOJA INTEIRA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber daylight co"
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_02.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 126477,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "TUDO QUE PEGA SEM PEDIR GRUDA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm daylight co"
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_03.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136835,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "USOU LUVAS GROSSAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and cool evening indigo colored"
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_04.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 147538,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "COLOU NO BALCÃO E NAS PAREDES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber-blue "
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_05.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 152880,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "UM CASCO DE TARTARUGA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm morning colored sha"
+    },
+    {
+      "path": "projects/roblox-roubou-anel-grudou/assets/cena_06.jpg",
+      "source": "projects/roblox-roubou-anel-grudou",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 110674,
+      "tags": [
+        "anel",
+        "grudou",
+        "roblox",
+        "roubou"
+      ],
+      "description": "TEVE QUE DEVOLVER TUDO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colore"
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_01.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 695596,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "FIQUEI CALADO UM DIA INTEIRO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic daylight in a colorful Roblox town square, a determined blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and "
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_02.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 846050,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "QUEM FALAR PRIMEIRO PERDE TUDO Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant afternoon sunlight across a lively colorful Roblox town plaza with stylized blocky shops and trees, the blocky Roblox boy avat"
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_03.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 887790,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "99 MOEDAS SEM UM ÚNICO SOM Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden-hour sunlight in the center of a grand Roblox city square, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie a"
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_04.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 939507,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "BLOQUEOU MEU CAMINHO NA PONTE Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic tense sunset lighting on a wide blocky stone bridge above a bright blue river, a smug arrogant blocky Roblox rival avatar wearing a d"
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_05.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 882862,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "A CENTÉSIMA MOEDA ACENDEU Vertical 9:16, 3D blocky Roblox game aesthetic, epic high-contrast neon ice-blue and brilliant golden lighting on the Roblox stone bridge, the blocky Roblox boy avatar with messy dark-brown hair"
+    },
+    {
+      "path": "projects/roblox-silencio-vale-ouro/assets/cena_06.jpg",
+      "source": "projects/roblox-silencio-vale-ouro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 762566,
+      "tags": [
+        "ouro",
+        "roblox",
+        "silencio",
+        "vale"
+      ],
+      "description": "QUANTO TEMPO VOCÊ AGUENTARIA? Vertical 9:16, 3D blocky Roblox game aesthetic, radiant victorious golden sunset lighting in the Roblox central plaza, the massive golden vault doors swung wide open spilling warm golden lig"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_01.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 179642,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "COMPROU MINHA SOMBRA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm amber-violet shadows"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_02.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 163551,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "PROIBIDO PISAR NA LUZ Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, bustling layered folded pap"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_03.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 163364,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "CENTENAS DE SOMBRAS PRESAS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, inside a towering dark"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_04.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139879,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "ELE ESQUECEU UM DETALHE Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, close-up of the tiny bloc"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_05.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 171140,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "TODOS OS POTES ESTOURARAM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, dazzling burst of layer"
+    },
+    {
+      "path": "projects/roblox-sombra-vendida/assets/cena_06.jpg",
+      "source": "projects/roblox-sombra-vendida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119871,
+      "tags": [
+        "roblox",
+        "sombra",
+        "vendida"
+      ],
+      "description": "DESMONTARAM A MANSÃO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny cream-and-gold paper m"
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_01.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 864099,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "ROUBOU MEUS 10 SEGUNDOS Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast lighting, arrogant billionaire blocky avatar wearing a sleek black tuxedo and gold sunglasses looking horrified as a glowing "
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_02.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 936621,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "O RELÓGIO ACIMA DA CABEÇA Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant neon city street, young blocky boy avatar with dark curly hair, green jacket and white sneakers walking among blocky citizens who e"
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_03.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 786695,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "CEM ANOS EM DOURADO Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden lighting inside a grand marble bank hall, arrogant billionaire blocky avatar in sleek black tuxedo and gold sunglasses laughing smugly w"
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_04.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 766941,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "O CONTRATO DO MILIONÁRIO Vertical 9:16, 3D blocky Roblox game aesthetic, tense sunset plaza lighting, young blocky boy avatar with dark curly hair and green jacket with a tiny flashing red timer glowing above his head su"
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_05.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 918593,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "A CLÁUSULA ESCONDIDA Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic close-up high contrast, young blocky boy avatar with dark curly hair and green jacket smiling calmly while pointing at a glowing red fine-prin"
+    },
+    {
+      "path": "projects/roblox-tempo-na-cabeca/assets/cena_06.jpg",
+      "source": "projects/roblox-tempo-na-cabeca",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 851841,
+      "tags": [
+        "cabeca",
+        "roblox",
+        "tempo"
+      ],
+      "description": "ZEROU EM UM SEGUNDO Vertical 9:16, 3D blocky Roblox game aesthetic, sunny comedic justice lighting in a city park, young blocky boy avatar with dark curly hair and green jacket smiling proudly with a massive bright golde"
+    }
+  ]
+}

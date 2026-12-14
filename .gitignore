@@ -18,9 +18,13 @@ renders/
 project.animated.json
 repo_consolidado*.txt
 
-# Exceções: assets dos projetos (clipes animados e música) vão para o repositório
+# Exceções: assets dos projetos e bibliotecas compartilhadas (BGM/SFX) vão para o repositório
 !projects/**/assets/**/*.mp4
 !projects/**/assets/**/*.mp3
+!assets/bgm/**/*.mp3
+!assets/sfx/**/*.mp3
+!assets/library/**/*.mp3
+!assets/library/**/*.wav
 
 # Python / Node
 __pycache__/

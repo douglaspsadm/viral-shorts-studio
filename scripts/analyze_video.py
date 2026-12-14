@@ -13,6 +13,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -78,7 +79,51 @@ def fetch_subtitles(url: str) -> str:
         return _vtt_to_text(subs[0].read_text(encoding="utf-8", errors="ignore"))
 
 
-def analyze_youtube_url(url: str) -> dict[str, Any]:
+def extract_keyframes_from_file(video_path: Path, frames_dir: Path, every_sec: int) -> list[str]:
+    if not shutil.which("ffmpeg"):
+        return []
+    frames_dir.mkdir(parents=True, exist_ok=True)
+    out_pattern = str(frames_dir / "frame_%03d.jpg")
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-i",
+            str(video_path),
+            "-vf",
+            f"fps=1/{max(1, every_sec)}",
+            "-q:v",
+            "3",
+            out_pattern,
+        ],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        check=False,
+    )
+    return sorted(str(p) for p in frames_dir.glob("frame_*.jpg"))
+
+
+def sample_palette_from_frames(frame_paths: list[str], max_colors: int = 5) -> list[str]:
+    """Amostra paleta dominante (hex) a partir dos keyframes extraídos quando Pillow está instalado."""
+    if not frame_paths:
+        return []
+    try:
+        from PIL import Image  # type: ignore
+
+        counts: dict[tuple[int, int, int], int] = {}
+        for fp in frame_paths[:8]:
+            with Image.open(fp) as im:
+                small = im.convert("RGB").resize((48, 48))
+                for r, g, b in small.getdata():
+                    bucket = ((r // 32) * 32, (g // 32) * 32, (b // 32) * 32)
+                    counts[bucket] = counts.get(bucket, 0) + 1
+        top = sorted(counts.items(), key=lambda kv: kv[1], reverse=True)[:max_colors]
+        return [f"#{r:02X}{g:02X}{b:02X}" for (r, g, b), _ in top]
+    except Exception:
+        return []
+
+
+def analyze_youtube_url(url: str, frames_dir: Path | None = None, every_sec: int = 3) -> dict[str, Any]:
     vid = extract_youtube_id(url)
     report: dict[str, Any] = {
         "source_type": "youtube_url",
@@ -88,6 +133,8 @@ def analyze_youtube_url(url: str) -> dict[str, Any]:
         "channel": "",
         "duration_sec": None,
         "transcript": "",
+        "extracted_frames": [],
+        "palette": [],
     }
 
     if shutil.which("yt-dlp"):
@@ -121,6 +168,29 @@ def analyze_youtube_url(url: str) -> dict[str, Any]:
         report["transcript"] = fetch_subtitles(url)
         if not report["transcript"]:
             report["warning"] = "Vídeo sem legenda/auto-legenda disponível; ritmo calculado sem transcrição."
+
+        if frames_dir and shutil.which("ffmpeg"):
+            with tempfile.TemporaryDirectory(prefix="analyze_dl_") as tmp:
+                dl_target = Path(tmp) / "ref.mp4"
+                dl_proc = subprocess.run(
+                    [
+                        "yt-dlp",
+                        "-f",
+                        "mp4/best[height<=720]/best",
+                        "--no-warnings",
+                        "-o",
+                        str(dl_target),
+                        url,
+                    ],
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.PIPE,
+                    text=True,
+                    timeout=180,
+                )
+                if dl_proc.returncode == 0 and dl_target.exists():
+                    frames = extract_keyframes_from_file(dl_target, frames_dir, every_sec)
+                    report["extracted_frames"] = frames
+                    report["palette"] = sample_palette_from_frames(frames)
 
     report["pacing"] = analyze_transcript_pacing(report.get("transcript", ""), report.get("duration_sec"))
     return report
@@ -158,25 +228,7 @@ def analyze_local_video(video_path: Path, frames_dir: Path | None, every_sec: in
 
     extracted_frames: list[str] = []
     if frames_dir and shutil.which("ffmpeg"):
-        frames_dir.mkdir(parents=True, exist_ok=True)
-        out_pattern = str(frames_dir / "frame_%03d.jpg")
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-i",
-                str(video_path),
-                "-vf",
-                f"fps=1/{max(1, every_sec)}",
-                "-q:v",
-                "3",
-                out_pattern,
-            ],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            check=False,
-        )
-        extracted_frames = sorted(str(p) for p in frames_dir.glob("frame_*.jpg"))
+        extracted_frames = extract_keyframes_from_file(video_path, frames_dir, every_sec)
 
     return {
         "source_type": "local_video",
@@ -186,7 +238,59 @@ def analyze_local_video(video_path: Path, frames_dir: Path | None, every_sec: in
         "height": height,
         "aspect_ratio": "9:16" if height > width else "16:9",
         "extracted_frames": extracted_frames,
+        "palette": sample_palette_from_frames(extracted_frames),
     }
+
+
+def write_reference_spec(report: dict[str, Any], spec_target: Path) -> tuple[Path, Path]:
+    """Salva uma especificação visual e de ritmo (spec.md + spec.json) pronta para guiar roteiros e multiplicação 1->3 ângulos."""
+    if spec_target.suffix.lower() == ".md":
+        md_path = spec_target
+        json_path = spec_target.with_suffix(".json")
+    else:
+        spec_target.mkdir(parents=True, exist_ok=True)
+        md_path = spec_target / "spec.md"
+        json_path = spec_target / "spec.json"
+
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+    pacing = report.get("pacing") or {}
+    palette = report.get("palette") or []
+    frames = report.get("extracted_frames") or []
+    duration = report.get("duration_sec")
+    est_scenes = pacing.get("estimated_scenes") or 6
+    avg_cut = round(duration / max(1, est_scenes), 2) if isinstance(duration, (int, float)) and duration > 0 else 6.5
+
+    spec_lines = [
+        f"# Reference Spec — {report.get('title') or report.get('path') or report.get('source_type')}",
+        "",
+        "## 1. Métricas de Ritmo e Estrutura",
+        f"- **Origem:** {report.get('url') or report.get('path') or report.get('source_type')}",
+        f"- **Duração:** {duration if duration is not None else 'n/d'} s",
+        f"- **Proporção:** {report.get('aspect_ratio') or '9:16'}",
+        f"- **Palavras / Ritmo:** {pacing.get('word_count', 0)} palavras ({pacing.get('words_per_second') or 'n/d'} pal/s)",
+        f"- **Cenas sugeridas / Cadência média:** {est_scenes} cenas (~{avg_cut}s por cena)",
+        f"- **Abertura detectada (0–3s):** {pacing.get('opening_hook_preview') or 'Analisar frame 01'}",
+        "",
+        "## 2. Direção Visual & Motion Graphics",
+        f"- **Paleta dominante amostrada:** {', '.join(palette) if palette else 'Sem keyframes (rodar com --extract-frames)'}",
+        "- **Legendas recomendadas:** `caption_style: \"word_highlight\"` (destaque palavra a palavra com `WordBoundary`)",
+        "- **Transição recomendada:** `transition: \"smoothleft\"` ou `\"fade\"` (`transition_duration: 0.22`)",
+        f"- **Keyframes extraídos ({len(frames)}):**",
+    ]
+    for f in frames[:12]:
+        spec_lines.append(f"  - `{f}`")
+    spec_lines += [
+        "",
+        "## 3. Multiplicação em Lote (1 Referência → 3 Ângulos Originais)",
+        "1. **Ângulo 1 (Consequência primeiro):** Comece pela virada visual nos primeiros 2 segundos e explique o porquê.",
+        "2. **Ângulo 2 (Regra impossível / Contradição):** Abra com a regra absurda ou fato que parece mentira.",
+        "3. **Ângulo 3 (Ponto de vista invertido / Escolha do espectador):** Coloque o espectador diante da decisão central.",
+        "",
+    ]
+
+    md_path.write_text("\n".join(spec_lines), encoding="utf-8")
+    json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    return md_path, json_path
 
 
 def main() -> int:
@@ -196,21 +300,28 @@ def main() -> int:
     group.add_argument("--video", help="Caminho de um arquivo de vídeo local (.mp4)")
     group.add_argument("--transcript-file", help="Analisa o ritmo de uma transcrição em arquivo .txt")
     parser.add_argument("--duration", type=float, default=None, help="Duração em segundos (para --transcript-file)")
-    parser.add_argument("--extract-frames", default=None, help="Pasta para salvar keyframes do vídeo local")
+    parser.add_argument("--extract-frames", default=None, help="Pasta para salvar keyframes do vídeo local ou URL")
     parser.add_argument("--every-sec", type=int, default=3, help="Intervalo em segundos entre keyframes (padrão: 3)")
+    parser.add_argument("--write-spec", default=None, help="Salva spec.md e spec.json nesta pasta ou arquivo .md")
     args = parser.parse_args()
 
+    frames_dir = Path(args.extract_frames).resolve() if args.extract_frames else None
     if args.url:
-        report = analyze_youtube_url(args.url)
+        report = analyze_youtube_url(args.url, frames_dir=frames_dir, every_sec=args.every_sec)
     elif args.video:
-        frames_dir = Path(args.extract_frames) if args.extract_frames else None
         report = analyze_local_video(Path(args.video).resolve(), frames_dir, args.every_sec)
     else:
         txt = Path(args.transcript_file).read_text(encoding="utf-8")
         report = {
             "source_type": "transcript",
+            "duration_sec": args.duration,
             "pacing": analyze_transcript_pacing(txt, args.duration),
         }
+
+    if args.write_spec:
+        md_path, json_path = write_reference_spec(report, Path(args.write_spec).resolve())
+        report["spec_md"] = str(md_path)
+        report["spec_json"] = str(json_path)
 
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0

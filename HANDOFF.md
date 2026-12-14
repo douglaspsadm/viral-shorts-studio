@@ -1,19 +1,17 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Published Sunday `16:9` long video (`especial-domingo-regras-absurdas-02`, YT `R1VawN1Qx2g`), codified strict 1:1 Short alternation (`1 Curiosity (Papercraft) -> 1 Roblox (3D Blocky)`) and PR anti-duplication rule, and produced + rendered + dispatched `roblox-proibido-pedir-desculpa` (`9:16`, 48.2s, 3D blocky) for immediate `public` upload on branch `feat/sunday-long-video-2026-12-13`.
+- **Current state / stage:** Branch `feat/sunday-long-video-2026-12-13` (PR `#3`) merged `origin/main` cleanly, resolving conflicts in `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `STATE.md`, and `HANDOFF.md`, while preserving both published 2026-12-13 projects and the 1:1 alternation / PR anti-duplication rules.
 - **Completed (with evidence):**
-  - Published `especial-domingo-regras-absurdas-02` (`16:9`) via `render-and-upload.yml` (run `49102936002`; `upload.json` + `facebook_upload.json` synced to branch).
-  - Audited all 24 `projects/*` folders and recent Actions logs: 0 unuploaded projects; identified `curiosidade-mar-sem-costa-sargacos` duplication (PR #2 merged before `upload.json` landed) and old `roblox-3-palavras` stuck in `private`.
-  - Updated `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, and `STATE.md` with strict 1:1 Short posting order (`1 Curiosity -> 1 Roblox`) and PR anti-duplication rule.
-  - Produced and rendered `projects/roblox-proibido-pedir-desculpa/` (`9:16`, 6 scenes, 3D blocky Roblox aesthetic, 48.2s, `--strict` exit 0).
-  - Verified with `node scripts/governance/check-all.mjs` and `node --test tests/validate.test.mjs`.
-- **In progress:** GitHub Actions `render-and-upload.yml` immediate `public` upload for `roblox-proibido-pedir-desculpa`, plus PR #3 awaiting Human Owner N3 merge to `main` (ONLY after `upload.json` lands on the branch).
-- **Blockers & awaiting approval:** Merge of PR #3 (`feat/sunday-long-video-2026-12-13` -> `main`, N3 operation — Human Owner).
-- **Decisions taken (and rationale):** Because the last Short on the channel was Curiosity (`curiosidade-mar-sem-costa-sargacos`), posted `roblox-proibido-pedir-desculpa` (3D Blocky Roblox) immediately to restore the 1:1 rhythm; next Short MUST be Curiosity (Papercraft).
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `one-take`, `shot-plan`.
-- **Files touched:** `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `STATE.md`, `HANDOFF.md`, `projects/especial-domingo-regras-absurdas-02/*`, `projects/roblox-proibido-pedir-desculpa/*`.
+  - Merged `origin/main` into `feat/sunday-long-video-2026-12-13` without rewriting shared history.
+  - Preserved `projects/especial-domingo-regras-absurdas-02/` (`16:9`, YouTube `R1VawN1Qx2g`, Facebook `2160809518133711`) and `projects/roblox-proibido-pedir-desculpa/` (`9:16`, YouTube `nDc088d9gso`, Facebook uploaded) with intact `upload.json` / `facebook_upload.json`.
+  - Integrated PR `#3`'s 1:1 Short alternation and PR anti-duplication rules into `AGENTS.md` and `.agents/agents/produtor-shorts-autonomo.md` alongside `main`'s audio/reference updates.
+  - Verified `git diff --check`, `node --test tests/validate.test.mjs`, and `node scripts/governance/check-all.mjs`.
+- **In progress:** None (awaiting Human Owner N3 merge of PR `#3` into `main`).
+- **Blockers & awaiting approval:** Merging `feat/sunday-long-video-2026-12-13` into `main` is an N3 operation awaiting Human Owner approval.
+- **Decisions taken (and rationale):** Used a non-destructive merge with `origin/main` instead of rebasing or force-pushing so `github-actions[bot]` upload commits remain intact on the PR branch.
+- **Skills used in this session:** None loaded (merge conflict resolution on `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `STATE.md`, and `HANDOFF.md`).
+- **Files touched:** `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `node scripts/governance/check-all.mjs`
-  - `node --test tests/validate.test.mjs`
-- **Open risks:** Do NOT merge PR #3 until `render-and-upload.yml` commits `projects/roblox-proibido-pedir-desculpa/upload.json` to `feat/sunday-long-video-2026-12-13`, otherwise `main`'s cron would duplicate the Short.
-- **Next step:** Human Owner waits for `roblox-proibido-pedir-desculpa` Actions run to commit `upload.json`, merges PR #3 into `main`, and optionally deletes the duplicate 7-view `curiosidade-mar-sem-costa-sargacos` copy in YouTube Studio.
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** PR `#4` (`feat/daily-shorts-2026-12-14`) also touches `STATE.md` and `HANDOFF.md`, so merging one PR first will require a quick refresh on the other before merging.
+- **Next step:** Human Owner reviews and merges PR `#3` into `main`.

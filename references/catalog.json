@@ -1,0 +1,162 @@
+{
+  "updated_at": "2026-12-14",
+  "process_doc": "references/README.md",
+  "tracks": [
+    {
+      "id": "roblox-shorts",
+      "name": "Shorts de Histórias Roblox",
+      "aspect": "9:16",
+      "visual_style": "3D Blocky Roblox (proibido papercraft)",
+      "caption_preset": "roblox",
+      "caption_style": "word_highlight",
+      "transition": "smoothleft",
+      "target_duration": "40–52 s (6 cenas)",
+      "spec_path": "references/roblox-shorts/spec.md",
+      "videos": [
+        {
+          "id": "7EuxvefoxKI",
+          "title": "SE MENTIR SUA IDADE, FICA COM ELA",
+          "channel": "Nesse Mundo | Histórias no Roblox",
+          "channel_url": "https://www.youtube.com/@Nessemundo.historia",
+          "url": "https://www.youtube.com/shorts/7EuxvefoxKI",
+          "views": 177000,
+          "views_label": "177 mil visualizações",
+          "published_at": "há 2 semanas",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/roblox-shorts/thumbnails/ref_01_7EuxvefoxKI.jpg",
+          "hook_pattern": "Regra de causa-efeito imediata em 1 frase curta (condição → consequência irreversível)"
+        },
+        {
+          "id": "8jZoE9AvJDI",
+          "title": "SÓ EU NÃO SOU NPC 😱 | História de Roblox",
+          "channel": "Cidade do Xexeu",
+          "channel_url": "https://www.youtube.com/@CidadedoXexeu",
+          "url": "https://www.youtube.com/shorts/8jZoE9AvJDI",
+          "views": 39000,
+          "views_label": "39 mil visualizações",
+          "published_at": "há 11 dias",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/roblox-shorts/thumbnails/ref_02_8jZoE9AvJDI.jpg",
+          "hook_pattern": "Exceção única do protagonista em um mundo onde todos seguem o mesmo padrão"
+        },
+        {
+          "id": "BTb74cv2xw4",
+          "title": "NÃO TENHA ROTINA NESTA CIDADE 👁️ | HISTÓRIA ANIMADA ROBLOX",
+          "channel": "Mashinho",
+          "channel_url": "https://www.youtube.com/@Mashinho",
+          "url": "https://www.youtube.com/shorts/BTb74cv2xw4",
+          "views": 24000,
+          "views_label": "24 mil visualizações",
+          "published_at": "há 2 semanas",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/roblox-shorts/thumbnails/ref_03_BTb74cv2xw4.jpg",
+          "hook_pattern": "Proibição contraintuitiva ('Não tenha rotina') gerando tensão imediata de sobrevivência"
+        }
+      ]
+    },
+    {
+      "id": "roblox-longos",
+      "name": "Vídeos Longos de Histórias Roblox",
+      "aspect": "16:9",
+      "visual_style": "3D Blocky Roblox (compilados 16:9 ou pillarbox desfocado de Shorts)",
+      "caption_preset": "roblox",
+      "caption_style": "word_highlight",
+      "transition": "fade",
+      "target_duration": "8–20+ min (capítulos encadeados)",
+      "spec_path": "references/roblox-longos/spec.md",
+      "videos": [
+        {
+          "id": "pRBVVmpSi-o",
+          "title": "Nesta CIDADE… 😱 | Compilação de Histórias Animadas de ROBLOX",
+          "channel": "Custki",
+          "channel_url": "https://www.youtube.com/@Custki",
+          "url": "https://www.youtube.com/watch?v=pRBVVmpSi-o",
+          "views": 2619592,
+          "views_label": "2.619.592 visualizações",
+          "published_at": "há 1 mês",
+          "duration": "2:07:00",
+          "thumbnail": "references/roblox-longos/thumbnails/ref_01_pRBVVmpSi-o.jpg",
+          "hook_pattern": "Maratona temática 'Nesta CIDADE...' empilhando histórias de regras absurdas sem pausa morta"
+        },
+        {
+          "id": "_LNOm_BUDIg",
+          "title": "20 Minutos de História Baseada em Fatos Reais - animação roblox",
+          "channel": "Peralta Spider",
+          "channel_url": "https://www.youtube.com/@PeraltaSpider",
+          "url": "https://www.youtube.com/watch?v=_LNOm_BUDIg",
+          "views": 461483,
+          "views_label": "461.483 visualizações",
+          "published_at": "há 1 mês",
+          "duration": "20:04",
+          "thumbnail": "references/roblox-longos/thumbnails/ref_02__LNOm_BUDIg.jpg",
+          "hook_pattern": "Duração explícita no título ('20 Minutos') + promessa narrativa contínua de alto valor"
+        },
+        {
+          "id": "ppiPFS25jQs",
+          "title": "VOCÊ NÃO DURARIA 1 DIA NESSAS CIDADES! 💀 (1 HORA DE HISTÓRIAS)",
+          "channel": "Dusk",
+          "channel_url": "https://www.youtube.com/@Dusk",
+          "url": "https://www.youtube.com/watch?v=ppiPFS25jQs",
+          "views": 410146,
+          "views_label": "410.146 visualizações",
+          "published_at": "há 1 mês",
+          "duration": "1:10:19",
+          "thumbnail": "references/roblox-longos/thumbnails/ref_03_ppiPFS25jQs.jpg",
+          "hook_pattern": "Desafio direto em 2ª pessoa ('Você não duraria 1 dia') + compilação longa de sobrevivência"
+        }
+      ]
+    },
+    {
+      "id": "curiosidades-shorts",
+      "name": "Shorts de Curiosidades Reais",
+      "aspect": "9:16",
+      "visual_style": "Papercraft Pop-Up (diorama em papel cartão fosco + macro tilt-shift)",
+      "caption_preset": "papercraft",
+      "caption_style": "word_highlight",
+      "transition": "fade",
+      "target_duration": "40–50 s (6 cenas)",
+      "spec_path": "references/curiosidades-shorts/spec.md",
+      "videos": [
+        {
+          "id": "qF9uY-6FGso",
+          "title": "🐭🌎 A CIDADE SECRETA QUE EXISTE DEBAIXO DA TERRA!",
+          "channel": "A Natureza e Seus Mistérios.",
+          "channel_url": "https://www.youtube.com/@ANaturezaeSeusMisteriosOficial",
+          "url": "https://www.youtube.com/shorts/qF9uY-6FGso",
+          "views": 813000,
+          "views_label": "813 mil visualizações",
+          "published_at": "há 1 dia",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/curiosidades-shorts/thumbnails/ref_01_qF9uY-6FGso.jpg",
+          "hook_pattern": "Segredo oculto no mundo real ('cidade secreta debaixo da terra') com forte imagem mental imediata"
+        },
+        {
+          "id": "TLkop8bMnt0",
+          "title": "Os 10 lugares mais surreais da Natureza! 😳🌎",
+          "channel": "Não faz sentido",
+          "channel_url": "https://www.youtube.com/@n%C3%A3ofazsentidoyt",
+          "url": "https://www.youtube.com/shorts/TLkop8bMnt0",
+          "views": 349000,
+          "views_label": "349 mil visualizações",
+          "published_at": "há 1 dia",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/curiosidades-shorts/thumbnails/ref_02_TLkop8bMnt0.jpg",
+          "hook_pattern": "Lista visual de alto contraste ('lugares mais surreais') com escalada rápida de impacto"
+        },
+        {
+          "id": "4J08xJvCGVo",
+          "title": "Esses 2 LUGARES são tão BIZARROS que parecem MENTIRA! 😱🌍",
+          "channel": "shortholmes",
+          "channel_url": "https://www.youtube.com/@shortholmes",
+          "url": "https://www.youtube.com/shorts/4J08xJvCGVo",
+          "views": 106000,
+          "views_label": "106 mil visualizações",
+          "published_at": "há 2 dias",
+          "duration": "Short (<60s)",
+          "thumbnail": "references/curiosidades-shorts/thumbnails/ref_03_4J08xJvCGVo.jpg",
+          "hook_pattern": "Contradição verificável ('tão bizarros que parecem mentira') com prova geográfica concreta"
+        }
+      ]
+    }
+  ]
+}
