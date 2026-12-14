@@ -479,8 +479,33 @@ test('configuração de economia de tokens (Antigravity) e exceções de áudio 
   assert.ok(gitIgnore.includes('!assets/sfx/**/*.mp3'), '.gitignore deve permitir assets/sfx/**/*.mp3');
 });
 
+test('render_short.py valida transition_sfx, resolve_bgm compartilhado e workflows normalizam diretório', () => {
+  const pyCheck = `
+import json, sys
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import render_short as rs
 
+proj_dir = Path(${JSON.stringify(path.join(ROOT, 'projects', 'roblox-silencio-vale-ouro'))})
+missing_bgm = rs.resolve_bgm(proj_dir, "assets/bgm/nao_existe.mp3")
+expected_bgm = (rs.REPO_ROOT / "assets/bgm/nao_existe.mp3").resolve()
+missing_issues = rs.check_assets({"scenes": [], "transition_sfx": "assets/sfx/nao_existe.mp3"}, proj_dir)
+print(json.dumps({
+    "bgm_is_repo_root": missing_bgm == expected_bgm,
+    "missing_issues": missing_issues,
+}, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.bgm_is_repo_root, true, 'resolve_bgm deve resolver assets/bgm/* na raiz REPO_ROOT');
+  assert.ok(
+    res.missing_issues.some((msg) => msg.includes('transition_sfx não encontrado')),
+    'check_assets deve reportar transition_sfx ausente',
+  );
 
-
-
-
+  const renderWf = readText(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml'));
+  const imagesWf = readText(path.join(ROOT, '.github', 'workflows', 'generate-images.yml'));
+  const dirNormRe = /\[ -d "[^"]+" \] && [^\n]*\/project\.json/;
+  assert.match(renderWf, dirNormRe, 'render-and-upload.yml deve normalizar diretório para project.json');
+  assert.match(imagesWf, dirNormRe, 'generate-images.yml deve normalizar diretório para project.json');
+  assert.match(renderWf, /scripts\/generate_audio_assets\.py/, 'render-and-upload.yml deve garantir pacote de áudio');
+});

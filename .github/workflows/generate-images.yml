@@ -57,13 +57,16 @@ jobs:
           AI_HORDE_API_KEY: ${{ secrets.AI_HORDE_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
+          PROJ="${{ inputs.project_path }}"
+          [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
           python3 scripts/generate_images.py \
-            --project "${{ inputs.project_path }}" \
+            --project "$PROJ" \
             --provider "${{ inputs.provider }}"
 
       - name: Validar --strict e marcar status=ready
         run: |
           PROJ="${{ inputs.project_path }}"
+          [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
           ASPECT=$(PROJ="$PROJ" python3 - <<'PY'
           import json, os, pathlib
           d = json.loads(pathlib.Path(os.environ["PROJ"]).read_text(encoding="utf-8"))
@@ -83,7 +86,9 @@ jobs:
 
       - name: Commitar imagens e project.json
         run: |
-          DIR="$(dirname "${{ inputs.project_path }}")"
+          PROJ="${{ inputs.project_path }}"
+          [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
+          DIR="$(dirname "$PROJ")"
           SLUG="$(basename "$DIR")"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
