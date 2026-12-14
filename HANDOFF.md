@@ -1,18 +1,16 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Both 2026-12-14 daily Shorts produced, validated, rendered locally (`--strict`), pushed on branch `feat/daily-shorts-2026-12-14`, and dispatched to `render-and-upload.yml` (immediate + scheduled at `2026-12-14T21:17:00Z`).
+- **Current state / stage:** Branch `feat/daily-shorts-2026-12-14` (PR `#4`) merged `origin/main` cleanly, resolving conflicts in `STATE.md` and `HANDOFF.md` while preserving both published 2026-12-14 daily Shorts and all `main` pipeline/audio updates.
 - **Completed (with evidence):**
-  - Researched live trends via `scripts/research_shorts.py` for `"roblox storytime"` and `"curiosidades"`.
-  - Produced `projects/roblox-moeda-que-rouba-sorte/` (6 scenes, 3D blocky Roblox aesthetic, 36.47s, 0 warnings).
-  - Produced `projects/curiosidade-praia-areia-preta-islandia/` (6 scenes, Papercraft diorama aesthetic, 39.70s, 0 warnings).
-  - Verified with `node scripts/governance/check-all.mjs` and `node --test tests/validate.test.mjs`.
-- **In progress:** GitHub Actions `render-and-upload.yml` runs for immediate upload (`roblox-moeda-que-rouba-sorte`) and scheduled upload (`curiosidade-praia-areia-preta-islandia` at `2026-12-14T21:17:00Z`), plus PR awaiting Human Owner N3 merge to `main`.
-- **Blockers & awaiting approval:** Merge of `feat/daily-shorts-2026-12-14` into `main` (N3 operation — Human Owner).
-- **Decisions taken (and rationale):** Worked on a dedicated branch per ORBITA governance (`git-and-security.md`) and dispatched `render-and-upload.yml` with `--ref` so today's Shorts publish/schedule immediately without pushing directly to `main`.
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `one-take`, `shot-plan`, `papercraft`, `local-shorts-render`.
-- **Files touched:** `STATE.md`, `HANDOFF.md`, `projects/roblox-moeda-que-rouba-sorte/*`, `projects/curiosidade-praia-areia-preta-islandia/*`.
+  - Merged `origin/main` into `feat/daily-shorts-2026-12-14` without rewriting shared history.
+  - Preserved `projects/roblox-moeda-que-rouba-sorte/` (YouTube `CGjcxbDqoXE` + Facebook published immediately) and `projects/curiosidade-praia-areia-preta-islandia/` (YouTube `2SNhBr6eZe8` + Facebook scheduled at `2026-12-14T21:17:00Z`) with intact `upload.json` / `facebook_upload.json`.
+  - Verified `git diff --check`, `node --test tests/validate.test.mjs`, and `node scripts/governance/check-all.mjs`.
+- **In progress:** None (awaiting Human Owner N3 merge of PR `#4` into `main`).
+- **Blockers & awaiting approval:** Merging `feat/daily-shorts-2026-12-14` into `main` is an N3 operation awaiting Human Owner approval.
+- **Decisions taken (and rationale):** Used a non-destructive merge with `origin/main` instead of rebasing or force-pushing so `github-actions[bot]` upload commits remain intact on the PR branch.
+- **Skills used in this session:** None loaded (merge conflict resolution on `STATE.md` and `HANDOFF.md`).
+- **Files touched:** `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `node scripts/governance/check-all.mjs`
-  - `node --test tests/validate.test.mjs`
-- **Open risks:** Once `render-and-upload.yml` commits `upload.json` back to `feat/daily-shorts-2026-12-14`, pull before merging the PR into `main` so `upload.json` records stay synced.
-- **Next step:** Human Owner reviews and merges the PR into `main` after verifying the two published/scheduled videos.
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** PR `#3` (`feat/sunday-long-video-2026-12-13`) also touches `STATE.md` and `HANDOFF.md`, so merging one PR first will require a quick refresh on the other before merging.
+- **Next step:** Human Owner reviews and merges PR `#4` into `main`.

@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+REPO_ROOT = Path(__file__).resolve().parent.parent
 PREDICT_TIMEOUT_SEC = int(os.environ.get("HF_PREDICT_TIMEOUT", "420"))
 
 DEFAULT_SPACES = [
@@ -99,6 +100,20 @@ def _rel(path: str) -> str:
     return str(path).replace("\\", "/")
 
 
+def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
+    """Resolve caminho relativo primeiro na pasta do projeto e depois na raiz do repositório (compilados/biblioteca)."""
+    if not rel:
+        return None
+    norm = _rel(rel)
+    local = (project_dir / norm).resolve()
+    if local.exists():
+        return local
+    shared = (REPO_ROOT / norm).resolve()
+    if shared.exists():
+        return shared
+    return local
+
+
 def select_animated_indices(scenes: list[dict[str, Any]], max_clips: int = 0) -> set[int]:
     """Define quais cenas (índices 0-based) devem ser animadas no ZeroGPU.
     - Se alguma cena declarar 'animate' (bool), respeita explicitamente animate=False e anima as demais (até max_clips se > 0).
@@ -138,14 +153,16 @@ def animate_project(
         if (idx - 1) not in selected:
             print(f"[info] Cena {idx}: mantida com Ken Burns (animate=false ou fora do limite --max-clips).")
             continue
-        if scene.get("video") and (project_dir / _rel(scene["video"])).exists():
+        existing_vid = resolve_asset(project_dir, scene.get("video"))
+        if existing_vid and existing_vid.exists():
             animated_count += 1
             continue
         img_rel = scene.get("image")
         if not img_rel:
             continue
-        img_path = (project_dir / _rel(img_rel)).resolve()
-        if not img_path.exists():
+        img_path = resolve_asset(project_dir, img_rel)
+        if not img_path or not img_path.exists():
+            print(f"[aviso] Cena {idx}: imagem não encontrada ({img_rel}); pulando animação.", file=sys.stderr)
             continue
 
         out_clip = clips_dir / f"cena_{idx:02d}.mp4"

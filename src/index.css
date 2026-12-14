@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@keyframes kb-zoom-in {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes kb-zoom-out {
+  0% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes kb-pan-right {
+  0% {
+    transform: scale(1.1) translateX(-3%);
+  }
+  100% {
+    transform: scale(1.1) translateX(3%);
+  }
+}
+
+@keyframes kb-pan-left {
+  0% {
+    transform: scale(1.1) translateX(3%);
+  }
+  100% {
+    transform: scale(1.1) translateX(-3%);
+  }
+}
+
+.kb-zoom-in {
+  animation: kb-zoom-in 7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.kb-zoom-out {
+  animation: kb-zoom-out 7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.kb-pan-right {
+  animation: kb-pan-right 7s ease-in-out forwards;
+}
+
+.kb-pan-left {
+  animation: kb-pan-left 7s ease-in-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-zoom-in,
+  .kb-zoom-out,
+  .kb-pan-right,
+  .kb-pan-left {
+    animation: none;
+  }
+}

@@ -1,0 +1,214 @@
+Eu editei esses 60 vídeos usando IA, os cortes, as animações, narração, tudo, sem abrir um editor de vídeos.
+E hoje você vai aprender a fazer o mesmo utilizando o Google AntiGravity.
+E não, não precisa saber editar, e o melhor, vou te ensinar como pegar o AntiGravity de graça.
+Esse estilo de vídeo se chama Motion Graphics, ele é perfeito para aulas, anúncios, vídeos no YouTube e faz aumentar muito as visualizações.
+Todos os materiais estão de graça aqui, sem curso pago, sem nada.
+Primeiro passo, por que a gente vai utilizar o AntiGravity e não o Cloud ou o Chart GPT?
+Pessoal, o AntiGravity é a mesma coisa do que o Cloud Code.
+Inclusive, eles lançaram um modelo chamado Neon, que ele chega a ser mais inteligente e muito mais barato do que o Opus 5.5.
+Próximo passo, como obter o AntiGravity de graça?
+Pessoal, deixa um documento aqui na descrição, é um dox, e você vai abrir na tela e você vai seguir todo esse passo a passo.
+Primeiro você vai clicar nesse link aqui e você vai parar nesse site.
+Clicando aqui abaixo, você vai perceber que eles vão te oferecer já o Google AI Plus por zero reais por mês.
+Então basta clicar aqui em Aproveitar Oferta, só que se não funcionar, você vai voltar aqui no documento e seguir esse tutorial.
+Você vai entrar aqui nesse Google Cloud, vai clicar aqui e vai clicar em Autorizar.
+E pronto, basta seguir todo o passo a passo e você vai ter a sua oferta ativa.
+Terceiro passo, vamos instalar o AntiGravity no seu computador.
+Você vai entrar aqui no anti-gravity.google barra download, e aí é só clicar em baixar e pronto.
+Mas não se esqueça de logar com a sua conta do Google que você assinou o plano e pronto, tá tudo feito.
+Próximo passo, vamos entender o AntiGravity passo a passo.
+Agora que você logou no Google AntiGravity, sua interface vai se parecer com essa.
+Aí que em New Conversation, a gente abre um novo chat e clicando aqui, você consegue já ver todos os modelos novos que a Google lançou.
+Tem o Neon, como eu disse pra você, ele é muito bom, ele é praticamente o Oppo 5.5.
+Sinceramente, eu recomendo você utilizar apenas o Neon.
+E tem o Hydrogen, que é um modelo que se assemelha ao Sonet do Cloud, ou seja, ele é muito inteligente também.
+Aliás, eu produzi dois vídeos incríveis apenas com ele.
+E ele está disponível no plano gratuito também.
+É muito inteligente, muito bom, como você pode ver esses dois vídeos aqui.
+E pessoal, clicando aqui nessa nova aba plugins, você consegue adicionar várias coisas, como seu Gmail.
+Ou seja, você consegue fazer IA, ficar lendo seus emails, criar planilhas, trabalhar no seu Google Drive e até instalar skills da comunidade.
+Por exemplo, eu criei essa aqui, estilo Rick Clips, que produz esse tipo de vídeo aqui.
+Outra parte importante, pessoal, aqui em configurações, nós vamos entrar aqui em modelos.
+Você vai perceber que tem essa parte aqui, configurações de orquestrador.
+O que significa o orquestrador?
+Vai ser ele quem vai planejar o trabalho pra outro modelo menos inteligente conseguir aplicar.
+Isso acaba consequentemente economizando mais tokens, ou seja, você consegue utilizar por mais tempo.
+Próximo passo, bora criar nosso primeiro projeto de vídeo.
+Clica aqui em New Conversation, vamos criar um projeto local, ou seja, um projeto no seu computador.
+Pra IA nunca esquecer do que você estava fazendo, assim você não vai precisar explicar tudo de novo.
+Então vamos clicar aqui, New Project.
+Vamos adicionar uma pasta ao seu computador e vamos criar aqui o nome do nosso projeto.
+Então vai ser projeto 60 vídeos.
+Pronto, criamos, agora é só apertar em next e pronto, pessoal.
+Tem um ponto importante, se você clicar aqui nesse escudo, você vai perceber que é o local das permissões.
+E aqui, se você deixar em Request Review, a IA vai ficar te perguntando toda vez, pode aprovar? Pode aprovar?
+E isso acaba enchendo um pouco do saco, né?
+Eu gosto de deixar aqui em modo turbo, então deixa ela acessar tudo, pessoal.
+Assim ela não vai parar no meio do caminho por causa de uma permissão minha.
+Mas se você está apenas começando, pode deixar nessa aqui, automático.
+Próximo passo, agora a gente precisa ensinar o Antigravity a fazer uma boa edição.
+E pra isso, precisamos de referências.
+E dois sites que eu recomendo, é o Pinterest e o próprio YouTube.
+Vamos começar pelo Pinterest.
+Aqui no Pinterest, pessoal, você vai pesquisar Promotion Graphics.
+Agora é só você selecionar o estilo de edição que você gostaria que o Antigravity soubesse.
+Então, você vai copiar todos esses links, clica aqui em compartilhar, copiar link e vai colando aqui no chat.
+Depois que você selecionar todos os vídeos, você vai falar pra ele criar uma pasta dentro do seu projeto, 60 vídeos, chamada referência.
+E você vai mandar o seguinte prompt.
+Eu quero que você analise esses três vídeos frame a frame.
+Pra observar os movimentos, as cores, os detalhes artísticos, texturas, backgrounds, estilo de legendas.
+E separe todo esse conhecimento que você vai absorver em Specs.
+Pra quem não sabe, Specs é um pequeno arquivo pra especificações que a gente vai utilizar na hora de aplicar.
+Tá bom, pessoal?
+Mas voltando, clica em enter, manda pra ele.
+Depois que ele mandou, ele vai trabalhar, vai demorar um tempinho pra analisar frame a frame.
+Então, ele não vai voltar com o vídeo pronto.
+Ele só vai voltar com o seu projeto montado.
+Mas não adianta você pedir pra ele fazer um vídeo porque vai sair todo errado.
+O que você precisa falar agora pra ele é pra ele transformar tudo isso em um plugin e entender cada etapa do processo pra ele conseguir aplicar.
+Manda tudo isso que eu falei pra ele e pronto.
+Você vai ter um plugin parecido com aquele lá que eu te mostrei, estilo Reclips ou o nome do seu plugin.
+Beleza, agora ele já criou o plugin.
+Mas não basta você mandar ele criar o vídeo ainda, porque senão ainda vai sair errado.
+Sim, o que a gente precisa fazer é agora, nesse próximo passo, mandar ele recriar um dos vídeos que você selecionou.
+Porque se ele conseguir recriar de forma idêntica, seguindo cada parte, cada detalhe, significa que ele de fato aprendeu.
+Tá bom, mas e as imagens, as vozes?
+Como que a gente vai criar?
+Pessoal, o Antigraft é da Google e a Google é dono do Nano Banana, que é um dos melhores modelos de imagem que existem.
+Fora os outros modelos de vozes que eles também possuem.
+Então, é só você pedir pra ele gerar os assets.
+Assets são os componentes que vão fazer essa edição acontecer.
+Então, fala pra ele gerar tudo isso.
+Assets, voz, imagens, tudo que ele vai gerar.
+Ah, e se você não quiser ficar gastando muito token de imagem, fala pra ele entrar nesse site aqui.
+Archive.org.
+É como se fosse um mega banco de dados com várias imagens infinitas que você pode utilizar ali na sua edição.
+E qualquer vídeo que ele precisar, fala pra ele buscar lá também que ele vai conseguir encontrá-lo.
+Agora que você já sabe sobre os assets, as vozes, as gerações, pode mandar ele recriar aquele primeiro vídeo referência.
+Agora é só dar enter.
+Pessoal, quando ele estiver perto de finalizar, você vai ver que vai abrir essa aba aqui.
+Se não abrir, é só você clicar aqui que ela vai aparecer, tá bom?
+Clica aqui em files, e em files são a pasta do seu projeto.
+Se a gente clicar aqui, você vai ver que ele já estruturou todo o projeto.
+Eu não criei nenhuma dessas pastas.
+Você vê aqui a pasta chamada assets.
+Agora é só a gente clicar em qualquer uma aqui, sei lá, generate.
+Ou seja, foi ele que gerou.
+Você vai ver que ele criou essas imagens aqui, com o Nano Banana.
+Ele mesmo criou essas imagens.
+Se a gente voltar aqui, a gente consegue ver mais imagens geradas.
+E mais imagens buscadas de lá daquele site, o Archive.org, tá bom?
+Que está com o nome de Archive, que são arquivos.
+Ou seja, ele já criou toda uma biblioteca pra ele conseguir utilizar.
+E o mais legal disso é que se você continuar trabalhando nesse projeto,
+você não precisa fazer ele buscar essas imagens ou gerar novamente essas imagens.
+Isso tudo fica guardado dentro de uma biblioteca que você pode reutilizar,
+barateando mais ainda o processo.
+Pronto, pessoal.
+Um dos resultados finais ficou assim.
+Tem alguns problemas aqui.
+Ele não conseguiu recriar 100%.
+E se ele não conseguiu recriar 100%, isso é normal.
+A IA, ela vai cometer erros, ela não vai conseguir te entregar um projeto de primeira 100%.
+Basta você tirar print, copiar esses erros e mandar pra ela.
+Antigravity, eu quero que você corrija exatamente aqui, no segundo 5,
+esse erro que você cometeu nas mãos.
+Tente regenerar essas mãos e evite de cometer esses erros novamente.
+Então, coloque isso como uma regra interna.
+E pronto, pessoal, agora é só esperar ele terminar.
+Mas tem uma coisa importante, que se você não subir disso, você vai ficar pra trás, tá bom?
+Se a gente voltar aqui no chat, você vai perceber que tem alguns comandos interessantes que você pode explorar.
+Tem um arroba. O que significa esse arroba?
+Você pode mencionar tanto uma skill, que é aquela que nós mencionamos, ou o seu Google Drive.
+Caso você tenha arquivos lá no seu Google Drive, você consegue puxar direto de lá.
+Ou até mesmo uma pasta específica do seu computador.
+Então, se você quiser que o Antigravity vá até tal local específico,
+basta dar arroba, o nome da pasta, que ele vai diretamente naquela pasta e não vai ficar procurando.
+Agora, se você quiser uma ação, basta você dar barra, barra browser, por exemplo,
+e falar pra ele buscar por YouTube.
+Pronto, ele vai entrar no seu navegador e vai pesquisar por YouTube.
+Ou se você apertar barra, learn,
+significa que ele vai aprender todo esse processo que você tá fazendo aqui pra criação desse vídeo,
+pra que ele consiga executar mais vezes.
+Ou seja, ele vai guardar todo o tipo de conhecimento que ele obtive com esse projeto.
+Pronto, pessoal. E olha só, ele abriu YouTube aqui no próprio navegador interno dele.
+Eu acho que eu nem cheguei a mencionar, né?
+Mas sim, o Antigravity tem um navegador interno que ele consegue navegar
+pra que facilite a interação.
+E pronto, pessoal, ele terminou de recriar uma das edições que eu pedi pra ele refazer.
+E aqui tá o resultado.
+Eu quero que vocês adivinhem qual que é a copiada e qual que é a original.
+Vamos lá?
+Ok, dá pra perceber aqui que essa daqui é a original e essa daqui é a copiada,
+mas vamos ser sinceros, a diferença é muito pouca.
+E eu não fiz apenas um teste, eu fiz mais outro, né?
+Como você pode ver aqui, tá vendo?
+Beleza, agora que ele já conseguiu replicar da forma correta,
+a gente só precisa ter uma ideia de roteiro viral pra que ele viralize.
+Não, você não precisa ter ideia nenhuma, tá bom?
+A única coisa que você precisa é de um vídeo que já tá viralizando.
+Então, vamos entrar no Instagram, pega o primeiro vídeo de qualquer assunto,
+vamos escolher esse daqui.
+O que nós vamos fazer aqui não é copiar esse vídeo,
+mas sim trocar o ângulo dele e transformar essa ideia de vídeo
+em três ideias ao mesmo tempo.
+É isso que aumenta a frequência no nosso perfil.
+Então vamos lá, baixa esse vídeo, manda pro AntiGravity,
+fala pra ele criar três roteiros com três ângulos diferentes.
+Pronto, temos o roteiro.
+Ah, e pode ser no mesmo chat, tá bom, que você tava utilizando.
+Agora é só pra ele fazer um plano com time, falas, motion e legendas
+pra esses três roteiros.
+Ele vai te mandar uma grade nesse estilo, com o tempo certinho de cada fala,
+o que vai aparecer em cada fala e como isso vai acontecer.
+Beleza, depois que ele fez isso, fala pra ele gerar todos os assets primeiro.
+Ou seja, ele vai gerar a imagem, a voz, as texturas,
+tudo que vai compor o vídeo, mas não o vídeo final.
+Depois que ele finalizar, agora sim a gente pode falar pra ele começar
+a criar o vídeo baseado nos aprendizados anteriores.
+Pronto, pessoal, agora é só mandar e ele vai te devolver três vídeos inteiros.
+Se esses vídeos vier num resultado agradável pra você,
+fala pra ele salvar tudo isso no plugin e manter atualizado.
+Se não, você precisa corrigir cada ponto que você quer,
+fazer ele registrar tudo isso na skill.
+É importante, pessoal, você corrigir a IA,
+que se você achar que você vai ter um vídeo perfeito no primeiro comando,
+você tá errado, isso não existe.
+O que existe é corrigir a IA sempre que você pode.
+E outro ponto importante,
+toma cuidado pra não ficar fazendo edição genérica.
+Tudo isso que eu tô te passando aqui é aprendizado baseado naquilo que funciona.
+Você não fica comprando skill de 50, 60 reais por aí
+com gente que não entende de processo de edição.
+O que você precisa fazer é criar suas próprias skills
+e parar de gastar dinheiro com skill dos outros.
+Com o dinheiro dessas skills porcarias que andam te oferecendo,
+você pega mais um plano do Cloud ou do Antigravity.
+Então, por favor, pare de comprar essas skills inúteis,
+construa as suas próprias.
+E todo esse vídeo aqui, eu até posso disponibilizar skill pra você.
+Para pra pensar, eu te ensinei o processo inteiro,
+do começo ao fim.
+Não é mais fácil você aplicar aí, na sua casa, pra você obter o seu resultado
+e conseguir manipular ele da maneira que você quer, da maneira que te agrada?
+Exatamente.
+E é por isso que esse vídeo tá grátis pra você.
+Sem te oferecer nenhum curso pago, fala de lançamento nenhum.
+É um negócio que eu te peço, é pra você se inscrever no canal.
+E aqui eu vou te entregar o ouro.
+Tá bom, meus amigos?
+Seguinte, o Antigravity, ele tá absurdo.
+Na minha opinião, 2027 vai ser um ano cheio de novidades.
+E eu tô muito ansioso por isso.
+Em breve nós teremos os novos modelos da Antrop,
+que eu tenho certeza que vai superar mais ainda os atuais que nós temos aqui, como o Neon.
+Parece que a Google andou espionando o Oppo 5.5 e conseguiu replicar, só que mais barato.
+Parece que ela descobriu o segredo da receita.
+Porque o Oppo 5.5 tá bem carinho, por mais que ele ainda entregue um resultado bom.
+Mas ele já não compensa mais como antigamente.
+Temos os modelos aí novos, né, que tão chegando.
+Se inscreve no canal aqui, ó, deixa o like.
+Confira os links aqui abaixo.
+Inclusive nós temos uma comunidade onde você pode aprender a edição de vídeo.
+Você entra se você quiser, não quero te obrigar a nada.
+É isso, te vejo até a próxima, valeu!
