@@ -142,6 +142,8 @@ def resolve_bgm(project_dir: Path, rel: str | None) -> Path | None:
     shared = (REPO_ROOT / norm).resolve()
     if shared.exists():
         return shared
+    if norm.startswith(("assets/bgm/", "assets/sfx/", "assets/library/")):
+        return shared
     return local
 
 
@@ -164,6 +166,9 @@ def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | 
     bgm = resolve_bgm(project_dir, data.get("bgm"))
     if bgm is not None and not bgm.exists():
         missing.append(f"bgm não encontrado -> {bgm}")
+    sfx = resolve_bgm(project_dir, data.get("transition_sfx"))
+    if sfx is not None and not sfx.exists():
+        missing.append(f"transition_sfx não encontrado -> {sfx}")
     return missing
 
 
@@ -678,8 +683,8 @@ def render_project(
             vid_path = resolve_asset(project_dir, scene.get("video"))
             clip_path = tmp_dir / f"scene_{idx:02d}.mp4"
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
-            # Quando xfade está ativo, estende os clipes não finais pelo tempo de sobreposição para manter sincronia exata
-            clip_dur = dur + (transition_dur if (transition != "none" and idx < total_scenes) else 0.0)
+            # Quando xfade está ativo, estende os clipes pelo tempo de sobreposição para que a cena final não seja cortada por -shortest
+            clip_dur = dur + (transition_dur if (transition != "none" and total_scenes > 1) else 0.0)
             render_scene_clip(img_path, vid_path, clip_dur, motion, bg, clip_path, aspect=aspect)
 
             video_clips.append(clip_path)
