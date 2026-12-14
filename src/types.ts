@@ -134,3 +134,105 @@ export interface SkillDoc {
   filePath: string;
   content: string;
 }
+
+export interface ReferenceVideo {
+  id: string;
+  title: string;
+  channel: string;
+  channel_url: string;
+  url: string;
+  views: number;
+  views_label: string;
+  published_at: string;
+  duration: string;
+  thumbnail: string;
+  thumbnailUrl: string | null;
+  hook_pattern: string;
+}
+
+export interface ReferenceTrack {
+  id: string;
+  name: string;
+  aspect: AspectRatio | string;
+  visual_style: string;
+  caption_preset: string;
+  caption_style: string;
+  transition: string;
+  target_duration: string;
+  spec_path: string;
+  specMarkdown: string;
+  videos: ReferenceVideo[];
+}
+
+export interface ReferencesPayload {
+  updatedAt: string;
+  processDocPath: string;
+  processMarkdown: string;
+  tracks: ReferenceTrack[];
+}
+
+export type AssetStyle = 'roblox' | 'papercraft' | 'bgm' | 'sfx' | 'archive' | 'shared';
+export type AssetKind = 'image' | 'audio' | 'video';
+
+export interface AssetLibraryItem {
+  path: string;
+  source: string;
+  style: AssetStyle;
+  kind: AssetKind;
+  bytes: number;
+  tags: string[];
+  description: string;
+  publicUrl: string | null;
+}
+
+export interface AssetLibraryPayload {
+  total: number;
+  items: AssetLibraryItem[];
+  countsByStyle: Record<string, number>;
+  bgmFiles: AssetLibraryItem[];
+  sfxFiles: AssetLibraryItem[];
+}
+
+export interface ArchiveSearchItem {
+  identifier: string;
+  title: string;
+  mediatype: string;
+  year?: string | number | null;
+  licenseurl?: string | null;
+  details_url: string;
+  thumb_url: string;
+}
+
+export interface GeneratedAngleScene extends SceneItem {
+  estimatedSeconds: number;
+}
+
+export interface GeneratedAnglePlan {
+  angleNumber: number;
+  angleName: string;
+  angleStrategy: string;
+  slug: string;
+  title: string;
+  category: 'roblox' | 'curiosidade' | 'longo';
+  aspect: AspectRatio;
+  visualStyle: string;
+  hookType: string;
+  bgm: string;
+  transition: string;
+  transitionDuration: number;
+  transitionSfx: string;
+  captionStyle: 'word_highlight' | 'static';
+  captionPreset: string;
+  estimatedDurationSec: number;
+  scenes: GeneratedAngleScene[];
+  decisionsMarkdown: string;
+}
+
+export interface GenerateAnglesResponse {
+  trackId: string;
+  trackName: string;
+  sourceVideo: ReferenceVideo;
+  angles: GeneratedAnglePlan[];
+}
+
+

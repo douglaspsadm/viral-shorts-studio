@@ -1,0 +1,67 @@
+# Processo de Referência — Viral Shorts Studio
+
+Este diretório centraliza o **Processo Oficial de Referência** do canal (adaptado do fluxo frame-a-frame → `Specs` → Benchmark → Multiplicação `1 → 3` → QA Visual) para os 3 pilares editoriais:
+
+1. **`references/roblox-shorts/`** — Shorts `9:16` de Histórias Roblox (*3D Blocky*, 40–52 s, 6 cenas)
+2. **`references/roblox-longos/`** — Vídeos Longos `16:9` de Histórias Roblox (compilados e histórias estendidas de 8–20+ min)
+3. **`references/curiosidades-shorts/`** — Shorts `9:16` de Curiosidades Reais (*Papercraft Pop-Up*, 40–50 s, 6 cenas)
+
+---
+
+## Fluxo Operacional em 6 Etapas
+
+### Etapa 1 — Coleta de Referências Reais (sem chute)
+- **Shorts (`9:16`):**
+  ```bash
+  python3 scripts/research_shorts.py --query "nesse mundo historia roblox" --days 30 --json
+  python3 scripts/research_shorts.py --query "curiosidades incriveis do mundo" --days 30 --json
+  ```
+- **Vídeos Longos (`16:9`):** coletar 3 vídeos recentes de canais líderes (com duração `>= 10 min` e alta retenção de título/capítulos) e registrar em `references/<trilha>/spec.md` + `references/catalog.json`.
+
+### Etapa 2 — Extração de Metadados, Keyframes e `Spec`
+Sempre que tiver a URL ou o `.mp4` local da referência, gere a especificação reutilizável:
+```bash
+python3 scripts/analyze_video.py \
+  --url "<URL_DA_REFERENCIA>" \
+  --extract-frames references/<trilha>/frames \
+  --every-sec 3 \
+  --write-spec references/<trilha>/spec.md
+```
+O que a `spec.md` obrigatoriamente registra:
+- Fórmula da premissa e gancho dos primeiros `0–3s`;
+- Mapa de batidas e cadência média de corte;
+- Direção visual fechada por nicho (**Roblox = 3D blocky**; **Curiosidade = Papercraft Pop-Up**);
+- Preset exato de legenda (`caption_style: "word_highlight"` + `caption_preset`) e transição (`transition: "smoothleft" | "fade"`).
+
+### Etapa 3 — Teste de Replicação (Benchmark antes da escala)
+Antes de multiplicar um estilo novo em lote:
+1. Produza **1 projeto piloto** seguindo fielmente a `spec.md` da trilha.
+2. Renderize localmente com `--strict`:
+   ```bash
+   python3 scripts/render_short.py --project projects/<slug>/project.json --output renders/<slug>.mp4 --strict
+   ```
+3. Inspecione `renders/<slug>.contact_sheet.jpg` e o `.mp4` comparando ritmo, enquadramento e legenda contra a referência. Só libere escala quando o piloto atingir o padrão esperado.
+
+### Etapa 4 — Multiplicação `1 Referência → 3 Ângulos Originais`
+A partir da mecânica validada (nunca copiando texto ou personagens):
+- **Ângulo 1 (Consequência primeiro):** abre direto na cena da punição ou virada visual em `0–2s`.
+- **Ângulo 2 (Regra impossível / Contradição):** apresenta a lei absurda do mundo ou o fato geográfico que parece mentira.
+- **Ângulo 3 (Escolha / Ponto de vista invertido):** coloca o espectador na pele de quem precisa quebrar ou usar a regra.
+
+### Etapa 5 — Pré-geração de Assets + Biblioteca Reutilizável
+Antes de renderizar o lote:
+1. Verifique o que já pode ser reaproveitado:
+   ```bash
+   python3 scripts/asset_library.py index
+   python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|papercraft>
+   ```
+2. Para texturas/mapas históricos gratuitos sem gastar cota:
+   ```bash
+   python3 scripts/asset_library.py search-archive --query "<termo em ingles>" --media image --limit 8
+   ```
+3. Gere em lote apenas as cenas ausentes via `scripts/generate_images.py` (teto de 12 imagens novas/dia).
+
+### Etapa 6 — QA Visual e Registro de Lições Aprendidas
+1. Revise cada cena em `renders/<slug>.contact_sheet.jpg` (enquadramento, ausência de texto indesejado, estética fiel ao nicho).
+2. Se detectar qualquer erro, regenere apenas a cena afetada e registre a regra preventiva em `.agents/rules/learned-fixes.md`.
+3. Só então mude `"status": "ready"`, commite apenas `projects/<slug>/` e dispare o workflow de publicação.

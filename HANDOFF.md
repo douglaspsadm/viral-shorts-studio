@@ -1,22 +1,20 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Studio web interface booted on port 3000 (Express + Vite + React) and all 3 pipeline improvement blocks (bug fixes, Motion Graphics render upgrade, and reference-spec / reusable asset library / learned-fixes workflow) implemented and verified.
+- **Current state / stage:** Studio system, shared free audio pack, reference workflow, and Antigravity token-efficiency optimizations are all complete and verified.
 - **Completed (with evidence):**
-  - Fixed Cloudflare HTTP 400 (`3030`) safety retry in `scripts/generate_images.py` via `build_safe_retry_prompt()` so `roblox-*` projects never get `paper craft` injected, plus `REPO_ROOT` shared-asset detection.
-  - Fixed `scripts/animate_scenes.py` to use `resolve_asset()` with `REPO_ROOT` fallback so compiled (`longo-*`) and shared-asset projects animate reliably.
-  - Upgraded `scripts/render_short.py` with word-by-word highlight `.ass` subtitles (`caption_style: "word_highlight"`), niche caption presets (`roblox`, `papercraft`, `vox`), synchronized `xfade` transitions, optional `transition_sfx`, automatic `.contact_sheet.jpg` visual QA output, and strict editorial checks (`validate_editorial_rules`).
-  - Upgraded `scripts/analyze_video.py` with URL keyframe extraction, color palette sampling, and `--write-spec` (`spec.md` + `spec.json`).
-  - Added `scripts/asset_library.py` (`index`, `search-local`, `search-archive` for public-domain Internet Archive media) and `assets/library/README.md`.
-  - Created `.agents/rules/learned-fixes.md` and updated `.agents/agents/produtor-shorts-autonomo.md` and `.agents/skills/analyze-viral-video/SKILL.md` with the 1-reference-to-3-angles workflow and contact-sheet visual QA loop.
-  - Added local web studio (`server.ts`, `src/*`, `package.json`) serving all projects on port 3000.
-- **In progress:** Final verification via `node --test tests/validate.test.mjs`, `node scripts/governance/check-all.mjs`, `compile_applet`, and `lint_applet`.
-- **Blockers & awaiting approval:** None. Any merge to `main` remains Human Owner approval (N3).
-- **Decisions taken (and rationale):** Enforced editorial strict rules (`Roblox` in narration, `papercraft` in `roblox-*`) as hard errors for unpublished projects and warnings for already-published legacy projects (`upload.json` present) so historical CI tests stay green while preventing any new regressions.
-- **Skills used in this session:** `analyze-viral-video`, `local-shorts-render`, `shot-plan`.
-- **Files touched:** `scripts/generate_images.py`, `scripts/animate_scenes.py`, `scripts/render_short.py`, `scripts/analyze_video.py`, `scripts/asset_library.py`, `assets/library/README.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/analyze-viral-video/SKILL.md`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`, `server.ts`, `src/*`, `package.json`.
+  - Rewrote `AGENTS.md` to be concise and synchronized with the full pipeline (`references/`, `assets/bgm/`, `assets/sfx/`, `assets/library/`, `learned-fixes.md`, `word_highlight`, `.contact_sheet.jpg`, `1→3` angles, and Antigravity token rules).
+  - Created `.geminiignore` to block Antigravity from scanning `_arquivo/`, `node_modules/`, `renders/`, `projects/*/assets/`, and binary media, cutting context noise drastically.
+  - Created `.agents/rules/token-efficiency.md` codifying the 5 Antigravity token-saving adjustments (scoped `@file` reads, compact `STATE.md`/`HANDOFF.md` restarts, lazy Skill loading, modular turns, and disabling idle MCPs/background agents).
+  - Fixed `.gitignore` so shared `assets/bgm/**/*.mp3`, `assets/sfx/**/*.mp3`, and `assets/library/**/*.{mp3,wav}` are tracked by Git and available in GitHub Actions.
+  - Updated `.agents/agents/produtor-shorts-autonomo.md` with exact shared audio paths, `references/catalog.json` integration, and context-economy guardrails, and compacted `STATE.md` (~2.4 KB lean Session State).
+- **In progress:** None (ready for Git commit/push).
+- **Blockers & awaiting approval:** None. Merging to `main` or deleting Skills remains Human Owner approval (N3).
+- **Decisions taken (and rationale):** Kept `STATE.md` under 35 lines and `AGENTS.md` concise so every new Antigravity session pays minimal base-prompt token overhead while retaining all strict channel rules and ORBITA governance compliance.
+- **Skills used in this session:** `none` (direct governance, documentation, and ignore-file updates covered by `AGENTS.md`).
+- **Files touched:** `AGENTS.md`, `.geminiignore`, `.gitignore`, `.agents/rules/token-efficiency.md`, `.agents/agents/produtor-shorts-autonomo.md`, `STATE.md`, `HANDOFF.md`, `tests/validate.test.mjs`.
 - **Resume commands:**
-  - `node scripts/governance/check-all.mjs`
   - `node --test tests/validate.test.mjs`
+  - `node scripts/governance/check-handoff.mjs && node scripts/governance/check-skills-governance.mjs`
   - `npm run lint && npm run build`
-- **Open risks:** Installing `Pillow` is optional in local environments; `render_short.py` and `analyze_video.py` include safe fallbacks when Pillow is absent.
-- **Next step:** Run `python3 scripts/asset_library.py index` locally if needed and start producing next Shorts with `caption_style: "word_highlight"` and visual QA via `.contact_sheet.jpg`.
+- **Open risks:** None; remember in Google Antigravity UI settings to keep unused MCP servers and background agents disabled.
+- **Next step:** Commit and push changes to GitHub, then start producing new Shorts/Longs using `references/` + `assets/bgm/` + `assets/sfx/`.

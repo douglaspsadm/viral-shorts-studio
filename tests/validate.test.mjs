@@ -402,5 +402,85 @@ with tempfile.TemporaryDirectory() as tmp:
   assert.equal(res.archive_url, 'https://archive.org/details/vintage-map-1900');
 });
 
+test('processo de referência (references/) possui 3 trilhas x 3 vídeos com specs e thumbnails locais', () => {
+  const readmePath = path.join(ROOT, 'references', 'README.md');
+  const catalogPath = path.join(ROOT, 'references', 'catalog.json');
+  assert.ok(fs.existsSync(readmePath), 'Falta references/README.md');
+  assert.ok(fs.existsSync(catalogPath), 'Falta references/catalog.json');
+
+  const catalog = JSON.parse(readText(catalogPath));
+  assert.ok(Array.isArray(catalog.tracks), 'catalog.tracks deve ser um array');
+  assert.deepEqual(
+    catalog.tracks.map((t) => t.id),
+    ['roblox-shorts', 'roblox-longos', 'curiosidades-shorts'],
+  );
+
+  const seenChannels = new Set();
+  for (const track of catalog.tracks) {
+    assert.ok(fs.existsSync(path.join(ROOT, track.spec_path)), `Falta spec em ${track.spec_path}`);
+    assert.equal(track.videos.length, 3, `Trilha ${track.id} deve ter exatamente 3 vídeos`);
+    for (const video of track.videos) {
+      assert.ok(video.id && video.url && video.title && video.channel, `Metadados incompletos em ${track.id}`);
+      assert.ok(fs.existsSync(path.join(ROOT, video.thumbnail)), `Falta thumbnail ${video.thumbnail}`);
+      assert.equal(seenChannels.has(video.channel), false, `Canal duplicado nas referências: ${video.channel}`);
+      seenChannels.add(video.channel);
+    }
+  }
+});
+
+test('pacote gratuito de áudio compartilhado (SFX e BGM) e catálogo da biblioteca estão íntegros', () => {
+  const expectedSfx = [
+    'assets/sfx/whoosh_suave.mp3',
+    'assets/sfx/impacto_seco.mp3',
+    'assets/sfx/pop_virada.mp3',
+    'assets/sfx/riser_tensao.mp3',
+  ];
+  const expectedBgm = [
+    'assets/bgm/roblox_tensao_loop.mp3',
+    'assets/bgm/curiosidade_papercraft_loop.mp3',
+    'assets/bgm/especial_longo_ambiente.mp3',
+  ];
+
+  for (const rel of expectedSfx) {
+    const full = path.join(ROOT, rel);
+    assert.ok(fs.existsSync(full), `Falta SFX compartilhado: ${rel}`);
+    assert.ok(fs.statSync(full).size > 2000, `Arquivo SFX muito pequeno: ${rel}`);
+  }
+  for (const rel of expectedBgm) {
+    const full = path.join(ROOT, rel);
+    assert.ok(fs.existsSync(full), `Falta BGM compartilhada: ${rel}`);
+    assert.ok(fs.statSync(full).size > 50000, `Arquivo BGM muito pequeno: ${rel}`);
+  }
+
+  const catalogPath = path.join(ROOT, 'assets', 'library', 'catalog.json');
+  assert.ok(fs.existsSync(catalogPath), 'Falta assets/library/catalog.json');
+  const catalog = JSON.parse(readText(catalogPath));
+  const bgmIndexed = catalog.items.filter((i) => i.style === 'bgm');
+  const sfxIndexed = catalog.items.filter((i) => i.style === 'sfx');
+  assert.ok(bgmIndexed.length >= 3, 'Catalogo deve indexar ao menos 3 trilhas BGM como style=bgm');
+  assert.ok(sfxIndexed.length >= 4, 'Catalogo deve indexar ao menos 4 efeitos SFX como style=sfx');
+});
+
+test('configuração de economia de tokens (Antigravity) e exceções de áudio no .gitignore estão presentes', () => {
+  const geminiIgnorePath = path.join(ROOT, '.geminiignore');
+  assert.ok(fs.existsSync(geminiIgnorePath), 'Falta .geminiignore na raiz');
+  const gi = readText(geminiIgnorePath);
+  for (const entry of ['_arquivo/', 'node_modules/', 'renders/', 'projects/*/assets/']) {
+    assert.ok(gi.includes(entry), `.geminiignore deve ignorar ${entry}`);
+  }
+
+  assert.ok(
+    fs.existsSync(path.join(ROOT, '.agents', 'rules', 'token-efficiency.md')),
+    'Falta .agents/rules/token-efficiency.md',
+  );
+
+  const gitIgnore = readText(path.join(ROOT, '.gitignore'));
+  assert.ok(gitIgnore.includes('!assets/bgm/**/*.mp3'), '.gitignore deve permitir assets/bgm/**/*.mp3');
+  assert.ok(gitIgnore.includes('!assets/sfx/**/*.mp3'), '.gitignore deve permitir assets/sfx/**/*.mp3');
+});
+
+
+
+
 
 

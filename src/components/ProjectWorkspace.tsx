@@ -5,13 +5,15 @@ import {
   CheckCircle2,
   Copy,
   ExternalLink,
+  Images,
   Plus,
   Save,
   Trash2,
   XCircle,
 } from 'lucide-react';
-import type { MotionPreset, ProjectDetail, ProjectManifest, SceneItem } from '../types.ts';
+import type { AssetLibraryPayload, MotionPreset, ProjectDetail, ProjectManifest, SceneItem } from '../types.ts';
 import { VideoPreviewStage } from './VideoPreviewStage.tsx';
+import { VisualQaPanel } from './VisualQaPanel.tsx';
 import { categoryLabel, formatDateBrt, formatDuration, publishStateInfo } from '../lib/format.ts';
 
 interface ProjectWorkspaceProps {
@@ -20,7 +22,7 @@ interface ProjectWorkspaceProps {
   onUpdated: () => void;
 }
 
-type DetailTab = 'scenes' | 'metadata' | 'decisions' | 'validation';
+type DetailTab = 'scenes' | 'qa' | 'metadata' | 'decisions' | 'validation';
 
 const MOTION_OPTIONS: { value: MotionPreset; label: string }[] = [
   { value: 'zoom_in', label: 'Zoom In' },
@@ -42,6 +44,18 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
   const [saveNotice, setSaveNotice] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [copiedPayload, setCopiedPayload] = useState<string | null>(null);
+  const [assetLibrary, setAssetLibrary] = useState<AssetLibraryPayload | null>(null);
+  const [assetPickerOpen, setAssetPickerOpen] = useState(false);
+  const [assetPickerQuery, setAssetPickerQuery] = useState('');
+
+  useEffect(() => {
+    fetch('/api/assets/library')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: AssetLibraryPayload | null) => {
+        if (data) setAssetLibrary(data);
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -305,7 +319,8 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
             {(
               [
                 { id: 'scenes', label: 'Roteiro e Cenas' },
-                { id: 'metadata', label: 'YouTube e Metadados' },
+                { id: 'qa', label: 'QA Visual' },
+                { id: 'metadata', label: 'Motion, Áudio e YouTube' },
                 { id: 'decisions', label: 'Pesquisa e Decisões' },
                 {
                   id: 'validation',
@@ -373,7 +388,17 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">Arquivo de imagem / vídeo</label>
+                    <div className="flex items-center justify-between mb-1.5">
+                      <label className="text-xs font-semibold text-slate-700">Arquivo de imagem / vídeo</label>
+                      <button
+                        type="button"
+                        onClick={() => setAssetPickerOpen((v) => !v)}
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-rose-600 hover:text-rose-700 cursor-pointer"
+                      >
+                        <Images className="w-3 h-3" />
+                        {assetPickerOpen ? 'Fechar biblioteca' : 'Escolher da biblioteca'}
+                      </button>
+                    </div>
                     <input
                       type="text"
                       value={currentSceneDraft.image || currentSceneDraft.video || ''}
@@ -382,6 +407,62 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                     />
                   </div>
                 </div>
+
+                {assetPickerOpen && assetLibrary && (
+                  <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-lg space-y-3">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                      <p className="text-xs font-semibold text-slate-800">
+                        Reaproveitar imagem compatível ({project.category === 'roblox' ? 'Roblox 3D' : 'Papercraft / Archive'})
+                      </p>
+                      <input
+                        type="search"
+                        value={assetPickerQuery}
+                        onChange={(e) => setAssetPickerQuery(e.target.value)}
+                        placeholder="Filtrar por tema..."
+                        className="px-2.5 py-1 text-xs bg-white border border-slate-300 rounded-md text-slate-900 outline-none focus:border-rose-500"
+                      />
+                    </div>
+                    <div className="grid grid-cols-3 sm:grid-cols-4 gap-2 max-h-48 overflow-y-auto">
+                      {assetLibrary.items
+                        .filter((item) => {
+                          if (item.kind !== 'image' || !item.publicUrl) return false;
+                          if (project.category === 'roblox' && item.style === 'papercraft') return false;
+                          if (project.category === 'curiosidade' && item.style === 'roblox') return false;
+                          const q = assetPickerQuery.trim().toLowerCase();
+                          if (!q) return true;
+                          return (
+                            item.path.toLowerCase().includes(q) ||
+                            item.description.toLowerCase().includes(q) ||
+                            item.tags.some((t) => t.toLowerCase().includes(q))
+                          );
+                        })
+                        .slice(0, 24)
+                        .map((item) => (
+                          <button
+                            key={item.path}
+                            type="button"
+                            onClick={() => {
+                              updateScene(activeSceneIndex, { image: item.path });
+                              setAssetPickerOpen(false);
+                            }}
+                            title={item.path}
+                            className="group relative aspect-[16/10] rounded-md overflow-hidden border border-slate-200 hover:border-rose-500 cursor-pointer"
+                          >
+                            <img
+                              src={item.publicUrl || ''}
+                              alt={item.description}
+                              referrerPolicy="no-referrer"
+                              loading="lazy"
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                            />
+                            <div className="absolute inset-x-0 bottom-0 bg-black/70 px-1.5 py-0.5 text-[10px] font-mono text-white truncate">
+                              {item.path.split('/').pop()}
+                            </div>
+                          </button>
+                        ))}
+                    </div>
+                  </div>
+                )}
 
                 <div>
                   <div className="flex items-center justify-between mb-1.5">
@@ -454,6 +535,20 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                   />
                 </div>
               </div>
+            )}
+
+            {activeTab === 'qa' && (
+              <VisualQaPanel
+                slug={project.slug}
+                scenes={previewScenes}
+                errors={project.validation.errors}
+                warnings={project.validation.warnings}
+                visualRuleLabel={project.validation.visualRuleLabel}
+                onJumpToScene={(idx) => {
+                  setActiveSceneIndex(idx);
+                  setActiveTab('scenes');
+                }}
+              />
             )}
 
             {activeTab === 'metadata' && (
@@ -549,11 +644,102 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                     >
                       <option value="none">none (corte seco)</option>
                       <option value="smoothleft">smoothleft</option>
+                      <option value="smoothright">smoothright</option>
                       <option value="fade">fade</option>
                       <option value="dissolve">dissolve</option>
                       <option value="wipeleft">wipeleft</option>
+                      <option value="wiperight">wiperight</option>
                       <option value="circleopen">circleopen</option>
                     </select>
+                  </div>
+                </div>
+
+                {/* Audio & Transition Timing Controls */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-slate-100">
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                      Duração da transição (s)
+                    </label>
+                    <input
+                      type="number"
+                      step="0.02"
+                      min="0.1"
+                      max="0.8"
+                      value={draftManifest.transition_duration ?? 0.22}
+                      onChange={(e) =>
+                        updateManifest((prev) => ({
+                          ...prev,
+                          transition_duration: Number(e.target.value) || 0.22,
+                        }))
+                      }
+                      className="w-full px-3 py-2 text-sm font-mono tabular-nums border border-slate-300 rounded-lg text-slate-900 outline-none focus:border-rose-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">Trilha de fundo (BGM)</label>
+                    <select
+                      value={draftManifest.bgm || ''}
+                      onChange={(e) =>
+                        updateManifest((prev) => ({
+                          ...prev,
+                          bgm: e.target.value || undefined,
+                        }))
+                      }
+                      className="w-full px-3 py-2 text-xs font-mono border border-slate-300 rounded-lg text-slate-900 bg-white outline-none focus:border-rose-500"
+                    >
+                      <option value="">Sem BGM</option>
+                      {(assetLibrary?.bgmFiles || []).map((bgm) => (
+                        <option key={bgm.path} value={bgm.path}>
+                          {bgm.path.replace(/^assets\/bgm\//, '')}
+                        </option>
+                      ))}
+                      {draftManifest.bgm &&
+                        !(assetLibrary?.bgmFiles || []).some((b) => b.path === draftManifest.bgm) && (
+                          <option value={draftManifest.bgm}>{draftManifest.bgm}</option>
+                        )}
+                    </select>
+                    {draftManifest.bgm && draftManifest.bgm.startsWith('assets/') && (
+                      <audio
+                        controls
+                        preload="none"
+                        src={`/media/assets/${draftManifest.bgm.slice('assets/'.length)}`}
+                        className="w-full h-8 mt-2"
+                      />
+                    )}
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">SFX de transição</label>
+                    <select
+                      value={draftManifest.transition_sfx || ''}
+                      onChange={(e) =>
+                        updateManifest((prev) => ({
+                          ...prev,
+                          transition_sfx: e.target.value || undefined,
+                        }))
+                      }
+                      className="w-full px-3 py-2 text-xs font-mono border border-slate-300 rounded-lg text-slate-900 bg-white outline-none focus:border-rose-500"
+                    >
+                      <option value="">Sem SFX</option>
+                      {(assetLibrary?.sfxFiles || []).map((sfx) => (
+                        <option key={sfx.path} value={sfx.path}>
+                          {sfx.path.replace(/^assets\/sfx\//, '')}
+                        </option>
+                      ))}
+                      {draftManifest.transition_sfx &&
+                        !(assetLibrary?.sfxFiles || []).some((s) => s.path === draftManifest.transition_sfx) && (
+                          <option value={draftManifest.transition_sfx}>{draftManifest.transition_sfx}</option>
+                        )}
+                    </select>
+                    {draftManifest.transition_sfx && draftManifest.transition_sfx.startsWith('assets/') && (
+                      <audio
+                        controls
+                        preload="none"
+                        src={`/media/assets/${draftManifest.transition_sfx.slice('assets/'.length)}`}
+                        className="w-full h-8 mt-2"
+                      />
+                    )}
                   </div>
                 </div>
 

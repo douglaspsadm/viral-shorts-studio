@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
+  BookmarkCheck,
   BookOpen,
   CalendarClock,
   CheckSquare,
   Film,
   FolderKanban,
+  Images,
   Menu,
   Plus,
   Search,
@@ -15,10 +17,12 @@ import { ProjectWorkspace } from './components/ProjectWorkspace.tsx';
 import { ScheduleView } from './components/ScheduleView.tsx';
 import { ValidatorView } from './components/ValidatorView.tsx';
 import { SkillsView } from './components/SkillsView.tsx';
+import { ReferencesView } from './components/ReferencesView.tsx';
+import { AssetsView } from './components/AssetsView.tsx';
 import { NewProjectModal } from './components/NewProjectModal.tsx';
 import { categoryLabel, formatDateBrt, formatDuration, publishStateInfo } from './lib/format.ts';
 
-type NavSection = 'projects' | 'schedule' | 'validator' | 'skills';
+type NavSection = 'projects' | 'assets' | 'references' | 'schedule' | 'validator' | 'skills';
 type QuickFilter = 'all' | 'roblox' | 'curiosidade' | 'longo' | 'ready_queue' | 'scheduled' | 'published';
 
 export default function App() {
@@ -94,6 +98,8 @@ export default function App() {
 
   const navItems: { id: NavSection; label: string; icon: typeof FolderKanban }[] = [
     { id: 'projects', label: 'Projetos', icon: FolderKanban },
+    { id: 'assets', label: 'Assets', icon: Images },
+    { id: 'references', label: 'Referências', icon: BookmarkCheck },
     { id: 'schedule', label: 'Agenda', icon: CalendarClock },
     { id: 'validator', label: 'Validador', icon: CheckSquare },
     { id: 'skills', label: 'Skills e Agentes', icon: BookOpen },
@@ -114,11 +120,15 @@ export default function App() {
   const breadcrumbCurrent =
     section === 'projects'
       ? selectedSlug || 'Projetos'
-      : section === 'schedule'
-        ? 'Agenda'
-        : section === 'validator'
-          ? 'Validador'
-          : 'Skills e Agentes';
+      : section === 'assets'
+        ? 'Assets'
+        : section === 'references'
+          ? 'Referências'
+          : section === 'schedule'
+            ? 'Agenda'
+            : section === 'validator'
+              ? 'Validador'
+              : 'Skills e Agentes';
 
   return (
     <div className="min-h-screen flex bg-[#F8FAFC] text-[#0F172A]">
@@ -476,6 +486,10 @@ export default function App() {
                 </div>
               )}
             </div>
+          ) : section === 'assets' ? (
+            <AssetsView />
+          ) : section === 'references' ? (
+            <ReferencesView onCreatedProject={handleCreated} />
           ) : section === 'schedule' ? (
             <ScheduleView onOpenProject={openProject} />
           ) : section === 'validator' ? (

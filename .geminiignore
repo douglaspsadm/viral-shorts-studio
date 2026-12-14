@@ -1,0 +1,52 @@
+# Google Antigravity / Gemini CLI context exclusions (token economy)
+# Prevent agents from scanning archived skills, dependencies, build artifacts, and binary media.
+
+# Archived / unused skills & third-party licenses
+_arquivo/
+THIRD_PARTY_LICENSES/
+
+# Dependencies, build outputs, caches, renders
+node_modules/
+dist/
+renders/
+output/
+tmp/
+.venv/
+venv/
+__pycache__/
+graphify-out/
+.context-mode/
+
+# Heavy binary media & generated asset indexes (use scripts/asset_library.py instead)
+projects/*/assets/
+assets/bgm/
+assets/sfx/
+assets/library/archive/
+assets/library/textures/
+assets/library/catalog.json
+references/*/thumbnails/
+branding/
+public/assets/
+examples/
+
+# Binary extensions
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.zip
+*.pdf
+
+# Secrets (never read)
+credentials/
+.env
+.env.*
+client_secret*.json
+youtube_token.json
+hf_token.txt

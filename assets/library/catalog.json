@@ -1,6 +1,100 @@
 {
-  "total": 132,
+  "total": 139,
   "items": [
+    {
+      "path": "assets/bgm/curiosidade_papercraft_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 481115,
+      "tags": [
+        "bgm",
+        "curiosidade",
+        "loop",
+        "papercraft"
+      ],
+      "description": "curiosidade papercraft loop"
+    },
+    {
+      "path": "assets/bgm/especial_longo_ambiente.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 721023,
+      "tags": [
+        "ambiente",
+        "bgm",
+        "especial",
+        "longo"
+      ],
+      "description": "especial longo ambiente"
+    },
+    {
+      "path": "assets/bgm/roblox_tensao_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 481115,
+      "tags": [
+        "bgm",
+        "loop",
+        "roblox",
+        "tensao"
+      ],
+      "description": "roblox tensao loop"
+    },
+    {
+      "path": "assets/sfx/impacto_seco.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 8821,
+      "tags": [
+        "impacto",
+        "seco",
+        "sfx"
+      ],
+      "description": "impacto seco"
+    },
+    {
+      "path": "assets/sfx/pop_virada.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 4641,
+      "tags": [
+        "pop",
+        "sfx",
+        "virada"
+      ],
+      "description": "pop virada"
+    },
+    {
+      "path": "assets/sfx/riser_tensao.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 14672,
+      "tags": [
+        "riser",
+        "sfx",
+        "tensao"
+      ],
+      "description": "riser tensao"
+    },
+    {
+      "path": "assets/sfx/whoosh_suave.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 7149,
+      "tags": [
+        "sfx",
+        "suave",
+        "whoosh"
+      ],
+      "description": "whoosh suave"
+    },
     {
       "path": "projects/curiosidade-caverna-floresta-vietna/assets/cena_01.jpg",
       "source": "projects/curiosidade-caverna-floresta-vietna",

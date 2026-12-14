@@ -9,6 +9,9 @@ import type {
   ProjectManifest,
   ProjectSummary,
   PublishState,
+  ReferencesPayload,
+  ReferenceTrack,
+  ReferenceVideo,
   ResolvedScene,
   ScheduleSlot,
   SkillDoc,
@@ -16,13 +19,23 @@ import type {
   ValidationIssue,
   ValidationReport,
 } from './src/types.ts';
+import {
+  appendLearnedFixRule,
+  buildAssetCatalog,
+  downloadArchiveAsset,
+  generateThreeAnglesFromReference,
+  loadAssetCatalog,
+  searchArchiveOrg,
+} from './server-lib.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = __dirname;
 const PROJECTS_DIR = path.join(ROOT, 'projects');
 const BRANDING_DIR = path.join(ROOT, 'branding');
+const ASSETS_DIR = path.join(ROOT, 'assets');
 const AGENTS_DIR = path.join(ROOT, '.agents');
+const REFERENCES_DIR = path.join(ROOT, 'references');
 
 const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,80}$/;
 const ALLOWED_MEDIA_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.mp4', '.webm', '.mp3', '.wav']);
@@ -81,11 +94,15 @@ function resolveMediaAsset(slug: string, rawPath?: string): { absPath: string | 
     return { absPath: candidateProject, publicUrl: `/media/projects/${relFromProjects}` };
   }
 
-  // 2. Repo-root fallback (e.g. "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg")
+  // 2. Repo-root fallback (e.g. "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg" or "assets/library/...")
   const candidateRoot = path.resolve(ROOT, cleaned);
   if (candidateRoot.startsWith(PROJECTS_DIR + path.sep) && fs.existsSync(candidateRoot)) {
     const relFromProjects = path.relative(PROJECTS_DIR, candidateRoot).split(path.sep).join('/');
     return { absPath: candidateRoot, publicUrl: `/media/projects/${relFromProjects}` };
+  }
+  if (candidateRoot.startsWith(ASSETS_DIR + path.sep) && fs.existsSync(candidateRoot)) {
+    const relFromAssets = path.relative(ASSETS_DIR, candidateRoot).split(path.sep).join('/');
+    return { absPath: candidateRoot, publicUrl: `/media/assets/${relFromAssets}` };
   }
 
   return { absPath: null, publicUrl: null };
@@ -529,6 +546,51 @@ function loadSkillsAndAgents(): { docs: SkillDoc[]; stateMarkdown: string; learn
   return { docs, stateMarkdown, learnedFixesMarkdown };
 }
 
+function loadReferencesPayload(): ReferencesPayload {
+  interface RawCatalog {
+    updated_at?: string;
+    process_doc?: string;
+    tracks?: Array<Omit<ReferenceTrack, 'specMarkdown' | 'videos'> & { videos?: Array<Omit<ReferenceVideo, 'thumbnailUrl'>> }>;
+  }
+
+  const catalogPath = path.join(REFERENCES_DIR, 'catalog.json');
+  const raw = safeReadJson<RawCatalog>(catalogPath);
+  const processDocPath = raw?.process_doc || 'references/README.md';
+  const processMarkdown = safeReadText(path.resolve(ROOT, processDocPath));
+
+  const tracks: ReferenceTrack[] = (raw?.tracks || []).map((track) => {
+    const specAbs = path.resolve(ROOT, track.spec_path || '');
+    const specMarkdown = specAbs.startsWith(REFERENCES_DIR + path.sep) ? safeReadText(specAbs) : '';
+
+    const videos: ReferenceVideo[] = (track.videos || []).map((video) => {
+      const cleaned = (video.thumbnail || '').replace(/\\/g, '/').replace(/^\/+/, '');
+      const thumbAbs = path.resolve(ROOT, cleaned);
+      let thumbnailUrl: string | null = null;
+      if (thumbAbs.startsWith(REFERENCES_DIR + path.sep) && fs.existsSync(thumbAbs)) {
+        const rel = path.relative(REFERENCES_DIR, thumbAbs).split(path.sep).join('/');
+        thumbnailUrl = `/media/references/${rel}`;
+      }
+      return {
+        ...video,
+        thumbnailUrl,
+      };
+    });
+
+    return {
+      ...track,
+      specMarkdown,
+      videos,
+    };
+  });
+
+  return {
+    updatedAt: raw?.updated_at || '',
+    processDocPath,
+    processMarkdown,
+    tracks,
+  };
+}
+
 async function startServer() {
   const app = express();
   app.use(express.json({ limit: '4mb' }));
@@ -552,6 +614,22 @@ async function startServer() {
     }
     next();
   }, express.static(PROJECTS_DIR));
+
+  app.use('/media/references', (req, res, next) => {
+    const ext = path.extname(req.path).toLowerCase();
+    if (!ALLOWED_MEDIA_EXTS.has(ext)) {
+      return res.status(403).json({ error: 'Tipo de mídia não permitido.' });
+    }
+    next();
+  }, express.static(REFERENCES_DIR));
+
+  app.use('/media/assets', (req, res, next) => {
+    const ext = path.extname(req.path).toLowerCase();
+    if (!ALLOWED_MEDIA_EXTS.has(ext)) {
+      return res.status(403).json({ error: 'Tipo de mídia não permitido.' });
+    }
+    next();
+  }, express.static(ASSETS_DIR));
 
   // API Routes
   app.get('/api/health', (_req, res) => {
@@ -609,6 +687,14 @@ async function startServer() {
       category?: 'roblox' | 'curiosidade' | 'longo';
       aspect?: AspectRatio;
       hook?: string;
+      bgm?: string;
+      transition?: string;
+      transition_duration?: number;
+      transition_sfx?: string;
+      caption_style?: string;
+      caption_preset?: string;
+      scenes?: ProjectManifest['scenes'];
+      decisionsMarkdown?: string;
     };
 
     const rawSlug = (body.slug || '')
@@ -635,6 +721,81 @@ async function startServer() {
       ? `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting`
       : `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces`;
 
+    const defaultBgm =
+      body.bgm ||
+      (aspect === '16:9'
+        ? 'assets/bgm/especial_longo_ambiente.mp3'
+        : isRoblox
+          ? 'assets/bgm/roblox_tensao_loop.mp3'
+          : 'assets/bgm/curiosidade_papercraft_loop.mp3');
+    const defaultSfx =
+      body.transition_sfx || (isRoblox ? 'assets/sfx/whoosh_suave.mp3' : 'assets/sfx/pop_virada.mp3');
+
+    const scenes: ProjectManifest['scenes'] =
+      Array.isArray(body.scenes) && body.scenes.length > 0
+        ? body.scenes.map((sc, i) => ({
+            image: sc.image || `assets/cena_${String(i + 1).padStart(2, '0')}.jpg`,
+            narration: String(sc.narration || '').trim(),
+            caption: sc.caption || `CENA ${String(i + 1).padStart(2, '0')}`,
+            visual_prompt: sc.visual_prompt || `${stylePrefix}, centered main subject, no text, no watermark`,
+            motion: sc.motion || 'zoom_in',
+            animate: Boolean(sc.animate),
+            ...(sc.motion_prompt ? { motion_prompt: sc.motion_prompt } : {}),
+          }))
+        : [
+            {
+              image: 'assets/cena_01.jpg',
+              narration: hookText,
+              caption: 'GANCHO INICIAL',
+              visual_prompt: `${stylePrefix}, dramatic opening frame, centered main subject, no text, no watermark`,
+              motion: 'zoom_in',
+              animate: true,
+              motion_prompt: 'Smooth cinematic push-in toward the main subject',
+            },
+            {
+              image: 'assets/cena_02.jpg',
+              narration: 'Contexto rápido da regra ou descoberta que muda tudo.',
+              caption: 'A REGRA ESCONDIDA',
+              visual_prompt: `${stylePrefix}, clear establishing composition, centered main subject, no text, no watermark`,
+              motion: 'pan_right',
+              animate: false,
+            },
+            {
+              image: 'assets/cena_03.jpg',
+              narration: 'Desenvolvimento com escalada visual e tensão crescente.',
+              caption: 'TUDO MUDOU ALI',
+              visual_prompt: `${stylePrefix}, rising tension mid-shot, centered main subject, no text, no watermark`,
+              motion: 'zoom_out',
+              animate: true,
+              motion_prompt: 'Controlled pull-back revealing the wider scene',
+            },
+            {
+              image: 'assets/cena_04.jpg',
+              narration: 'Virada principal com detalhe concreto e surpreendente.',
+              caption: 'A GRANDE VIRADA',
+              visual_prompt: `${stylePrefix}, high-contrast climax moment, centered main subject, no text, no watermark`,
+              motion: 'pan_left',
+              animate: false,
+            },
+            {
+              image: 'assets/cena_05.jpg',
+              narration: 'Consequência visual imediata que recompensa quem ficou até aqui.',
+              caption: 'RESULTADO FINAL',
+              visual_prompt: `${stylePrefix}, payoff shot with strong lighting contrast, centered main subject, no text, no watermark`,
+              motion: 'zoom_in',
+              animate: true,
+              motion_prompt: 'Smooth focus push-in highlighting the final reveal',
+            },
+            {
+              image: 'assets/cena_06.jpg',
+              narration: 'E você, o que faria nessa situação? Comenta aí!',
+              caption: 'O QUE VOCÊ FARIA?',
+              visual_prompt: `${stylePrefix}, clean closing composition, centered main subject, no text, no watermark`,
+              motion: 'static',
+              animate: false,
+            },
+          ];
+
     const manifest: ProjectManifest = {
       title,
       status: 'draft',
@@ -642,10 +803,13 @@ async function startServer() {
       voice: 'pt-BR-AntonioNeural',
       voice_rate: '+0%',
       voice_pitch: '+6Hz',
-      caption_style: 'word_highlight',
-      caption_preset: isRoblox ? 'roblox' : 'papercraft',
-      transition: 'smoothleft',
-      transition_duration: 0.22,
+      bgm: defaultBgm,
+      caption_style: body.caption_style || 'word_highlight',
+      caption_preset: body.caption_preset || (isRoblox ? 'roblox' : 'papercraft'),
+      transition: body.transition || 'smoothleft',
+      transition_duration:
+        typeof body.transition_duration === 'number' && body.transition_duration > 0 ? body.transition_duration : 0.22,
+      transition_sfx: defaultSfx,
       reference_notes: {
         format: isRoblox
           ? 'Roblox Storytime / Micro-Ficção 3D Blocky'
@@ -657,59 +821,7 @@ async function startServer() {
           : ['youtube-trend-hunter', 'papercraft', 'ganchos-shorts', 'ctas-shorts', 'one-take', 'shot-plan'],
         hook_type: 'Consequência primeiro / Contradição',
       },
-      scenes: [
-        {
-          image: 'assets/cena_01.jpg',
-          narration: hookText,
-          caption: 'GANCHO INICIAL',
-          visual_prompt: `${stylePrefix}, dramatic opening frame, centered main subject, no text, no watermark`,
-          motion: 'zoom_in',
-          animate: true,
-          motion_prompt: 'Smooth cinematic push-in toward the main subject',
-        },
-        {
-          image: 'assets/cena_02.jpg',
-          narration: 'Contexto rápido da regra ou descoberta que muda tudo.',
-          caption: 'A REGRA ESCONDIDA',
-          visual_prompt: `${stylePrefix}, clear establishing composition, centered main subject, no text, no watermark`,
-          motion: 'pan_right',
-          animate: false,
-        },
-        {
-          image: 'assets/cena_03.jpg',
-          narration: 'Desenvolvimento com escalada visual e tensão crescente.',
-          caption: 'TUDO MUDOU ALI',
-          visual_prompt: `${stylePrefix}, rising tension mid-shot, centered main subject, no text, no watermark`,
-          motion: 'zoom_out',
-          animate: true,
-          motion_prompt: 'Controlled pull-back revealing the wider scene',
-        },
-        {
-          image: 'assets/cena_04.jpg',
-          narration: 'Virada principal com detalhe concreto e surpreendente.',
-          caption: 'A GRANDE VIRADA',
-          visual_prompt: `${stylePrefix}, high-contrast climax moment, centered main subject, no text, no watermark`,
-          motion: 'pan_left',
-          animate: false,
-        },
-        {
-          image: 'assets/cena_05.jpg',
-          narration: 'Consequência visual imediata que recompensa quem ficou até aqui.',
-          caption: 'RESULTADO FINAL',
-          visual_prompt: `${stylePrefix}, payoff shot with strong lighting contrast, centered main subject, no text, no watermark`,
-          motion: 'zoom_in',
-          animate: true,
-          motion_prompt: 'Smooth focus push-in highlighting the final reveal',
-        },
-        {
-          image: 'assets/cena_06.jpg',
-          narration: 'E você, o que faria nessa situação? Comenta aí!',
-          caption: 'O QUE VOCÊ FARIA?',
-          visual_prompt: `${stylePrefix}, clean closing composition, centered main subject, no text, no watermark`,
-          motion: 'static',
-          animate: false,
-        },
-      ],
+      scenes,
       youtube: {
         title: aspect === '9:16' ? `${title} #shorts` : title,
         description: `${title}\n\nE você, o que faria nessa situação? Comenta aí!\n\n${aspect === '9:16' ? '#Shorts ' : ''}${isRoblox ? '#Roblox #RobloxBrasil' : '#Curiosidades #Papercraft'}`,
@@ -721,7 +833,10 @@ async function startServer() {
       },
     };
 
-    const decisionsMd = `# Decisões — \`${rawSlug}\`\n\n## Pesquisa de tendências\n- Registre aqui os 3 vídeos de referência pesquisados via \`scripts/research_shorts.py\` e o padrão viral escolhido.\n\n## Estética visual\n- **${isRoblox ? '3D Blocky Roblox' : 'Papercraft Pop-Up'}** conforme regra de separação visual do canal.\n\n## Gancho escolhido\n- "${hookText}"\n`;
+    const decisionsMd =
+      typeof body.decisionsMarkdown === 'string' && body.decisionsMarkdown.trim()
+        ? body.decisionsMarkdown
+        : `# Decisões — \`${rawSlug}\`\n\n## Pesquisa de tendências\n- Registre aqui os 3 vídeos de referência pesquisados via \`scripts/research_shorts.py\` e o padrão viral escolhido.\n\n## Estética visual\n- **${isRoblox ? '3D Blocky Roblox' : 'Papercraft Pop-Up'}** conforme regra de separação visual do canal.\n\n## Gancho escolhido\n- "${hookText}"\n`;
 
     fs.mkdirSync(path.join(projDir, 'assets'), { recursive: true });
     fs.writeFileSync(path.join(projDir, 'project.json'), `${JSON.stringify(manifest, null, 2)}\n`, 'utf-8');
@@ -763,6 +878,90 @@ async function startServer() {
   app.get('/api/skills', (_req, res) => {
     const payload = loadSkillsAndAgents();
     res.json(payload);
+  });
+
+  app.get('/api/references', (_req, res) => {
+    const payload = loadReferencesPayload();
+    res.json(payload);
+  });
+
+  app.post('/api/references/generate-angles', (req, res) => {
+    const body = req.body as { trackId?: string; videoId?: string; customTopic?: string };
+    const refs = loadReferencesPayload();
+    const track = refs.tracks.find((t) => t.id === body.trackId);
+    if (!track) {
+      return res.status(404).json({ error: 'Trilha de referência não encontrada.' });
+    }
+    const video = track.videos.find((v) => v.id === body.videoId) || track.videos[0];
+    if (!video) {
+      return res.status(404).json({ error: 'Vídeo de referência não encontrado.' });
+    }
+    const result = generateThreeAnglesFromReference(track, video, typeof body.customTopic === 'string' ? body.customTopic : '');
+    return res.json(result);
+  });
+
+  app.get('/api/assets/library', (_req, res) => {
+    const catalog = loadAssetCatalog(ROOT);
+    res.json(catalog);
+  });
+
+  app.post('/api/assets/reindex', (_req, res) => {
+    const catalog = buildAssetCatalog(ROOT);
+    res.json({ ok: true, ...catalog });
+  });
+
+  app.get('/api/assets/archive-search', async (req, res) => {
+    const q = typeof req.query.q === 'string' ? req.query.q : '';
+    const mediaRaw = typeof req.query.media === 'string' ? req.query.media : 'image';
+    const media = (['image', 'audio', 'movies', 'all'].includes(mediaRaw) ? mediaRaw : 'image') as
+      | 'image'
+      | 'audio'
+      | 'movies'
+      | 'all';
+    const limit = Number(req.query.limit || 12);
+    if (!q.trim()) {
+      return res.status(400).json({ error: 'Informe um termo de busca para o Archive.org.' });
+    }
+    try {
+      const items = await searchArchiveOrg(q, media, Number.isFinite(limit) ? limit : 12);
+      return res.json({ ok: true, count: items.length, items });
+    } catch (err) {
+      return res.status(502).json({
+        error: err instanceof Error ? err.message : 'Não foi possível consultar o Archive.org agora.',
+      });
+    }
+  });
+
+  app.post('/api/assets/archive-download', async (req, res) => {
+    const body = req.body as { identifier?: string; mediatype?: string };
+    if (!body.identifier || typeof body.identifier !== 'string') {
+      return res.status(400).json({ error: 'Informe o identificador do item no Archive.org.' });
+    }
+    try {
+      const result = await downloadArchiveAsset(ROOT, body.identifier, body.mediatype || 'image');
+      return res.status(201).json({ ok: true, ...result });
+    } catch (err) {
+      return res.status(400).json({
+        error: err instanceof Error ? err.message : 'Falha ao baixar mídia do Archive.org.',
+      });
+    }
+  });
+
+  app.post('/api/learned-fixes', (req, res) => {
+    const body = req.body as { section?: string; title?: string; rule?: string };
+    try {
+      const learnedFixesMarkdown = appendLearnedFixRule(
+        ROOT,
+        typeof body.section === 'string' ? body.section : 'qa',
+        typeof body.title === 'string' ? body.title : '',
+        typeof body.rule === 'string' ? body.rule : '',
+      );
+      return res.status(201).json({ ok: true, learnedFixesMarkdown });
+    } catch (err) {
+      return res.status(400).json({
+        error: err instanceof Error ? err.message : 'Falha ao gravar regra em learned-fixes.md.',
+      });
+    }
   });
 
   // Frontend mounting: Vite middleware in dev, dist static files in prod

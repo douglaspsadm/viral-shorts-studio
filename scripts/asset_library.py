@@ -26,17 +26,18 @@ MEDIA_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".mp4", ".mp3", ".wav"}
 
 
 def classify_style(rel_path: str, prompt_text: str = "") -> str:
-    low = f"{rel_path} {prompt_text}".lower()
+    norm = rel_path.replace("\\", "/").lower()
+    if norm.startswith("assets/sfx/") or "/sfx/" in norm:
+        return "sfx"
+    if norm.startswith("assets/bgm/") or "/bgm/" in norm:
+        return "bgm"
+    if norm.startswith("assets/library/archive/") or "/archive/" in norm:
+        return "archive"
+    low = f"{norm} {prompt_text}".lower()
     if "roblox-" in low or ("blocky" in low and "papercraft" not in low):
         return "roblox"
     if "papercraft" in low or "curiosidade-" in low:
         return "papercraft"
-    if "assets/sfx" in low or "sfx" in low:
-        return "sfx"
-    if "assets/bgm" in low:
-        return "bgm"
-    if "archive" in low:
-        return "archive"
     return "shared"
 
 
