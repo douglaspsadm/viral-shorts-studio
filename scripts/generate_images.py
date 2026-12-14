@@ -50,10 +50,10 @@ ASPECT_DIMS = {
     "16:9": (1344, 768),
 }
 
-# Dimensões menores (múltiplos de 64) para o tier anônimo do AI Horde não exigir kudos extras
+# Dimensões menores (múltiplos de 64, <= 576px em ambos os lados) para o tier anônimo do AI Horde não exigir kudos upfront
 AI_HORDE_ANON_DIMS = {
-    "9:16": (576, 1024),
-    "16:9": (1024, 576),
+    "9:16": (320, 576),
+    "16:9": (576, 320),
 }
 
 

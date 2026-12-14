@@ -1,0 +1,94 @@
+{
+  "title": "Nessa Cidade, Cada Minuto em Silêncio Vale Uma Moeda de Ouro",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Regra de Sobrevivência e Virada",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — ficar calado por um dia inteiro e quase virar gelo na praça"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Eu fiquei calado por um dia inteiro nessa cidade e quase virei gelo na praça.",
+      "caption": "FIQUEI CALADO UM DIA INTEIRO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic daylight in a colorful Roblox town square, a determined blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers holding a brightly glowing golden coin in one blocky hand while holding one blocky finger gently near his lips in silence, warm sunlit blocky brick buildings and glowing yellow lanterns in the background, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera on the cyan-hoodie blocky protagonist in the sunny town square as the golden coin glows brightly in his hand"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Aqui, cada minuto sem abrir a boca vale uma moeda de ouro. Mas quem falar primeiro perde tudo na mesma hora.",
+      "caption": "QUEM FALAR PRIMEIRO PERDE TUDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant afternoon sunlight across a lively colorful Roblox town plaza with stylized blocky shops and trees, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers walking calmly in the center with a glowing golden coin icon floating above his head while curious colorful blocky Roblox townspeople avatars watch from the sidewalks, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Com cem moedas, você abre o cofre dourado do centro. Eu já tinha noventa e nove guardadas sem soltar um único som.",
+      "caption": "99 MOEDAS SEM UM ÚNICO SOM",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden-hour sunlight in the center of a grand Roblox city square, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers gazing up in awe at a towering gleaming golden vault door with glowing golden padlock and energy aura surrounded by blocky stone pillars and scattered glowing gold coins, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera revealing the towering glowing golden vault door in the city square as the cyan-hoodie blocky boy stands ready in front of it"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na última ponte, o maior provocador da praça bloqueou meu caminho. Ele começou a empurrar meu ombro tentando me fazer gritar.",
+      "caption": "BLOQUEOU MEU CAMINHO NA PONTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic tense sunset lighting on a wide blocky stone bridge above a bright blue river, a smug arrogant blocky Roblox rival avatar wearing a dark red varsity jacket and spiky black hair leaning forward and poking the shoulder of the calm blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers while shocked colorful blocky avatars watch from behind the bridge railings, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O gelo subiu pelos meus pés, mas eu segurei firme e só apontei para o relógio. Naquele segundo, a centésima moeda acendeu na minha mão.",
+      "caption": "A CENTÉSIMA MOEDA ACENDEU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, epic high-contrast neon ice-blue and brilliant golden lighting on the Roblox stone bridge, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers standing resolute with shimmering translucent ice-blue frost creeping partway up his legs while a dazzling radiant burst of golden light erupts from a gleaming golden coin hovering in his palm, dramatic sparks swirling in midair, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Energetic smooth push-in on the half-frosted blocky boy as the hundredth golden coin erupts with radiant light and sparks across the bridge"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O cofre abriu cheio de ouro e ele perdeu a fala. Quanto tempo você aguentaria em silêncio nessa cidade? Comenta aí!",
+      "caption": "QUANTO TEMPO VOCÊ AGUENTARIA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, radiant victorious golden sunset lighting in the Roblox central plaza, the massive golden vault doors swung wide open spilling warm golden light and piles of gleaming blocky gold coins as the smiling blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers stands triumphantly in front while the stunned red-jacket rival sits speechlessly on the steps behind surrounded by cheering blocky players, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade, Quem Falar Primeiro Perde Tudo 🤫🪙 #roblox #shorts",
+    "description": "Nessa cidade do Roblox, cada minuto em silêncio vale uma moeda de ouro — mas quem abrir a boca primeiro perde tudo na mesma hora!\n\nQuanto tempo você aguentaria em silêncio nessa cidade? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "nessa cidade roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

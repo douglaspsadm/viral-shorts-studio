@@ -14,11 +14,13 @@
 - **Regras vivas:** `.agents/rules/learned-fixes.md` (QA visual) e `.agents/rules/token-efficiency.md` (Antigravity).
 
 ## Fila & Publicação
-- **Fila pendente (`status: "ready"`, sem `upload.json`):** 0 Shorts (`9:16`), 0 Longos (`16:9`).
+- **Fila pendente (`status: "ready"`, sem `upload.json`):** 1 Short (`9:16` — `roblox-silencio-vale-ouro`), 0 Longos (`16:9`).
+- **Rascunho pronto para geração de imagens no Actions (`status: "draft"`):** `curiosidade-floresta-torta-polonia` (Papercraft Pop-Up, 6 cenas, BGM/SFX/Motion prontos).
 - **Últimos produzidos/agendados:** `roblox-nivel-zero-espelho` (12/12, imediato), `curiosidade-mar-sem-costa-sargacos` (12/12 18h17 BRT), `longo-9-lugares-reais-impossiveis` (`16:9`, 11/12).
 - **Testes:** `node --test tests/validate.test.mjs` (19 testes) + `node scripts/governance/check-handoff.mjs` + `node scripts/governance/check-skills-governance.mjs`.
 
 ## Marcos Recentes
+- **2026-12-14 (Shorts de Teste & Fix AI Horde):** criados `roblox-silencio-vale-ouro` (`ready`, 6 imagens 3D Blocky `9:16` + `contact_sheet.jpg`, BGM/SFX/`word_highlight`/`smoothleft`) e `curiosidade-floresta-torta-polonia` (`draft`, Papercraft Pop-Up completo aguardando geração Cloudflare no Actions); corrigido `AI_HORDE_ANON_DIMS` para `<= 576px` (`320x576` / `576x320`); biblioteca reindexada (145 itens).
 - **2026-12-14 (Otimização Antigravity & AGENTS.md):** `AGENTS.md` enxugado e atualizado ao novo fluxo; criado `.geminiignore` + `.agents/rules/token-efficiency.md`; corrigido `.gitignore` para versionar `assets/bgm/*.mp3` e `assets/sfx/*.mp3`; compactado `STATE.md` como Session State leve.
 - **2026-12-14 (Assets, QA Visual & 1→3 Ângulos):** pacote gratuito SFX/BGM (7 MP3s), aba **Assets** + busca/download seguro Archive.org, controles BGM/SFX/Motion + **QA Visual** com gravação em `learned-fixes.md`, e multiplicador **1→3 Ângulos** na aba **Referências**.
 - **2026-12-14 (Referências & 3 Blocos):** `references/` (9 vídeos PT-BR + 3 specs), correções de retry 3030 / `REPO_ROOT` / validação editorial `--strict`, upgrade Motion Graphics no `render_short.py`, e estúdio web na porta 3000.
