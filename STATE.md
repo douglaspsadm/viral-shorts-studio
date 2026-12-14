@@ -1,7 +1,7 @@
 # STATE.md — Estado Atual (`viral-shorts-studio`)
 
 - **Repositório:** `douglaspsadm/viral-shorts-studio` (privado)
-- **Última atualização:** 2026-12-12
+- **Última atualização:** 2026-12-14
 
 ## Fluxo atual
 1. **Produção (máquina local, Antigravity ou GitHub Actions):** agente `produtor-shorts-autonomo` faz pauta, gancho, roteiro,
@@ -44,3 +44,4 @@
 
 - **2026-12-11:** criado vídeo longo `longo-9-lugares-reais-impossiveis` (16:9, compilado de 9 curiosidades, 55 cenas, ~7,5 min, 0 imagens novas); disparado no Actions para upload público.
 - **2026-12-12:** corrigida separação visual obrigatória em `AGENTS.md`, `produtor-shorts-autonomo.md`, `shot-plan/SKILL.md` e `papercraft/SKILL.md` (**Roblox = 3D blocky estilo jogo Roblox, nunca papercraft**; **Curiosidade = Papercraft**). Produzidos e validados os 2 Shorts do dia: `roblox-nivel-zero-espelho` (46,97 s, 6 cenas 3D blocky Roblox — publicação imediata) e `curiosidade-mar-sem-costa-sargacos` (43,37 s, 6 cenas Papercraft — agendado para 12/12/2026 às 18h17 BRT / `2026-12-12T21:17:00Z`).
+- **2026-12-14:** produzidos e validados os 2 Shorts de hoje: `roblox-moeda-que-rouba-sorte` (36,47 s, 6 cenas 3D blocky Roblox — publicação imediata) e `curiosidade-praia-areia-preta-islandia` (39,70 s, 6 cenas Papercraft — agendado para 14/12/2026 às 18h17 BRT / `2026-12-14T21:17:00Z`).
