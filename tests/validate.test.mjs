@@ -296,4 +296,111 @@ print(json.dumps(items, ensure_ascii=False))
   assert.equal(parsed[2].views, 59000);
 });
 
+test('generate_images.py preserva separação visual Roblox 3D vs Papercraft no fallback 3030', () => {
+  const pyCheck = `
+import json, sys
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import generate_images as gi
+
+rb = gi.build_safe_retry_prompt("3D blocky Roblox knight swinging golden sword", project_slug="roblox-teste")
+cu = gi.build_safe_retry_prompt("Volcano crater burning in the desert", project_slug="curiosidade-teste")
+print(json.dumps({"roblox": rb, "curiosidade": cu}, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.match(res.roblox.toLowerCase(), /3d blocky/);
+  assert.equal(/paper\s*craft/i.test(res.roblox), false, 'Roblox retry não pode injetar papercraft');
+  assert.match(res.curiosidade.toLowerCase(), /paper craft/);
+});
+
+test('animate_scenes.py resolve assets compartilhados via fallback REPO_ROOT', () => {
+  const pyCheck = `
+import json, sys
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import animate_scenes as anim
+
+proj_dir = Path(${JSON.stringify(path.join(ROOT, 'projects', 'longo-9-lugares-reais-impossiveis'))})
+resolved = anim.resolve_asset(proj_dir, "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg")
+print(json.dumps({"exists": bool(resolved and resolved.exists()), "name": resolved.name if resolved else None}))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.exists, true);
+  assert.equal(res.name, 'cena_01.jpg');
+});
+
+test('render_short.py gera legenda word_highlight e bloqueia violações editoriais em projetos novos', () => {
+  const pyCheck = `
+import json, sys, tempfile
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import render_short as rs
+
+with tempfile.TemporaryDirectory() as tmp:
+    ass_file = Path(tmp) / "sub.ass"
+    timings = [[(0.0, 0.4, "Ele"), (0.4, 0.8, "bateu"), (0.8, 1.3, "forte")]]
+    rs.build_ass_subtitles(timings, ass_file, words_per_block=3, caption_style="word_highlight", preset_name="roblox")
+    ass_txt = ass_file.read_text(encoding="utf-8")
+
+    bad_issues = rs.validate_editorial_rules(
+        {
+            "scenes": [
+                {"narration": "Nesse jogo do Roblox tudo sumiu.", "visual_prompt": "handcrafted papercraft diorama"}
+            ],
+            "youtube": {}
+        },
+        Path(tmp) / "roblox-novo-teste"
+    )
+    print(json.dumps({
+        "dialogue_count": ass_txt.count("Dialogue:"),
+        "has_scale_pop": "\\\\fscx108" in ass_txt,
+        "issues_count": len(bad_issues),
+        "issues": bad_issues,
+    }, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.dialogue_count, 3);
+  assert.equal(res.has_scale_pop, true);
+  assert.equal(res.issues_count, 3);
+});
+
+test('analyze_video.py --write-spec e asset_library.py funcionam sem erros', () => {
+  const pyCheck = `
+import json, sys, tempfile
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import analyze_video as av
+import asset_library as al
+
+with tempfile.TemporaryDirectory() as tmp:
+    report = {
+        "source_type": "transcript",
+        "title": "Teste Viral",
+        "duration_sec": 42,
+        "pacing": av.analyze_transcript_pacing("Frase um curta. Frase dois com virada inesperada no final.", 42),
+        "extracted_frames": [],
+        "palette": ["#0F172A", "#E11D48"],
+    }
+    md_p, js_p = av.write_reference_spec(report, Path(tmp) / "spec_out")
+    md_txt = md_p.read_text(encoding="utf-8")
+
+    arc_items = al.parse_archive_response({
+        "response": {
+            "docs": [
+                {"identifier": "vintage-map-1900", "title": "Vintage World Map", "mediatype": "image", "year": 1900}
+            ]
+        }
+    })
+    print(json.dumps({
+        "spec_ok": md_p.exists() and js_p.exists() and "1 Referência → 3 Ângulos" in md_txt,
+        "archive_id": arc_items[0]["identifier"],
+        "archive_url": arc_items[0]["details_url"],
+    }, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.spec_ok, true);
+  assert.equal(res.archive_id, 'vintage-map-1900');
+  assert.equal(res.archive_url, 'https://archive.org/details/vintage-map-1900');
+});
+
+
 

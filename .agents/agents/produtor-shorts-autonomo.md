@@ -12,16 +12,18 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
 
 ## Entrada
 - `NICHO` (ex.: "curiosidades de geografia") e, opcionalmente, uma URL ou print de referência.
-- `QUANTIDADE` (padrão 1). Para mais de um, repita o protocolo inteiro para cada vídeo.
+- `QUANTIDADE` (padrão 1). Para modo **1 referência → 3 ângulos** (`QUANTIDADE = 3`), gere 3 `project.json` com ângulos distintos a partir da mesma especificação (`spec.md`), pré-gere todos os assets antes de renderizar e valide cada projeto individualmente.
 
 ## Protocolo (execute em ordem; não pule etapas)
 
-1. **Pauta (OBRIGATÓRIO — nunca pule)** - rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json`
+0. **Lições aprendidas (OBRIGATÓRIO)** - leia `.agents/rules/learned-fixes.md` antes de criar o roteiro para não repetir erros visuais ou de pipeline já corrigidos.
+1. **Pauta e Spec de Referência (OBRIGATÓRIO — nunca pule)** - rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json`
    para levantar o que está viralizando agora no YouTube Shorts (se retornar vazio por restrição de rede,
-   complemente com busca web em `youtube.com/shorts`). Com URL ou print de referência, use
-   `analyze-viral-video` / `shorts-from-screenshot` para extrair a estrutura (não o texto). Registre
+   complemente com busca web em `youtube.com/shorts`). Com URL ou `.mp4` de referência, rode
+   `python3 scripts/analyze_video.py --url "<URL>" --extract-frames tmp/ref_frames --write-spec projects/<slug>/reference_spec.md`
+   (skill `analyze-viral-video`) para extrair ritmo, paleta e keyframes em `spec.md` sem copiar texto. Registre
    obrigatoriamente em `projects/<slug>/decisions.md` uma seção `## Pesquisa de tendências` com pelo menos
-   3 vídeos recentes encontrados (título, views, data/link) e o padrão viral escolhido. Escolha 1 tema e
+   3 vídeos recentes encontrados (título, views, data/link) e o padrão viral escolhido. Escolha 1 tema (ou 3 ângulos distintos no modo lote) e
    descarte se já existir projeto com tema parecido em `projects/*/project.json` (compare `title` e a cena 1).
    Se tudo for repetido, mude o ângulo.
 2. **Gancho e CTA** - skill `ganchos-shorts` (3 ganchos, pontuação, escolha registrada) e skill `ctas-shorts`
@@ -55,8 +57,9 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    - **Separação visual obrigatória por nicho (NUNCA misturar):**
      - **Vídeos de Roblox (`roblox-*` / Roblox Storytime):** DEVEM usar exclusivamente estética **3D blocky estilo jogo Roblox** (`3D blocky Roblox game aesthetic`, avatares e cenários 3D vibrantes do jogo). **PROIBIDO** usar `papercraft`, papel dobrado ou diorama de papel cartão em vídeos de Roblox.
      - **Vídeos de Curiosidade (`curiosidade-*`):** DEVEM usar a estética **Papercraft** (skill `papercraft`: diorama pop-up artesanal em papel cartão fosco com lente macro *tilt-shift*).
-4. **Imagens** - gere as imagens ausentes usando preferencialmente `python3 scripts/generate_images.py --project projects/<slug>/project.json`
-   (que usa Cloudflare Workers AI grátis `flux-2-klein-4b`, com fallback NVIDIA NIM / AI Horde — sem gastar cota do chat nem do HF ZeroGPU)
+    - **Edição Motion Graphics no `project.json`:** prefira `"caption_style": "word_highlight"` (destaque palavra por palavra via `WordBoundary`) com preset automático do nicho (`roblox`, `papercraft`, `vox`) e, quando quiser cortes dinâmicos, `"transition": "smoothleft"` ou `"fade"` (`"transition_duration": 0.22`) + `"transition_sfx": "assets/sfx/whoosh.wav"` se disponível.
+4. **Biblioteca e Imagens** - antes de gerar do zero, consulte `python3 scripts/asset_library.py search-local --query "<tema>"` (ou `search-archive` no Internet Archive para texturas/mapas de domínio público em `assets/library/`). Para as cenas novas, gere em lote todas as imagens ausentes antes do render usando `python3 scripts/generate_images.py --project projects/<slug>/project.json`
+   (que usa Cloudflare Workers AI grátis `flux-2-klein-4b`, com fallback NVIDIA NIM / AI Horde — preservando automaticamente a separação visual Roblox 3D blocky vs Papercraft mesmo em retry 3030)
    ou, se necessário, a ferramenta de imagem do ambiente, a partir do `visual_prompt` da cena:
    - proporção conforme `"aspect"` (`9:16` vertical para Shorts; `16:9` horizontal para Longos), assunto
      principal no centro (o render corta as bordas);
@@ -65,13 +68,12 @@ Você trabalha sozinho, sempre em **modo autônomo** (ver `shot-plan/references/
    - salve em `projects/<slug>/assets/cena_01.jpg`, `cena_02.jpg`... e confira que o arquivo existe;
    - imagem realista de pessoa ou lugar gerada por IA → `youtube.contains_synthetic_media: true`.
    Sem provedor de imagem disponível, **pare com erro** (`status` continua `draft`). Nunca publique cor lisa.
-5. **Validação e render**
+5. **Validação, Render e Revisão Visual (Contact Sheet)**
    ```bash
    python scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --validate-only --strict
    python scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --output renders/<slug>.mp4 --strict
    ```
-   Revise com `shot-plan/references/review-and-delivery.md`. Em Shorts (`9:16`), duração acima de 58 s:
-   corte narração e renderize de novo (máx. 2 tentativas).
+   O render gera automaticamente `renders/<slug>.contact_sheet.jpg` (1 frame por cena). Inspecione a grade visual junto com `shot-plan/references/review-and-delivery.md`: se alguma cena tiver artefato, texto indesejado, enquadramento quebrado ou estética errada, regenere só aquela cena, renderize de novo e registre a lição em `.agents/rules/learned-fixes.md`. Em Shorts (`9:16`), duração acima de 58 s: corte narração e renderize de novo (máx. 2 tentativas).
 6. **Fila, publicação imediata e agendamento nativo** - aprovado, mude `"status"` para `"ready"`, faça commit
    **apenas** de `projects/<slug>/` (`project.json`, `decisions.md`, `assets/`; nunca `renders/`, `credentials/`,
    `.env`) e push. Em seguida, para contornar falhas/atrasos do cron do GitHub Actions, dispare

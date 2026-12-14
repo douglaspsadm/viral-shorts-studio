@@ -29,6 +29,7 @@ import uuid
 from pathlib import Path
 from typing import Any
 
+REPO_ROOT = Path(__file__).resolve().parent.parent
 PREDICT_TIMEOUT_SEC = int(os.environ.get("IMAGE_GEN_TIMEOUT", os.environ.get("HF_IMAGE_TIMEOUT", "180")))
 AI_HORDE_TIMEOUT_SEC = int(os.environ.get("AI_HORDE_TIMEOUT", "240"))
 
@@ -115,6 +116,21 @@ def _decode_base64_image(b64_text: str) -> bytes:
     return base64.b64decode(cleaned)
 
 
+def build_safe_retry_prompt(prompt: str, project_slug: str = "") -> str:
+    """Reescreve prompt apos erro 3030 da Cloudflare preservando a separacao visual do canal.
+    Projetos roblox-* nunca recebem prefixo papercraft; usam sempre 3D blocky seguro."""
+    low_slug = project_slug.strip().lower()
+    low_prompt = prompt.lower()
+    is_roblox = low_slug.startswith("roblox-") or ("blocky" in low_prompt and "papercraft" not in low_prompt)
+    if is_roblox:
+        prefix = "Friendly colorful 3D blocky plastic toy game scene, family-friendly cartoon adventure"
+    else:
+        prefix = "Whimsical miniature tabletop paper craft toy diorama"
+    if prefix.lower() in low_prompt:
+        return prompt
+    return f"{prefix}, {prompt}"
+
+
 def _call_cloudflare(
     prompt: str,
     width: int,
@@ -122,6 +138,8 @@ def _call_cloudflare(
     account_id: str,
     api_token: str,
     model: str,
+    project_slug: str = "",
+    _retried: bool = False,
 ) -> bytes:
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
     headers = {
@@ -155,9 +173,19 @@ def _call_cloudflare(
             raw = resp.read()
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")[:400]
-        if exc.code == 400 and "3030" in err_body and "whimsical miniature tabletop paper craft" not in prompt:
-            safer_prompt = f"Whimsical miniature tabletop paper craft toy diorama, {prompt}"
-            return _call_cloudflare(safer_prompt, width, height, account_id, api_token, model)
+        if exc.code == 400 and "3030" in err_body and not _retried:
+            safer_prompt = build_safe_retry_prompt(prompt, project_slug=project_slug)
+            if safer_prompt != prompt:
+                return _call_cloudflare(
+                    safer_prompt,
+                    width,
+                    height,
+                    account_id,
+                    api_token,
+                    model,
+                    project_slug=project_slug,
+                    _retried=True,
+                )
         raise RuntimeError(f"Cloudflare HTTP {exc.code}: {err_body}") from exc
 
     if ctype.startswith("image/"):
@@ -401,6 +429,7 @@ def generate_missing_images(
 ) -> int:
     data: dict[str, Any] = json.loads(project_path.read_text(encoding="utf-8"))
     project_dir = project_path.parent
+    project_slug = project_dir.name
     aspect = data.get("aspect") or "9:16"
     width, height = ASPECT_DIMS.get(aspect, ASPECT_DIMS["9:16"])
 
@@ -410,8 +439,10 @@ def generate_missing_images(
         rel = scene.get("image")
         if not rel:
             continue
-        target = (project_dir / str(rel).replace("\\", "/")).resolve()
-        if target.exists() and target.stat().st_size > 10_000:
+        norm = str(rel).replace("\\", "/")
+        target = (project_dir / norm).resolve()
+        shared = (REPO_ROOT / norm).resolve()
+        if (target.exists() and target.stat().st_size > 10_000) or (shared.exists() and shared.stat().st_size > 10_000):
             continue
         prompt = str(scene.get("visual_prompt") or "").strip()
         if not prompt:
@@ -448,7 +479,13 @@ def generate_missing_images(
                         continue
                     print(f"[image] Cena {idx}: gerando {width}x{height} via Cloudflare Workers AI ({cf_model})...")
                     img_bytes = _call_cloudflare(
-                        prompt, width, height, creds["cf_account_id"], creds["cf_api_token"], cf_model
+                        prompt,
+                        width,
+                        height,
+                        creds["cf_account_id"],
+                        creds["cf_api_token"],
+                        cf_model,
+                        project_slug=project_slug,
                     )
                     if len(img_bytes) > 10_000:
                         _save_bytes_as_target(img_bytes, target)

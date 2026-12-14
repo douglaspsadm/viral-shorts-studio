@@ -10,6 +10,7 @@ import argparse
 import asyncio
 import json
 import math
+import re
 import shutil
 import subprocess
 import sys
@@ -20,12 +21,21 @@ from typing import Any
 
 REQUIRED_TOP_KEYS = ("title", "voice", "scenes")
 VALID_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "static"}
+VALID_TRANSITIONS = {"none", "fade", "dissolve", "smoothleft", "smoothright", "wipeleft", "wiperight", "circleopen", "fadeblack"}
+VALID_CAPTION_STYLES = {"word_highlight", "static"}
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FONTS_DIR = REPO_ROOT / "assets" / "fonts"  # opcional: coloque aqui .ttf/.otf para legenda idêntica em Windows e Linux
 CMD_TIMEOUT_SEC = 900
 ASPECT_SPECS: dict[str, dict[str, int]] = {
     "9:16": {"w": 1080, "h": 1920, "font_size": 74, "margin_v": 430},
     "16:9": {"w": 1920, "h": 1080, "font_size": 58, "margin_v": 90},
+}
+# Cores em formato ASS (&HAABBGGRR)
+CAPTION_PRESETS: dict[str, dict[str, Any]] = {
+    "default": {"base": "&H00FFFFFF", "highlight": "&H0000FFFF", "outline": "&H00000000", "outline_w": 7},
+    "roblox": {"base": "&H00FFFFFF", "highlight": "&H0000EAFF", "outline": "&H00000000", "outline_w": 8},
+    "papercraft": {"base": "&H00F5F9FC", "highlight": "&H0000D4FF", "outline": "&H00181D26", "outline_w": 7},
+    "vox": {"base": "&H00FFFFFF", "highlight": "&H0000D8FF", "outline": "&H0014171F", "outline_w": 7},
 }
 
 
@@ -53,7 +63,57 @@ def validate_project(data: dict[str, Any]) -> list[str]:
             if duration is not None and (not isinstance(duration, (int, float)) or duration <= 0):
                 errors.append(f"Cena {idx} tem duration_sec inválido: {duration}")
 
+    transition = str(data.get("transition", "none")).lower()
+    if transition not in VALID_TRANSITIONS:
+        errors.append(f"transition inválido '{transition}'. Use: {sorted(VALID_TRANSITIONS)}")
+
+    cap_style = str(data.get("caption_style", "word_highlight")).lower()
+    if cap_style not in VALID_CAPTION_STYLES:
+        errors.append(f"caption_style inválido '{cap_style}'. Use: {sorted(VALID_CAPTION_STYLES)}")
+
     return errors
+
+
+def validate_editorial_rules(data: dict[str, Any], project_dir: Path) -> list[str]:
+    """Regras fixas do canal (AGENTS.md):
+    - Nunca falar a palavra 'Roblox' na narração (narration).
+    - Projetos roblox-* não podem usar estética papercraft no prompt visual.
+    - Quando o bloco 'youtube' existir, made_for_kids deve ser booleano explícito.
+    """
+    issues: list[str] = []
+    slug = project_dir.name.lower()
+    is_roblox_slug = slug.startswith("roblox-")
+
+    for idx, scene in enumerate(data.get("scenes", []), start=1):
+        if not isinstance(scene, dict):
+            continue
+        narration = str(scene.get("narration", ""))
+        if re.search(r"\broblox\b", narration, re.I):
+            issues.append(f"Cena {idx}: proibição de falar a palavra 'Roblox' na narração.")
+        if is_roblox_slug:
+            prompts = f"{scene.get('visual_prompt', '')} {scene.get('motion_prompt', '')}".lower()
+            if "papercraft" in prompts or "paper craft" in prompts:
+                issues.append(f"Cena {idx}: projeto Roblox não pode usar estética papercraft (use 3D blocky).")
+
+    yt = data.get("youtube")
+    if isinstance(yt, dict) and not isinstance(yt.get("made_for_kids"), bool):
+        issues.append("youtube.made_for_kids (booleano) é obrigatório.")
+
+    return issues
+
+
+def detect_caption_preset(data: dict[str, Any], project_dir: Path) -> str:
+    explicit = str(data.get("caption_preset") or "").strip().lower()
+    if explicit in CAPTION_PRESETS:
+        return explicit
+    slug = project_dir.name.lower()
+    if slug.startswith("roblox-"):
+        return "roblox"
+    if "-vox-" in slug or slug.startswith("vox-"):
+        return "vox"
+    if slug.startswith(("curiosidade-", "papercraft-", "especial-")):
+        return "papercraft"
+    return "default"
 
 
 def resolve_asset(project_dir: Path, rel: str | None) -> Path | None:
@@ -153,8 +213,16 @@ def build_ass_subtitles(
     words_per_block: int = 3,
     font_name: str = "Arial",
     aspect: str = "9:16",
+    caption_style: str = "word_highlight",
+    preset_name: str = "default",
 ) -> None:
     spec = ASPECT_SPECS[aspect]
+    preset = CAPTION_PRESETS.get(preset_name, CAPTION_PRESETS["default"])
+    primary_color = preset["highlight"] if caption_style == "static" else preset["base"]
+    highlight_tag = preset["highlight"].replace("&H00", "&H")
+    base_tag = preset["base"].replace("&H00", "&H")
+    outline_w = preset["outline_w"]
+
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {spec["w"]}
@@ -164,7 +232,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Viral,{font_name},{spec["font_size"]},&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,90,90,{spec["margin_v"]},1
+Style: Viral,{font_name},{spec["font_size"]},{primary_color},{preset["base"]},{preset["outline"]},&H96000000,-1,0,0,0,100,100,0,0,1,{outline_w},2,2,90,90,{spec["margin_v"]},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -175,17 +243,42 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for scene_words in scene_word_timings:
         for i in range(0, len(scene_words), words_per_block):
             groups.append(scene_words[i : i + words_per_block])
+
     for group in groups:
         if not group:
             continue
-        c_start = group[0][0]
-        c_end = max(c_start + 0.12, group[-1][1])
-        chunk = wrap_subtitle_lines(" ".join(w[2] for w in group).upper(), max_chars=16)
-        if not chunk:
-            continue
-        lines.append(
-            f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk)}\n"
-        )
+        if caption_style == "word_highlight":
+            words_upper = [escape_ass_text(w[2].upper()) for w in group]
+            for active_idx, (w_start, w_end, _w_text) in enumerate(group):
+                seg_start = w_start
+                # Fecha exatamente no início da próxima palavra do bloco para não piscar
+                seg_end = group[active_idx + 1][0] if active_idx + 1 < len(group) else max(w_start + 0.14, w_end)
+                seg_end = max(seg_start + 0.08, seg_end)
+                rendered_tokens: list[str] = []
+                for tok_idx, tok in enumerate(words_upper):
+                    if tok_idx == active_idx:
+                        rendered_tokens.append(f"{{\\c{highlight_tag}&\\fscx108\\fscy108}}{tok}{{\\c{base_tag}&\\fscx100\\fscy100}}")
+                    else:
+                        rendered_tokens.append(tok)
+                # Quebra em 2 linhas se o bloco exceder 16 caracteres
+                plain_len = sum(len(t) for t in words_upper) + max(0, len(words_upper) - 1)
+                if plain_len > 16 and len(rendered_tokens) >= 2:
+                    mid = (len(rendered_tokens) + 1) // 2
+                    text_line = " ".join(rendered_tokens[:mid]) + r"\N" + " ".join(rendered_tokens[mid:])
+                else:
+                    text_line = " ".join(rendered_tokens)
+                lines.append(
+                    f"Dialogue: 0,{format_ass_time(seg_start)},{format_ass_time(seg_end)},Viral,,0,0,0,,{text_line}\n"
+                )
+        else:
+            c_start = group[0][0]
+            c_end = max(c_start + 0.12, group[-1][1])
+            chunk = wrap_subtitle_lines(" ".join(w[2] for w in group).upper(), max_chars=16)
+            if not chunk:
+                continue
+            lines.append(
+                f"Dialogue: 0,{format_ass_time(c_start)},{format_ass_time(c_end)},Viral,,0,0,0,,{escape_ass_text(chunk)}\n"
+            )
     out_path.write_text("".join(lines), encoding="utf-8")
 
 
@@ -409,12 +502,115 @@ def render_scene_clip(
         ])
 
 
+def merge_video_clips_with_transitions(
+    video_clips: list[Path],
+    scene_durations: list[float],
+    out_path: Path,
+    transition: str = "none",
+    transition_dur: float = 0.22,
+    tmp_dir: Path | None = None,
+) -> None:
+    """Concatena clipes sem perda (transition='none') ou aplica transições xfade sincronizadas sem deslocar o áudio."""
+    if transition == "none" or len(video_clips) <= 1:
+        assert tmp_dir is not None
+        v_list = tmp_dir / "v_concat.txt"
+        v_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in video_clips), encoding="utf-8")
+        run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(v_list), "-c", "copy", str(out_path)])
+        return
+
+    inputs: list[str] = []
+    for clip in video_clips:
+        inputs += ["-i", str(clip)]
+
+    filter_parts: list[str] = []
+    # Normaliza timebase antes do xfade para evitar mismatch entre clipes animados e estáticos
+    for i in range(len(video_clips)):
+        filter_parts.append(f"[{i}:v]settb=AVTB,fps=30,format=yuv420p[v{i}]")
+
+    prev_label = "v0"
+    offset = 0.0
+    for i in range(1, len(video_clips)):
+        offset += max(0.2, scene_durations[i - 1])
+        out_label = f"xf{i}" if i < len(video_clips) - 1 else "vout"
+        xf_offset = max(0.05, offset - transition_dur)
+        filter_parts.append(
+            f"[{prev_label}][v{i}]xfade=transition={transition}:duration={transition_dur:.3f}:offset={xf_offset:.3f}[{out_label}]"
+        )
+        prev_label = out_label
+
+    run_cmd([
+        "ffmpeg", "-y", *inputs,
+        "-filter_complex", ";".join(filter_parts),
+        "-map", f"[{prev_label}]",
+        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_path),
+    ])
+
+
+def generate_contact_sheet(
+    video_path: Path,
+    scene_midpoints: list[float],
+    out_jpg: Path,
+    tmp_dir: Path,
+) -> Path | None:
+    """Extrai 1 frame por cena do vídeo renderizado e monta uma grade contact_sheet.jpg para revisão visual."""
+    if not scene_midpoints:
+        return None
+    thumbs: list[Path] = []
+    for idx, ts in enumerate(scene_midpoints, start=1):
+        frame_path = tmp_dir / f"qa_frame_{idx:02d}.jpg"
+        try:
+            run_cmd([
+                "ffmpeg", "-y", "-ss", f"{max(0.1, ts):.2f}", "-i", str(video_path),
+                "-frames:v", "1", "-vf", "scale=360:-2", "-q:v", "3", str(frame_path),
+            ])
+            if frame_path.exists():
+                thumbs.append(frame_path)
+        except Exception:
+            continue
+    if not thumbs:
+        return None
+
+    cols = min(3, len(thumbs))
+    rows = math.ceil(len(thumbs) / cols)
+    try:
+        from PIL import Image, ImageDraw  # type: ignore
+
+        opened = [Image.open(p).convert("RGB") for p in thumbs]
+        tw, th = opened[0].size
+        sheet = Image.new("RGB", (cols * tw, rows * th), (15, 23, 42))
+        draw = ImageDraw.Draw(sheet)
+        for i, im in enumerate(opened):
+            r, c = divmod(i, cols)
+            resized = im.resize((tw, th))
+            sheet.paste(resized, (c * tw, r * th))
+            draw.rectangle([c * tw + 8, r * th + 8, c * tw + 96, r * th + 34], fill=(15, 23, 42))
+            draw.text((c * tw + 16, r * th + 14), f"CENA {i + 1}", fill=(255, 255, 255))
+            im.close()
+        out_jpg.parent.mkdir(parents=True, exist_ok=True)
+        sheet.save(out_jpg, format="JPEG", quality=88)
+        return out_jpg
+    except Exception:
+        # Fallback puro em FFmpeg se Pillow não estiver instalado
+        pattern = str(tmp_dir / "qa_frame_%02d.jpg")
+        try:
+            run_cmd([
+                "ffmpeg", "-y", "-i", pattern,
+                "-vf", f"tile={cols}x{rows}:padding=6:color=0x0F172A",
+                "-q:v", "3", str(out_jpg),
+            ])
+            return out_jpg if out_jpg.exists() else None
+        except Exception:
+            return None
+
+
 def render_project(
     project_path: Path,
     output_path: Path,
     tts_engine: str,
     strict: bool = False,
     aspect: str = "9:16",
+    contact_sheet: bool = True,
+    enforce_editorial: bool = False,
 ) -> dict[str, Any]:
     data = json.loads(project_path.read_text(encoding="utf-8"))
     errors = validate_project(data)
@@ -429,6 +625,13 @@ def render_project(
 
     project_dir = project_path.parent
     warnings: list[str] = []
+    editorial_issues = validate_editorial_rules(data, project_dir)
+    is_legacy_published = (project_dir / "upload.json").exists()
+    if editorial_issues:
+        if enforce_editorial or (strict and not is_legacy_published):
+            raise ValueError("Violação de regra editorial do canal:\n- " + "\n- ".join(editorial_issues))
+        warnings.extend(editorial_issues)
+
     missing = check_assets(data, project_dir, warnings)
     for w in warnings:
         print(f"[aviso] {w}", file=sys.stderr)
@@ -442,17 +645,26 @@ def render_project(
     rate = data.get("voice_rate", "+0%")
     pitch = data.get("voice_pitch", "+0Hz")
     font_name = data.get("caption_font", "Arial")
+    caption_style = str(data.get("caption_style", "word_highlight")).lower()
+    caption_preset = detect_caption_preset(data, project_dir)
+    transition = str(data.get("transition", "none")).lower()
+    transition_dur = float(data.get("transition_duration", 0.22))
     palette = ["#0F172A", "#1E1B4B", "#172554", "#1F2937", "#31102F", "#111827"]
     spec = ASPECT_SPECS[aspect]
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    contact_sheet_path: Path | None = None
 
     with tempfile.TemporaryDirectory(prefix="viral_shorts_") as tmp:
         tmp_dir = Path(tmp)
         video_clips: list[Path] = []
         audio_clips: list[Path] = []
+        scene_durations: list[float] = []
+        scene_boundaries: list[float] = []
+        scene_midpoints: list[float] = []
         all_word_timings: list[list[tuple[float, float, str]]] = []
         cursor = 0.0
+        total_scenes = len(data["scenes"])
 
         for idx, scene in enumerate(data["scenes"], start=1):
             narration = scene["narration"].strip()
@@ -466,28 +678,42 @@ def render_project(
             vid_path = resolve_asset(project_dir, scene.get("video"))
             clip_path = tmp_dir / f"scene_{idx:02d}.mp4"
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
-            render_scene_clip(img_path, vid_path, dur, motion, bg, clip_path, aspect=aspect)
+            # Quando xfade está ativo, estende os clipes não finais pelo tempo de sobreposição para manter sincronia exata
+            clip_dur = dur + (transition_dur if (transition != "none" and idx < total_scenes) else 0.0)
+            render_scene_clip(img_path, vid_path, clip_dur, motion, bg, clip_path, aspect=aspect)
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
+            scene_durations.append(dur)
+            scene_midpoints.append(cursor + dur * 0.5)
             all_word_timings.append([(cursor + ws, cursor + we, w) for ws, we, w in word_timings])
             cursor += dur
+            if idx < total_scenes:
+                scene_boundaries.append(cursor)
 
         if aspect == "9:16" and cursor > 60.0:
             print(f"[aviso] Duração total {cursor:.1f}s ultrapassa 60s.", file=sys.stderr)
 
-        v_list = tmp_dir / "v_concat.txt"
         a_list = tmp_dir / "a_concat.txt"
-        v_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in video_clips), encoding="utf-8")
         a_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in audio_clips), encoding="utf-8")
 
         merged_v = tmp_dir / "merged_v.mp4"
         merged_a = tmp_dir / "merged_a.wav"
-        run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(v_list), "-c", "copy", str(merged_v)])
+        merge_video_clips_with_transitions(
+            video_clips, scene_durations, merged_v, transition=transition, transition_dur=transition_dur, tmp_dir=tmp_dir
+        )
         run_cmd(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(a_list), "-c", "copy", str(merged_a)])
 
         ass_path = tmp_dir / "subtitles.ass"
-        build_ass_subtitles(all_word_timings, ass_path, words_per_block=3, font_name=font_name, aspect=aspect)
+        build_ass_subtitles(
+            all_word_timings,
+            ass_path,
+            words_per_block=3,
+            font_name=font_name,
+            aspect=aspect,
+            caption_style=caption_style,
+            preset_name=caption_preset,
+        )
 
         # Legenda por caminho RELATIVO (cwd=tmp_dir): elimina todo o problema de escape de "C:\" no filtro ass.
         ass_filter = "ass=subtitles.ass"
@@ -499,21 +725,40 @@ def render_project(
         loudnorm = "loudnorm=I=-14:TP=-1.5:LRA=11"
 
         bgm_path = resolve_bgm(project_dir, data.get("bgm"))
-        if bgm_path and bgm_path.exists():
-            cmd = [
-                "ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a),
-                "-stream_loop", "-1", "-i", str(bgm_path),
-                "-filter_complex",
-                f"[0:v]{ass_filter}[v];[2:a]volume=0.14[bg];"
-                f"[1:a][bg]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,{loudnorm}[a]",
-                "-map", "[v]", "-map", "[a]",
-            ]
+        sfx_path = resolve_bgm(project_dir, data.get("transition_sfx"))
+        has_bgm = bool(bgm_path and bgm_path.exists())
+        has_sfx = bool(sfx_path and sfx_path.exists() and scene_boundaries)
+
+        cmd = ["ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a)]
+        next_idx = 2
+        audio_mix_labels = ["[1:a]"]
+        fc_parts = [f"[0:v]{ass_filter}[v]"]
+
+        if has_bgm and bgm_path is not None:
+            cmd += ["-stream_loop", "-1", "-i", str(bgm_path)]
+            fc_parts.append(f"[{next_idx}:a]volume=0.14[bg]")
+            audio_mix_labels.append("[bg]")
+            next_idx += 1
+
+        if has_sfx and sfx_path is not None:
+            cmd += ["-i", str(sfx_path)]
+            sfx_idx = next_idx
+            split_labels = [f"sfxin{i}" for i in range(len(scene_boundaries))]
+            fc_parts.append(f"[{sfx_idx}:a]volume=0.22,asplit={len(scene_boundaries)}" + "".join(f"[{l}]" for l in split_labels))
+            for i, boundary in enumerate(scene_boundaries):
+                delay_ms = max(0, int(round((boundary - 0.08) * 1000)))
+                fc_parts.append(f"[{split_labels[i]}]adelay={delay_ms}|{delay_ms}[sfxd{i}]")
+                audio_mix_labels.append(f"[sfxd{i}]")
+            next_idx += 1
+
+        if len(audio_mix_labels) > 1:
+            fc_parts.append(
+                f"{''.join(audio_mix_labels)}amix=inputs={len(audio_mix_labels)}:duration=first:dropout_transition=2:normalize=0,{loudnorm}[a]"
+            )
+            cmd += ["-filter_complex", ";".join(fc_parts), "-map", "[v]", "-map", "[a]"]
         else:
-            cmd = [
-                "ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a),
-                "-vf", ass_filter, "-af", loudnorm,
-                "-map", "0:v:0", "-map", "1:a:0",
-            ]
+            cmd += ["-vf", ass_filter, "-af", loudnorm, "-map", "0:v:0", "-map", "1:a:0"]
+
         cmd += [
             "-c:v", "libx264", "-preset", "medium", "-crf", "20",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
@@ -521,12 +766,20 @@ def render_project(
         ]
         run_cmd(cmd, cwd=tmp_dir)
 
+        if contact_sheet:
+            sheet_target = output_path.with_suffix(".contact_sheet.jpg")
+            contact_sheet_path = generate_contact_sheet(output_path, scene_midpoints, sheet_target, tmp_dir)
+
     final_dur = probe_duration(output_path)
     result = {
         "ok": True,
         "project": str(project_path),
         "output": str(output_path),
         "aspect": aspect,
+        "caption_style": caption_style,
+        "caption_preset": caption_preset,
+        "transition": transition,
+        "contact_sheet": str(contact_sheet_path) if contact_sheet_path else None,
         "duration_sec": round(final_dur, 2),
         "scenes": len(data["scenes"]),
         "missing_assets": missing,
@@ -547,7 +800,11 @@ def main() -> int:
                         help="Proporção de saída (9:16 para Shorts, 16:9 para vídeos horizontais)")
     parser.add_argument("--validate-only", action="store_true", help="Valida apenas o JSON sem renderizar vídeo")
     parser.add_argument("--strict", action="store_true",
-                        help="Modo automação: falha se faltar asset ou se não houver TTS (nunca gera vídeo mudo/fundo liso)")
+                        help="Modo automação: falha se faltar asset, se não houver TTS ou se violar regra editorial em projeto novo")
+    parser.add_argument("--enforce-editorial-rules", action="store_true",
+                        help="Força erro em regras editoriais (proibição 'Roblox' na narração e papercraft em roblox-*) mesmo em projetos legados")
+    parser.add_argument("--no-contact-sheet", action="store_true",
+                        help="Desativa a geração da folha de revisão visual (.contact_sheet.jpg)")
     args = parser.parse_args()
 
     project_path = Path(args.project).resolve()
@@ -557,6 +814,14 @@ def main() -> int:
 
     data = json.loads(project_path.read_text(encoding="utf-8"))
     errors = validate_project(data)
+    editorial_issues = validate_editorial_rules(data, project_path.parent)
+    is_legacy_published = (project_path.parent / "upload.json").exists()
+    if args.enforce_editorial_rules or (args.strict and not is_legacy_published):
+        errors += editorial_issues
+    elif editorial_issues:
+        for issue in editorial_issues:
+            print(f"[aviso] {issue}", file=sys.stderr)
+
     if args.strict:
         errors += check_assets(data, project_path.parent)
     if errors:
@@ -570,7 +835,15 @@ def main() -> int:
         return 0
 
     try:
-        render_project(project_path, Path(args.output).resolve(), args.tts_engine, args.strict, args.aspect)
+        render_project(
+            project_path,
+            Path(args.output).resolve(),
+            args.tts_engine,
+            args.strict,
+            args.aspect,
+            contact_sheet=not args.no_contact_sheet,
+            enforce_editorial=args.enforce_editorial_rules,
+        )
     except Exception as exc:
         print(f"[erro] {exc}", file=sys.stderr)
         return 2

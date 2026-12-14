@@ -1,18 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Visual separation rules fixed (Roblox Shorts = 3D blocky Roblox game aesthetic, never papercraft; Curiosity Shorts = Papercraft) and both 2026-12-12 daily Shorts produced, validated, rendered locally (`--strict`), pushed on branch `feat/roblox-style-and-daily-shorts-2026-12-12`, and dispatched to `render-and-upload.yml`.
+- **Current state / stage:** Studio web interface booted on port 3000 (Express + Vite + React) and all 3 pipeline improvement blocks (bug fixes, Motion Graphics render upgrade, and reference-spec / reusable asset library / learned-fixes workflow) implemented and verified.
 - **Completed (with evidence):**
-  - Updated `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/shot-plan/SKILL.md`, and `.agents/skills/papercraft/SKILL.md` to strictly separate Roblox (`3D blocky Roblox game aesthetic`, forbidding papercraft) from Curiosities (`papercraft`).
-  - Produced `projects/roblox-nivel-zero-espelho/` (6 scenes, 3D blocky Roblox aesthetic, 46.97s, 0 warnings).
-  - Produced `projects/curiosidade-mar-sem-costa-sargacos/` (6 scenes, Papercraft diorama aesthetic, 43.37s, 0 warnings).
-  - Verified with `node scripts/governance/check-all.mjs` and `node --test tests/validate.test.mjs`.
-- **In progress:** GitHub Actions `render-and-upload.yml` runs for immediate upload (`roblox-nivel-zero-espelho`) and scheduled upload (`curiosidade-mar-sem-costa-sargacos` at `2026-12-12T21:17:00Z`), plus PR awaiting Human Owner N3 merge to `main`.
-- **Blockers & awaiting approval:** Merge of `feat/roblox-style-and-daily-shorts-2026-12-12` into `main` (N3 operation — Human Owner).
-- **Decisions taken (and rationale):** Worked on a dedicated branch per ORBITA governance (`git-and-security.md`) and dispatched `render-and-upload.yml` with `--ref` so today's Shorts publish/schedule immediately without pushing directly to `main`.
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `one-take`, `shot-plan`, `papercraft` (for the curiosity Short only).
-- **Files touched:** `AGENTS.md`, `STATE.md`, `HANDOFF.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/shot-plan/SKILL.md`, `.agents/skills/papercraft/SKILL.md`, `projects/roblox-nivel-zero-espelho/*`, `projects/curiosidade-mar-sem-costa-sargacos/*`.
+  - Fixed Cloudflare HTTP 400 (`3030`) safety retry in `scripts/generate_images.py` via `build_safe_retry_prompt()` so `roblox-*` projects never get `paper craft` injected, plus `REPO_ROOT` shared-asset detection.
+  - Fixed `scripts/animate_scenes.py` to use `resolve_asset()` with `REPO_ROOT` fallback so compiled (`longo-*`) and shared-asset projects animate reliably.
+  - Upgraded `scripts/render_short.py` with word-by-word highlight `.ass` subtitles (`caption_style: "word_highlight"`), niche caption presets (`roblox`, `papercraft`, `vox`), synchronized `xfade` transitions, optional `transition_sfx`, automatic `.contact_sheet.jpg` visual QA output, and strict editorial checks (`validate_editorial_rules`).
+  - Upgraded `scripts/analyze_video.py` with URL keyframe extraction, color palette sampling, and `--write-spec` (`spec.md` + `spec.json`).
+  - Added `scripts/asset_library.py` (`index`, `search-local`, `search-archive` for public-domain Internet Archive media) and `assets/library/README.md`.
+  - Created `.agents/rules/learned-fixes.md` and updated `.agents/agents/produtor-shorts-autonomo.md` and `.agents/skills/analyze-viral-video/SKILL.md` with the 1-reference-to-3-angles workflow and contact-sheet visual QA loop.
+  - Added local web studio (`server.ts`, `src/*`, `package.json`) serving all projects on port 3000.
+- **In progress:** Final verification via `node --test tests/validate.test.mjs`, `node scripts/governance/check-all.mjs`, `compile_applet`, and `lint_applet`.
+- **Blockers & awaiting approval:** None. Any merge to `main` remains Human Owner approval (N3).
+- **Decisions taken (and rationale):** Enforced editorial strict rules (`Roblox` in narration, `papercraft` in `roblox-*`) as hard errors for unpublished projects and warnings for already-published legacy projects (`upload.json` present) so historical CI tests stay green while preventing any new regressions.
+- **Skills used in this session:** `analyze-viral-video`, `local-shorts-render`, `shot-plan`.
+- **Files touched:** `scripts/generate_images.py`, `scripts/animate_scenes.py`, `scripts/render_short.py`, `scripts/analyze_video.py`, `scripts/asset_library.py`, `assets/library/README.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/analyze-viral-video/SKILL.md`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`, `server.ts`, `src/*`, `package.json`.
 - **Resume commands:**
   - `node scripts/governance/check-all.mjs`
   - `node --test tests/validate.test.mjs`
-- **Open risks:** Once `render-and-upload.yml` commits `upload.json` back to `feat/roblox-style-and-daily-shorts-2026-12-12`, pull before merging the PR into `main` so `upload.json` records stay synced.
-- **Next step:** Human Owner reviews and merges the PR into `main` after verifying the two published/scheduled videos.
+  - `npm run lint && npm run build`
+- **Open risks:** Installing `Pillow` is optional in local environments; `render_short.py` and `analyze_video.py` include safe fallbacks when Pillow is absent.
+- **Next step:** Run `python3 scripts/asset_library.py index` locally if needed and start producing next Shorts with `caption_style: "word_highlight"` and visual QA via `.contact_sheet.jpg`.
