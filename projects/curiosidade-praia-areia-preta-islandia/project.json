@@ -1,0 +1,89 @@
+{
+  "title": "A Praia na Islândia Onde Toda a Areia é Preta Como Carvão",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Curiosidade Real Geográfica em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contradição — existe uma praia na Islândia onde a areia é completamente preta"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma praia na Islândia onde a areia é completamente preta.",
+      "caption": "AREIA COMPLETAMENTE PRETA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft cool Nordic side lighting with slate-blue ambient shadows, miniature scale world showing a striking charcoal-black folded cardstock sand beach meeting crisp white-foam layered paper waves and towering gray hexagonal paper basalt columns under a pale misty sky, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in over the charcoal-black cardstock beach toward the towering gray hexagonal paper basalt columns and white paper waves, dead-matte lighting preserved"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela fica no sul do país e nasceu quando lava fervente de vulcões encostou no oceano gelado e virou pó escuro.",
+      "caption": "LAVA NO OCEANO GELADO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, dramatic warm orange and cool blue side lighting with deep indigo ambient shadows, miniature pop-up coastal diorama where glowing orange-red layered cardstock lava flows down a dark volcanic paper ridge into freezing turquoise paper ocean waves, turning into charcoal-black paper sand along the shore, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Ao lado da areia, colunas gigantes de pedra com seis lados perfeitos sobem pelo paredão como degraus esculpidos.",
+      "caption": "COLUNAS DE SEIS LADOS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft warm side lighting with cool gray-blue ambient shadows, close-up miniature papercraft cliffside built from dozens of tightly packed charcoal and slate-gray hexagonal folded cardstock basalt columns rising like a natural stepped organ wall above the black paper sand, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow macro pull-back revealing the towering stepped wall of gray hexagonal folded cardstock basalt columns rising above the black paper beach"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "E no meio da água gelada, rochedos escuros se erguem como torres antigas cercadas por neblina.",
+      "caption": "TORRES NO MEIO DO MAR",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft misty side lighting with slate-teal ambient shadows, miniature scale diorama of jagged charcoal-black folded paper sea stacks rising sharply out of layered slate-blue cardstock ocean waves with delicate torn-paper mist ribbons drifting around the peaks, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas os moradores avisam: o mar ali parece calmo e de repente dispara ondas traiçoeiras que engolem a praia inteira.",
+      "caption": "ONDAS TRAIÇOEIRAS NA AREIA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, dramatic cool side lighting with deep cobalt ambient shadows, miniature papercraft black-sand shoreline where a tall curling slate-blue and white-foam layered cardstock sneaker wave surges rapidly far up the charcoal paper beach toward a tiny cream-coated paper hiker standing safely back near the basalt columns, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in as the layered white-and-blue cardstock wave surges across the black paper sand while the tiny paper hiker steps back safely"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Um cenário que parece de outro planeta. Você caminharia por essa areia ou ficaria só olhando?",
+      "caption": "CAMINHARIA POR ESSA AREIA?",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft golden twilight side lighting with deep violet-slate ambient shadows, peaceful wide miniature diorama of the charcoal-black cardstock beach, towering hexagonal paper basalt columns and calm slate-blue paper sea stacks under a pale apricot-and-lavender folded paper sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Praia na Islândia Onde Toda a Areia é Preta Como Carvão 😱 #curiosidades #shorts",
+    "description": "Em Reynisfjara, na Islândia, a areia vulcânica preta encontra colunas hexagonais gigantes de basalto e ondas traiçoeiras no Atlântico Norte!\n\nVocê caminharia por essa areia ou ficaria só olhando? Comenta aí!\n\n#Shorts #Curiosidades #Papercraft #Islandia",
+    "tags": [
+      "curiosidades",
+      "geografia",
+      "islandia",
+      "praia areia preta",
+      "shorts",
+      "papercraft"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

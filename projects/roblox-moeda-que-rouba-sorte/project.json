@@ -1,0 +1,87 @@
+{
+  "title": "Ele Roubou Minha Única Moeda da Sorte e Perdeu Tudo",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Regra de Servidor e Justiça Poética",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Consequência primeiro — ele roubou minha única moeda e perdeu tudo em dez segundos"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele roubou minha única moeda e perdeu tudo em dez segundos.",
+      "caption": "ROUBOU E PERDEU TUDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting in a sunny cobblestone Roblox town square, an arrogant blocky Roblox bully avatar wearing a crimson and gold VIP suit and dark sunglasses dropping to his knees in shock as his stack of golden coins crumbles into gray dust, while a calm blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneakers catches a single glowing golden luck coin in midair, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic smooth push-in camera inside the sunny 3D blocky town square as the bully's golden coins turn to gray dust and the teal-jacket boy catches the glowing golden coin"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nesse servidor, cada jogador nasce com uma moeda dourada que controla toda a sua sorte no mapa.",
+      "caption": "UMA MOEDA CONTROLA A SORTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright daylight in a colorful Roblox spawn plaza with blocky trees and fountain, the calm blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneakers holding one glowing golden luck coin above his palm, while nearby the arrogant blocky bully in crimson and gold VIP suit flaunts a towering stack of shiny golden coins, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O jogador mais rico da praça riu da minha cara e arrancou minha única moeda da minha mão.",
+      "caption": "ARRANCOU MINHA ÚNICA MOEDA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, crisp afternoon sunlight in the crowded Roblox town square, the arrogant blocky bully avatar in crimson and gold VIP suit smirking greedily as he snatches the glowing golden luck coin from the outstretched hand of the blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneakers, shocked blocky town spectators watching from behind, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera revealing the crimson-VIP blocky bully snatching the glowing golden coin from the teal-jacket boy in the crowded 3D blocky plaza"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele correu direto para o baú lendário achando que ia dobrar o prêmio, mas a moeda ficou vermelha.",
+      "caption": "A MOEDA FICOU VERMELHA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast game lighting at a glowing prize platform, the blocky bully avatar in crimson and gold VIP suit reaching toward a giant ornate treasure chest as the stolen golden coin in his hand suddenly flashes bright crimson-red warning sparks and a dark storm cloud forms right above his head, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O que ele não leu nas regras é que moeda roubada zera a sorte do ladrão e transfere tudo para a vítima.",
+      "caption": "TRANSFERIU TODA A SORTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, epic neon-gold and crimson contrast lighting, a swirling stream of bright golden luck stars and glowing coins flying out of the stunned crimson-VIP bully avatar across the plaza straight into the hands of the calm blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneakers, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Energetic smooth push-in camera following the glowing stream of golden stars and coins flying from the stunned bully straight to the calm teal-jacket protagonist"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Meu inventário encheu de itens raros e ele ficou sem nada. Você devolveria a moeda ou deixaria ele aprender?",
+      "caption": "VOCÊ DEVOLVERIA A MOEDA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm triumphant golden sunset lighting in the Roblox plaza, the blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneakers standing cheerfully surrounded by floating glowing golden treasure chests and stars while in the background the dazed crimson-VIP bully sits on a wooden crate with an empty gray bucket, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Ele Roubou Minha Única Moeda da Sorte e Perdeu Tudo 😱 #roblox #shorts",
+    "description": "Nesse servidor, cada jogador nasce com uma moeda que controla a sorte — e quem rouba a do outro perde tudo na hora!\n\nVocê devolveria a moeda ou deixaria ele aprender? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
