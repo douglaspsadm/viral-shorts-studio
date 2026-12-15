@@ -1,0 +1,97 @@
+{
+  "title": "A Cidade Real Construída Debaixo da Terra na Austrália",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "papercraft",
+  "transition": "fade",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_papercraft_loop.mp3",
+  "transition_sfx": "assets/sfx/pop_virada.mp3",
+  "reference_notes": {
+    "format": "Curiosidade Real Geográfica em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contradição verificável — cidade inteira subterrânea no deserto de Coober Pedy"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma cidade inteira construída debaixo da terra onde quase ninguém vive na superfície.",
+      "caption": "CIDADE INTEIRA DEBAIXO DA TERRA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft warm sunlit desert top lighting with deep terracotta ambient shadows, dramatic cutaway cross-section diorama showing an arid red-ochre folded paper desert surface with tiny white paper chimney vents poking out while directly beneath layered sandstone cardstock glows a cozy subterranean village of carved paper rooms, warm yellow doorways and tiny corridors, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in through the cutaway sandstone paper layers revealing the glowing underground village beneath the red paper desert"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Coober Pedy e fica no meio do deserto escaldante do sul da Austrália.",
+      "caption": "COOBER PEDY NA AUSTRÁLIA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, bright golden outback morning lighting with burnt-sienna ambient shadows, miniature pop-up map diorama of sun-baked red Australian outback folded cardstock mesas and terracotta hills featuring beige mining mounds, miniature wooden paper mining tripods and a winding dirt road entering an arched hillside tunnel, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Lá fora, o sol passa fácil dos quarenta e cinco graus no verão. Por isso, os moradores escavaram casas direto dentro da rocha.",
+      "caption": "45 GRAUS FORA, CASAS NA ROCHA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, warm amber interior glow contrasting with bright sunlit desert layers and rich ochre ambient shadows, cutaway papercraft diorama of a carved underground sandstone house with arched layered beige-and-sienna cardstock walls, tiny folded paper sofa, bookshelves, woven paper rug and hanging paper lamps sheltered under thick strata of blazing red desert rock, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow macro pull-back from the cozy folded-paper underground living room showing the thick red desert rock layers sheltering it above"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Lá embaixo, a temperatura fica perto de vinte e três graus o ano inteiro, sem precisar ligar ar-condicionado nenhum.",
+      "caption": "23 GRAUS O ANO INTEIRO",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft cool-daylight shaft streaming through a vertical shaft with warm slate-sandstone ambient shadows, serene miniature subterranean papercraft bedroom and dining alcove sculpted inside wavy layered terracotta sandstone cardstock arches with a vertical cylindrical paper air-vent shaft letting a gentle beam of daylight filter down, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Não tem só casas: debaixo da areia existem hotéis, livrarias e até igrejas inteiras esculpidas na pedra onde também garimpam opalas.",
+      "caption": "HOTÉIS E IGREJAS NA PEDRA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, dramatic warm candle-amber side lighting with deep cobalt-and-plum ambient shadows, grand miniature subterranean papercraft chapel hall with tall sculpted layered sandstone arches, tiny folded paper pews, a glowing stained-paper niche and shimmering iridescent blue-green-violet folded paper opal gemstones glinting along the carved rock seams, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in down the sandstone-paper underground chapel toward the glowing stained-paper niche and glinting paper opals"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Do lado de fora só aparecem chaminés saindo do chão seco. Você moraria numa cidade debaixo da terra? Comenta aí!",
+      "caption": "VOCÊ MORARIA LÁ EMBAIXO?",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, warm burnt-orange sunset side lighting with deep violet-indigo ambient shadows, atmospheric miniature outback desert panorama showing tiny white paper ventilation chimneys rising from rolling red cardstock dunes while warm golden lights peek from arched hillside doorways under a layered purple-and-apricot twilight paper sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cidade Real Construída Debaixo da Terra na Austrália 🏜️😱 #roblox #shorts",
+    "description": "No deserto do sul da Austrália fica Coober Pedy: uma cidade real onde grande parte dos moradores escavou casas, hotéis, livrarias e até igrejas dentro da rocha para fugir dos 45 graus na superfície!\n\nVocê moraria numa cidade debaixo da terra? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "curiosidades",
+      "coober pedy",
+      "cidade subterranea",
+      "australia",
+      "lugares reais bizarros",
+      "papercraft",
+      "shorts",
+      "roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

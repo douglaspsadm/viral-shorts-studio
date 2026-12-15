@@ -1,0 +1,94 @@
+{
+  "title": "Nessa Cidade, Eu Só Tinha 10 Passos Para Vencer",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Regra de Energia e Virada",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Assimetria extrema — acordar com 10 passos contra o líder com 10 mil"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Eu acordei com apenas dez passos nessa cidade, enquanto o líder da praça tinha dez mil.",
+      "caption": "EU SÓ TINHA 10 PASSOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunlit daylight in a colorful Roblox town square, a calm blocky Roblox boy avatar with messy dark-brown hair, emerald-green hoodie and white sneakers standing still on a single glowing cyan stepping tile with faint cyan energy sparks beneath his shoes while an arrogant blocky Roblox rival avatar in a gold-trimmed red cape and spiky blonde hair strides past leaving a dazzling trail of golden glowing footprints across colorful blocky plaza buildings, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera on the emerald-green hoodie blocky protagonist standing still on the cyan tile as the red-cape rival strides past leaving golden sparks"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Aqui, cada passo que você dá gasta energia. Quem chega a zero vira estátua no meio da rua.",
+      "caption": "QUEM ZERA VIRA ESTÁTUA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright afternoon sunlight along a lively colorful Roblox city street with stylized blocky shops and trees, cautious colorful blocky Roblox townspeople hopping slowly across glowing street tiles while one shocked blocky citizen stands frozen mid-stride as a shimmering translucent ice-crystal statue on the sidewalk, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O campeão da cidade marcou uma corrida até a torre central só para me humilhar na frente de todos.",
+      "caption": "MARCOU CORRIDA ATÉ A TORRE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden-hour sunlight along a grand wide Roblox avenue climbing toward a towering gleaming crystal spire tower in the background, the smug gold-trimmed red-cape spiky-blonde blocky rival pointing mockingly at the calm emerald-green hoodie blocky boy while cheering blocky spectators line colorful street barriers, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera revealing the long uphill avenue toward the crystal tower as the red-cape rival points mockingly at the calm green-hoodie boy"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele saiu correndo e gastou quase toda a reserva na subida. Eu dei só três passos até o carrinho de trilhos ao lado.",
+      "caption": "SÓ TRÊS PASSOS ATÉ O TRILHO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic warm sunset lighting on a steep Roblox hillside avenue, far uphill in the distance the exhausted red-cape blocky rival sprints frantically up steep blocky stairs with fading golden sparks while calmly in the foreground the emerald-green hoodie blocky boy steps into a gleaming blue blocky rail cart sitting on a glowing curved metal track climbing straight toward the crystal tower, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Sem dar mais nenhum passo, eu deslizei direto até o topo. Faltando um metro, o último brilho dele apagou.",
+      "caption": "FALTANDO UM METRO ELE CONGELOU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, high-contrast electric twilight lighting at a Roblox hilltop plaza in front of a radiant golden finish arch, the emerald-green hoodie blocky boy zooms cleanly through the finish gate riding the glowing blue rail cart with bright cyan wind streaks while just one step behind the arch the red-cape spiky-blonde rival freezes mid-stride into a shimmering translucent crystal statue, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in camera as the green-hoodie boy glides through the golden finish arch on the blue rail cart while the red-cape rival freezes into translucent crystal behind him"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Venci a corrida ainda com sete passos sobrando. Como você atravessaria essa cidade sem gastar os seus? Comenta aí!",
+      "caption": "COMO VOCÊ ATRAVESSARIA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, radiant victorious golden sunset lighting on the Roblox central tower podium, the smiling emerald-green hoodie blocky boy with messy dark-brown hair holds up a gleaming golden trophy beside his blue rail cart surrounded by cheering colorful blocky townspeople while the frozen crystal rival stands comically stuck behind the finish line, centered main subject, no text, no watermark, no numbers",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade, Eu Só Tinha 10 Passos Para Vencer 👟😱 #roblox #shorts",
+    "description": "Nessa cidade do Roblox, cada passo gasta energia e quem chega a zero vira estátua! Mas o campeão não esperava esse truque para vencer uma corrida inteira quase sem andar.\n\nComo você atravessaria essa cidade sem gastar os seus passos? Comenta aí!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "nessa cidade roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
