@@ -10,12 +10,14 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 - **Separação visual rígida:**
   - `roblox-*` (Shorts `9:16` e Longos `16:9`): **sempre** `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`.
   - `curiosidade-*`: **sempre** estética **Papercraft** (diorama pop-up em papel cartão).
+- **Ordem obrigatória (alternância 1:1):** nos Shorts (`9:16`), alterne sempre **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)** (nunca dois seguidos do mesmo nicho; confira `STATE.md` e `projects/*/upload.json`).
 - **Narração & Metadados:** NUNCA fale `"Roblox"` em `narration` (use *"nessa cidade"*, *"nesse servidor"*, *"nesse mundo"*). Sempre declare `youtube.made_for_kids: false` (público 9–18+).
 - **Áudio & Motion padrão:** use `caption_style: "word_highlight"`, `caption_preset` do nicho (`roblox`/`papercraft`/`vox`), `transition` (`smoothleft`/`fade`, `0.22s`), `bgm` de `assets/bgm/` e `transition_sfx` de `assets/sfx/`.
 - **Assets & QA visual:** busque primeiro em `python3 scripts/asset_library.py search-local` (ou `search-archive` no Archive.org) antes de gerar imagens; valide sempre com `--strict` e inspecione `.contact_sheet.jpg`. Erros recorrentes vão para `.agents/rules/learned-fixes.md`.
 - **Publicação híbrida (somente via Actions):** nunca execute `upload_youtube.py`/`upload_facebook.py` com credenciais locais. Ao gerar vídeos prontos (`status: "ready"`), dispare `.github/workflows/render-and-upload.yml` (`upload=true`, `privacy=public`, `animate=true`):
   1. **1 vídeo na hora** (sem `publish_at`).
   2. **Demais agendados** via `publish_at` UTC nos próximos slots livres (conferindo `projects/*/upload.json`, máx. 4–5/dia): Seg–Sáb `12:17`/`18:17 BRT` (`15:17Z`/`21:17Z`, `9:16`); Domingo `10:17 BRT` (`13:17Z`, `16:9`). Cron diário segue como fallback.
+- **Anti-duplicação em PRs:** ao disparar `render-and-upload.yml` em branch de feature, só faça merge na `main` após o workflow gravar `upload.json` na branch.
 
 ## 2. Economia de Tokens (Antigravity)
 - Siga `.agents/rules/token-efficiency.md` e respeite `.geminiignore` (não varra `_arquivo/`, `node_modules/`, `renders/`, nem binários em `projects/*/assets/`).

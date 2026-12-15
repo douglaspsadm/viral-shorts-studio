@@ -32,6 +32,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    - **Separação visual obrigatória:**
      - `roblox-*`: sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`.
      - `curiosidade-*`: sempre **Papercraft** (diorama pop-up em papel cartão fosco + macro tilt-shift).
+   - **Ordem obrigatória (alternância 1:1):** nos Shorts (`9:16`), alterne sempre **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)**; confira o último publicado em `STATE.md` e `projects/*/upload.json`.
    - **Motion & Áudio compartilhado (pacote gratuito já no repo):**
      - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `papercraft` | `vox`).
      - `transition`: `"smoothleft"` (Roblox) ou `"fade"` (Curiosidade/Longo), `transition_duration: 0.22`.
