@@ -15,7 +15,7 @@
 
 ## Fila & Publicação
 - **Fila pendente (`status: "ready"`, sem `upload.json`):** 0 Shorts (`9:16`), 0 Longos (`16:9`).
-- **Últimos produzidos/agendados:** `curiosidade-floresta-torta-polonia` (15/12 12h17 BRT), `roblox-silencio-vale-ouro` (14/12), `curiosidade-praia-areia-preta-islandia` (14/12 18h17 BRT), `roblox-moeda-que-rouba-sorte` (14/12), `curiosidade-mar-sem-costa-sargacos` (12/12 18h17 BRT), `roblox-nivel-zero-espelho` (12/12).
+- **Últimos produzidos/agendados:** `curiosidade-floresta-torta-polonia` (15/12 12h17 BRT), `roblox-silencio-vale-ouro` (14/12), `curiosidade-praia-areia-preta-islandia` (14/12 18h17 BRT), `roblox-moeda-que-rouba-sorte` (14/12), `roblox-proibido-pedir-desculpa` (13/12), `especial-domingo-regras-absurdas-02` (`16:9`, 13/12).
 - **Testes:** `node --test tests/validate.test.mjs` (20 testes) + `node scripts/governance/check-handoff.mjs` + `node scripts/governance/check-skills-governance.mjs`.
 
 ## Marcos Recentes
@@ -25,3 +25,4 @@
 - **2026-12-14 (Otimização Antigravity & AGENTS.md):** `AGENTS.md` enxugado e atualizado ao novo fluxo; criado `.geminiignore` + `.agents/rules/token-efficiency.md`; corrigido `.gitignore` para versionar `assets/bgm/*.mp3` e `assets/sfx/*.mp3`; compactado `STATE.md` como Session State leve.
 - **2026-12-14 (Assets, QA Visual & 1→3 Ângulos):** pacote gratuito SFX/BGM (7 MP3s), aba **Assets** + busca/download seguro Archive.org, controles BGM/SFX/Motion + **QA Visual** com gravação em `learned-fixes.md`, e multiplicador **1→3 Ângulos** na aba **Referências**.
 - **2026-12-14 (Referências & 3 Blocos):** `references/` (9 vídeos PT-BR + 3 specs), correções de retry 3030 / `REPO_ROOT` / validação editorial `--strict`, upgrade Motion Graphics no `render_short.py`, e estúdio web na porta 3000.
+- **2026-12-13 (Vídeo Longo & Short Roblox):** publicados `especial-domingo-regras-absurdas-02` (`16:9`, YT `R1VawN1Qx2g`, FB `2160809518133711`) e `roblox-proibido-pedir-desculpa` (`9:16`, YT `nDc088d9gso`); adicionadas regras de alternância 1:1 e anti-duplicação em PRs em `AGENTS.md` e `produtor-shorts-autonomo.md`.

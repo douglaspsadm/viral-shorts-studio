@@ -1,0 +1,376 @@
+{
+  "title": "7 Cidades Com Regras Absurdas (No Final, Pedir Desculpa É Proibido)",
+  "status": "ready",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+4Hz",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo (Compilado Expandido + Capítulo 7 Inédito em 3D Blocky)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Promessa + contradição (7 mundos com regras absurdas + capítulo final inédito onde pedir desculpa apaga tudo)"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, dramatic wide-angle shot of a floating blocky city plaza suspended above glowing clouds with seven towering neon-lit portal arches arranged in a semicircle, a blocky teenager avatar in a red hoodie standing at the center looking toward the seventh golden-crimson portal, vibrant Roblox Studio lighting, crisp shadows, no text or letters in the scene",
+      "narration": "Sete mundos com regras absurdas — e no último, pedir desculpa apaga tudo.",
+      "caption": "7 CIDADES COM REGRAS ABSURDAS",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous smooth push-in camera movement past the blocky character in the red hoodie toward the glowing seventh portal arch, subtle floating cloud parallax, vibrant 3D game lighting, no hard cuts"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, close medium shot of the same blocky teenager avatar in a red hoodie pointing toward a glowing holographic wall of seven floating locked icons while warning sirens glow softly in amber behind him, stylized 3D blocky architecture, vibrant lighting, no text or numbers on the wall",
+      "narration": "Hoje você vai conhecer as seis histórias mais tensas da semana — de quem envelheceu oitenta anos por furar uma fila até o nível zero que destruiu o rei da arena — e no finalzinho eu guardei uma história completamente inédita de uma cidade onde a palavra desculpa é sentença de banimento.",
+      "caption": "6 HISTÓRIAS + FINAL INÉDITO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_01.jpg",
+      "narration": "A nossa primeira parada começa na praça central de um servidor bem pacato, até um garoto apressado achar que podia passar na frente de todo mundo. Ele furou a fila do lanche e virou vovô em cinco segundos.",
+      "caption": "HISTÓRIA 1: FUROU A FILA, ENVELHECEU",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_02.jpg",
+      "narration": "Nessa cidade, existe uma regra automática que ninguém consegue desligar: cada pessoa que você passa para trás em qualquer fila soma exatos dez anos na sua idade. Quem espera com paciência continua jovem, mas quem tenta dar uma de esperto paga a conta no corpo na mesma hora.",
+      "caption": "CADA FURADA SOMA 10 ANOS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_03.jpg",
+      "narration": "O garoto da jaqueta vermelha tinha certeza de que essa lei era só lenda urbana para assustar novatos. Com pressa para pegar o último ingresso dourado do evento, ele empurrou sete pessoas de uma só vez e riu enquanto atravessava o cordão de isolamento.",
+      "caption": "PASSOU 7 PESSOAS DE UMA VEZ",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_04.jpg",
+      "narration": "A transformação começou antes mesmo de ele dar o quarto passo. No primeiro, o cabelo dele ficou branco feito neve. No terceiro, a jaqueta ficou larga nos ombros encurvados, rugas fundas tomaram o rosto e uma bengala pesada apareceu direto na mão dele.",
+      "caption": "CABELO BRANCO E BENGALA NA HORA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_05.jpg",
+      "narration": "Quando ele finalmente alcançou o balcão do caixa, já estava com oitenta e cinco anos nas costas, sem fôlego para falar uma frase inteira, e o pior: a memória falhou tanto que ele esqueceu completamente o que tinha ido comprar com tanta pressa.",
+      "caption": "CHEGOU NO BALCÃO COM 85 ANOS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-furar-fila-envelhece/assets/cena_06.jpg",
+      "narration": "Para recuperar a juventude e voltar ao normal, o sistema obrigou o garoto a caminhar bem devagar até o último lugar da fila e esperar tudo de novo, passo por passo, na frente de todo mundo que ele tinha empurrado.",
+      "caption": "TEVE QUE VOLTAR PRO FIM DA FILA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_01.jpg",
+      "narration": "Se envelhecer na fila já parece castigo pesado, espere até ver o que acontece dentro da sala de aula da nossa segunda história. O garoto mais popular inventou uma mentira na frente da turma e saiu voando direto pelo teto da escola.",
+      "caption": "HISTÓRIA 2: A GRAVIDADE DA MENTIRA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth dramatic push-in camera tracking the startled blocky student rising off the classroom floor toward the ceiling, subtle floating desks around him, cohesive lighting, no hard cuts"
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_02.jpg",
+      "narration": "Nessa escola, cada mentira arranca um pedaço da sua gravidade pessoal. Quem conta uma mentirinha boba só para impressionar os colegas já sente o tênis descolando do chão. Se insistir na farsa, ninguém consegue segurar você na terra.",
+      "caption": "CADA MENTIRA TIRA A GRAVIDADE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_03.jpg",
+      "narration": "O veterano da coroa dourada era o rei das histórias inventadas. Ele jurava para todo mundo que tinha derrotado um dragão gigante no telhado da escola, mas o segredo sujo dele era esconder botas de chumbo dentro da calça para fingir que tinha os pés no chão.",
+      "caption": "ELE ESCONDIA BOTAS DE CHUMBO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_04.jpg",
+      "narration": "O jogo virou quando ele quebrou o troféu de cristal da turma e tentou jogar a culpa inteira em mim na frente dos professores. Em vez de discutir desesperado, eu só respirei fundo, levantei a mão e fiz três perguntas bem simples sobre a tal luta com o dragão.",
+      "caption": "SÓ FIZ TRÊS PERGUNTAS SIMPLES",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_05.jpg",
+      "narration": "Com a turma inteira olhando, ele não quis perder a pose e emendou três mentiras gigantes uma atrás da outra. A gravidade caiu para zero absoluto: as fivelas das botas pesadas estouraram de uma vez e a claraboia do teto se abriu bem em cima da cabeça dele.",
+      "caption": "AS BOTAS DE CHUMBO SOLTARAM",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-gravidade-mentira/assets/cena_06.jpg",
+      "narration": "Ele disparou feito um foguete até sumir entre as nuvens. O diretor precisou chamar o caminhão de bombeiros com a maior escada da cidade só para buscar o veterano lá no alto, que voltou pedindo desculpas e devolveu a coroa.",
+      "caption": "FOI PARAR NO MEIO DAS NUVENS",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_01.jpg",
+      "narration": "Na terceira cidade dessa lista, o problema não é mentir nem furar fila — é encostar no que não pertence a você. Um ladrão achou que tinha dado o golpe perfeito, roubou um anel e saiu arrastando a loja inteira pelas ruas.",
+      "caption": "HISTÓRIA 3: COLA ETERNA NO ROUBO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_02.jpg",
+      "narration": "Nesse servidor, existe uma lei invisível que funciona como supercola mágica: tudo o que você pega sem pedir permissão gruda na sua pele para sempre. Não adianta lavar, puxar ou usar ferramenta nenhuma enquanto o verdadeiro dono não perdoar.",
+      "caption": "PEGOU SEM PEDIR, GRUDOU NA HORA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_03.jpg",
+      "narration": "Um vigarista de sobretudo azul teve certeza absoluta de que tinha encontrado uma brecha genial na regra. Ele entrou na joalheria mais cara do centro usando luvas industriais bem grossas e agarrou o anel de diamante da vitrine principal.",
+      "caption": "ACHOU QUE A LUVA IA PROTEGER",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_04.jpg",
+      "narration": "Só que a regra da cidade não perdoa truque barato. A luva rasgou no primeiro segundo de contato: o anel colou no dedo, o dedo colou na bandeja, a bandeja colou no balcão de vidro e o balcão puxou as paredes da joalheria inteira.",
+      "caption": "COLOU NO BALCÃO E NAS PAREDES",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_05.jpg",
+      "narration": "Quando o alarme tocou e ele tentou sair correndo desesperado pela praça, arrastou o prédio inteiro nas costas como se estivesse carregando um casco gigante de tartaruga na frente da cidade inteira, derrubando postes pelo caminho.",
+      "caption": "ARRASTOU A LOJA FEITO TARTARUGA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-roubou-anel-grudou/assets/cena_06.jpg",
+      "narration": "O peso só desapareceu quando ele cansou de arrastar tijolos, devolveu o anel intacto na caixinha e pediu perdão ao joalheiro na frente das câmeras.",
+      "caption": "SÓ SOLTOU DEVOLVENDO TUDO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_01.jpg",
+      "narration": "A quarta história já é muito mais sombria — e envolve um acordo que parecia dinheiro fácil demais para ser verdade. Um colecionador milionário comprou a minha própria sombra para me prender no escuro e acabou perdendo a mansão inteira.",
+      "caption": "HISTÓRIA 4: A SOMBRA VENDIDA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous slow push-in toward the mysterious collector in the purple top hat holding a glowing glass jar with a trapped dark shadow, eerie atmospheric lighting, no hard cuts"
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_02.jpg",
+      "narration": "Nesse mundo, quem aceita vender a própria sombra recebe um baú cheio de moedas de ouro na mesma hora, mas ganha uma maldição terrível: nunca mais pode pisar na luz do sol sem desaparecer no ar.",
+      "caption": "PROIBIDO PISAR NA LUZ DO SOL",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_03.jpg",
+      "narration": "O colecionador de cartola roxa já tinha trancado centenas de sombras em potes de vidro empilhados na sala secreta dele. Quando eu assinei o contrato e peguei o ouro, ele deu uma gargalhada achando que eu nunca mais sairia daquela casa.",
+      "caption": "CENTENAS DE SOMBRAS EM POTES",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_04.jpg",
+      "narration": "Ele mandou fechar todas as cortinas pesadas e trancou as portas de ferro para me manter no escuro para sempre. Só que o colecionador esqueceu uma regra básica da física: para existir sombra, a luz precisa vir de um lado só.",
+      "caption": "ELE ESQUECEU UM DETALHE DA FÍSICA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_05.jpg",
+      "narration": "Eu caminhei até a sala cheia de espelhos do palácio e risquei um único fósforo bem no centro. A chama refletiu em todas as direções ao mesmo tempo, apagou cada sombra da parede e fez todos os potes de vidro estourarem em cadeia.",
+      "caption": "TODOS OS POTES ESTOURARAM",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sombra-vendida/assets/cena_06.jpg",
+      "narration": "Centenas de sombras libertadas voltaram para seus donos e derrubaram as paredes da mansão do colecionador tijolo por tijolo, deixando o trapaceiro sem nenhuma moeda.",
+      "caption": "A MANSÃO VEIO ABAIXO NA HORA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_01.jpg",
+      "narration": "Na quinta parada, saímos da mansão sombria para entrar na biblioteca mais perigosa do servidor. Um valentão achou engraçado rasgar o meu caderno no meio do salão e acabou caindo dentro da própria página.",
+      "caption": "HISTÓRIA 5: PRESO DENTRO DO LIVRO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_02.jpg",
+      "narration": "Nessa biblioteca antiga, existe uma lei que protege cada palavra escrita: quem destrói ou rasga a história de outra pessoa é puxado imediatamente para viver dentro daquele enredo até consertar o estrago.",
+      "caption": "QUEM RASGA VIRA PERSONAGEM",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_03.jpg",
+      "narration": "O valentão de jaqueta roxa zombou do meu caderno de capa vermelha — que contava justamente a história de um labirinto gigante sem saída — e arrancou a página do meio na frente de todo mundo para me humilhar.",
+      "caption": "ARRANCOU A PÁGINA DO LABIRINTO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_04.jpg",
+      "narration": "Ele nem teve tempo de amassar o papel. No mesmo segundo, as folhas caídas no chão dobraram para cima sozinhas, abriram um redemoinho de tinta azul brilhante e engoliram o valentão inteiro para dentro do caderno.",
+      "caption": "A PÁGINA ABRIU UM PORTAL AZUL",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_05.jpg",
+      "narration": "Eu escutava os gritos dele ecoando lá de dentro entre corredores escuros e muralhas infinitas, enquanto eu pegava minha caneta e desenhava a única saída possível: uma porta estreita que só destranca para quem pede desculpas de verdade.",
+      "caption": "DESENHEI A ÚNICA SAÍDA POSSÍVEL",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-preso-dentro-livro/assets/cena_06.jpg",
+      "narration": "Quando o portal finalmente cuspiu ele de volta no tapete da biblioteca, o valentão colou a página com fita adesiva, pediu perdão baixinho e nunca mais encostou no caderno de ninguém.",
+      "caption": "DEVOLVEU A PÁGINA COLADA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_01.jpg",
+      "narration": "A sexta história foi um dos maiores choques da semana inteira na arena de combate. O valentão nível novecentos resolveu bater num jogador nível zero e saiu voando direto para fora do estádio.",
+      "caption": "HISTÓRIA 6: O NÍVEL ZERO INVENCÍVEL",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous dynamic push-in camera toward the level-zero character standing firm as a brilliant golden shockwave ripples outward from the impact, 3D blocky game aesthetic, no hard cuts"
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_02.jpg",
+      "narration": "Nesse servidor de batalha, todo jogador nasce com um número brilhante de poder flutuando sobre a cabeça. O meu apareceu completamente zerado desde o primeiro dia, e eu virei a maior piada do mapa inteiro.",
+      "caption": "NASCEU ZERADO E VIROU PIADA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_03.jpg",
+      "narration": "O campeão da armadura dourada adorava humilhar os mais fracos na frente da plateia. Ele me apontou o dedo no meio da praça e me desafiou ao vivo só para mostrar quem mandava naquela arena.",
+      "caption": "DESAFIOU AO VIVO NA PRAÇA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_04.jpg",
+      "narration": "Quando o gongo tocou, ele não teve piedade nenhuma: concentrou toda a energia da armadura no golpe mais pesado do servidor e disparou direto no meu peito. A plateia inteira fechou os olhos achando que tinha acabado para mim.",
+      "caption": "DISPAROU O GOLPE MAIS PESADO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_05.jpg",
+      "narration": "Mas aquele zero flutuando na minha cabeça não significava fraqueza coisa nenhuma. Era o símbolo raro do escudo espelho — uma habilidade secreta que absorve cem por cento de qualquer ataque e devolve com força dobrada no mesmo instante.",
+      "caption": "ERA UM ESCUDO ESPELHO SECRETO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nivel-zero-espelho/assets/cena_06.jpg",
+      "narration": "O impacto voltou direto contra o campeão: a armadura dourada rachou inteira no ar e a coroa do rei caiu rolando bem na frente do meu pé.",
+      "caption": "A COROA DO REI CAIU NO MEU PÉ",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, wide shot of a sleek futuristic white-and-gold blocky city street where floating translucent red caution banners hover above pedestrians, a blocky teenager avatar in a dark blue jacket nervously covering his mouth after bumping into an arrogant blocky rich kid in a suit, vibrant daytime lighting, no readable text",
+      "narration": "E agora chegamos à sétima história — completamente inédita — na cidade mais perigosa de todas: um lugar onde dizer a palavra desculpa é estritamente proibido por lei.",
+      "caption": "HISTÓRIA 7 (INÉDITA): PROIBIDO PEDIR DESCULPA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth continuous push-in camera toward the nervous blocky teen in the dark blue jacket standing opposite the arrogant suited rich kid in the futuristic plaza, subtle ambient hologram glow, no hard cuts"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, medium shot of a blocky golden bank vault counter with glowing green digital lock screens and floating coins above citizens' heads, showing how everyone keeps a polite neutral face while walking carefully without touching anyone, crisp 3D game lighting, no text",
+      "narration": "Nesse servidor, o sistema entende qualquer pedido de desculpas como uma confissão automática de culpa total. Se você esbarrar em alguém e soltar um simples desculpa, sua conta transfere todas as suas moedas e itens na hora para a outra pessoa.",
+      "caption": "PEDIU DESCULPA, PERDEU A CONTA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, close-up action shot of the arrogant blocky rich kid in a black suit intentionally sticking his foot out on a crowded crosswalk to trip an innocent blocky player carrying a glowing backpack, mischievous smirk, vibrant 3D game lighting, no text",
+      "narration": "Por causa dessa brecha cruel, um milionário arrogante de terno preto enriquecia armando ciladas no meio da rua. Ele fingia tropeçar na frente dos novatos distraídos e esperava a vítima educada dizer desculpa por reflexo.",
+      "caption": "ELE ARMAVA CILADAS NA RUA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, medium shot of the blocky teen in the dark blue jacket calmly stepping aside and recording with a blocky tablet while the suited rich kid spills his own coffee cup onto his shoes, stunned crowd of blocky avatars watching around them, no text",
+      "narration": "Quando ele tentou aplicar o golpe em mim na frente da praça lotada, jogando o próprio café no meu sapato para me assustar, eu travei a língua a tempo. Em vez de pedir desculpa, eu sorri calmo e disse apenas: cuidado onde pisa.",
+      "caption": "TRAVEI A LÍNGUA NA HORA CERTA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, dramatic medium shot of the arrogant suited rich kid turning red with fury, pointing aggressively at the dark-blue-jacket teen while a towering blocky city security drone descends with glowing blue scanner beams between them, no text",
+      "narration": "Furioso por ter perdido a isca na frente de dezenas de testemunhas, ele começou a gritar exigindo que o drone de segurança da cidade me multasse. Só que o drone analisou o vídeo e anunciou que eu não tinha cometido infração nenhuma.",
+      "caption": "O DRONE ANALISOU A CENA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, tense close-up of the dark-blue-jacket teen calmly holding up a glowing golden rare ticket just inches from the rich kid's face, while the rich kid reaches out greedily and accidentally knocks the ticket to the ground, dramatic studio lighting, no text",
+      "narration": "Foi aí que eu usei a mesma armadilha contra o criador dela. Eu tirei do bolso um ingresso raro brilhante, o milionário esticou a mão apressado para tentar pegar da minha mão e acabou derrubando o próprio celular caríssimo no chão.",
+      "caption": "USEI A MESMA ARMADILHA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, explosive climax shot of a glowing crimson holographic penalty beam striking the suited rich kid as golden coins and luxury items fly out of his inventory toward the shocked crowd and the calm teen, wide dramatic angle, no text",
+      "narration": "Assustado com o drone olhando direto para o rosto dele e com medo de ser acusado de dano, o milionário gaguejou sem pensar e soltou alto no microfone da praça: desculpa, foi sem querer.",
+      "caption": "ELE SOLTOU A PALAVRA PROIBIDA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous dramatic push-in camera toward the shocked suited rich kid surrounded by a swirling crimson penalty beam and floating golden coins erupting from his inventory, vibrant 3D blocky lighting, no hard cuts"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "visual_prompt": "3D blocky Roblox game aesthetic, final victory shot of the blocky teen in the dark blue jacket standing peacefully in the golden sunset plaza surrounded by cheering blocky citizens as the humbled rich kid walks away empty-handed in starter clothes, crisp 3D lighting, no text",
+      "narration": "O alarme tocou na hora: toda a fortuna que ele tinha roubado foi devolvida automaticamente para cada cidadão da cidade. Qual dessas sete regras foi a mais injusta? Comenta o número e já vê o próximo vídeo na tela.",
+      "caption": "QUAL DAS 7 FOI A MAIS INJUSTA?",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "7 Cidades Com Regras Absurdas (No Final, Pedir Desculpa É Proibido)",
+    "description": "Sete cidades com regras absurdas onde um único erro muda tudo — incluindo uma história inédita onde pedir desculpa apaga sua conta inteira.\n\nQual dessas sete regras foi a mais injusta? Comenta o número de 1 a 7!\n\n#Roblox #RobloxBrasil #Storytime #HistoriasDeRoblox",
+    "tags": [
+      "roblox",
+      "roblox brasil",
+      "historias de roblox",
+      "roblox storytime",
+      "regras absurdas",
+      "animacao roblox",
+      "compilado roblox"
+    ],
+    "category_id": "20",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
