@@ -1,5 +1,5 @@
 {
-  "total": 145,
+  "total": 191,
   "items": [
     {
       "path": "assets/bgm/curiosidade_papercraft_loop.mp3",
@@ -264,6 +264,96 @@
       "description": "URSOS POLARES NA RUA Vertical 9:16, 3D blocky game aesthetic, bright dramatic Arctic sunlight, blocky explorer avatar in red winter parka standing alert on a snowy road as a huge majestic blocky white polar bear walks ca"
     },
     {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_01.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 148863,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "CIDADE INTEIRA DEBAIXO DA TERRA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper c"
+    },
+    {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_02.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 157505,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "COOBER PEDY NA AUSTRÁLIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage "
+    },
+    {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_03.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 175205,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "45 GRAUS FORA, CASAS NA ROCHA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper col"
+    },
+    {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_04.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 109870,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "23 GRAUS O ANO INTEIRO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage de"
+    },
+    {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_05.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 159048,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "HOTÉIS E IGREJAS NA PEDRA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage"
+    },
+    {
+      "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_06.jpg",
+      "source": "projects/curiosidade-cidade-subterranea-coober-pedy",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 98297,
+      "tags": [
+        "cidade",
+        "coober",
+        "curiosidade",
+        "pedy",
+        "subterranea"
+      ],
+      "description": "VOCÊ MORARIA LÁ EMBAIXO? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage "
+    },
+    {
       "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_01.jpg",
       "source": "projects/curiosidade-cratera-fogo-deserto",
       "style": "papercraft",
@@ -430,6 +520,90 @@
         "some"
       ],
       "description": "MILHARES AINDA ENCARAM Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm sunset coral-and-t"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_01.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 147666,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "400 PINHEIROS DOBRADOS EM 90° Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper col"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_02.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 128252,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "FLORESTA TORTA EM GRYFINO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_03.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 154135,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "CURVA PERFEITA PARA O NORTE Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper colla"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_04.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 128095,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "SÓ AQUELE GRUPO ENTORTA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage d"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_05.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 139525,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "MOLDADAS PARA CASCOS DE BARCOS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper co"
+    },
+    {
+      "path": "projects/curiosidade-floresta-torta-polonia/assets/cena_06.jpg",
+      "source": "projects/curiosidade-floresta-torta-polonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 159416,
+      "tags": [
+        "curiosidade",
+        "floresta",
+        "polonia",
+        "torta"
+      ],
+      "description": "CAMINHARIA LÁ AO ENTARDECER? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper coll"
     },
     {
       "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg",
@@ -774,6 +948,96 @@
       "description": "BRAÇOS COM MENTE PRÓPRIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows,"
     },
     {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_01.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 678736,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "AREIA COMPLETAMENTE PRETA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage"
+    },
+    {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_02.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 736981,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "LAVA NO OCEANO GELADO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage det"
+    },
+    {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_03.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 707876,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "COLUNAS DE SEIS LADOS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage det"
+    },
+    {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_04.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 618051,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "TORRES NO MEIO DO MAR Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage det"
+    },
+    {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_05.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 688773,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "ONDAS TRAIÇOEIRAS NA AREIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collag"
+    },
+    {
+      "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_06.jpg",
+      "source": "projects/curiosidade-praia-areia-preta-islandia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 688671,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "islandia",
+        "praia",
+        "preta"
+      ],
+      "description": "CAMINHARIA POR ESSA AREIA? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collag"
+    },
+    {
       "path": "projects/curiosidade-rio-fervente-amazonia/assets/cena_01.jpg",
       "source": "projects/curiosidade-rio-fervente-amazonia",
       "style": "papercraft",
@@ -1030,6 +1294,146 @@
         "regras"
       ],
       "description": "QUAL FOI A MAIS ABSURDA? (1 A 5)"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_01.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 884539,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "HISTÓRIA 6: O NÍVEL ZERO INVENCÍVEL"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_02.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 664268,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "NASCEU ZERADO E VIROU PIADA"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_03.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 807979,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "HISTÓRIA 7 (INÉDITA): PROIBIDO PEDIR DESCULPA 3D blocky Roblox game aesthetic, wide shot of a sleek futuristic white-and-gold blocky city street where floating translucent red caution banners hover above pedestrians, a b"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_04.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 755627,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "PEDIU DESCULPA, PERDEU A CONTA 3D blocky Roblox game aesthetic, medium shot of a blocky golden bank vault counter with glowing green digital lock screens and floating coins above citizens' heads, showing how everyone kee"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_05.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 744425,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELE ARMAVA CILADAS NA RUA 3D blocky Roblox game aesthetic, close-up action shot of the arrogant blocky rich kid in a black suit intentionally sticking his foot out on a crowded crosswalk to trip an innocent blocky player"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_06.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 782581,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "TRAVEI A LÍNGUA NA HORA CERTA 3D blocky Roblox game aesthetic, medium shot of the blocky teen in the dark blue jacket calmly stepping aside and recording with a blocky tablet while the suited rich kid spills his own coff"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_07.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 671098,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "O DRONE ANALISOU A CENA 3D blocky Roblox game aesthetic, dramatic medium shot of the arrogant suited rich kid turning red with fury, pointing aggressively at the dark-blue-jacket teen while a towering blocky city securit"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_08.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 581206,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "USEI A MESMA ARMADILHA 3D blocky Roblox game aesthetic, tense close-up of the dark-blue-jacket teen calmly holding up a glowing golden rare ticket just inches from the rich kid's face, while the rich kid reaches out gree"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_09.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 844926,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELE SOLTOU A PALAVRA PROIBIDA 3D blocky Roblox game aesthetic, explosive climax shot of a glowing crimson holographic penalty beam striking the suited rich kid as golden coins and luxury items fly out of his inventory to"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-02/assets/cena_10.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-02",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 807851,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "QUAL DAS 7 FOI A MAIS INJUSTA? 3D blocky Roblox game aesthetic, final victory shot of the blocky teen in the dark blue jacket standing peacefully in the golden sunset plaza surrounded by cheering blocky citizens as the h"
     },
     {
       "path": "projects/roblox-3-palavras/assets/animated/cena_01.mp4",
@@ -1416,6 +1820,96 @@
       "description": "PAROU NAS NUVENS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny blue cardstock sky above a"
     },
     {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_01.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 722282,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "ROUBOU E PERDEU TUDO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting in a sunny cobblestone Roblox town square, an arrogant blocky Roblox bully avatar wearing a crimson and gold VIP suit a"
+    },
+    {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_02.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 668824,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "UMA MOEDA CONTROLA A SORTE Vertical 9:16, 3D blocky Roblox game aesthetic, bright daylight in a colorful Roblox spawn plaza with blocky trees and fountain, the calm blocky Roblox boy avatar with messy black hair, teal zi"
+    },
+    {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_03.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 749989,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "ARRANCOU MINHA ÚNICA MOEDA Vertical 9:16, 3D blocky Roblox game aesthetic, crisp afternoon sunlight in the crowded Roblox town square, the arrogant blocky bully avatar in crimson and gold VIP suit smirking greedily as he"
+    },
+    {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_04.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 698505,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "A MOEDA FICOU VERMELHA Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic high-contrast game lighting at a glowing prize platform, the blocky bully avatar in crimson and gold VIP suit reaching toward a giant ornate"
+    },
+    {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_05.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 828871,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "TRANSFERIU TODA A SORTE Vertical 9:16, 3D blocky Roblox game aesthetic, epic neon-gold and crimson contrast lighting, a swirling stream of bright golden luck stars and glowing coins flying out of the stunned crimson-VIP "
+    },
+    {
+      "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_06.jpg",
+      "source": "projects/roblox-moeda-que-rouba-sorte",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 660460,
+      "tags": [
+        "moeda",
+        "que",
+        "roblox",
+        "rouba",
+        "sorte"
+      ],
+      "description": "VOCÊ DEVOLVERIA A MOEDA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm triumphant golden sunset lighting in the Roblox plaza, the blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneake"
+    },
+    {
       "path": "projects/roblox-nivel-zero-espelho/assets/cena_01.jpg",
       "source": "projects/roblox-nivel-zero-espelho",
       "style": "roblox",
@@ -1498,6 +1992,84 @@
         "zero"
       ],
       "description": "A COROA CAIU NO MEU PÉ Vertical 9:16, 3D blocky Roblox game aesthetic, bright triumphant sunset lighting in the Roblox battle arena, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers"
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_01.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 130494,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "EU SÓ TINHA 10 PASSOS Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunlit daylight in a colorful Roblox town square, a calm blocky Roblox boy avatar with messy dark-brown hair, emerald-green hoodie and white s"
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_02.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 187507,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "QUEM ZERA VIRA ESTÁTUA Vertical 9:16, 3D blocky Roblox game aesthetic, bright afternoon sunlight along a lively colorful Roblox city street with stylized blocky shops and trees, cautious colorful blocky Roblox townspeopl"
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_03.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 166647,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "MARCOU CORRIDA ATÉ A TORRE Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden-hour sunlight along a grand wide Roblox avenue climbing toward a towering gleaming crystal spire tower in the background, the smu"
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_04.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 133511,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "SÓ TRÊS PASSOS ATÉ O TRILHO Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic warm sunset lighting on a steep Roblox hillside avenue, far uphill in the distance the exhausted red-cape blocky rival sprints frantica"
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_05.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 140455,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "FALTANDO UM METRO ELE CONGELOU Vertical 9:16, 3D blocky Roblox game aesthetic, high-contrast electric twilight lighting at a Roblox hilltop plaza in front of a radiant golden finish arch, the emerald-green hoodie blocky "
+    },
+    {
+      "path": "projects/roblox-passos-contados/assets/cena_06.jpg",
+      "source": "projects/roblox-passos-contados",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 159473,
+      "tags": [
+        "contados",
+        "passos",
+        "roblox"
+      ],
+      "description": "COMO VOCÊ ATRAVESSARIA? Vertical 9:16, 3D blocky Roblox game aesthetic, radiant victorious golden sunset lighting on the Roblox central tower podium, the smiling emerald-green hoodie blocky boy with messy dark-brown hair"
     },
     {
       "path": "projects/roblox-pensamentos-visiveis/assets/cena_01.jpg",
@@ -1660,6 +2232,90 @@
         "roblox"
       ],
       "description": "DEVOLVEU A PÁGINA COLADA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden afternoon"
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_01.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 694957,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "PEDIU DESCULPA E PERDEU TUDO 3D blocky Roblox game aesthetic, vertical 9:16 framing, dramatic close medium shot in a sleek golden-white blocky city plaza, an arrogant blocky rich kid in a black suit struck by a glowing c"
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_02.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 795557,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "PEDIU DESCULPA, PERDEU AS MOEDAS 3D blocky Roblox game aesthetic, vertical 9:16 framing, wide shot of a futuristic white-and-gold blocky city avenue with glowing holographic red warning shields floating overhead, blocky "
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_03.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 653850,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "ELE ARMAVA CILADAS NA RUA 3D blocky Roblox game aesthetic, vertical 9:16 framing, dynamic action shot on a blocky city sidewalk where the arrogant blocky rich kid in a black suit smirks while intentionally bumping his co"
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_04.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127412,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "VIREI O JOGO CONTRA ELE 3D blocky Roblox game aesthetic, vertical 9:16 framing, tense close-up of the calm blocky teen in a dark blue hoodie holding up a glowing golden rare ticket while the greedy suited rich kid reache"
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_05.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 191272,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "ELE SOLTOU A PALAVRA PROIBIDA 3D blocky Roblox game aesthetic, vertical 9:16 framing, dramatic low-angle shot of a hovering blocky city security drone shining a bright blue scanner beam onto the panicked suited rich kid "
+    },
+    {
+      "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_06.jpg",
+      "source": "projects/roblox-proibido-pedir-desculpa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 243685,
+      "tags": [
+        "desculpa",
+        "pedir",
+        "proibido",
+        "roblox"
+      ],
+      "description": "VOCÊ PASSARIA 1 DIA SEM PEDIR? 3D blocky Roblox game aesthetic, vertical 9:16 framing, triumphant victory shot in the golden sunset plaza: the blocky teen in a dark blue hoodie stands smiling surrounded by cheering block"
     },
     {
       "path": "projects/roblox-roubou-anel-grudou/assets/cena_01.jpg",
