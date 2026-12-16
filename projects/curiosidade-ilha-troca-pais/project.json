@@ -1,0 +1,97 @@
+{
+  "title": "A Ilha Real Que Troca de País a Cada 6 Meses",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "papercraft",
+  "transition": "fade",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_papercraft_loop.mp3",
+  "transition_sfx": "assets/sfx/pop_virada.mp3",
+  "reference_notes": {
+    "format": "Curiosidade Real Geográfica em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contradição geopolítica verificável — Ilha dos Faisões alterna entre Espanha e França"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma ilha real na Europa que muda oficialmente de país a cada seis meses.",
+      "caption": "ILHA QUE MUDA DE PAÍS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, soft golden morning sunlight with deep teal ambient shadows, miniature diorama of a tiny lush emerald-green folded cardstock island resting in the center of a layered turquoise paper river between two contrasting riverbanks featuring warm crimson-and-gold folded paper buildings on the left bank and royal-blue-and-cream folded paper rooftops on the right bank, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in across the turquoise paper river toward the tiny emerald island sitting between the crimson-gold and blue-cream banks"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Ilha dos Faisões e fica no meio de um rio estreito bem na fronteira entre a Espanha e a França.",
+      "caption": "ENTRE ESPANHA E FRANÇA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, crisp warm daylight with soft slate-teal ambient shadows, miniature pop-up European border map diorama made of layered terracotta-ochre cardstock hills on one side and slate-blue-and-sage folded paper hills on the opposite side divided by a narrow curving ribbon of layered cyan paper water with a tiny tree-covered oval paper island centered right on the dividing river line, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Em mil seiscentos e cinquenta e nove, os dois países assinaram um tratado de paz ali e decidiram dividir o território por turnos.",
+      "caption": "DIVIDIDA POR TURNOS EM 1659",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, warm amber historical side lighting with rich indigo ambient shadows, miniature 17th-century papercraft diorama on a tiny riverside island featuring an ornate cream-and-gold folded cardstock peace pavilion, tiny miniature paper wax-sealed scrolls on a central wooden paper table, and small stylized paper flags on opposite sides of the pavilion, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow macro pull-back from the cream-and-gold folded paper peace pavilion and wax-sealed scrolls under warm amber light"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "De fevereiro até julho a ilha pertence à Espanha. No dia primeiro de agosto, ela passa automaticamente para a França até janeiro.",
+      "caption": "6 MESES PARA CADA PAÍS",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, split warm golden summer sunlight on the left and crisp cool winter twilight on the right with contrasting amber and cobalt ambient shadows, clever split-season miniature papercraft diorama of the tiny river island where the left half displays vibrant yellow-and-coral folded paper foliage with red-and-gold paper banners and the right half shows frosted pine-green cardstock trees with blue-and-white paper banners, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Ela tem só duzentos metros de comprimento, não tem moradores e a entrada de turistas é proibida durante o ano inteiro.",
+      "caption": "200 METROS E ENTRADA PROIBIDA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, crisp afternoon daylight with deep emerald ambient shadows, close-up macro papercraft diorama of the tiny quiet oval island covered in tall sculpted emerald-and-olive cardstock trees framing a single historic pale-stone folded paper obelisk monument at its center, surrounded by concentric rings of cut turquoise paper water ripples and tiny red-and-white folded paper river buoys, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in over the concentric turquoise paper ripples toward the pale-stone paper obelisk monument framed by emerald trees"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Há mais de trezentos anos ela troca de dono duas vezes por ano. Se pudesse morar lá, escolheria os meses da Espanha ou da França?",
+      "caption": "ESPANHA OU FRANÇA?",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, warm golden-sunset side lighting with deep violet-indigo ambient shadows, atmospheric wide papercraft diorama of the river valley at dusk with tiny warm glowing paper street lanterns lining both opposite shores while the silent emerald paper island rests peacefully in the glowing peach-and-indigo layered paper water under a pastel twilight paper sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Ilha Real Que Troca de País a Cada 6 Meses 🏝️🇪🇸🇫🇷 #roblox #shorts",
+    "description": "No rio Bidasoa fica a Ilha dos Faisões: o único condomínio binacional do mundo que pertence 6 meses à Espanha e 6 meses à França há mais de 300 anos!\n\nSe pudesse morar nessa ilha, você escolheria os 6 meses da Espanha ou da França?\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "curiosidades",
+      "ilha dos faisoes",
+      "espanha e franca",
+      "fronteiras bizarras",
+      "lugares reais",
+      "papercraft",
+      "shorts",
+      "roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

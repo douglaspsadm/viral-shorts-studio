@@ -1,0 +1,94 @@
+{
+  "title": "A Água Sobe Todo Minuto e Ele Riu da Minha Balsa",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky de Sobrevivência e Dilema Moral 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contagem regressiva de desastre — 5 minutos para o dilúvio e todos rindo da balsa"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Faltam cinco minutos para a água engolir essa cidade inteira, e todo mundo riu da minha balsa de madeira.",
+      "caption": "RIRAM DA MINHA BALSA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, stormy dramatic daylight in a colorful flooded Roblox town plaza with ankle-deep shimmering rainwater and rain streaks, the determined blocky boy avatar with messy dark-brown hair, bright orange life-vest over navy blue jacket and yellow rain boots standing beside a sturdy handcrafted blocky wooden raft while laughing colorful blocky citizens point mockingly at the raft, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera on the orange-life-vest blocky boy standing firmly beside his wooden raft in the rain as mocking citizens laugh around him"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Aqui, a chuva não para e o mar sobe um metro a cada minuto. Quem ficar embaixo perde tudo.",
+      "caption": "A ÁGUA SOBE TODO MINUTO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, wide dramatic rainy Roblox city street rapidly filling with rising turquoise floodwater splashing against colorful blocky shopfronts and glowing streetlamps while panicked blocky townspeople climb onto awnings and rooftops under dark storm clouds, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O cara mais rico da praça trancou a torre de ferro dele e gritou que só quem tivesse ouro podia entrar.",
+      "caption": "TRANCOU A TORRE DE FERRO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, imposing towering dark-steel Roblox fortress tower rising from waist-deep floodwater, the smug wealthy blocky rival in a white-and-gold tuxedo jacket and golden top hat slamming a gleaming heavy metallic doorway shut while pointing arrogantly away from the soaked orange-vest blocky boy standing below in the water, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera revealing the towering dark-steel fortress tower as the white-and-gold tuxedo rival slams the iron door shut against the soaked protagonist"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Enquanto todos se apertavam naquele prédio pesado, eu amarrei quatro tambores azuis na minha jangada simples no quintal.",
+      "caption": "AMARREI QUATRO TAMBORES",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dynamic rainy twilight Roblox backyard courtyard half-submerged in rippling water, the calm orange-vest blocky boy securing four large bright blue floating blocky barrels tightly to the corners of his wooden raft with thick ropes while the heavy iron tower looms dimly in the stormy background, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Quando a onda gigante chegou, a torre pesada ficou submersa no fundo, mas a minha balsa subiu leve junto com a maré.",
+      "caption": "A TORRE AFUNDOU E EU SUBI",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, epic dramatic high-contrast storm lighting over a vast flooded Roblox cityscape, a massive surging blue wave washing over the top of the dark iron tower below while the orange-vest blocky boy rides smoothly upward atop his blue-barrel wooden raft cresting safely above the submerged rooftops, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in camera as the blue-barrel wooden raft lifts effortlessly over the giant turquoise wave while the heavy iron tower sinks beneath the water"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ele fechou a porta na minha cara e agora pede carona lá de cima do poste. Você puxava ele pra balsa ou deixava lá?",
+      "caption": "PUXAVA OU DEIXAVA NO POSTE?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, radiant golden sunbeam breaking through clearing storm clouds over the vast calm flooded Roblox city, the calm smiling orange-vest blocky boy floating comfortably on his blue-barrel wooden raft in the foreground while nearby the drenched panicked white-and-gold tuxedo rival clings desperately to the top of a tall glowing streetlamp waving frantically for help, centered main subject, no text, no watermark, no numbers",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Água Sobe Todo Minuto e Ele Riu da Minha Balsa 🌊😱 #roblox #shorts",
+    "description": "Nessa cidade do Roblox a água sobe todo minuto e o cara mais rico trancou a torre de ferro na cara de todo mundo!\n\nDepois de ele trancar a torre na sua cara, você puxava ele pra balsa ou deixava lá no poste?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "diluvio roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
