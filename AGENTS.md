@@ -15,11 +15,11 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 - **Narração & Metadados:** NUNCA fale `"Roblox"` em `narration` (use *"nessa cidade"*, *"nesse servidor"*, *"nesse mundo"*). Sempre declare `youtube.made_for_kids: false` (público 9–18+).
 - **Áudio & Motion padrão:** use `caption_style: "word_highlight"`, `caption_preset` do canal (`roblox` | `cinematic` | `vox`), `transition` (`smoothleft` | `fadeblack` | `fade`, `0.22s`), `bgm` de `assets/bgm/` e `transition_sfx` de `assets/sfx/`.
 - **Assets & QA visual:** busque primeiro em `python3 scripts/asset_library.py search-local` (ou `search-archive` no Archive.org) antes de gerar imagens; valide sempre com `--strict` e inspecione `.contact_sheet.jpg`. Erros recorrentes vão para `.agents/rules/learned-fixes.md`.
-- **Publicação híbrida isolada por canal (somente via Actions):** nunca execute `upload_youtube.py`/`upload_facebook.py` com credenciais locais. Ao gerar vídeos prontos (`status: "ready"`), dispare `.github/workflows/render-and-upload.yml` (`upload=true`, `privacy=public`, `animate=true`):
-  1. **1 vídeo na hora** (sem `publish_at`).
-  2. **Demais agendados** via `publish_at` UTC nos próximos slots livres do canal (conferindo `projects/*/upload.json`, máx. 4–5/dia somando os dois canais — cota compartilhada do GCP):
+- **Agendamento obrigatório isolado por canal (somente via Actions):** nunca execute `upload_youtube.py`/`upload_facebook.py` com credenciais locais. Antes de agendar, rode `python3 scripts/next_slot.py --aspect <9:16|16:9> --channel <roblox|curiosidades> --count 2 --json` (que lê `main` e branches remotas abertas) e dispare `.github/workflows/render-and-upload.yml` (`upload=true`, `privacy=public`, `animate=true`, `channel=<roblox|curiosidades>`) **um vídeo por vez**:
+  1. **Sempre agendado (`publish_now=false`, padrão):** deixe `publish_at` vazio (o workflow resolve o próximo slot livre do canal via `scripts/next_slot.py`) ou informe um slot livre válido do canal:
      - **Canal 1 (`roblox`):** Seg–Sáb `12:17`/`18:17 BRT` (`15:17Z`/`21:17Z`, `9:16`); Domingo `10:17 BRT` (`13:17Z`, `16:9`).
      - **Canal 2 (`curiosidades`):** Seg–Sáb `12:37`/`18:37 BRT` (`15:37Z`/`21:37Z`, `9:16`).
+  2. **Nunca poste na hora nem 2 vídeos juntos**, salvo se o usuário pedir explicitamente publicação imediata (`publish_now=true`). Respeite o teto compartilhado da cota GCP (máx. 4–5/dia somando os dois canais).
 - **Anti-duplicação em PRs:** ao disparar `render-and-upload.yml` em branch de feature, só faça merge na `main` após o workflow gravar `upload.json` na branch.
 
 ## 2. Economia de Tokens (Antigravity)
@@ -42,7 +42,7 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 | Criar Short de print / Roteiro / Gancho / CTA | `shorts-from-screenshot`, `shot-plan`, `ganchos-shorts`, `ctas-shorts` | — |
 | Estética visual & continuidade | `one-take`, `vox-explainer`, `papercraft` (legado) | `scripts/animate_scenes.py` |
 | Áudio, biblioteca & Archive.org | — | `scripts/generate_audio_assets.py`, `scripts/asset_library.py` |
-| Render, QA, recorte & upload (2 canais) | `local-shorts-render`, `ai-clipping`, `video-resize`, `youtube-shorts-uploader` | `scripts/render_short.py`, `.github/workflows/render-and-upload.yml` |
+| Render, QA, recorte & upload (2 canais) | `local-shorts-render`, `ai-clipping`, `video-resize`, `youtube-shorts-uploader` | `scripts/render_short.py`, `scripts/next_slot.py`, `.github/workflows/render-and-upload.yml` |
 
 <!-- orbita-governance:start -->
 ## ORBITA Governance Addendum (STANDARD Level)
