@@ -1,5 +1,5 @@
 {
-  "total": 203,
+  "total": 215,
   "items": [
     {
       "path": "assets/bgm/curiosidade_papercraft_loop.mp3",
@@ -772,6 +772,90 @@
         "troca"
       ],
       "description": "ESPANHA OU FRANÇA? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage detail"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_01.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 159339,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "DUAS ILHAS EM DIAS DIFERENTES Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper col"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_02.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 102752,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "ILHAS DIOMEDE NO BERING Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage d"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_03.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 141705,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "21 HORAS DE DIFERENÇA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage det"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_04.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 154224,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "DOMINGO OLHANDO PRA SEGUNDA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper colla"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_05.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 149480,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "PONTE DE GELO PROIBIDA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage de"
+    },
+    {
+      "path": "projects/curiosidade-ilhas-ontem-e-amanha/assets/cena_06.jpg",
+      "source": "projects/curiosidade-ilhas-ontem-e-amanha",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 129651,
+      "tags": [
+        "amanha",
+        "curiosidade",
+        "ilhas",
+        "ontem"
+      ],
+      "description": "ONTEM OU AMANHÃ? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details,"
     },
     {
       "path": "projects/curiosidade-lago-rosa-hillier/assets/cena_01.jpg",
@@ -2658,6 +2742,90 @@
         "vale"
       ],
       "description": "QUANTO TEMPO VOCÊ AGUENTARIA? Vertical 9:16, 3D blocky Roblox game aesthetic, radiant victorious golden sunset lighting in the Roblox central plaza, the massive golden vault doors swung wide open spilling warm golden lig"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_01.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 133745,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "ELE ROUBOU MINHA LANTERNA Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic fiery golden-orange sunset sky over a colorful Roblox town plaza with a tall glowing clocktower behind, a smug tall blocky bully in a cri"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_02.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127668,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "SEM LUZ CONGELA NA HORA Vertical 9:16, 3D blocky Roblox game aesthetic, sudden deep midnight-blue blackout across a colorful Roblox town street where panicked blocky citizens huddle under glowing handheld flashlight cone"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_03.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 112112,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "QUEBROU E RIU DE MIM Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic twilight Roblox plaza pavement with a broken shattered plastic flashlight lying in the foreground while the arrogant blocky bully in a crimson"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_04.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 130533,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "TINTA NEON CARREGADA NO SOL Vertical 9:16, 3D blocky Roblox game aesthetic, bright radiant afternoon sunlight on a colorful Roblox house rooftop terrace, the calm focused blocky boy with spiky black hair holding a paintb"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_05.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 109169,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "VIREI O ÚNICO FAROL VIVO Vertical 9:16, 3D blocky Roblox game aesthetic, epic high-contrast pitch-black night in the Roblox town square, the shocked crimson-and-gold varsity bully clutching his dead flickering golden spo"
+    },
+    {
+      "path": "projects/roblox-sol-apaga-as-seis/assets/cena_06.jpg",
+      "source": "projects/roblox-sol-apaga-as-seis",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 90039,
+      "tags": [
+        "apaga",
+        "roblox",
+        "seis",
+        "sol"
+      ],
+      "description": "DIVIDIA A LUZ OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, vivid dark-indigo night in the quiet Roblox plaza illuminated purely by a radiant cyan-and-lime halo glowing from the calm smiling spiky-haired bl"
     },
     {
       "path": "projects/roblox-sombra-vendida/assets/cena_01.jpg",
