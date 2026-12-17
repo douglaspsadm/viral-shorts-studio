@@ -14,9 +14,14 @@ on:
         type: choice
         options: [private, unlisted, public]
       publish_at:
-        description: "Agendamento UTC opcional (ex: 2026-12-05T21:00:00Z)"
+        description: "Agendamento UTC opcional (vazio = agenda AUTOMATICAMENTE no próximo slot livre via scripts/next_slot.py)"
         required: false
         default: ""
+      publish_now:
+        description: "Publicar imediatamente SEM agendar? (padrão false = sempre agenda no próximo slot livre)"
+        required: false
+        default: false
+        type: boolean
       animate:
         description: "Animar imagens com Image-to-Video (HF ZeroGPU)? Fallback automático sem animação se acabar a cota"
         required: true
@@ -144,12 +149,28 @@ jobs:
             echo "max_clips=$MAX_CLIPS"
           } >> "$GITHUB_OUTPUT"
           # Upload acontece no schedule (sempre) ou no dispatch com upload=true. Push nunca sobe.
+          DO_UPLOAD="false"
           if [ "${{ github.event_name }}" = "schedule" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "true" ]; }; then
-            echo "do_upload=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "do_upload=false" >> "$GITHUB_OUTPUT"
+            DO_UPLOAD="true"
           fi
-          echo "Alvo: $PROJECT_PATH (aspect=$ASPECT, max_clips=$MAX_CLIPS)"
+          echo "do_upload=$DO_UPLOAD" >> "$GITHUB_OUTPUT"
+          RESOLVED_PUBLISH_AT=""
+          if [ "$DO_UPLOAD" = "true" ] && [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            git fetch --no-tags --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' 2>/dev/null || true
+            if [ "${{ inputs.publish_now }}" = "true" ]; then
+              echo "::notice::publish_now=true: publicação imediata solicitada explicitamente."
+            elif [ -n "${{ inputs.publish_at }}" ]; then
+              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT" --validate-slot "${{ inputs.publish_at }}")
+              if [ "$RESOLVED_PUBLISH_AT" != "${{ inputs.publish_at }}" ]; then
+                echo "::warning::Slot ${{ inputs.publish_at }} indisponível/ocupado; reagendado automaticamente para $RESOLVED_PUBLISH_AT."
+              fi
+            else
+              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT")
+              echo "::notice::Agendamento automático selecionado: $RESOLVED_PUBLISH_AT"
+            fi
+          fi
+          echo "publish_at=$RESOLVED_PUBLISH_AT" >> "$GITHUB_OUTPUT"
+          echo "Alvo: $PROJECT_PATH (aspect=$ASPECT, max_clips=$MAX_CLIPS, publish_at=$RESOLVED_PUBLISH_AT)"
 
       - name: Animar cenas (padrão no cron/dispatch, com fallback sem animação)
         id: animate
@@ -192,7 +213,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           PRIVACY: ${{ inputs.privacy || vars.SCHEDULE_PRIVACY || 'public' }}
-          PUBLISH_AT: ${{ inputs.publish_at }}
+          PUBLISH_AT: ${{ steps.target.outputs.publish_at }}
         run: |
           if [ -z "$YOUTUBE_TOKEN" ]; then
             echo "::error::Secret YOUTUBE_TOKEN não configurado."
@@ -213,7 +234,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-          PUBLISH_AT: ${{ inputs.publish_at }}
+          PUBLISH_AT: ${{ steps.target.outputs.publish_at }}
         run: |
           if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
             echo "::notice::FB_PAGE_ID/FB_PAGE_ACCESS_TOKEN não configurados; pulando upload no Facebook."

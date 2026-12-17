@@ -1,19 +1,21 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Produced, visually verified via `.contact_sheet.jpg`, rendered with animation, and scheduled both 2026-12-17 daily 9:16 Shorts on branch `feat/daily-shorts-2026-12-17` (PR ready for Human Owner N3 merge into `main`; `Fila pendente: 0 Shorts, 0 Longos`).
+- **Current state / stage:** Merged `main` (PR `#8`) into `feat/auto-schedule-and-shorts-2026-12-18` (PR `#9`), reconciling `STATE.md`, `HANDOFF.md`, and `assets/library/catalog.json` (`227` items). Ready for PR `#9` merge into `main` (`Pending queue: 0 Shorts, 0 Longs`).
 - **Completed (with evidence):**
-  - Researched live YouTube trends via `scripts/research_shorts.py` (`nessa cidade roblox shorts` + `curiosidades lugares reais shorts`) and checked local library (`scripts/asset_library.py search-local`).
-  - Generated 12 `9:16` images via Cloudflare Workers AI (`generate-images.yml` `50088621930` and `50088833863`), rendered locally with `--strict` (`40.83s` and `40.57s`), and visually inspected both `.contact_sheet.jpg` previews.
-  - Scheduled sequentially via `render-and-upload.yml` in strict 1:1 alternation after `curiosidade-ilha-troca-pais` (`2026-12-17T15:17:00Z`):
-    - `projects/roblox-sol-apaga-as-seis/` -> `2026-12-17T21:17:00Z` (18h17 BRT today) | YT `241nZS8HheU` | FB `969607812756718` (`50090017143`).
-    - `projects/curiosidade-ilhas-ontem-e-amanha/` -> `2026-12-18T15:17:00Z` (12h17 BRT tomorrow) | YT `MPMaSeP5e0I` | FB `3925453764285190` (`50091007368`).
-  - Reindexed `assets/library/catalog.json` (215 items) and verified `node --test tests/validate.test.mjs` (20/20 PASS) + `node scripts/governance/check-all.mjs` (PASS).
-- **In progress:** None on `feat/daily-shorts-2026-12-17` (open PR ready for Human Owner N3 merge).
-- **Blockers & awaiting approval:** Merging `feat/daily-shorts-2026-12-17` into `main` requires Human Owner N3 approval.
-- **Decisions taken (and rationale):** Applied high-conversion 50/50 moral dilemma (`"Você dividia a luz ou deixava ele congelado?"`) and A-vs-B trade-off (`"ilha de ontem ou de amanhã?"`) CTAs; ran `generate-images.yml` and `render-and-upload.yml` sequentially so concurrency groups never collide.
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `papercraft`, `one-take`, `shot-plan`, `local-shorts-render` (guided by `AGENTS.md` and `.agents/rules/learned-fixes.md`).
-- **Files touched:** `projects/roblox-sol-apaga-as-seis/*`, `projects/curiosidade-ilhas-ontem-e-amanha/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - Merged PR `#8` (`projects/roblox-sol-apaga-as-seis/`, `projects/curiosidade-ilhas-ontem-e-amanha/`) cleanly into `main`.
+  - Created `scripts/next_slot.py` scanning `main` and remote origin branches (`refs/remotes/origin/*`) to resolve free `9:16` (`15:17Z` / `21:17Z`) and `16:9` (`13:17Z` Sunday) slots, block +/-2h collisions, and enforce 1:1 niche alternation (`roblox` <-> `curiosidade`).
+  - Updated `.github/workflows/render-and-upload.yml` (`publish_now` boolean defaulting to `false`; auto-resolves empty `publish_at` via `scripts/next_slot.py` and passes `PUBLISH_AT` to both uploaders), `scripts/upload_youtube.py` (`returned_publish_at` verification), `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, and regression test #21 in `tests/validate.test.mjs`.
+  - Produced, visually verified via `.contact_sheet.jpg`, rendered (`47.7s` / `50.4s`), and sequentially auto-scheduled both 2026-12-18/19 Shorts without colliding with PR `#8`:
+    - `projects/roblox-tudo-que-rouba-cresce/` -> `2026-12-18T21:17:00Z` (Fri 18/12 18:17 BRT) | YT `5iadsEmPLX0` | FB `1177799314727783` (run `50097985967`).
+    - `projects/curiosidade-casa-em-dois-paises/` -> `2026-12-19T15:17:00Z` (Sat 19/12 12:17 BRT) | YT `963s-6k621I` | FB `1928141001683910` (run `50099312967`).
+  - Reindexed `assets/library/catalog.json` (`227` items).
+- **In progress:** None on `feat/auto-schedule-and-shorts-2026-12-18` (awaiting test check and merge into `main`).
+- **Blockers & awaiting approval:** Human Owner N3 approval granted to merge pending PRs `#8`, `#9`, and `#10` sequentially into `main`.
+- **Decisions taken (and rationale):** Enforced automatic `next_slot.py` scheduling at both workflow and rule layers; preserved all 4 published Shorts' `upload.json`/`facebook_upload.json` records across `#8` and `#9` to prevent duplicate uploads.
+- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `papercraft`, `one-take`, `shot-plan`, `local-shorts-render`, `youtube-shorts-uploader`.
+- **Files touched:** `scripts/next_slot.py`, `scripts/upload_youtube.py`, `.github/workflows/render-and-upload.yml`, `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, `tests/validate.test.mjs`, `projects/roblox-tudo-que-rouba-cresce/*`, `projects/curiosidade-casa-em-dois-paises/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
+  - `python3 scripts/next_slot.py --aspect 9:16 --count 2 --json`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`upload.json` and `facebook_upload.json` are committed on `feat/daily-shorts-2026-12-17`, preventing duplicate uploads on merge).
-- **Next step:** Human Owner reviews and merges the open PR on `feat/daily-shorts-2026-12-17` into `main`, and pins the suggested first comments from each project's `decisions.md` after publication.
+- **Open risks:** None (`upload.json` and `facebook_upload.json` are committed on both merged PR `#8` and PR `#9`).
+- **Next step:** Merge PR `#9` into `main`, then rebase/merge PR `#10` (`feat/two-channels-cinematic-curiosities`) onto updated `main` and merge PR `#10`.

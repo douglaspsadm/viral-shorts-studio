@@ -1,0 +1,94 @@
+{
+  "title": "Ele Roubou Minha Mochila e Ela Virou um Ônibus",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Regra de Justiça Poética e Dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Regra absurda com consequência instantânea — tudo que você rouba cresce 10x"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Ele roubou o meu único biscoito nessa cidade e não fazia ideia de que tudo que você pega sem pedir cresce dez vezes.",
+      "caption": "ROUBOU E CRESCEU 10 VEZES",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunlit daylight in a colorful Roblox town square, a smug blocky Roblox rival avatar in a purple leather jacket, dark sunglasses and black beanie holding a chocolate-chip cookie that is suddenly swelling to giant wheel-size glowing with golden energy sparks while a calm blocky Roblox boy avatar with messy black hair, red-and-white striped t-shirt, bright yellow backpack and blue sneakers watches amused, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera on the purple-jacket rival as the stolen cookie swells to giant wheel-size glowing with golden sparks while the striped-shirt boy watches amused"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Aqui, quem pega algo emprestado devolve normal. Mas se for roubado, o objeto vira gigante em segundos na sua mão.",
+      "caption": "OBJETO ROUBADO VIRA GIGANTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright afternoon sunlight along a lively colorful Roblox city street with bright blocky shops, laughing colorful blocky townspeople staring in amazement at a sneaky blocky thief struggling to hold a hilariously oversized giant red umbrella as big as a storefront while glowing yellow sparkles float around it, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O valentão do beco riu da regra, arrancou minha mochila amarela das costas e saiu correndo pela praça.",
+      "caption": "ARRANCOU MINHA MOCHILA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dynamic action shot in a bright colorful Roblox plaza alley, the arrogant purple-leather-jacket dark-sunglasses black-beanie blocky rival sprinting away grinning while clutching the bright yellow blocky backpack he just snatched from the startled messy-black-hair red-and-white striped t-shirt blocky boy standing behind him, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera following the grinning purple-jacket rival sprinting down the colorful alley with the snatched yellow backpack"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na esquina seguinte, a mochila inflou do tamanho de um ônibus escolar. Ele ficou preso embaixo sem conseguir mexer um dedo.",
+      "caption": "VIROU UM ÔNIBUS NA ESQUINA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic golden-hour lighting on a colorful Roblox city street corner, an enormous colossal bright yellow blocky backpack the size of a full school bus resting heavily in the street with the panicked purple-jacket black-beanie rival pinned flat underneath with only his arms and sneakers sticking out while amazed blocky citizens gather laughing around, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu cheguei caminhando tranquilo, peguei meu biscoito de volta e a mochila encolheu na mesma hora na frente da rua inteira.",
+      "caption": "ENCOLHEU NA FRENTE DE TODOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, radiant warm sunset lighting on the Roblox street corner, the calm smiling red-and-white striped t-shirt blocky boy gently touching the giant glowing yellow backpack as dazzling cyan magic swirls shrink it back down to normal backpack size in his hands while the stunned purple-jacket rival sits dazed on the sidewalk surrounded by cheering blocky townspeople, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in camera as cyan magic swirls shrink the colossal yellow backpack back to normal size in the striped-shirt protagonist's hands while the crowd cheers"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Agora ele tá jurando que nunca mais rouba ninguém. Você aceitava as desculpas dele ou deixava ele carregando a mochila gigante?",
+      "caption": "ACEITAVA OU DEIXAVA PRESO?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant golden sunset lighting in the colorful Roblox town plaza, the confident smiling messy-black-hair red-and-white striped t-shirt blocky boy wearing his normal bright yellow backpack again and holding a cookie in the foreground while behind him the sheepish purple-jacket black-beanie rival holds his hands up apologetically on his knees under the watchful eyes of smiling blocky citizens, centered main subject, no text, no watermark, no numbers",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Ele Roubou Minha Mochila e Ela Virou um Ônibus 🎒😱 #roblox #shorts",
+    "description": "Nessa cidade do Roblox, tudo que você pega sem pedir cresce dez vezes na mesma hora — e o valentão aprendeu isso do pior jeito!\n\nDepois de ele arrancar sua mochila rindo, você aceitava as desculpas dele ou deixava ele preso lá?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "nessa cidade roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

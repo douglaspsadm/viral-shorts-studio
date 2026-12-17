@@ -20,3 +20,7 @@
 1. Render locally (`render_short.py --strict`), which automatically outputs `<output>.contact_sheet.jpg`.
 2. Inspect every scene cell in `<output>.contact_sheet.jpg` for: cropped subjects, unwanted text/watermarks inside artwork, wrong visual aesthetic, or broken framing.
 3. If any scene fails, regenerate only that scene's image/prompt, re-render, and append a concise rule to this file if the failure mode could recur.
+
+## 5. Scheduling & Anti-Double-Posting
+- **Always schedule by default via `scripts/next_slot.py`:** Never post immediately when future slots exist, and never inspect only the current branch (unmerged PR branches hold future scheduled slots). `scripts/next_slot.py` scans both local `projects/` and `refs/remotes/origin/*` and `render-and-upload.yml` auto-schedules whenever `publish_now` is `false` (default).
+- **Never dispatch two `render-and-upload.yml` runs at the same time:** Because the workflow shares `concurrency: group: shorts-pipeline`, dispatching a second run while the first is still `pending` cancels the earlier run. Wait for each upload run to finish before dispatching the next.
