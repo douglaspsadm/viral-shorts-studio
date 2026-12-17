@@ -509,3 +509,50 @@ print(json.dumps({
   assert.match(imagesWf, dirNormRe, 'generate-images.yml deve normalizar diretório para project.json');
   assert.match(renderWf, /scripts\/generate_audio_assets\.py/, 'render-and-upload.yml deve garantir pacote de áudio');
 });
+
+test('next_slot.py resolve próximos slots livres (9:16/16:9), evita colisão ±2h, alterna 1:1 e workflow agenda por padrão', () => {
+  const pyCheck = `
+import json, sys
+from datetime import datetime, timezone
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import next_slot as ns
+
+now = datetime(2026, 12, 18, 18, 0, tzinfo=timezone.utc)  # Sex 15h00 BRT
+uploads = [
+    {"slug": "curiosidade-teste-1", "publish_at": "2026-12-18T21:17:00Z", "uploaded_at": "2026-12-17T15:00:00Z"},
+    {"slug": "roblox-teste-2", "publish_at": None, "uploaded_at": "2026-12-19T14:30:00Z"},  # colide na janela ±2h com 19/12 15:17Z
+]
+slots_short = ns.find_next_slots("9:16", now, uploads, count=2)
+slots_long = ns.find_next_slots("16:9", now, uploads, count=1)
+resolved_busy, reason_busy = ns.resolve_slot("9:16", now, uploads, requested="2026-12-18T21:17:00Z")
+resolved_past, reason_past = ns.resolve_slot("9:16", now, uploads, requested="2026-12-18T18:10:00Z")
+niche_info = ns.recommend_next_niche([
+    {"slug": "roblox-anterior", "publish_at": "2026-12-18T21:17:00Z"},
+    {"slug": "curiosidade-mais-nova", "publish_at": "2026-12-19T15:17:00Z"},
+    {"slug": "especial-domingo-ignorar", "publish_at": "2026-12-20T13:17:00Z"},
+])
+print(json.dumps({
+    "slots_short": slots_short,
+    "slots_long": slots_long,
+    "resolved_busy": resolved_busy,
+    "has_reason_busy": bool(reason_busy),
+    "resolved_past": resolved_past,
+    "has_reason_past": bool(reason_past),
+    "next_niche": niche_info["recommended_next_niche"],
+}, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  // Pula 18/12 21:17Z (ocupado), pula 19/12 15:17Z (colide ±2h com 14:30Z), pega 19/12 21:17Z, pula domingo 20/12, pega 21/12 15:17Z
+  assert.deepEqual(res.slots_short, ['2026-12-19T21:17:00Z', '2026-12-21T15:17:00Z']);
+  assert.deepEqual(res.slots_long, ['2026-12-20T13:17:00Z']);
+  assert.equal(res.resolved_busy, '2026-12-19T21:17:00Z');
+  assert.equal(res.has_reason_busy, true);
+  assert.equal(res.resolved_past, '2026-12-19T21:17:00Z');
+  assert.equal(res.has_reason_past, true);
+  assert.equal(res.next_niche, 'roblox');
+
+  const renderWf = readText(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml'));
+  assert.match(renderWf, /publish_now:/, 'render-and-upload.yml deve expor flag publish_now (default false)');
+  assert.match(renderWf, /scripts\/next_slot\.py/, 'render-and-upload.yml deve usar scripts/next_slot.py');
+});

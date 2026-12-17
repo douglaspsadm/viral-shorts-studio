@@ -48,11 +48,12 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    python3 scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --output renders/<slug>.mp4 --strict
    ```
    Inspecione `renders/<slug>.contact_sheet.jpg` (`shot-plan/references/review-and-delivery.md`). Se alguma cena falhar (texto indesejado, enquadramento, estética errada), regenere só ela, re-renderize e salve a regra em `.agents/rules/learned-fixes.md`. Short > 58 s: corte narração e re-renderize (máx. 2 tentativas).
-6. **Fila & Publicação Híbrida (GitHub Actions):**
+6. **Fila & Agendamento Obrigatório (GitHub Actions):**
    - Mude `status` para `"ready"`, commite apenas `projects/<slug>/` e faça push.
-   - Dispare `.github/workflows/render-and-upload.yml` via `gh workflow run` (`upload=true`, `privacy=public`, `animate=true`):
-     - **1 vídeo na hora** (sem `publish_at`).
-     - **Demais agendados** via `publish_at` UTC nos próximos slots livres (checando `projects/*/upload.json`, máx. 4–5/dia): Seg–Sáb `15:17:00Z`/`21:17:00Z`; Domingo `13:17:00Z`.
+   - Consulte `python3 scripts/next_slot.py --aspect <9:16|16:9> --count 2 --json` para confirmar slots livres (inclusive em PRs abertos) e alternância 1:1.
+   - Dispare `.github/workflows/render-and-upload.yml` via `gh workflow run` **sequencialmente (1 vídeo por vez; aguarde concluir antes do próximo)** com `upload=true`, `privacy=public`, `animate=true`:
+     - **Sempre agendado por padrão** (`publish_now=false`): omita `publish_at` (o workflow resolve o próximo slot livre automaticamente via `scripts/next_slot.py`) ou passe o slot retornado (`Seg–Sáb 15:17:00Z / 21:17:00Z`; `Domingo 13:17:00Z`).
+     - **Publicação imediata (`publish_now=true`)** SOMENTE se o usuário pedir explicitamente para postar na hora.
 7. **Relatório enxuto:** slug, título, duração, gancho, vídeo postado na hora e horários agendados.
 
 ## Proibido

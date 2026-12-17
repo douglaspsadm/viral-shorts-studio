@@ -255,16 +255,24 @@ def main() -> int:
 
         video_id = response["id"]
         final_privacy = response.get("status", {}).get("privacyStatus")
+        returned_publish_at = response.get("status", {}).get("publishAt")
         record = {
             "video_id": video_id,
             "url": f"https://youtube.com/shorts/{video_id}",
             "requested_privacy": body["status"]["privacyStatus"],
             "returned_privacy": final_privacy,
             "publish_at": publish_at,
+            "returned_publish_at": returned_publish_at,
             "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "title": body["snippet"]["title"],
         }
         record_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
+        if publish_at and not returned_publish_at:
+            print(
+                f"[aviso] YouTube não confirmou status.publishAt na resposta (solicitado={publish_at}); "
+                "verifique o agendamento no YouTube Studio.",
+                file=sys.stderr,
+            )
         if args.privacy != "private" and final_privacy == "private" and not publish_at:
             print("[aviso] YouTube devolveu o vídeo como PRIVADO. Projeto de API não auditado pode travar uploads em privado.",
                   file=sys.stderr)

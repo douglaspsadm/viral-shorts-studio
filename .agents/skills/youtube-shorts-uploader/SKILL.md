@@ -9,17 +9,17 @@ description: Prepara os metadados de publicação (título com #Shorts, descriç
 
 Quem executa o upload é sempre o workflow `render-and-upload.yml` (onde ficam os secrets de YouTube e Facebook).
 Agentes **nunca** rodam `upload_youtube.py` / `upload_facebook.py` com credenciais locais, mas **disparam o
-workflow via `gh workflow run`** sempre que o usuário pedir para gerar vídeos:
+workflow via `gh workflow run`** sequencialmente (1 vídeo por vez) sempre que houver vídeos prontos:
 
-1. **1 vídeo postado na hora:** `upload=true`, `privacy=public`, `animate=true` (sem `publish_at`).
-2. **Demais vídeos da fila agendados nativamente:** `upload=true`, `privacy=public`, `animate=true` e
-   `publish_at=<ISO-8601 UTC>` nos próximos horários livres (Seg–Sáb `12h17`/`18h17` BRT = `15:17Z`/`21:17Z`;
-   Domingo `10h17` BRT = `13:17Z`). Tanto YouTube (`publishAt`) quanto Facebook (`scheduled_publish_time`)
-   publicam no horário exato sem depender do cron do GitHub Actions.
+1. **Sempre agendado por padrão (`publish_now=false`):** com `upload=true`, `privacy=public`, `animate=true` e
+   `publish_at` vazio (o workflow consulta `scripts/next_slot.py` considerando `main` e branches remotas abertas
+   e agenda automaticamente no próximo slot livre: Seg–Sáb `12h17`/`18h17` BRT = `15:17Z`/`21:17Z`; Domingo
+   `10h17` BRT = `13:17Z`). Se você passar `publish_at=<ISO-8601 UTC>` ocupado/passado, o workflow reagenda
+   para o próximo slot livre automaticamente.
+2. **Publicação imediata (`publish_now=true`):** só deve ser usada se o usuário pedir explicitamente para postar na hora.
 3. O cron diário segue como fallback para projetos `"status": "ready"` que ainda estejam sem `upload.json`.
 
-Depois do upload o workflow grava `projects/<slug>/upload.json` (e `facebook_upload.json`) com `video_id` e
-`publish_at`, impedindo duplicidade.
+Depois do upload o workflow grava `projects/<slug>/upload.json` (incluindo `returned_publish_at`) e `facebook_upload.json` com `video_id` e `publish_at`, impedindo duplicidade.
 
 ## Bloco `youtube` do project.json
 
