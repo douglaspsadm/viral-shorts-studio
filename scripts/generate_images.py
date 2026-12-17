@@ -117,15 +117,21 @@ def _decode_base64_image(b64_text: str) -> bytes:
 
 
 def build_safe_retry_prompt(prompt: str, project_slug: str = "") -> str:
-    """Reescreve prompt apos erro 3030 da Cloudflare preservando a separacao visual do canal.
-    Projetos roblox-* nunca recebem prefixo papercraft; usam sempre 3D blocky seguro."""
+    """Reescreve prompt apos erro 3030 da Cloudflare preservando a separacao visual dos dois canais:
+    - roblox-* (Canal 1): 3D blocky seguro (nunca papercraft).
+    - papercraft-* ou prompt explicitamente papercraft (legado): papercraft diorama.
+    - curiosidade-* / demais (Canal 2): cinematografico documental sombrio.
+    """
     low_slug = project_slug.strip().lower()
     low_prompt = prompt.lower()
     is_roblox = low_slug.startswith("roblox-") or ("blocky" in low_prompt and "papercraft" not in low_prompt)
+    is_papercraft = low_slug.startswith("papercraft-") or "papercraft" in low_prompt or "paper craft" in low_prompt
     if is_roblox:
         prefix = "Friendly colorful 3D blocky plastic toy game scene, family-friendly cartoon adventure"
-    else:
+    elif is_papercraft:
         prefix = "Whimsical miniature tabletop paper craft toy diorama"
+    else:
+        prefix = "Atmospheric cinematic documentary still frame, dramatic natural lighting, shallow depth of field, editorial photography"
     if prefix.lower() in low_prompt:
         return prompt
     return f"{prefix}, {prompt}"

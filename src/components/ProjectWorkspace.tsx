@@ -412,7 +412,7 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                   <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-lg space-y-3">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                       <p className="text-xs font-semibold text-slate-800">
-                        Reaproveitar imagem compatível ({project.category === 'roblox' ? 'Roblox 3D' : 'Papercraft / Archive'})
+                        Reaproveitar imagem compatível ({project.category === 'roblox' ? 'Roblox 3D' : 'Cinematográfico / Archive'})
                       </p>
                       <input
                         type="search"
@@ -427,7 +427,9 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                         .filter((item) => {
                           if (item.kind !== 'image' || !item.publicUrl) return false;
                           if (project.category === 'roblox' && item.style === 'papercraft') return false;
-                          if (project.category === 'curiosidade' && item.style === 'roblox') return false;
+                          if (project.category === 'curiosidade' && (item.style === 'roblox' || item.style === 'papercraft')) {
+                            return false;
+                          }
                           const q = assetPickerQuery.trim().toLowerCase();
                           if (!q) return true;
                           return (
@@ -630,7 +632,8 @@ export function ProjectWorkspace({ slug, onBack, onUpdated }: ProjectWorkspacePr
                     >
                       <option value="">Automático pelo nicho</option>
                       <option value="roblox">Roblox 3D</option>
-                      <option value="papercraft">Papercraft</option>
+                      <option value="cinematic">Cinematográfico (Sombrio)</option>
+                      <option value="papercraft">Papercraft (Legado)</option>
                       <option value="vox">Vox Editorial</option>
                       <option value="default">Padrão</option>
                     </select>

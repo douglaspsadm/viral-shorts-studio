@@ -6,14 +6,17 @@ Inspeciona `projects/*/upload.json` e `projects/*/facebook_upload.json` no diret
 e (por padrão) nas branches remotas `refs/remotes/origin/*` para evitar colisões entre
 PRs abertos e a `main`.
 
-Slots fixos (BRT = UTC-3):
-  - Shorts (`9:16`, Seg–Sáb): 12h17 BRT (`15:17:00Z`) e 18h17 BRT (`21:17:00Z`)
-  - Vídeo Longo (`16:9`, Domingo): 10h17 BRT (`13:17:00Z`)
+Slots fixos por canal (BRT = UTC-3):
+  - Canal 1 (`roblox`):
+    - Shorts (`9:16`, Seg–Sáb): 12h17 BRT (`15:17:00Z`) e 18h17 BRT (`21:17:00Z`)
+    - Vídeo Longo (`16:9`, Domingo): 10h17 BRT (`13:17:00Z`)
+  - Canal 2 (`curiosidades`):
+    - Shorts (`9:16`, Seg–Sáb): 12h37 BRT (`15:37:00Z`) e 18h37 BRT (`21:37:00Z`)
 
 Uso:
-  python3 scripts/next_slot.py --aspect 9:16
-  python3 scripts/next_slot.py --aspect 9:16 --count 2 --json
-  python3 scripts/next_slot.py --aspect 9:16 --validate-slot 2026-12-18T15:17:00Z
+  python3 scripts/next_slot.py --aspect 9:16 --channel roblox
+  python3 scripts/next_slot.py --aspect 9:16 --channel curiosidades --count 2 --json
+  python3 scripts/next_slot.py --aspect 9:16 --channel roblox --validate-slot 2026-12-18T15:17:00Z
 """
 
 from __future__ import annotations
@@ -28,8 +31,19 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BRT = timezone(timedelta(hours=-3))
+VALID_CHANNELS: tuple[str, ...] = ("roblox", "curiosidades")
 SHORT_SLOTS_BRT: tuple[tuple[int, int], ...] = ((12, 17), (18, 17))
 LONG_SLOTS_BRT: tuple[tuple[int, int], ...] = ((10, 17),)
+CHANNEL_SLOTS_BRT: dict[str, dict[str, tuple[tuple[int, int], ...]]] = {
+    "roblox": {
+        "9:16": SHORT_SLOTS_BRT,
+        "16:9": LONG_SLOTS_BRT,
+    },
+    "curiosidades": {
+        "9:16": ((12, 37), (18, 37)),
+        "16:9": ((10, 37),),
+    },
+}
 DEFAULT_MIN_LEAD_MINUTES = 20
 COLLISION_WINDOW_SEC = 7200
 MAX_LOOKAHEAD_DAYS = 28
@@ -50,11 +64,23 @@ def parse_iso_utc(raw: str | None) -> datetime | None:
     return dt.astimezone(timezone.utc)
 
 
+def resolve_item_channel(item: dict[str, Any]) -> str:
+    ch = str(item.get("channel") or "").strip().lower()
+    if ch in VALID_CHANNELS:
+        return ch
+    low = str(item.get("slug") or "").strip().lower()
+    if low.startswith(("roblox-", "especial-", "longo-roblox")):
+        return "roblox"
+    if low.startswith(("curiosidade-", "papercraft-", "longo-")) or "-curiosidade" in low:
+        return "curiosidades"
+    return "roblox"
+
+
 def detect_niche(slug: str) -> str:
     low = slug.strip().lower()
-    if low.startswith(("roblox-", "especial-")):
+    if low.startswith(("roblox-", "especial-", "longo-roblox")):
         return "roblox"
-    if low.startswith(("curiosidade-", "papercraft-")):
+    if low.startswith(("curiosidade-", "papercraft-")) or "-curiosidade" in low:
         return "curiosidade"
     return "other"
 
@@ -98,6 +124,7 @@ def collect_uploads(repo_root: Path = REPO_ROOT, include_remote_refs: bool = Tru
         seen.add(key)
         records.append({
             "slug": slug,
+            "channel": data.get("channel"),
             "source": source,
             "video_id": data.get("video_id"),
             "publish_at": data.get("publish_at"),
@@ -135,9 +162,15 @@ def collect_uploads(repo_root: Path = REPO_ROOT, include_remote_refs: bool = Tru
     return records
 
 
-def extract_occupied_datetimes(uploads: list[dict[str, Any]]) -> list[datetime]:
+def extract_occupied_datetimes(
+    uploads: list[dict[str, Any]],
+    channel: str | None = None,
+) -> list[datetime]:
     occupied: list[datetime] = []
+    filter_channel = channel if channel in VALID_CHANNELS else None
     for item in uploads:
+        if filter_channel is not None and resolve_item_channel(item) != filter_channel:
+            continue
         dt = parse_iso_utc(item.get("publish_at"))
         if dt is None:
             dt = parse_iso_utc(item.get("uploaded_at"))
@@ -164,14 +197,20 @@ def find_next_slots(
     count: int = 1,
     min_lead_minutes: int = DEFAULT_MIN_LEAD_MINUTES,
     max_days: int = MAX_LOOKAHEAD_DAYS,
+    channel: str | None = None,
 ) -> list[str]:
     if now_utc.tzinfo is None:
         now_utc = now_utc.replace(tzinfo=timezone.utc)
     else:
         now_utc = now_utc.astimezone(timezone.utc)
 
+    target_channel = channel if channel in VALID_CHANNELS else None
+    slot_map = CHANNEL_SLOTS_BRT[target_channel] if target_channel else {
+        "9:16": SHORT_SLOTS_BRT,
+        "16:9": LONG_SLOTS_BRT,
+    }
     min_dt = now_utc + timedelta(minutes=min_lead_minutes)
-    occupied = list(extract_occupied_datetimes(uploads))
+    occupied = list(extract_occupied_datetimes(uploads, channel=target_channel))
     today_brt = now_utc.astimezone(BRT).date()
     results: list[str] = []
 
@@ -179,9 +218,9 @@ def find_next_slots(
         day_date = today_brt + timedelta(days=day_offset)
         wd = day_date.weekday()
         if aspect == "16:9":
-            day_slots = LONG_SLOTS_BRT if wd == 6 else ()
+            day_slots = slot_map["16:9"] if wd == 6 else ()
         else:
-            day_slots = SHORT_SLOTS_BRT if wd in range(0, 6) else ()
+            day_slots = slot_map["9:16"] if wd in range(0, 6) else ()
 
         for hour, minute in day_slots:
             cand_brt = datetime(day_date.year, day_date.month, day_date.day, hour, minute, tzinfo=BRT)
@@ -196,7 +235,9 @@ def find_next_slots(
                 return results
 
     if not results:
-        raise RuntimeError(f"Nenhum slot livre encontrado para aspect={aspect} nos próximos {max_days} dias.")
+        raise RuntimeError(
+            f"Nenhum slot livre encontrado para channel={target_channel or 'roblox'} aspect={aspect} nos próximos {max_days} dias."
+        )
     return results
 
 
@@ -206,6 +247,7 @@ def resolve_slot(
     uploads: list[dict[str, Any]],
     requested: str | None = None,
     min_lead_minutes: int = DEFAULT_MIN_LEAD_MINUTES,
+    channel: str | None = None,
 ) -> tuple[str, str | None]:
     if now_utc.tzinfo is None:
         now_utc = now_utc.replace(tzinfo=timezone.utc)
@@ -216,21 +258,30 @@ def resolve_slot(
         req_str = requested.strip()
         req_dt = parse_iso_utc(req_str)
         if req_dt is None:
-            fallback = find_next_slots(aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes)[0]
+            fallback = find_next_slots(
+                aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes, channel=channel
+            )[0]
             return fallback, f"Slot solicitado inválido ({req_str!r}); reagendado automaticamente para {fallback}."
         if (req_dt - now_utc) < timedelta(minutes=min_lead_minutes):
-            fallback = find_next_slots(aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes)[0]
+            fallback = find_next_slots(
+                aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes, channel=channel
+            )[0]
             return fallback, (
                 f"Slot solicitado ({req_str}) tem menos de {min_lead_minutes} min de antecedência ou está no passado; "
                 f"reagendado automaticamente para {fallback}."
             )
-        occupied = extract_occupied_datetimes(uploads)
+        occupied = extract_occupied_datetimes(uploads, channel=channel)
         if is_slot_occupied(req_dt, occupied):
-            fallback = find_next_slots(aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes)[0]
+            fallback = find_next_slots(
+                aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes, channel=channel
+            )[0]
             return fallback, f"Slot solicitado ({req_str}) já está ocupado (±2h); reagendado automaticamente para {fallback}."
         return req_dt.strftime("%Y-%m-%dT%H:%M:%SZ"), None
 
-    return find_next_slots(aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes)[0], None
+    return (
+        find_next_slots(aspect, now_utc, uploads, count=1, min_lead_minutes=min_lead_minutes, channel=channel)[0],
+        None,
+    )
 
 
 def recommend_next_niche(uploads: list[dict[str, Any]]) -> dict[str, Any]:
@@ -265,8 +316,14 @@ def recommend_next_niche(uploads: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Calcula o próximo slot livre de publicação (UTC) e alternância 1:1.")
+    parser = argparse.ArgumentParser(description="Calcula o próximo slot livre de publicação (UTC) por canal.")
     parser.add_argument("--aspect", choices=["9:16", "16:9"], default="9:16")
+    parser.add_argument(
+        "--channel",
+        choices=list(VALID_CHANNELS),
+        default=None,
+        help="Canal alvo: roblox (:17) ou curiosidades (:37)",
+    )
     parser.add_argument("--count", type=int, default=1, help="Quantidade de slots livres a retornar (padrão 1)")
     parser.add_argument("--min-lead-minutes", type=int, default=DEFAULT_MIN_LEAD_MINUTES)
     parser.add_argument("--now", default=None, help="Timestamp UTC de referência (ISO-8601, para testes)")
@@ -288,14 +345,24 @@ def main() -> int:
     fallback_reason: str | None = None
     if args.validate_slot:
         resolved, fallback_reason = resolve_slot(
-            args.aspect, now_utc, uploads, requested=args.validate_slot, min_lead_minutes=args.min_lead_minutes
+            args.aspect,
+            now_utc,
+            uploads,
+            requested=args.validate_slot,
+            min_lead_minutes=args.min_lead_minutes,
+            channel=args.channel,
         )
         slots = [resolved]
         if fallback_reason and not args.json:
             print(f"[aviso] {fallback_reason}", file=sys.stderr)
     else:
         slots = find_next_slots(
-            args.aspect, now_utc, uploads, count=count, min_lead_minutes=args.min_lead_minutes
+            args.aspect,
+            now_utc,
+            uploads,
+            count=count,
+            min_lead_minutes=args.min_lead_minutes,
+            channel=args.channel,
         )
 
     if args.json:
@@ -303,12 +370,13 @@ def main() -> int:
         future_occupied = sorted(
             {
                 dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-                for dt in extract_occupied_datetimes(uploads)
+                for dt in extract_occupied_datetimes(uploads, channel=args.channel)
                 if dt >= now_utc - timedelta(hours=2)
             }
         )
         payload = {
             "ok": True,
+            "channel": args.channel or "roblox",
             "aspect": args.aspect,
             "next_slot": slots[0],
             "next_slots": slots,

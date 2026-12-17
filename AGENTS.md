@@ -7,16 +7,19 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 - **Zero OpenArt pago:** NUNCA conecte `https://mcp.openart.ai/mcp` nem chame `openart_*`. Ignore `_arquivo/`.
 - **Segredos:** NUNCA leia, imprima ou commite `credentials/`, `.env` ou valores de TOKEN/SECRET.
 - **Pesquisa & Referência obrigatória:** antes de criar `project.json`, consulte `references/catalog.json` + `references/<trilha>/spec.md` e rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (fallback web se bloqueado). Registre `## Pesquisa de tendências` em `projects/<slug>/decisions.md`.
-- **Separação visual rígida:**
-  - `roblox-*` (Shorts `9:16` e Longos `16:9`): **sempre** `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`.
-  - `curiosidade-*`: **sempre** estética **Papercraft** (diorama pop-up em papel cartão).
-- **Ordem obrigatória (alternância 1:1):** nos Shorts (`9:16`), alterne sempre **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)** (nunca dois seguidos do mesmo nicho; confira `STATE.md` e `projects/*/upload.json`).
+- **2 Canais Independentes & Separação Visual Rígida (NUNCA misturar públicos):**
+  - **Canal 1 (`channel: "roblox"`):** exclusivamente `roblox-*` (`9:16`) e `especial-*` / `longo-roblox-*` (`16:9`). Estética **sempre** `3D blocky Roblox game aesthetic` (**PROIBIDO** `papercraft`), `caption_preset: "roblox"`, `category_id: "20"`, `contains_synthetic_media: false`, secrets `YOUTUBE_TOKEN` (+ `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`).
+  - **Canal 2 (`channel: "curiosidades"`):** exclusivamente `curiosidade-*` (`9:16`, e `longo-*` não-Roblox). Estética **sempre Cinematográfico Fotorrealista / Sombrio (Documentário)** (**PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` em título, descrição, tags ou prompt), `caption_preset: "cinematic"`, `transition: "fadeblack"`, `bgm: "assets/bgm/especial_longo_ambiente.mp3"`, `transition_sfx: "assets/sfx/impacto_seco.mp3"`, `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, secrets `YOUTUBE_TOKEN_CURIOSIDADES` (+ opcional `FB_PAGE_ID_CURIOSIDADES`/`FB_PAGE_ACCESS_TOKEN_CURIOSIDADES`).
+  - *Legado:* a skill `.agents/skills/papercraft/` e projetos já publicados permanecem preservados (nunca apagar Skills sem aprovação N3).
+- **Ritmo & Narrativa de Curiosidades (Canal 2):** produza **10–12 cenas curtas (`3.5–4.5 s` cada, `45–55 s` no total)** contando **1 única micro-história ou cenário *"E se..."*** com quebra de padrão aos 15–20 s (proibido lista genérica solta) e fechando com dilema 50/50 ou escolha A vs B.
 - **Narração & Metadados:** NUNCA fale `"Roblox"` em `narration` (use *"nessa cidade"*, *"nesse servidor"*, *"nesse mundo"*). Sempre declare `youtube.made_for_kids: false` (público 9–18+).
-- **Áudio & Motion padrão:** use `caption_style: "word_highlight"`, `caption_preset` do nicho (`roblox`/`papercraft`/`vox`), `transition` (`smoothleft`/`fade`, `0.22s`), `bgm` de `assets/bgm/` e `transition_sfx` de `assets/sfx/`.
+- **Áudio & Motion padrão:** use `caption_style: "word_highlight"`, `caption_preset` do canal (`roblox` | `cinematic` | `vox`), `transition` (`smoothleft` | `fadeblack` | `fade`, `0.22s`), `bgm` de `assets/bgm/` e `transition_sfx` de `assets/sfx/`.
 - **Assets & QA visual:** busque primeiro em `python3 scripts/asset_library.py search-local` (ou `search-archive` no Archive.org) antes de gerar imagens; valide sempre com `--strict` e inspecione `.contact_sheet.jpg`. Erros recorrentes vão para `.agents/rules/learned-fixes.md`.
-- **Agendamento obrigatório por padrão (somente via Actions):** nunca execute `upload_youtube.py`/`upload_facebook.py` com credenciais locais. Antes de agendar, rode `python3 scripts/next_slot.py --aspect <9:16|16:9> --count 2 --json` (que lê `main` e branches remotas abertas) e dispare `.github/workflows/render-and-upload.yml` (`upload=true`, `privacy=public`, `animate=true`) **um vídeo por vez**:
-  1. **Sempre agendado:** deixe `publish_at` vazio (o workflow escolhe o próximo slot livre automaticamente via `scripts/next_slot.py`) ou informe um slot livre válido: Seg–Sáb `12:17`/`18:17 BRT` (`15:17Z`/`21:17Z`, `9:16`); Domingo `10:17 BRT` (`13:17Z`, `16:9`).
-  2. **Nunca poste na hora nem 2 vídeos juntos**, salvo se o usuário pedir explicitamente publicação imediata (`publish_now=true`). Cron diário segue como fallback.
+- **Agendamento obrigatório isolado por canal (somente via Actions):** nunca execute `upload_youtube.py`/`upload_facebook.py` com credenciais locais. Antes de agendar, rode `python3 scripts/next_slot.py --aspect <9:16|16:9> --channel <roblox|curiosidades> --count 2 --json` (que lê `main` e branches remotas abertas) e dispare `.github/workflows/render-and-upload.yml` (`upload=true`, `privacy=public`, `animate=true`, `channel=<roblox|curiosidades>`) **um vídeo por vez**:
+  1. **Sempre agendado (`publish_now=false`, padrão):** deixe `publish_at` vazio (o workflow resolve o próximo slot livre do canal via `scripts/next_slot.py`) ou informe um slot livre válido do canal:
+     - **Canal 1 (`roblox`):** Seg–Sáb `12:17`/`18:17 BRT` (`15:17Z`/`21:17Z`, `9:16`); Domingo `10:17 BRT` (`13:17Z`, `16:9`).
+     - **Canal 2 (`curiosidades`):** Seg–Sáb `12:37`/`18:37 BRT` (`15:37Z`/`21:37Z`, `9:16`).
+  2. **Nunca poste na hora nem 2 vídeos juntos**, salvo se o usuário pedir explicitamente publicação imediata (`publish_now=true`). Respeite o teto compartilhado da cota GCP (máx. 4–5/dia somando os dois canais).
 - **Anti-duplicação em PRs:** ao disparar `render-and-upload.yml` em branch de feature, só faça merge na `main` após o workflow gravar `upload.json` na branch.
 
 ## 2. Economia de Tokens (Antigravity)
@@ -37,9 +40,9 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 | Pesquisar tendências no YouTube | `youtube-trend-hunter` (`pesquisador-tendencias-shorts`) | `scripts/research_shorts.py` |
 | Analisar vídeo viral (URL/`.mp4`) → `spec.md` | `analyze-viral-video` (`analisador-videos-virais`) | `scripts/analyze_video.py` |
 | Criar Short de print / Roteiro / Gancho / CTA | `shorts-from-screenshot`, `shot-plan`, `ganchos-shorts`, `ctas-shorts` | — |
-| Estética visual & continuidade | `papercraft`, `vox-explainer`, `one-take` | `scripts/animate_scenes.py` |
+| Estética visual & continuidade | `one-take`, `vox-explainer`, `papercraft` (legado) | `scripts/animate_scenes.py` |
 | Áudio, biblioteca & Archive.org | — | `scripts/generate_audio_assets.py`, `scripts/asset_library.py` |
-| Render, QA, recorte & upload | `local-shorts-render`, `ai-clipping`, `video-resize`, `youtube-shorts-uploader` | `scripts/render_short.py`, `scripts/next_slot.py`, `.github/workflows/render-and-upload.yml` |
+| Render, QA, recorte & upload (2 canais) | `local-shorts-render`, `ai-clipping`, `video-resize`, `youtube-shorts-uploader` | `scripts/render_short.py`, `scripts/next_slot.py`, `.github/workflows/render-and-upload.yml` |
 
 <!-- orbita-governance:start -->
 ## ORBITA Governance Addendum (STANDARD Level)

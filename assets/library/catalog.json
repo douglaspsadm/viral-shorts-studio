@@ -1376,7 +1376,7 @@
     {
       "path": "projects/curiosidade-vox-cofre-artico/assets/cena_01.jpg",
       "source": "projects/curiosidade-vox-cofre-artico",
-      "style": "papercraft",
+      "style": "cinematic",
       "kind": "image",
       "bytes": 753907,
       "tags": [
@@ -1390,7 +1390,7 @@
     {
       "path": "projects/curiosidade-vox-cofre-artico/assets/cena_02.jpg",
       "source": "projects/curiosidade-vox-cofre-artico",
-      "style": "papercraft",
+      "style": "cinematic",
       "kind": "image",
       "bytes": 751761,
       "tags": [
@@ -1446,7 +1446,7 @@
     {
       "path": "projects/curiosidade-vox-cofre-artico/assets/cena_06.jpg",
       "source": "projects/curiosidade-vox-cofre-artico",
-      "style": "papercraft",
+      "style": "cinematic",
       "kind": "image",
       "bytes": 874078,
       "tags": [

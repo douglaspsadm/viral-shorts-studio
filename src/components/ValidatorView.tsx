@@ -38,7 +38,7 @@ export function ValidatorView({ onOpenProject }: ValidatorViewProps) {
         <div>
           <h1 className="text-lg font-bold text-slate-900">Auditoria em lote (--strict)</h1>
           <p className="text-sm text-slate-600 mt-1">
-            Verifica integridade de mídia, regra visual Roblox vs Papercraft, proibição de falar "Roblox" e metadados de upload.
+            Verifica integridade de mídia, isolamento dos 2 canais (Roblox 3D vs Curiosidades Cinematográfico), proibição de falar "Roblox" e metadados de upload.
           </p>
         </div>
         <button

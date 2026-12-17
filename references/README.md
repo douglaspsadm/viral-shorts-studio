@@ -1,10 +1,10 @@
 # Processo de Referência — Viral Shorts Studio
 
-Este diretório centraliza o **Processo Oficial de Referência** do canal (adaptado do fluxo frame-a-frame → `Specs` → Benchmark → Multiplicação `1 → 3` → QA Visual) para os 3 pilares editoriais:
+Este diretório centraliza o **Processo Oficial de Referência** dos 2 canais independentes (fluxo frame-a-frame → `Specs` → Benchmark → Multiplicação `1 → 3` → QA Visual):
 
-1. **`references/roblox-shorts/`** — Shorts `9:16` de Histórias Roblox (*3D Blocky*, 40–52 s, 6 cenas)
-2. **`references/roblox-longos/`** — Vídeos Longos `16:9` de Histórias Roblox (compilados e histórias estendidas de 8–20+ min)
-3. **`references/curiosidades-shorts/`** — Shorts `9:16` de Curiosidades Reais (*Papercraft Pop-Up*, 40–50 s, 6 cenas)
+1. **`references/roblox-shorts/`** — **Canal 1 (`roblox`):** Shorts `9:16` de Histórias Roblox (*3D Blocky*, 40–52 s, 6 cenas)
+2. **`references/roblox-longos/`** — **Canal 1 (`roblox`):** Vídeos Longos `16:9` de Histórias Roblox (compilados e histórias estendidas de 8–20+ min)
+3. **`references/curiosidades-shorts/`** — **Canal 2 (`curiosidades`):** Shorts `9:16` de Curiosidades Reais (*Cinematográfico Fotorrealista / Sombrio*, 45–55 s, 10–12 cenas)
 
 ---
 
@@ -30,8 +30,8 @@ python3 scripts/analyze_video.py \
 O que a `spec.md` obrigatoriamente registra:
 - Fórmula da premissa e gancho dos primeiros `0–3s`;
 - Mapa de batidas e cadência média de corte;
-- Direção visual fechada por nicho (**Roblox = 3D blocky**; **Curiosidade = Papercraft Pop-Up**);
-- Preset exato de legenda (`caption_style: "word_highlight"` + `caption_preset`) e transição (`transition: "smoothleft" | "fade"`).
+- Direção visual fechada por canal (**Canal 1 Roblox = 3D blocky**; **Canal 2 Curiosidade = Cinematográfico Sombrio**);
+- Preset exato de legenda (`caption_style: "word_highlight"` + `caption_preset`: `roblox` | `cinematic`) e transição (`transition: "smoothleft" | "fadeblack" | "fade"`).
 
 ### Etapa 3 — Teste de Replicação (Benchmark antes da escala)
 Antes de multiplicar um estilo novo em lote:
@@ -44,16 +44,16 @@ Antes de multiplicar um estilo novo em lote:
 
 ### Etapa 4 — Multiplicação `1 Referência → 3 Ângulos Originais`
 A partir da mecânica validada (nunca copiando texto ou personagens):
-- **Ângulo 1 (Consequência primeiro):** abre direto na cena da punição ou virada visual em `0–2s`.
-- **Ângulo 2 (Regra impossível / Contradição):** apresenta a lei absurda do mundo ou o fato geográfico que parece mentira.
-- **Ângulo 3 (Escolha / Ponto de vista invertido):** coloca o espectador na pele de quem precisa quebrar ou usar a regra.
+- **Ângulo 1 (Consequência primeiro / Micro-história):** abre direto na cena da punição ou tensão visual em `0–2s`.
+- **Ângulo 2 (Regra impossível / Contradição):** apresenta a lei absurda do mundo ou o fato verificável que parece mentira.
+- **Ângulo 3 (Cenário hipotético *"E se..."* / Ponto de vista invertido):** coloca o espectador na pele de quem entra no lugar ou enfrenta a regra.
 
 ### Etapa 5 — Pré-geração de Assets + Biblioteca Reutilizável
 Antes de renderizar o lote:
 1. Verifique o que já pode ser reaproveitado:
    ```bash
    python3 scripts/asset_library.py index
-   python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|papercraft>
+   python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|cinematic>
    ```
 2. Para texturas/mapas históricos gratuitos sem gastar cota:
    ```bash

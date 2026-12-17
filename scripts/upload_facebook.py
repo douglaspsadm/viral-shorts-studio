@@ -30,6 +30,33 @@ GRAPH_VERSION = "v21.0"
 GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"
 GRAPH_VIDEO_BASE = f"https://graph-video.facebook.com/{GRAPH_VERSION}"
 HTTP_TIMEOUT_SEC = 180
+VALID_CHANNELS = ("roblox", "curiosidades")
+
+
+def resolve_channel(
+    project_data: dict[str, Any] | None,
+    project_dir: Path | None,
+    explicit: str | None = None,
+) -> str:
+    if explicit and explicit in VALID_CHANNELS:
+        return explicit
+    if isinstance(project_data, dict):
+        ch = str(project_data.get("channel") or "").strip().lower()
+        if ch in VALID_CHANNELS:
+            return ch
+    if project_dir is not None:
+        slug = project_dir.name.lower()
+        if slug.startswith(("roblox-", "especial-", "longo-roblox")):
+            return "roblox"
+        if slug.startswith(("curiosidade-", "longo-")) or "-curiosidade" in slug:
+            return "curiosidades"
+    return "roblox"
+
+
+def channel_fb_env(channel: str) -> tuple[str, str]:
+    if channel == "curiosidades":
+        return "FB_PAGE_ID_CURIOSIDADES", "FB_PAGE_ACCESS_TOKEN_CURIOSIDADES"
+    return "FB_PAGE_ID", "FB_PAGE_ACCESS_TOKEN"
 
 
 def _http_json(url: str, data: bytes | None = None, headers: dict[str, str] | None = None) -> dict[str, Any]:
@@ -223,6 +250,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Upload automático para Página do Facebook (Reels 9:16 ou Vídeo 16:9).")
     parser.add_argument("--project", required=True, help="Caminho do project.json")
     parser.add_argument("--video", help="Caminho do .mp4 renderizado")
+    parser.add_argument("--channel", choices=list(VALID_CHANNELS), default=None, help="Canal destino: roblox ou curiosidades")
     parser.add_argument("--aspect", choices=["9:16", "16:9"], default=None, help="Sobrescreve o aspect do project.json")
     parser.add_argument("--publish-at", default=None, help="Agendamento ISO-8601 UTC (>= 10 min no futuro, ex: 2026-12-08T21:17:00Z)")
     parser.add_argument("--dry-run", action="store_true", help="Valida e imprime o payload sem chamar a Meta API")
@@ -241,6 +269,8 @@ def main() -> int:
             return 0
 
         project_data = json.loads(project_path.read_text(encoding="utf-8"))
+        channel = resolve_channel(project_data, project_path.parent, args.channel)
+        page_id_env, token_env = channel_fb_env(channel)
         aspect = args.aspect or project_data.get("aspect") or "9:16"
         if aspect not in ("9:16", "16:9"):
             aspect = "9:16"
@@ -253,6 +283,9 @@ def main() -> int:
             payload: dict[str, Any] = {
                 "ok": True,
                 "dry_run": True,
+                "channel": channel,
+                "page_id_env": page_id_env,
+                "token_env": token_env,
                 "aspect": aspect,
                 "kind": kind,
                 "meta": meta,
@@ -266,10 +299,12 @@ def main() -> int:
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
 
-        page_id = os.environ.get("FB_PAGE_ID", "").strip()
-        token = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
+        page_id = os.environ.get(page_id_env, "").strip()
+        token = os.environ.get(token_env, "").strip()
         if not page_id or not token:
-            raise RuntimeError("Variáveis FB_PAGE_ID e FB_PAGE_ACCESS_TOKEN são obrigatórias para publicar no Facebook.")
+            raise RuntimeError(
+                f"Variáveis {page_id_env} e {token_env} são obrigatórias para publicar no Facebook (canal '{channel}')."
+            )
 
         if not args.video:
             raise ValueError("Informe --video com o caminho do .mp4.")
@@ -284,6 +319,7 @@ def main() -> int:
 
         record = {
             **res,
+            "channel": channel,
             "aspect": aspect,
             "title": meta["title"],
             "publish_at": publish_at_iso,

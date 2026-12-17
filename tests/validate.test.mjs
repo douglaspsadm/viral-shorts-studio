@@ -296,7 +296,7 @@ print(json.dumps(items, ensure_ascii=False))
   assert.equal(parsed[2].views, 59000);
 });
 
-test('generate_images.py preserva separação visual Roblox 3D vs Papercraft no fallback 3030', () => {
+test('generate_images.py preserva separação visual dos 2 canais (Roblox 3D, Curiosidades Cinematográfico e Papercraft legado) no fallback 3030', () => {
   const pyCheck = `
 import json, sys
 sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
@@ -304,12 +304,15 @@ import generate_images as gi
 
 rb = gi.build_safe_retry_prompt("3D blocky Roblox knight swinging golden sword", project_slug="roblox-teste")
 cu = gi.build_safe_retry_prompt("Volcano crater burning in the desert", project_slug="curiosidade-teste")
-print(json.dumps({"roblox": rb, "curiosidade": cu}, ensure_ascii=False))
+pc = gi.build_safe_retry_prompt("Folded diorama island", project_slug="papercraft-legado")
+print(json.dumps({"roblox": rb, "curiosidade": cu, "papercraft": pc}, ensure_ascii=False))
 `;
   const res = JSON.parse(run(['-c', pyCheck]));
   assert.match(res.roblox.toLowerCase(), /3d blocky/);
   assert.equal(/paper\s*craft/i.test(res.roblox), false, 'Roblox retry não pode injetar papercraft');
-  assert.match(res.curiosidade.toLowerCase(), /paper craft/);
+  assert.match(res.curiosidade.toLowerCase(), /cinematic/);
+  assert.equal(/paper\s*craft/i.test(res.curiosidade), false, 'Curiosidade retry não pode injetar papercraft');
+  assert.match(res.papercraft.toLowerCase(), /paper craft/);
 });
 
 test('animate_scenes.py resolve assets compartilhados via fallback REPO_ROOT', () => {
@@ -510,7 +513,121 @@ print(json.dumps({
   assert.match(renderWf, /scripts\/generate_audio_assets\.py/, 'render-and-upload.yml deve garantir pacote de áudio');
 });
 
-test('next_slot.py resolve próximos slots livres (9:16/16:9), evita colisão ±2h, alterna 1:1 e workflow agenda por padrão', () => {
+test('upload_youtube.py e upload_facebook.py isolam canais (roblox vs curiosidades) e expõem channel/token_env no --dry-run', () => {
+  const pyCheck = `
+import json, sys
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import upload_youtube as uy
+import upload_facebook as uf
+
+res = {
+    "yt_roblox": uy.resolve_channel(None, Path("projects/roblox-teste")),
+    "yt_longo_roblox": uy.resolve_channel(None, Path("projects/longo-roblox-especial")),
+    "yt_curiosidade": uy.resolve_channel(None, Path("projects/curiosidade-teste")),
+    "yt_explicit": uy.resolve_channel({"channel": "curiosidades"}, Path("projects/qualquer"), None),
+    "yt_tok_rb": uy.channel_token_config("roblox")[0],
+    "yt_tok_cu": uy.channel_token_config("curiosidades")[0],
+    "fb_roblox": uf.resolve_channel(None, Path("projects/roblox-teste")),
+    "fb_longo_roblox": uf.resolve_channel(None, Path("projects/longo-roblox-especial")),
+    "fb_curiosidade": uf.resolve_channel(None, Path("projects/curiosidade-teste")),
+    "fb_env_rb": uf.channel_fb_env("roblox")[0],
+    "fb_env_cu": uf.channel_fb_env("curiosidades")[0],
+}
+print(json.dumps(res, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.yt_roblox, 'roblox');
+  assert.equal(res.yt_longo_roblox, 'roblox');
+  assert.equal(res.yt_curiosidade, 'curiosidades');
+  assert.equal(res.yt_explicit, 'curiosidades');
+  assert.equal(res.yt_tok_rb, 'YOUTUBE_TOKEN');
+  assert.equal(res.yt_tok_cu, 'YOUTUBE_TOKEN_CURIOSIDADES');
+  assert.equal(res.fb_roblox, 'roblox');
+  assert.equal(res.fb_longo_roblox, 'roblox');
+  assert.equal(res.fb_curiosidade, 'curiosidades');
+  assert.equal(res.fb_env_rb, 'FB_PAGE_ID');
+  assert.equal(res.fb_env_cu, 'FB_PAGE_ID_CURIOSIDADES');
+
+  const ytDry = JSON.parse(run([path.join(ROOT, 'scripts', 'upload_youtube.py'), '--project', EXAMPLE, '--dry-run']));
+  assert.equal(ytDry.channel, 'curiosidades');
+  assert.equal(ytDry.token_env, 'YOUTUBE_TOKEN_CURIOSIDADES');
+
+  const fbDry = JSON.parse(
+    run([path.join(ROOT, 'scripts', 'upload_facebook.py'), '--project', EXAMPLE, '--dry-run']),
+  );
+  assert.equal(fbDry.channel, 'curiosidades');
+  assert.equal(fbDry.page_id_env, 'FB_PAGE_ID_CURIOSIDADES');
+});
+
+test('render_short.py detecta preset cinematic em curiosidade-*, roblox em longo-roblox-* e bloqueia papercraft/#roblox/cat 20 em curiosidades', () => {
+  const pyCheck = `
+import json, sys, tempfile
+from pathlib import Path
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import render_short as rs
+
+with tempfile.TemporaryDirectory() as tmp:
+    p_cur = Path(tmp) / "curiosidade-teste"
+    p_long_rb = Path(tmp) / "longo-roblox-compilado"
+    preset_cur = rs.detect_caption_preset({}, p_cur)
+    preset_long_rb = rs.detect_caption_preset({}, p_long_rb)
+    bad_cur = rs.validate_editorial_rules(
+        {
+            "channel": "curiosidades",
+            "scenes": [{"narration": "Fato real.", "visual_prompt": "handcrafted papercraft diorama"}],
+            "youtube": {
+                "title": "Segredo #roblox #shorts",
+                "description": "Veja mais #Roblox",
+                "tags": ["roblox", "curiosidades"],
+                "category_id": "20",
+                "made_for_kids": False,
+            },
+        },
+        p_cur,
+    )
+    ok_cur = rs.validate_editorial_rules(
+        {
+            "channel": "curiosidades",
+            "scenes": [{"narration": "Fato real.", "visual_prompt": "dark cinematic documentary photography"}],
+            "youtube": {
+                "title": "Segredo real #shorts",
+                "description": "Fato documentado #Curiosidades",
+                "tags": ["curiosidades", "fatos reais"],
+                "category_id": "27",
+                "made_for_kids": False,
+                "contains_synthetic_media": True,
+            },
+        },
+        p_cur,
+    )
+    print(json.dumps({
+        "preset_cur": preset_cur,
+        "preset_long_rb": preset_long_rb,
+        "bad_cur": bad_cur,
+        "ok_cur": ok_cur,
+    }, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.preset_cur, 'cinematic');
+  assert.equal(res.preset_long_rb, 'roblox');
+  assert.ok(res.bad_cur.some((m) => m.includes('papercraft')), 'Deve bloquear papercraft em curiosidades');
+  assert.ok(res.bad_cur.some((m) => m.includes("category_id '20'")), 'Deve bloquear category_id 20 em curiosidades');
+  assert.ok(res.bad_cur.some((m) => m.includes('#roblox')), 'Deve bloquear #roblox nos metadados de curiosidades');
+  assert.equal(res.ok_cur.length, 0, `Curiosidade cinematográfica válida não deve gerar erros: ${res.ok_cur.join('; ')}`);
+});
+
+test('workflow render-and-upload.yml configura 2 canais isolados (secrets e crons 17 vs 37)', () => {
+  const wf = readText(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml'));
+  assert.match(wf, /YOUTUBE_TOKEN_CURIOSIDADES/);
+  assert.match(wf, /FB_PAGE_ID_CURIOSIDADES/);
+  assert.match(wf, /options:\s*\[roblox,\s*curiosidades\]/);
+  assert.match(wf, /cron:\s*"17 15 \* \* 1-6"/);
+  assert.match(wf, /cron:\s*"37 15 \* \* 1-6"/);
+  assert.match(wf, /cron:\s*"37 21 \* \* 1-6"/);
+});
+
+test('next_slot.py resolve próximos slots livres (9:16/16:9 e canal roblox vs curiosidades), evita colisão ±2h e workflow agenda por padrão', () => {
   const pyCheck = `
 import json, sys
 from datetime import datetime, timezone
@@ -525,6 +642,7 @@ uploads = [
 ]
 slots_short = ns.find_next_slots("9:16", now, uploads, count=2)
 slots_long = ns.find_next_slots("16:9", now, uploads, count=1)
+slots_cur = ns.find_next_slots("9:16", now, uploads, count=2, channel="curiosidades")
 resolved_busy, reason_busy = ns.resolve_slot("9:16", now, uploads, requested="2026-12-18T21:17:00Z")
 resolved_past, reason_past = ns.resolve_slot("9:16", now, uploads, requested="2026-12-18T18:10:00Z")
 niche_info = ns.recommend_next_niche([
@@ -535,6 +653,7 @@ niche_info = ns.recommend_next_niche([
 print(json.dumps({
     "slots_short": slots_short,
     "slots_long": slots_long,
+    "slots_cur": slots_cur,
     "resolved_busy": resolved_busy,
     "has_reason_busy": bool(reason_busy),
     "resolved_past": resolved_past,
@@ -546,6 +665,8 @@ print(json.dumps({
   // Pula 18/12 21:17Z (ocupado), pula 19/12 15:17Z (colide ±2h com 14:30Z), pega 19/12 21:17Z, pula domingo 20/12, pega 21/12 15:17Z
   assert.deepEqual(res.slots_short, ['2026-12-19T21:17:00Z', '2026-12-21T15:17:00Z']);
   assert.deepEqual(res.slots_long, ['2026-12-20T13:17:00Z']);
+  // Canal curiosidades usa :37 e ignora upload do canal roblox em 19/12 14:30Z, enquanto pula 18/12 21:37Z (±2h do próprio 21:17Z)
+  assert.deepEqual(res.slots_cur, ['2026-12-19T15:37:00Z', '2026-12-19T21:37:00Z']);
   assert.equal(res.resolved_busy, '2026-12-19T21:17:00Z');
   assert.equal(res.has_reason_busy, true);
   assert.equal(res.resolved_past, '2026-12-19T21:17:00Z');
@@ -554,5 +675,5 @@ print(json.dumps({
 
   const renderWf = readText(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml'));
   assert.match(renderWf, /publish_now:/, 'render-and-upload.yml deve expor flag publish_now (default false)');
-  assert.match(renderWf, /scripts\/next_slot\.py/, 'render-and-upload.yml deve usar scripts/next_slot.py');
+  assert.match(renderWf, /scripts\/next_slot\.py[^\n]*--channel "\$CHANNEL"/, 'render-and-upload.yml deve passar --channel "$CHANNEL" ao scripts/next_slot.py');
 });

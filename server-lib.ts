@@ -6,6 +6,7 @@ import type {
   AssetLibraryItem,
   AssetLibraryPayload,
   AssetStyle,
+  ChannelId,
   GenerateAnglesResponse,
   GeneratedAnglePlan,
   GeneratedAngleScene,
@@ -25,7 +26,10 @@ export function classifyAssetStyle(relPath: string, promptText = ''): AssetStyle
   if (norm.startsWith('assets/library/archive/') || norm.includes('/archive/')) return 'archive';
   const low = `${norm} ${promptText}`.toLowerCase();
   if (low.includes('roblox-') || (low.includes('blocky') && !low.includes('papercraft'))) return 'roblox';
-  if (low.includes('papercraft') || low.includes('curiosidade-')) return 'papercraft';
+  if (low.includes('papercraft') || low.includes('paper craft')) return 'papercraft';
+  if (low.includes('cinematic') || low.includes('documentary') || low.includes('photorealistic') || low.includes('curiosidade-')) {
+    return 'cinematic';
+  }
   return 'shared';
 }
 
@@ -186,6 +190,7 @@ function decorateAssetCatalog(rawItems: Array<Omit<AssetLibraryItem, 'publicUrl'
   const countsByStyle: Record<string, number> = {
     all: items.length,
     roblox: 0,
+    cinematic: 0,
     papercraft: 0,
     bgm: 0,
     sfx: 0,
@@ -471,176 +476,258 @@ export function generateThreeAnglesFromReference(
     : isRobloxShort
       ? 'roblox'
       : 'curiosidade';
+  const channel: ChannelId = isCuriosidade ? 'curiosidades' : 'roblox';
 
   const stylePrefix = isCuriosidade
-    ? 'Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces, soft studio shadows'
+    ? 'Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody shadows'
     : `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting, expressive blocky character silhouette`;
 
-  const defaultBgm = isRobloxLong
-    ? 'assets/bgm/especial_longo_ambiente.mp3'
-    : isCuriosidade
-      ? 'assets/bgm/curiosidade_papercraft_loop.mp3'
-      : 'assets/bgm/roblox_tensao_loop.mp3';
+  const defaultBgm =
+    isRobloxLong || isCuriosidade ? 'assets/bgm/especial_longo_ambiente.mp3' : 'assets/bgm/roblox_tensao_loop.mp3';
 
-  const defaultSfx = isCuriosidade ? 'assets/sfx/pop_virada.mp3' : 'assets/sfx/whoosh_suave.mp3';
-  const defaultTransition = isCuriosidade || isRobloxLong ? 'fade' : 'smoothleft';
-  const defaultCaptionPreset = isCuriosidade ? 'papercraft' : 'roblox';
+  const defaultSfx = isCuriosidade ? 'assets/sfx/impacto_seco.mp3' : 'assets/sfx/whoosh_suave.mp3';
+  const defaultTransition = isCuriosidade ? 'fadeblack' : isRobloxLong ? 'fade' : 'smoothleft';
+  const defaultCaptionPreset = isCuriosidade ? 'cinematic' : 'roblox';
 
   const angleTemplates = isCuriosidade
     ? [
         {
-          angleName: 'Ângulo 1 · Segredo Oculto & Prova Concreta',
-          angleStrategy: 'Começa pela consequência mais improvável e revela a explicação geográfica/científica real passo a passo.',
+          angleName: 'Ângulo 1 · Micro-História & Mistério Real',
+          angleStrategy: 'Conta uma única curiosidade profunda como micro-história de suspense (10 cenas rápidas de ~4 s com quebra de padrão no meio).',
           slugPrefix: 'curiosidade',
           slugSuffix: 'segredo',
           title: `O segredo real por trás de ${seedSafe}`,
-          hookType: 'Segredo oculto com imagem mental imediata',
+          hookType: 'Segredo oculto com tensão cinematográfica imediata',
           scenes: [
             {
-              caption: 'EXISTE DE VERDADE',
-              narration: `Parece cena de filme, mas esse lugar ligado a ${seedSafe} existe de verdade e quase ninguém consegue visitar.`,
+              caption: 'ISSO É REAL',
+              narration: `Parece cena de filme de ficção, mas esse lugar ligado a ${seedSafe} existe de verdade.`,
               motion: 'zoom_in',
               animate: true,
-              promptDetail: 'dramatic wide diorama reveal of a hidden surreal natural landmark, glowing focal contrast',
+              promptDetail: 'ominous twilight wide shot of a hidden surreal natural landmark shrouded in mist, glowing focal point',
             },
             {
-              caption: 'ONDE FICA ISSO',
-              narration: 'No mapa comum ele quase passa despercebido, mas quem chega perto encontra um cenário que desafia o senso comum.',
+              caption: 'NINGUÉM ENTRA',
+              narration: 'No mapa comum ele passa despercebido, escondido onde quase ninguém tem autorização para chegar.',
               motion: 'pan_right',
               animate: false,
-              promptDetail: 'layered cardstock geographical map folding into miniature cliffs and water layers',
+              promptDetail: 'moody dark satellite-perspective coastline vanishing into stormy fog and jagged cliffs',
             },
             {
-              caption: 'A REGRA NATURAL',
-              narration: 'O motivo não tem nada de magia: uma combinação rara de relevo, clima e isolamento moldou tudo por séculos.',
+              caption: 'O PRIMEIRO SINAL',
+              narration: 'Quem se aproxima nota primeiro o silêncio absoluto e uma mudança estranha no próprio ambiente.',
               motion: 'zoom_out',
-              animate: true,
-              promptDetail: 'cutaway paper diorama showing underground layers and natural geological mechanism',
+              animate: false,
+              promptDetail: 'low-angle misty expedition path with weathered warning sign under dark overcast sky',
             },
             {
-              caption: 'O DETALHE BIZARRO',
-              narration: 'O detalhe mais impressionante aparece só quando você olha de perto e percebe como a vida local se adaptou ali.',
+              caption: 'POR DENTRO',
+              narration: 'O motivo não tem nada de magia: forças extremas da natureza moldaram cada camada ali embaixo.',
               motion: 'pan_left',
               animate: false,
-              promptDetail: 'macro close-up of miniature paper explorers observing a glowing natural phenomenon',
+              promptDetail: 'dramatic geological cavern cross-section lit by a narrow beam of cold light',
             },
             {
-              caption: 'PROVA FINAL',
-              narration: 'Mesmo com satélites modernos, pesquisadores ainda descobrem novos trechos intactos todos os anos.',
+              caption: 'QUEBRA DE PADRÃO',
+              narration: 'Mas o que ninguém imagina é que esse ambiente não está parado — ele muda de forma até hoje.',
               motion: 'zoom_in',
               animate: true,
-              promptDetail: 'panoramic golden-hour paper diorama with crisp warm depth and clean sky backdrop',
+              promptDetail: 'intense macro close-up of mineral formations and dark rippling water reflecting cold rim light',
             },
             {
-              caption: 'VOCÊ IRIA LÁ?',
-              narration: 'Se você pudesse passar um dia inteiro nesse lugar, teria coragem ou ficava de longe? Comenta aí!',
+              caption: 'O RISCO OCULTO',
+              narration: 'Basta um erro simples de cálculo e o local inteiro se torna uma armadilha sem saída rápida.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'steep shadowed stone corridor descending into deep fog lit by a single warm lantern',
+            },
+            {
+              caption: 'COMO SOBREVIVEM',
+              narration: 'Mesmo assim, formas de vida raras conseguiram se adaptar onde a ciência dizia ser impossível.',
+              motion: 'zoom_out',
+              animate: false,
+              promptDetail: 'eerie bioluminescent glow emerging from dark damp rock wall in cinematic shadow',
+            },
+            {
+              caption: 'A PROVA FINAL',
+              narration: 'Expedições recentes registraram imagens tão raras que obrigaram pesquisadores a revisar os livros.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'dramatic documentary spotlight on lone researcher silhouette inspecting mist-filled abyss',
+            },
+            {
+              caption: 'POR ISSO É FECHADO',
+              narration: 'É exatamente por esse equilíbrio frágil que só pouquíssimas equipes podem pisar lá por ano.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'cinematic locked iron gate overlooking forbidden misty valley at blue hour',
+            },
+            {
+              caption: 'TERIA CORAGEM?',
+              narration: 'Se recebesse o convite hoje: passaria uma noite lá ou ficaria fora?',
               motion: 'static',
               animate: false,
-              promptDetail: 'balanced symmetrical cardstock miniature frame inviting reflection',
+              promptDetail: 'symmetrical atmospheric closing shot of the forbidden horizon under moody twilight clouds',
             },
           ],
         },
         {
           angleName: 'Ângulo 2 · Contradição Verificável ("Parece Mentira")',
-          angleStrategy: 'Quebra uma crença comum nos primeiros 3 segundos e usa contraste visual forte entre mito e realidade.',
+          angleStrategy: 'Quebra uma crença comum nos primeiros 2 segundos e sustenta tensão com prova real e virada no meio.',
           slugPrefix: 'curiosidade',
           slugSuffix: 'parece-mentira',
           title: `Parece mentira, mas acontece em ${seedSafe}`,
           hookType: 'Contradição imediata + prova verificável',
           scenes: [
             {
-              caption: 'PARECE MENTIRA',
-              narration: `Se alguém te contasse sobre ${seedSafe} sem mostrar prova, você jurava que era história inventada.`,
+              caption: 'PARECE INVENTADO',
+              narration: `Se alguém te contasse sobre ${seedSafe} sem prova, você jurava que era mentira.`,
               motion: 'zoom_in',
               animate: true,
-              promptDetail: 'striking split-contrast papercraft diorama illustrating an impossible-looking real phenomenon',
+              promptDetail: 'high-contrast split chiaroscuro scene showing an impossible-looking real natural anomaly',
             },
             {
-              caption: 'O QUE TODO MUNDO PENSA',
-              narration: 'A maioria das pessoas imagina que o planeta já foi totalmente explicado e não guarda mais surpresas assim.',
+              caption: 'O SENSO COMUM',
+              narration: 'A maioria acha que já conhece cada regra básica de como a natureza funciona.',
               motion: 'pan_left',
               animate: false,
-              promptDetail: 'miniature paper globe opening like a pop-up book revealing hidden terrain inside',
+              promptDetail: 'dark archival explorer desk lit by warm lamp with antique brass compass and worn map',
+            },
+            {
+              caption: 'A ANOMALIA',
+              narration: 'Só que nesse ponto específico do planeta, a lógica comum simplesmente deixa de valer.',
+              motion: 'zoom_out',
+              animate: false,
+              promptDetail: 'surreal atmospheric natural horizon bathed in cold slate shadows and dramatic mist',
+            },
+            {
+              caption: 'O MECANISMO',
+              narration: 'Tudo começa quando pressão, temperatura e tempo colidem em uma combinação raríssima.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'cinematic storm clouds colliding with towering dark basalt cliffs and ocean spray',
             },
             {
               caption: 'A VIRADA REAL',
-              narration: 'Só que medições reais mostram exatamente o oposto, mudando o jeito como cientistas classificam esse ambiente.',
-              motion: 'zoom_out',
-              animate: true,
-              promptDetail: 'cardstock scientific expedition scene with compass, tiny flags, and layered terrain',
-            },
-            {
-              caption: 'POR QUE ACONTECE',
-              narration: 'Tudo depende de um equilíbrio tão frágil que qualquer mudança mínima transformaria a paisagem inteira.',
-              motion: 'pan_right',
-              animate: false,
-              promptDetail: 'delicate paper waves, clouds, and miniature rock formations illuminated from the side',
-            },
-            {
-              caption: 'IMPACTO NO MAPA',
-              narration: 'É por isso que o acesso costuma ser controlado e só equipes autorizadas registram esse fenômeno de perto.',
+              narration: 'Só que medições recentes revelaram o oposto do que todo mundo repetia há décadas.',
               motion: 'zoom_in',
               animate: true,
-              promptDetail: 'dramatic spotlight over a protected miniature paper sanctuary surrounded by mist',
+              promptDetail: 'intense documentary close-up of scientific field instruments catching cold blue reflections',
             },
             {
-              caption: 'JÁ CONHECIA?',
-              narration: 'Você já tinha ouvido falar dessa curiosidade ou descobriu hoje? Conta nos comentários!',
+              caption: 'O EFEITO DOMINÓ',
+              narration: 'Uma alteração mínima de um grau ou metro já mudaria a paisagem inteira para sempre.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'fragile dark ice and stone ridge illuminated by razor-thin golden sunset beam',
+            },
+            {
+              caption: 'QUEM TESTOU',
+              narration: 'Os primeiros exploradores que documentaram o fenômeno voltaram sem acreditar nos próprios registros.',
+              motion: 'zoom_out',
+              animate: false,
+              promptDetail: 'vintage 19th-century expedition silhouette facing monumental misty canyon',
+            },
+            {
+              caption: 'ACESSO RESTRITO',
+              narration: 'Hoje, sensores monitoram o local em tempo real enquanto o acesso segue controlado.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'moody cinematic telephoto view of protected wilderness perimeter in dense fog',
+            },
+            {
+              caption: 'NO FIM DAS CONTAS',
+              narration: 'É a prova de que o planeta ainda esconde segredos maiores que qualquer filme.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'vast dark landscape under dramatic starlit twilight sky with subtle mist',
+            },
+            {
+              caption: 'MITO OU REAL?',
+              narration: 'Antes desse vídeo, você chutaria que isso era real ou montagem?',
               motion: 'static',
               animate: false,
-              promptDetail: 'clean closing pop-up diorama frame with soft shadows and centered focal landmark',
+              promptDetail: 'balanced moody closing frame of the phenomenon receding into shadow',
             },
           ],
         },
         {
-          angleName: 'Ângulo 3 · Lista Relâmpago de 3 Fatos Surreais',
-          angleStrategy: 'Ritmo de lista rápida (1 → 2 → 3) com escalada de impacto para maximizar retenção até o último item.',
+          angleName: 'Ângulo 3 · Cenário Hipotético ("E Se Você Fosse?")',
+          angleStrategy: 'Simulação imersiva em 2ª pessoa ("E se você...") em 10 batidas curtas de sobrevivência e ciência real.',
           slugPrefix: 'curiosidade',
-          slugSuffix: '3-fatos',
-          title: `3 fatos surreais ligados a ${seedSafe}`,
-          hookType: 'Promessa numerada com escalada até o item 3',
+          slugSuffix: 'e-se',
+          title: `O que aconteceria se você entrasse em ${seedSafe}?`,
+          hookType: 'Cenário hipotético em 2ª pessoa ("E se...")',
           scenes: [
             {
-              caption: '3 FATOS SURREAIS',
-              narration: `Três fatos reais ligados a ${seedSafe}, e o último é tão bizarro que parece erro da natureza.`,
+              caption: 'E SE VOCÊ ENTRASSE?',
+              narration: `O que aconteceria com você nos primeiros minutos dentro de ${seedSafe}?`,
               motion: 'zoom_in',
               animate: true,
-              promptDetail: 'three stepped paper-craft pedestals rising from a miniature landscape, bold lighting',
+              promptDetail: 'dramatic first-person twilight perspective standing before a dark colossal natural threshold',
             },
             {
-              caption: 'FATO NÚMERO 1',
-              narration: 'Primeiro: a formação original levou milhares de anos e continua mudando devagar até hoje.',
+              caption: 'PRIMEIRO MINUTO',
+              narration: 'Nos primeiros sessenta segundos, seu corpo já sentiria a queda brusca de pressão ao redor.',
               motion: 'pan_right',
               animate: false,
-              promptDetail: 'first miniature paper diorama showing ancient stratified earth and glowing minerals',
+              promptDetail: 'claustrophobic dark rocky descent illuminated by a cool flashlight beam cutting through mist',
             },
             {
-              caption: 'FATO NÚMERO 2',
-              narration: 'Segundo: quem entra sem preparo sente a diferença no ar e na temperatura em poucos minutos.',
+              caption: 'SEM SINAL',
+              narration: 'Qualquer aparelho comum perderia o sinal ali dentro antes mesmo da segunda curva.',
               motion: 'zoom_out',
-              animate: true,
-              promptDetail: 'second paper diorama with dramatic fog layers and tiny lanterns on a narrow path',
+              animate: false,
+              promptDetail: 'deep shadowed chasm with jagged rock walls blocking all sky above',
             },
             {
-              caption: 'O MAIS BIZARRO',
-              narration: 'E o terceiro: existe um fenômeno lá dentro que só acontece naquele ponto exato do planeta inteiro.',
-              motion: 'zoom_in',
-              animate: true,
-              promptDetail: 'climactic glowing cardstock cavern or natural wonder with rich color contrast',
-            },
-            {
-              caption: 'SEM IGUAL NO MUNDO',
-              narration: 'Mesmo com décadas de estudo, esse continua sendo um dos cenários mais raros já documentados.',
+              caption: 'O SILÊNCIO ENGANA',
+              narration: 'O silêncio parece calmo, mas o ambiente inteiro está reagindo o tempo todo embaixo dos seus pés.',
               motion: 'pan_left',
               animate: false,
-              promptDetail: 'wide aerial papercraft miniature landscape showing scale and rare geometry',
+              promptDetail: 'dark subterranean water surface reflecting faint amber light with subtle ripples',
             },
             {
-              caption: 'QUAL IMPRESSIONOU?',
-              narration: 'Qual desses três fatos mais te surpreendeu: o um, o dois ou o três? Comenta aí!',
+              caption: 'O ERRO FATAL',
+              narration: 'Só que o maior perigo não é o que você enxerga — é o que muda de repente sem fazer barulho.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'dramatic backlit mist surging swiftly across dark volcanic stone floor',
+            },
+            {
+              caption: 'HORA CINCO',
+              narration: 'Depois de poucas horas sem preparo técnico, a desorientação toma conta até de guias experientes.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'eerie foggy labyrinth of natural stone formations under dim cold moonlight',
+            },
+            {
+              caption: 'A ÚNICA SAÍDA',
+              narration: 'Para sair dali inteiro, equipes reais dependem de mapas milimétricos e cronômetros rigorosos.',
+              motion: 'zoom_out',
+              animate: false,
+              promptDetail: 'close-up of gloved hand holding weathered compass over dark terrain contour map',
+            },
+            {
+              caption: 'POR QUÊ EXISTE',
+              narration: 'Tudo isso existe porque esse local ficou isolado do resto do mundo por milhares de anos.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'towering ancient cliff face bathed in dramatic break of golden light through storm clouds',
+            },
+            {
+              caption: 'DE VOLTA À LUZ',
+              narration: 'Quem sai de lá entende rápido por que quase ninguém recebe autorização para voltar.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'cinematic silhouette emerging from dark cavern mouth toward moody overcast horizon',
+            },
+            {
+              caption: 'ACEITARIA O RISCO?',
+              narration: 'Com equipamento completo e guia: entraria agora ou recusava na hora?',
               motion: 'static',
               animate: false,
-              promptDetail: 'clean symmetrical closing cardstock scene with soft studio rim lighting',
+              promptDetail: 'atmospheric wide dark landscape frame with dramatic chiaroscuro depth',
             },
           ],
         },
@@ -1007,6 +1094,7 @@ export function generateThreeAnglesFromReference(
       angleStrategy: tpl.angleStrategy,
       slug,
       title: tpl.title,
+      channel,
       category,
       aspect,
       visualStyle: track.visual_style,

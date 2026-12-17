@@ -184,8 +184,8 @@ export default function App() {
             {(
               [
                 { id: 'all', label: 'Todos os vídeos', count: categoryCounts.all },
-                { id: 'roblox', label: 'Roblox 3D Blocky', count: categoryCounts.roblox },
-                { id: 'curiosidade', label: 'Curiosidades Papercraft', count: categoryCounts.curiosidade },
+                { id: 'roblox', label: 'Roblox · Canal 1', count: categoryCounts.roblox },
+                { id: 'curiosidade', label: 'Curiosidades · Canal 2', count: categoryCounts.curiosidade },
                 { id: 'longo', label: 'Especiais 16:9', count: categoryCounts.longo },
               ] as const
             ).map((col) => (
@@ -211,9 +211,9 @@ export default function App() {
         </div>
 
         <div className="mt-auto p-4 border-t border-slate-100 text-xs text-slate-500">
-          <p className="font-medium text-slate-700">Separação visual ativa</p>
+          <p className="font-medium text-slate-700">2 canais independentes</p>
           <p className="mt-0.5 leading-relaxed">
-            Roblox usa 3D blocky. Curiosidades usam diorama Papercraft.
+            Canal 1: Roblox 3D Blocky. Canal 2: Curiosidades (Cinematográfico Sombrio).
           </p>
         </div>
       </aside>

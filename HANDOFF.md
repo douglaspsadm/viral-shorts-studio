@@ -1,21 +1,18 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Merged `main` (PR `#8`) into `feat/auto-schedule-and-shorts-2026-12-18` (PR `#9`), reconciling `STATE.md`, `HANDOFF.md`, and `assets/library/catalog.json` (`227` items). Ready for PR `#9` merge into `main` (`Pending queue: 0 Shorts, 0 Longs`).
+- **Current state / stage:** Integrated and verified PR `#8`, PR `#9`, and PR `#10` (`24/24` tests, `tsc --noEmit`, `vite build`, `check-all.mjs`): strict 2-channel isolation (`roblox` vs `curiosidades`), Dark Cinematic Curiosidades default (`10–12` short scenes), channel-aware `scripts/next_slot.py` auto-scheduler (`:17` vs `:37`, `publish_now=false`), and all 4 scheduled Shorts from `#8`/`#9` (`Pending queue: 0 Shorts, 0 Longs`).
 - **Completed (with evidence):**
-  - Merged PR `#8` (`projects/roblox-sol-apaga-as-seis/`, `projects/curiosidade-ilhas-ontem-e-amanha/`) cleanly into `main`.
-  - Created `scripts/next_slot.py` scanning `main` and remote origin branches (`refs/remotes/origin/*`) to resolve free `9:16` (`15:17Z` / `21:17Z`) and `16:9` (`13:17Z` Sunday) slots, block +/-2h collisions, and enforce 1:1 niche alternation (`roblox` <-> `curiosidade`).
-  - Updated `.github/workflows/render-and-upload.yml` (`publish_now` boolean defaulting to `false`; auto-resolves empty `publish_at` via `scripts/next_slot.py` and passes `PUBLISH_AT` to both uploaders), `scripts/upload_youtube.py` (`returned_publish_at` verification), `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, and regression test #21 in `tests/validate.test.mjs`.
-  - Produced, visually verified via `.contact_sheet.jpg`, rendered (`47.7s` / `50.4s`), and sequentially auto-scheduled both 2026-12-18/19 Shorts without colliding with PR `#8`:
-    - `projects/roblox-tudo-que-rouba-cresce/` -> `2026-12-18T21:17:00Z` (Fri 18/12 18:17 BRT) | YT `5iadsEmPLX0` | FB `1177799314727783` (run `50097985967`).
-    - `projects/curiosidade-casa-em-dois-paises/` -> `2026-12-19T15:17:00Z` (Sat 19/12 12:17 BRT) | YT `963s-6k621I` | FB `1928141001683910` (run `50099312967`).
-  - Reindexed `assets/library/catalog.json` (`227` items).
-- **In progress:** None on `feat/auto-schedule-and-shorts-2026-12-18` (awaiting test check and merge into `main`).
-- **Blockers & awaiting approval:** Human Owner N3 approval granted to merge pending PRs `#8`, `#9`, and `#10` sequentially into `main`.
-- **Decisions taken (and rationale):** Enforced automatic `next_slot.py` scheduling at both workflow and rule layers; preserved all 4 published Shorts' `upload.json`/`facebook_upload.json` records across `#8` and `#9` to prevent duplicate uploads.
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `papercraft`, `one-take`, `shot-plan`, `local-shorts-render`, `youtube-shorts-uploader`.
-- **Files touched:** `scripts/next_slot.py`, `scripts/upload_youtube.py`, `.github/workflows/render-and-upload.yml`, `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, `tests/validate.test.mjs`, `projects/roblox-tudo-que-rouba-cresce/*`, `projects/curiosidade-casa-em-dois-paises/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - Merged PR `#8` (`projects/roblox-sol-apaga-as-seis/`, `projects/curiosidade-ilhas-ontem-e-amanha/`) and PR `#9` (`projects/roblox-tudo-que-rouba-cresce/`, `projects/curiosidade-casa-em-dois-paises/`, `scripts/next_slot.py`, `returned_publish_at`) into `main`.
+  - **2-Channel Isolation & Dark Cinematic Curiosidades:** Kept isolated tokens (`YOUTUBE_TOKEN` vs `YOUTUBE_TOKEN_CURIOSIDADES`, `FB_PAGE_*` vs `FB_PAGE_*_CURIOSIDADES`), `cinematic` caption preset and 2-channel editorial validation (`scripts/render_short.py`), 3-branch Cloudflare retry (`scripts/generate_images.py`), `cinematic` indexing (`scripts/asset_library.py`, `assets/library/catalog.json` = `227` items), Web Studio (`server.ts`, `server-lib.ts`, `src/*`), `references/curiosidades-shorts/spec.md`, and `docs/GUIA-PASSO-A-PASSO.md` Passo 6.
+  - **Channel-aware Auto-Scheduler:** Extended `scripts/next_slot.py` with `--channel roblox|curiosidades` (`:17` vs `:37` BRT slots, isolated per-channel ±2h collision checks while keeping legacy defaults) and wired `.github/workflows/render-and-upload.yml` (`publish_now=false` default + `returned_publish_at`).
+  - **Full Verification:** `node --test tests/validate.test.mjs` (`24/24 PASS`), `npm run lint` (exit `0`), `npm run build` (exit `0`), and `node scripts/governance/check-all.mjs` (`PASS`, `0` secrets).
+- **In progress:** None.
+- **Blockers & awaiting approval:** Human Owner will create the linked Curiosidades Brand Account channel and `YOUTUBE_TOKEN_CURIOSIDADES` secret (`docs/GUIA-PASSO-A-PASSO.md` Passo 6) before queuing Channel 2 Shorts.
+- **Decisions taken (and rationale):** Combined PR `#9` auto-scheduling (`publish_now=false`) with PR `#10` 2-channel isolation so manual dispatches always pick free per-channel slots (`15:17Z`/`21:17Z` vs `15:37Z`/`21:37Z`) without cross-channel collision blocking; preserved `.agents/skills/papercraft/` as legacy per N3 governance.
+- **Skills used (§2.2.1 I):** `youtube-shorts-uploader`, `analyze-viral-video` (updated references; followed `AGENTS.md` and `git-and-security.md`).
+- **Files touched:** `scripts/{next_slot.py,upload_youtube.py,upload_facebook.py,render_short.py,generate_images.py,asset_library.py}`, `.github/workflows/render-and-upload.yml`, `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/rules/learned-fixes.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `tests/validate.test.mjs`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/next_slot.py --aspect 9:16 --count 2 --json`
-  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`upload.json` and `facebook_upload.json` are committed on both merged PR `#8` and PR `#9`).
-- **Next step:** Merge PR `#9` into `main`, then rebase/merge PR `#10` (`feat/two-channels-cinematic-curiosities`) onto updated `main` and merge PR `#10`.
+  - `node --test tests/validate.test.mjs && npm run lint && npm run build && node scripts/governance/check-all.mjs`
+  - `python3 scripts/next_slot.py --aspect 9:16 --channel curiosidades --count 2 --json`
+- **Open risks:** Zero pending `status: "ready"` projects exist without `upload.json` on either channel, so scheduled crons safely no-op until Human Owner creates `YOUTUBE_TOKEN_CURIOSIDADES` and adds a new Channel 2 Short.
+- **Next step:** Human Owner creates the linked Curiosidades channel, runs `python scripts/upload_youtube.py --auth-only --channel curiosidades`, stores `YOUTUBE_TOKEN_CURIOSIDADES` in GitHub Secrets, and triggers a private Channel 2 pilot Short.

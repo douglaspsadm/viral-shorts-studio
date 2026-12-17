@@ -28,6 +28,33 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 RETRIABLE_STATUS = {500, 502, 503, 504}
 MAX_RETRIES = 5
 MAX_SHORT_SEC = 180
+VALID_CHANNELS = ("roblox", "curiosidades")
+
+
+def resolve_channel(
+    project_data: dict[str, Any] | None,
+    project_dir: Path | None,
+    explicit: str | None = None,
+) -> str:
+    if explicit and explicit in VALID_CHANNELS:
+        return explicit
+    if isinstance(project_data, dict):
+        ch = str(project_data.get("channel") or "").strip().lower()
+        if ch in VALID_CHANNELS:
+            return ch
+    if project_dir is not None:
+        slug = project_dir.name.lower()
+        if slug.startswith(("roblox-", "especial-", "longo-roblox")):
+            return "roblox"
+        if slug.startswith(("curiosidade-", "longo-")) or "-curiosidade" in slug:
+            return "curiosidades"
+    return "roblox"
+
+
+def channel_token_config(channel: str) -> tuple[str, Path]:
+    if channel == "curiosidades":
+        return "YOUTUBE_TOKEN_CURIOSIDADES", Path("credentials/youtube_token_curiosidades.json")
+    return "YOUTUBE_TOKEN", Path("credentials/youtube_token.json")
 
 
 # ------------------------------------------------------------------ metadados
@@ -122,11 +149,17 @@ def _load_json_source(env_name: str, file_path: Path) -> dict[str, Any] | None:
     return None
 
 
-def get_credentials(client_secret: Path, token_path: Path, interactive: bool):
+def get_credentials(
+    client_secret: Path,
+    token_path: Path,
+    interactive: bool,
+    token_env: str = "YOUTUBE_TOKEN",
+    force_reauth: bool = False,
+):
     from google.auth.transport.requests import Request  # type: ignore
     from google.oauth2.credentials import Credentials  # type: ignore
 
-    token_info = _load_json_source("YOUTUBE_TOKEN", token_path)
+    token_info = None if force_reauth else _load_json_source(token_env, token_path)
     creds = Credentials.from_authorized_user_info(token_info, SCOPES) if token_info else None
 
     if creds and creds.valid:
@@ -137,25 +170,32 @@ def get_credentials(client_secret: Path, token_path: Path, interactive: bool):
             return creds  # token renovado só em memória; o refresh_token continua o mesmo
         except Exception as exc:
             if not interactive:
+                channel_flag = " --channel curiosidades" if token_env == "YOUTUBE_TOKEN_CURIOSIDADES" else ""
                 raise RuntimeError(
                     f"Falha ao renovar o token ({exc}). Se for 'invalid_grant', o refresh token expirou/foi revogado: "
-                    "rode 'python scripts/upload_youtube.py --auth-only' localmente e atualize o secret YOUTUBE_TOKEN. "
+                    f"rode 'python scripts/upload_youtube.py --auth-only{channel_flag}' localmente e atualize o secret {token_env}. "
                     "Dica: app OAuth em modo 'Testing' expira o token a cada 7 dias; mude para 'In production'."
                 ) from exc
 
     if not interactive:
-        raise RuntimeError("Sem token válido e modo não interativo: rode --auth-only localmente.")
+        channel_flag = " --channel curiosidades" if token_env == "YOUTUBE_TOKEN_CURIOSIDADES" else ""
+        raise RuntimeError(
+            f"Sem token válido em {token_env} / {token_path} e modo não interativo: "
+            f"rode 'python scripts/upload_youtube.py --auth-only{channel_flag}' localmente."
+        )
 
     from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
 
     secret_info = _load_json_source("YOUTUBE_CLIENT_SECRET", client_secret)
     if not secret_info:
         raise FileNotFoundError(f"Credencial OAuth não encontrada (env YOUTUBE_CLIENT_SECRET ou {client_secret}).")
+    if token_env == "YOUTUBE_TOKEN_CURIOSIDADES":
+        print("[oauth] Na tela do Google, selecione o canal de CURIOSIDADES (Brand Account) vinculado à sua conta.")
     flow = InstalledAppFlow.from_client_config(secret_info, SCOPES)
     creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
     token_path.parent.mkdir(parents=True, exist_ok=True)
     token_path.write_text(creds.to_json(), encoding="utf-8")
-    print(f"[ok] Token OAuth salvo em: {token_path} (cadastre o conteúdo no secret YOUTUBE_TOKEN)")
+    print(f"[ok] Token OAuth salvo em: {token_path} (cadastre o conteúdo no secret {token_env})")
     return creds
 
 
@@ -206,10 +246,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Upload automático de YouTube Shorts via YouTube Data API v3.")
     parser.add_argument("--video", help="Caminho do arquivo .mp4 renderizado")
     parser.add_argument("--project", help="Caminho do project.json com metadados")
+    parser.add_argument("--channel", choices=list(VALID_CHANNELS), default=None, help="Canal destino: roblox ou curiosidades")
     parser.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
     parser.add_argument("--publish-at", default=None, help="ISO-8601 UTC (ex: 2026-12-05T21:00:00Z)")
     parser.add_argument("--client-secret", default="credentials/client_secret.json")
-    parser.add_argument("--token", default="credentials/youtube_token.json")
+    parser.add_argument("--token", default=None, help="Caminho do token OAuth (padrão automático por --channel)")
     parser.add_argument("--auth-only", action="store_true", help="Só autentica e gera o token (uso local)")
     parser.add_argument("--dry-run", action="store_true", help="Valida e imprime o payload sem enviar")
     parser.add_argument("--force", action="store_true", help="Sobe mesmo se upload.json já existir")
@@ -220,7 +261,16 @@ def main() -> int:
 
     try:
         if args.auth_only:
-            get_credentials(Path(args.client_secret), Path(args.token), interactive=True)
+            channel = args.channel or "roblox"
+            token_env, default_token_path = channel_token_config(channel)
+            token_path = Path(args.token) if args.token else default_token_path
+            get_credentials(
+                Path(args.client_secret),
+                token_path,
+                interactive=True,
+                token_env=token_env,
+                force_reauth=args.force,
+            )
             return 0
 
         if not args.project:
@@ -236,11 +286,20 @@ def main() -> int:
             return 0
 
         project_data = json.loads(project_path.read_text(encoding="utf-8"))
+        channel = resolve_channel(project_data, project_path.parent, args.channel)
+        token_env, default_token_path = channel_token_config(channel)
+        token_path = Path(args.token) if args.token else default_token_path
         publish_at = validate_publish_at(args.publish_at)
         body = build_metadata(project_data, args.privacy, publish_at)
 
         if args.dry_run:
-            print(json.dumps({"ok": True, "dry_run": True, "body": body}, ensure_ascii=False, indent=2))
+            print(
+                json.dumps(
+                    {"ok": True, "dry_run": True, "channel": channel, "token_env": token_env, "body": body},
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
             return 0
 
         if not args.video:
@@ -250,13 +309,14 @@ def main() -> int:
             raise FileNotFoundError(f"Vídeo não encontrado: {video_path}")
         check_video(video_path)
 
-        creds = get_credentials(Path(args.client_secret), Path(args.token), interactive)
+        creds = get_credentials(Path(args.client_secret), token_path, interactive, token_env=token_env)
         response = upload_video(video_path, body, creds)
 
         video_id = response["id"]
         final_privacy = response.get("status", {}).get("privacyStatus")
         returned_publish_at = response.get("status", {}).get("publishAt")
         record = {
+            "channel": channel,
             "video_id": video_id,
             "url": f"https://youtube.com/shorts/{video_id}",
             "requested_privacy": body["status"]["privacyStatus"],

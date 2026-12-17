@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type {
   AspectRatio,
+  ChannelId,
   ProjectCategory,
   ProjectDetail,
   ProjectManifest,
@@ -150,6 +151,16 @@ function validateProject(slug: string, manifest: ProjectManifest, resolvedScenes
   const warnings: ValidationIssue[] = [];
   const aspect = normalizeAspect(manifest.aspect);
   const category = classifyCategory(slug, aspect);
+  const isLegacyPublished = fs.existsSync(path.join(PROJECTS_DIR, slug, 'upload.json'));
+  const explicitChannel = (manifest.channel || '').trim().toLowerCase();
+  const channel: ChannelId =
+    explicitChannel === 'curiosidades' || explicitChannel === 'roblox'
+      ? explicitChannel
+      : slug.startsWith('roblox-') || slug.startsWith('especial-') || slug.startsWith('longo-roblox')
+        ? 'roblox'
+        : slug.startsWith('curiosidade-') || slug.startsWith('longo-') || slug.includes('-curiosidade')
+          ? 'curiosidades'
+          : 'roblox';
 
   if (!manifest.title || !manifest.title.trim()) {
     errors.push({ level: 'error', code: 'MISSING_TITLE', message: 'Campo "title" obrigatório está vazio.' });
@@ -205,9 +216,9 @@ function validateProject(slug: string, manifest: ProjectManifest, resolvedScenes
       });
     }
 
-    // Visual separation rule from AGENTS.md
+    // 2-channel visual separation rules
     const promptLower = `${scene.visual_prompt || ''} ${scene.motion_prompt || ''}`.toLowerCase();
-    if (category === 'roblox' && promptLower.includes('papercraft')) {
+    if (category === 'roblox' && (promptLower.includes('papercraft') || promptLower.includes('paper craft'))) {
       visualViolation = true;
       errors.push({
         level: 'error',
@@ -216,14 +227,29 @@ function validateProject(slug: string, manifest: ProjectManifest, resolvedScenes
         sceneIndex: idx,
       });
     }
-    if (category === 'curiosidade' && promptLower.includes('roblox')) {
-      visualViolation = true;
-      warnings.push({
-        level: 'warning',
-        code: 'VISUAL_SEPARATION_CURIOSIDADE',
-        message: `Cena ${idx + 1}: curiosidade menciona "roblox" no prompt visual (padrão é Papercraft).`,
-        sceneIndex: idx,
-      });
+    if (channel === 'curiosidades' && !slug.startsWith('papercraft-')) {
+      if (promptLower.includes('papercraft') || promptLower.includes('paper craft')) {
+        visualViolation = true;
+        const issue: ValidationIssue = {
+          level: isLegacyPublished ? 'warning' : 'error',
+          code: 'VISUAL_SEPARATION_CURIOSIDADE',
+          message: `Cena ${idx + 1}: canal de Curiosidades usa estética cinematográfica sombria (não papercraft).`,
+          sceneIndex: idx,
+        };
+        if (isLegacyPublished) warnings.push(issue);
+        else errors.push(issue);
+      }
+      if (/\broblox\b/i.test(promptLower)) {
+        visualViolation = true;
+        const issue: ValidationIssue = {
+          level: isLegacyPublished ? 'warning' : 'error',
+          code: 'VISUAL_SEPARATION_CURIOSIDADE',
+          message: `Cena ${idx + 1}: canal de Curiosidades não pode mencionar "roblox" no prompt visual.`,
+          sceneIndex: idx,
+        };
+        if (isLegacyPublished) warnings.push(issue);
+        else errors.push(issue);
+      }
     }
     if (!scene.caption || !scene.caption.trim()) {
       warnings.push({
@@ -250,6 +276,28 @@ function validateProject(slug: string, manifest: ProjectManifest, resolvedScenes
     });
   }
 
+  if (channel === 'curiosidades') {
+    if (String(yt.category_id || '').trim() === '20') {
+      const issue: ValidationIssue = {
+        level: isLegacyPublished ? 'warning' : 'error',
+        code: 'CHANNEL_CATEGORY_MISMATCH',
+        message: 'Canal de Curiosidades não deve usar category_id "20" (Jogos); use "27" (Educação) ou "24" (Entretenimento).',
+      };
+      if (isLegacyPublished) warnings.push(issue);
+      else errors.push(issue);
+    }
+    const ytMetaText = `${yt.title || ''} ${yt.description || ''} ${(yt.tags || []).join(' ')}`;
+    if (/(?:\broblox\b|#roblox)/i.test(ytMetaText)) {
+      const issue: ValidationIssue = {
+        level: isLegacyPublished ? 'warning' : 'error',
+        code: 'CHANNEL_TAG_MISMATCH',
+        message: 'Canal de Curiosidades não pode incluir #roblox ou tags de Roblox no YouTube.',
+      };
+      if (isLegacyPublished) warnings.push(issue);
+      else errors.push(issue);
+    }
+  }
+
   const ytTitleDesc = `${yt.title || ''} ${yt.description || ''}`;
   if (aspect === '9:16' && !/#shorts/i.test(ytTitleDesc)) {
     warnings.push({
@@ -271,10 +319,13 @@ function validateProject(slug: string, manifest: ProjectManifest, resolvedScenes
   let visualRuleLabel = 'Misto / Livre';
   if (category === 'roblox') {
     visualRuleStatus = visualViolation ? 'violation' : 'ok';
-    visualRuleLabel = '3D Blocky Roblox';
-  } else if (category === 'curiosidade' || category === 'papercraft') {
+    visualRuleLabel = '3D Blocky Roblox (Canal Roblox)';
+  } else if (category === 'curiosidade') {
     visualRuleStatus = visualViolation ? 'violation' : 'ok';
-    visualRuleLabel = 'Papercraft Pop-Up';
+    visualRuleLabel = 'Cinematográfico Sombrio (Canal Curiosidades)';
+  } else if (category === 'papercraft') {
+    visualRuleStatus = visualViolation ? 'violation' : 'ok';
+    visualRuleLabel = 'Papercraft (Legado)';
   } else if (category === 'longo') {
     visualRuleStatus = 'ok';
     visualRuleLabel = 'Compilado / Especial 16:9';
@@ -307,7 +358,7 @@ function buildDryRunPayloads(manifest: ProjectManifest, aspect: AspectRatio, pub
         title: ytTitle,
         description: ensuredDesc,
         tags: yt.tags || [],
-        categoryId: yt.category_id || '20',
+        categoryId: yt.category_id || (manifest.channel === 'curiosidades' ? '27' : '20'),
         defaultLanguage: yt.language || 'pt-BR',
       },
       status: {
@@ -684,6 +735,7 @@ async function startServer() {
     const body = req.body as {
       slug?: string;
       title?: string;
+      channel?: ChannelId;
       category?: 'roblox' | 'curiosidade' | 'longo';
       aspect?: AspectRatio;
       hook?: string;
@@ -714,22 +766,27 @@ async function startServer() {
     }
 
     const aspect: AspectRatio = body.aspect === '16:9' ? '16:9' : '9:16';
-    const isRoblox = body.category === 'roblox' || rawSlug.startsWith('roblox-');
+    const channel: ChannelId =
+      body.channel === 'curiosidades' || body.channel === 'roblox'
+        ? body.channel
+        : rawSlug.startsWith('roblox-') || rawSlug.startsWith('especial-') || rawSlug.startsWith('longo-roblox')
+          ? 'roblox'
+          : body.category === 'curiosidade' || rawSlug.startsWith('curiosidade-') || rawSlug.startsWith('longo-')
+            ? 'curiosidades'
+            : 'roblox';
+    const isCuriosidade = channel === 'curiosidades';
+    const isRoblox = !isCuriosidade;
     const title = (body.title || rawSlug).trim();
     const hookText = (body.hook || 'Gancho inicial de impacto nos primeiros 3 segundos.').trim();
     const stylePrefix = isRoblox
       ? `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting`
-      : `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces`;
+      : `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain`;
 
     const defaultBgm =
       body.bgm ||
-      (aspect === '16:9'
-        ? 'assets/bgm/especial_longo_ambiente.mp3'
-        : isRoblox
-          ? 'assets/bgm/roblox_tensao_loop.mp3'
-          : 'assets/bgm/curiosidade_papercraft_loop.mp3');
+      (aspect === '16:9' || isCuriosidade ? 'assets/bgm/especial_longo_ambiente.mp3' : 'assets/bgm/roblox_tensao_loop.mp3');
     const defaultSfx =
-      body.transition_sfx || (isRoblox ? 'assets/sfx/whoosh_suave.mp3' : 'assets/sfx/pop_virada.mp3');
+      body.transition_sfx || (isCuriosidade ? 'assets/sfx/impacto_seco.mp3' : 'assets/sfx/whoosh_suave.mp3');
 
     const scenes: ProjectManifest['scenes'] =
       Array.isArray(body.scenes) && body.scenes.length > 0
@@ -788,8 +845,8 @@ async function startServer() {
             },
             {
               image: 'assets/cena_06.jpg',
-              narration: 'E você, o que faria nessa situação? Comenta aí!',
-              caption: 'O QUE VOCÊ FARIA?',
+              narration: 'Se estivesse lá agora, encarava o desafio ou saía fora?',
+              caption: 'ENCARAVA OU SAÍA?',
               visual_prompt: `${stylePrefix}, clean closing composition, centered main subject, no text, no watermark`,
               motion: 'static',
               animate: false,
@@ -798,6 +855,7 @@ async function startServer() {
 
     const manifest: ProjectManifest = {
       title,
+      channel,
       status: 'draft',
       aspect,
       voice: 'pt-BR-AntonioNeural',
@@ -805,38 +863,36 @@ async function startServer() {
       voice_pitch: '+6Hz',
       bgm: defaultBgm,
       caption_style: body.caption_style || 'word_highlight',
-      caption_preset: body.caption_preset || (isRoblox ? 'roblox' : 'papercraft'),
-      transition: body.transition || 'smoothleft',
+      caption_preset: body.caption_preset || (isCuriosidade ? 'cinematic' : 'roblox'),
+      transition: body.transition || (isCuriosidade ? 'fadeblack' : 'smoothleft'),
       transition_duration:
         typeof body.transition_duration === 'number' && body.transition_duration > 0 ? body.transition_duration : 0.22,
       transition_sfx: defaultSfx,
       reference_notes: {
         format: isRoblox
-          ? 'Roblox Storytime / Micro-Ficção 3D Blocky'
-          : aspect === '16:9'
-            ? 'Vídeo Longo 16:9 — Especial em Estética Papercraft'
-            : 'Curiosidade Real em Estética Papercraft Pop-Up',
-        skills_used: isRoblox
-          ? ['youtube-trend-hunter', 'ganchos-shorts', 'ctas-shorts', 'one-take', 'shot-plan']
-          : ['youtube-trend-hunter', 'papercraft', 'ganchos-shorts', 'ctas-shorts', 'one-take', 'shot-plan'],
+          ? aspect === '16:9'
+            ? 'Vídeo Longo 16:9 — Especial Roblox 3D Blocky'
+            : 'Roblox Storytime / Micro-Ficção 3D Blocky'
+          : 'Curiosidade Real em Estética Cinematográfica Sombria',
+        skills_used: ['youtube-trend-hunter', 'ganchos-shorts', 'ctas-shorts', 'one-take', 'shot-plan'],
         hook_type: 'Consequência primeiro / Contradição',
       },
       scenes,
       youtube: {
         title: aspect === '9:16' ? `${title} #shorts` : title,
-        description: `${title}\n\nE você, o que faria nessa situação? Comenta aí!\n\n${aspect === '9:16' ? '#Shorts ' : ''}${isRoblox ? '#Roblox #RobloxBrasil' : '#Curiosidades #Papercraft'}`,
-        tags: isRoblox ? ['roblox', 'shorts', 'roblox brasil', 'storytime'] : ['curiosidades', 'shorts', 'papercraft'],
-        category_id: '20',
+        description: `${title}\n\nEncarava ou saía fora nessa situação?\n\n${aspect === '9:16' ? '#Shorts ' : ''}${isRoblox ? '#Roblox #RobloxBrasil' : '#Curiosidades #FatosReais'}`,
+        tags: isRoblox ? ['roblox', 'shorts', 'roblox brasil', 'storytime'] : ['curiosidades', 'fatos reais', 'misterios', 'shorts'],
+        category_id: isRoblox ? '20' : '27',
         language: 'pt-BR',
         made_for_kids: false,
-        contains_synthetic_media: false,
+        contains_synthetic_media: isCuriosidade,
       },
     };
 
     const decisionsMd =
       typeof body.decisionsMarkdown === 'string' && body.decisionsMarkdown.trim()
         ? body.decisionsMarkdown
-        : `# Decisões — \`${rawSlug}\`\n\n## Pesquisa de tendências\n- Registre aqui os 3 vídeos de referência pesquisados via \`scripts/research_shorts.py\` e o padrão viral escolhido.\n\n## Estética visual\n- **${isRoblox ? '3D Blocky Roblox' : 'Papercraft Pop-Up'}** conforme regra de separação visual do canal.\n\n## Gancho escolhido\n- "${hookText}"\n`;
+        : `# Decisões — \`${rawSlug}\`\n\n## Pesquisa de tendências\n- Registre aqui os 3 vídeos de referência pesquisados via \`scripts/research_shorts.py\` e o padrão viral escolhido.\n\n## Canal e estética visual\n- **Canal:** \`${channel}\` (${isRoblox ? '3D Blocky Roblox' : 'Cinematográfico Fotorrealista / Sombrio'}).\n\n## Gancho escolhido\n- "${hookText}"\n`;
 
     fs.mkdirSync(path.join(projDir, 'assets'), { recursive: true });
     fs.writeFileSync(path.join(projDir, 'project.json'), `${JSON.stringify(manifest, null, 2)}\n`, 'utf-8');

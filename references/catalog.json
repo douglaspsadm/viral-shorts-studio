@@ -108,13 +108,14 @@
     },
     {
       "id": "curiosidades-shorts",
-      "name": "Shorts de Curiosidades Reais",
+      "name": "Shorts de Curiosidades Reais (Canal 2)",
+      "channel": "curiosidades",
       "aspect": "9:16",
-      "visual_style": "Papercraft Pop-Up (diorama em papel cartão fosco + macro tilt-shift)",
-      "caption_preset": "papercraft",
+      "visual_style": "Cinematográfico Fotorrealista / Sombrio (Documentário, sem papercraft)",
+      "caption_preset": "cinematic",
       "caption_style": "word_highlight",
-      "transition": "fade",
-      "target_duration": "40–50 s (6 cenas)",
+      "transition": "fadeblack",
+      "target_duration": "45–55 s (10–12 cenas de ~4 s)",
       "spec_path": "references/curiosidades-shorts/spec.md",
       "videos": [
         {
