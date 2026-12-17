@@ -1,22 +1,21 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Upgraded publishing & workflow rules to enforce automatic future slot resolution across branches, and produced, visually verified via `.contact_sheet.jpg`, rendered with ZeroGPU animation, and sequentially auto-scheduled two new `9:16` Shorts on `feat/auto-schedule-and-shorts-2026-12-18` (without colliding with open PR `#8`, awaiting Human Owner N3 merge into `main`; `Fila pendente: 0 Shorts, 0 Longos`).
+- **Current state / stage:** Merged `main` (PR `#8`) into `feat/auto-schedule-and-shorts-2026-12-18` (PR `#9`), reconciling `STATE.md`, `HANDOFF.md`, and `assets/library/catalog.json` (`227` items). Ready for PR `#9` merge into `main` (`Pending queue: 0 Shorts, 0 Longs`).
 - **Completed (with evidence):**
+  - Merged PR `#8` (`projects/roblox-sol-apaga-as-seis/`, `projects/curiosidade-ilhas-ontem-e-amanha/`) cleanly into `main`.
   - Created `scripts/next_slot.py` scanning `main` and remote origin branches (`refs/remotes/origin/*`) to resolve free `9:16` (`15:17Z` / `21:17Z`) and `16:9` (`13:17Z` Sunday) slots, block +/-2h collisions, and enforce 1:1 niche alternation (`roblox` <-> `curiosidade`).
   - Updated `.github/workflows/render-and-upload.yml` (`publish_now` boolean defaulting to `false`; auto-resolves empty `publish_at` via `scripts/next_slot.py` and passes `PUBLISH_AT` to both uploaders), `scripts/upload_youtube.py` (`returned_publish_at` verification), `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, and regression test #21 in `tests/validate.test.mjs`.
-  - Researched live trends (`scripts/research_shorts.py`) and checked local library (`scripts/asset_library.py search-local`) for both new Shorts.
-  - Generated 12 `9:16` images via `generate-images.yml` (`50095904840`, `50096088154`), validated `--strict`, and verified both `.contact_sheet.jpg` offline QA renders (`47.7s` and `50.4s`).
-  - Executed sequential live auto-scheduled `render-and-upload.yml` runs **omitting `publish_at`**:
+  - Produced, visually verified via `.contact_sheet.jpg`, rendered (`47.7s` / `50.4s`), and sequentially auto-scheduled both 2026-12-18/19 Shorts without colliding with PR `#8`:
     - `projects/roblox-tudo-que-rouba-cresce/` -> `2026-12-18T21:17:00Z` (Fri 18/12 18:17 BRT) | YT `5iadsEmPLX0` | FB `1177799314727783` (run `50097985967`).
     - `projects/curiosidade-casa-em-dois-paises/` -> `2026-12-19T15:17:00Z` (Sat 19/12 12:17 BRT) | YT `963s-6k621I` | FB `1928141001683910` (run `50099312967`).
-  - Reindexed `assets/library/catalog.json` (`215` items) and updated `STATE.md` / `HANDOFF.md`.
-- **In progress:** None on `feat/auto-schedule-and-shorts-2026-12-18` (ready for PR review/merge after PR `#8`).
-- **Blockers & awaiting approval:** Merging open PR `#8` (`feat/daily-shorts-2026-12-17`) and branch `feat/auto-schedule-and-shorts-2026-12-18` into `main` requires Human Owner N3 approval.
-- **Decisions taken (and rationale):** Enforced automatic `next_slot.py` scheduling at both workflow and rule layers so future agent runs cannot accidentally publish immediately or double-post; inspected remote origin branches in `next_slot.py` so unmerged PR `#8` slots (`2026-12-17T21:17:00Z`, `2026-12-18T15:17:00Z`) were automatically respected; ran uploads sequentially (`shorts-pipeline` concurrency).
-- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `papercraft`, `one-take`, `shot-plan`, `local-shorts-render`, `youtube-shorts-uploader` (guided by `AGENTS.md` and `.agents/rules/learned-fixes.md`).
+  - Reindexed `assets/library/catalog.json` (`227` items).
+- **In progress:** None on `feat/auto-schedule-and-shorts-2026-12-18` (awaiting test check and merge into `main`).
+- **Blockers & awaiting approval:** Human Owner N3 approval granted to merge pending PRs `#8`, `#9`, and `#10` sequentially into `main`.
+- **Decisions taken (and rationale):** Enforced automatic `next_slot.py` scheduling at both workflow and rule layers; preserved all 4 published Shorts' `upload.json`/`facebook_upload.json` records across `#8` and `#9` to prevent duplicate uploads.
+- **Skills used in this session:** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `papercraft`, `one-take`, `shot-plan`, `local-shorts-render`, `youtube-shorts-uploader`.
 - **Files touched:** `scripts/next_slot.py`, `scripts/upload_youtube.py`, `.github/workflows/render-and-upload.yml`, `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/skills/youtube-shorts-uploader/SKILL.md`, `.agents/rules/learned-fixes.md`, `tests/validate.test.mjs`, `projects/roblox-tudo-que-rouba-cresce/*`, `projects/curiosidade-casa-em-dois-paises/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `python3 scripts/next_slot.py --aspect 9:16 --count 2 --json`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`upload.json` and `facebook_upload.json` are committed on both feature branches to prevent duplicate uploads when merged; PR `#8` should be merged before or alongside this branch).
-- **Next step:** Human Owner reviews and merges PR `#8` (`feat/daily-shorts-2026-12-17`) and `feat/auto-schedule-and-shorts-2026-12-18` into `main`, and pins the suggested first comments from each project's `decisions.md` after scheduled publication.
+- **Open risks:** None (`upload.json` and `facebook_upload.json` are committed on both merged PR `#8` and PR `#9`).
+- **Next step:** Merge PR `#9` into `main`, then rebase/merge PR `#10` (`feat/two-channels-cinematic-curiosities`) onto updated `main` and merge PR `#10`.
