@@ -90,6 +90,7 @@ export function ReferencesView({ onCreatedProject }: ReferencesViewProps) {
         body: JSON.stringify({
           slug: angle.slug,
           title: angle.title,
+          channel: angle.channel,
           category: angle.category,
           aspect: angle.aspect,
           hook: angle.scenes[0]?.narration || '',

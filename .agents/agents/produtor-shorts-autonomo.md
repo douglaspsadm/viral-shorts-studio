@@ -24,38 +24,40 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    - Rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (fallback web se bloqueado).
    - Com URL/`.mp4` de referência: `python3 scripts/analyze_video.py --url "<URL>" --extract-frames tmp/ref_frames --write-spec projects/<slug>/reference_spec.md`.
    - Registre `## Pesquisa de tendências` (mín. 3 vídeos recentes + padrão viral escolhido) em `projects/<slug>/decisions.md`. Evite temas já existentes em `projects/`.
-2. **Gancho & CTA:** `ganchos-shorts` (3 opções pontuadas → 1 escolhida) + `ctas-shorts` (1 CTA falado natural na cena final, sem *engagement bait*).
-3. **Roteiro & `project.json` (`shot-plan`):** crie `projects/<slug>/project.json` (`status: "draft"`, caminhos com `/`, `aspect`: `"9:16"` ou `"16:9"`):
-   - **Teto de 12 imagens novas/dia:**
-     - **Seg–Sáb (2 Shorts/dia, `9:16`):** 6 cenas por Short (100–140 palavras), `animate: true` em 3 cenas intercaladas (1, 3, 5) e Ken Burns variado nas demais.
-     - **Domingo (1 Longo `16:9`, 8–10 min):** reaproveite assets de Shorts publicados da semana + até 12 imagens novas (`animate: true` em no máx. 6 cenas).
-   - **Separação visual obrigatória:**
-     - `roblox-*`: sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`.
-     - `curiosidade-*`: sempre **Papercraft** (diorama pop-up em papel cartão fosco + macro tilt-shift).
-   - **Ordem obrigatória (alternância 1:1):** nos Shorts (`9:16`), alterne sempre **1 Curiosidade (Papercraft) → 1 Roblox (3D Blocky)**; confira o último publicado em `STATE.md` e `projects/*/upload.json`.
+2. **Gancho & CTA:** `ganchos-shorts` (3 opções pontuadas → 1 escolhida) + `ctas-shorts` (1 CTA dilema 50/50 ou escolha A vs B na cena final, sem `"Comenta aí!"`).
+3. **Roteiro & `project.json` (`shot-plan`):** crie `projects/<slug>/project.json` (`status: "draft"`, `channel`: `"roblox"` ou `"curiosidades"`, caminhos com `/`, `aspect`: `"9:16"` ou `"16:9"`):
+   - **Teto de 12 imagens novas/dia por vídeo:**
+     - **Canal 1 (`channel: "roblox"` — Shorts `9:16`):** 6 cenas por Short (100–140 palavras), `animate: true` em 3 cenas intercaladas (1, 3, 5) e Ken Burns variado nas demais.
+     - **Canal 1 (`channel: "roblox"` — Domingo Longo `16:9`, 8–10 min):** reaproveite assets de Shorts Roblox publicados + até 12 imagens novas (`animate: true` em no máx. 6 cenas).
+     - **Canal 2 (`channel: "curiosidades"` — Shorts `9:16`):** **10–12 cenas curtas (`3.5–4.5 s` cada, `45–55 s` total)** em micro-história ou cenário *"E se..."* (nunca lista genérica), quebra de padrão no meio e `animate: true` em até 3 cenas-chave (ex.: 1, 5, 8).
+   - **Separação visual e editorial obrigatória dos 2 canais:**
+     - **Canal 1 (`roblox-*` / `especial-*` / `longo-roblox-*`):** sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`; `category_id: "20"`, `#roblox #shorts` nos metadados, `contains_synthetic_media: false`, `YOUTUBE_TOKEN`.
+     - **Canal 2 (`curiosidade-*`):** sempre **Cinematográfico Fotorrealista / Sombrio (Documentário)** — **PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` no título, descrição, tags ou prompt; `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, `YOUTUBE_TOKEN_CURIOSIDADES`.
    - **Motion & Áudio compartilhado (pacote gratuito já no repo):**
-     - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `papercraft` | `vox`).
-     - `transition`: `"smoothleft"` (Roblox) ou `"fade"` (Curiosidade/Longo), `transition_duration: 0.22`.
-     - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"`, `"assets/bgm/curiosidade_papercraft_loop.mp3"` ou `"assets/bgm/especial_longo_ambiente.mp3"`.
-     - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"`, `"assets/sfx/pop_virada.mp3"`, `"assets/sfx/impacto_seco.mp3"` ou `"assets/sfx/riser_tensao.mp3"`.
-   - **YouTube:** `made_for_kids: false`, `category_id: "20"`, `#roblox #shorts` no título de Shorts e `#Shorts #Roblox #RobloxBrasil` na descrição (preservando o cluster do canal), **nunca** falando `"Roblox"` em `narration`.
+     - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `cinematic` | `vox`).
+     - `transition`: `"smoothleft"` (Roblox) ou `"fadeblack"` (Curiosidade) ou `"fade"` (Longo), `transition_duration: 0.22`.
+     - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"` (Roblox) ou `"assets/bgm/especial_longo_ambiente.mp3"` (Curiosidade/Longo).
+     - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"` (Roblox) ou `"assets/sfx/impacto_seco.mp3"` (Curiosidade/Longo).
+   - **Regra fixa de narração e COPPA:** `made_for_kids: false`, **nunca** falando `"Roblox"` em `narration`.
 4. **Biblioteca & Geração de Imagens (antes de renderizar):**
-   - Consulte `python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|papercraft>` (ou `search-archive` no Archive.org) para reaproveitar assets compatíveis.
-   - Gere imagens ausentes em lote: `python3 scripts/generate_images.py --project projects/<slug>/project.json` (Cloudflare `flux-2-klein-4b` → NVIDIA NIM → AI Horde). Assunto centralizado, sem texto/marca d'água, mesma identidade visual em todas as cenas. Imagem realista de pessoa/lugar por IA → `contains_synthetic_media: true`. Sem provedor disponível, pare em `draft`.
+   - Consulte `python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|cinematic>` (ou `search-archive` no Archive.org) para reaproveitar assets compatíveis.
+   - Gere imagens ausentes em lote: `python3 scripts/generate_images.py --project projects/<slug>/project.json` (Cloudflare `flux-2-klein-4b` → NVIDIA NIM → AI Horde). Assunto centralizado, sem texto/marca d'água, mesma identidade visual em todas as cenas. Sem provedor disponível, pare em `draft`.
 5. **Validação, Render & QA Visual (Contact Sheet):**
    ```bash
    python3 scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --validate-only --strict
    python3 scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --output renders/<slug>.mp4 --strict
    ```
    Inspecione `renders/<slug>.contact_sheet.jpg` (`shot-plan/references/review-and-delivery.md`). Se alguma cena falhar (texto indesejado, enquadramento, estética errada), regenere só ela, re-renderize e salve a regra em `.agents/rules/learned-fixes.md`. Short > 58 s: corte narração e re-renderize (máx. 2 tentativas).
-6. **Fila & Publicação Híbrida (GitHub Actions):**
+6. **Fila & Publicação Híbrida Isolada por Canal (GitHub Actions):**
    - Mude `status` para `"ready"`, commite apenas `projects/<slug>/` e faça push.
-   - Dispare `.github/workflows/render-and-upload.yml` via `gh workflow run` (`upload=true`, `privacy=public`, `animate=true`):
+   - Dispare `.github/workflows/render-and-upload.yml` via `gh workflow run` (`upload=true`, `privacy=public`, `animate=true`, informando `project_path` ou `channel=roblox|curiosidades`):
      - **1 vídeo na hora** (sem `publish_at`).
-     - **Demais agendados** via `publish_at` UTC nos próximos slots livres (checando `projects/*/upload.json`, máx. 4–5/dia): Seg–Sáb `15:17:00Z`/`21:17:00Z`; Domingo `13:17:00Z`.
-7. **Relatório enxuto:** slug, título, duração, gancho, vídeo postado na hora e horários agendados.
+     - **Demais agendados** via `publish_at` UTC nos próximos slots livres do canal (checando `projects/*/upload.json`, máx. 4–5/dia somando os dois canais):
+       - Canal 1 (`roblox`): Seg–Sáb `15:17:00Z`/`21:17:00Z`; Domingo `13:17:00Z`.
+       - Canal 2 (`curiosidades`): Seg–Sáb `15:37:00Z`/`21:37:00Z`.
+7. **Relatório enxuto:** canal (`roblox` ou `curiosidades`), slug, título, duração, gancho, vídeo postado na hora e horários agendados.
 
 ## Proibido
 - Rodar `upload_youtube.py`/`upload_facebook.py` com credenciais locais ou ler `credentials/`/`.env`.
-- Falar `"Roblox"` na `narration`; usar `papercraft` em `roblox-*`; criar `project.json` sem `## Pesquisa de tendências`.
+- Falar `"Roblox"` na `narration`; usar `papercraft` em projetos novos; colocar `#roblox` ou `category_id: "20"` em `curiosidade-*`; criar `project.json` sem `## Pesquisa de tendências`.
 - Reproduzir vídeo de terceiros, afirmar fato sem fonte ou criar variações mínimas do mesmo roteiro.

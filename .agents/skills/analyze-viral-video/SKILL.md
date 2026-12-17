@@ -30,7 +30,7 @@ Para cada vídeo analisado, entregue ao usuário:
    - `25–38s` **Clímax / Virada de Justiça Poética** (quando o vilão percebe que caiu na própria armadilha)
    - `38–50s` **Consequência + Punchline Final** (recompensa satisfatória + piada/golpe final seco)
 3. **Ritmo de Narração:** frases curtas (5–12 palavras), 1ª pessoa ativa, cortes visuais a cada 2,5–4s.
-4. **Identidade Visual & Spec:** estilo dos personagens (ex.: **avatares Roblox 3D blocky** expressivos para `roblox-*` ou **Papercraft Pop-Up** para `curiosidade-*`), paleta amostrada, legenda `word_highlight` e transição `xfade`.
+4. **Identidade Visual & Spec:** estilo visual fechado por canal (ex.: **avatares Roblox 3D blocky** expressivos para Canal 1 `roblox-*` ou **Cinematográfico Sombrio / Documentário** para Canal 2 `curiosidade-*`), paleta amostrada, legenda `word_highlight` e transição `xfade`.
 5. **Regra Anti-Plágio:** replique a **engenharia narrativa e o ritmo**, nunca copie personagens nomeados, diálogos ou a mesma piada exata do vídeo analisado.
 6. **Entrega Acionável (1 Referência → 3 Ângulos):** 3 roteiros/ideias originais com ângulos distintos a partir da mesma `spec.md` (consequência primeiro, regra impossível e ponto de vista invertido) + opção de gerar todos os `projects/<slug>/project.json` e seus assets em lote antes de renderizar.
 

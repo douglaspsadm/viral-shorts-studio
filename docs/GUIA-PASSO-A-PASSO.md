@@ -63,16 +63,58 @@ privacidade dos uploads do cron. Sem ela, o padrão é `private`.
 
 ---
 
-## Passo 5 — Como os vídeos são publicados
+## Passo 5 — Como os vídeos são publicados (2 Canais Isolados)
 
 1. **Produção (na sua máquina):** peça ao agente `produtor-shorts-autonomo` no Antigravity, por exemplo
-   "produza 3 Shorts de curiosidades de geografia". Ele cria `projects/<slug>/` com `project.json`, imagens e
-   `decisions.md`, renderiza para conferir, marca `"status": "ready"` e faz push.
-2. **Publicação (GitHub Actions):** todo dia às **17h de Brasília** o workflow
-   `.github/workflows/render-and-upload.yml` pega o próximo projeto `ready` que ainda não tem `upload.json`,
-   renderiza, sobe para o YouTube e grava `upload.json` com o link. Um vídeo por dia.
+   *"produza 3 Shorts de curiosidades"* (Canal 2, estilo cinematográfico sombrio) ou *"produza 2 Shorts de Roblox"*
+   (Canal 1, estilo 3D Blocky). Ele cria `projects/<slug>/` com `channel`, `project.json`, imagens e `decisions.md`.
+2. **Publicação automática (GitHub Actions):** o workflow `.github/workflows/render-and-upload.yml` mantém filas
+   totalmente separadas:
+   - **Canal 1 (`roblox`):** Seg–Sáb `12h17` / `18h17` BRT e Domingo `10h17` BRT (`16:9`) → usa `YOUTUBE_TOKEN` (e `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`).
+   - **Canal 2 (`curiosidades`):** Seg–Sáb `12h37` / `18h37` BRT → usa `YOUTUBE_TOKEN_CURIOSIDADES` (e opcionalmente `FB_PAGE_ID_CURIOSIDADES`/`FB_PAGE_ACCESS_TOKEN_CURIOSIDADES`).
 3. **Push** de um `project.json` só renderiza para conferência (o `.mp4` fica em **Actions → Artifacts**).
-4. **Manual:** **Actions → Render & Upload YouTube Short → Run workflow**, escolhendo projeto, privacidade,
-   agendamento, animação e se deve subir.
+4. **Manual:** **Actions → Render & Upload YouTube Short → Run workflow**, escolhendo `channel` (`roblox` ou `curiosidades`), projeto, privacidade, agendamento, animação e se deve subir.
 
 Confira os primeiros uploads no YouTube Studio antes de mudar `SCHEDULE_PRIVACY` para `public`.
+
+---
+
+## Passo 6 — Configurar o 2º Canal (Curiosidades) vinculado à mesma conta Google
+
+Você **não** precisa criar outro e-mail Google nem outro projeto no Google Cloud: basta criar um **canal secundário (Conta de Marca / Brand Account)** dentro da sua conta atual e gerar **apenas um novo token OAuth** apontando para esse segundo canal.
+
+### 1. Criar o novo canal no YouTube
+1. Acesse [youtube.com/account](https://www.youtube.com/account) logado na sua conta Google atual e clique em **Criar um novo canal** (dê nome e @handle focados em curiosidades/mistérios).
+2. No [YouTube Studio](https://studio.youtube.com/), clique na sua foto no canto superior direito → **Alternar conta** e selecione o **novo canal de Curiosidades**.
+3. Vá em **Configurações → Canal**:
+   - **Qualificação para recursos:** ative os **Recursos intermediários** confirmando o telefone por SMS.
+   - **Informações básicas → Palavras-chave:** adicione apenas termos de curiosidades/mistérios/ciência/história (nunca coloque `roblox`).
+
+### 2. O que NÃO precisa mudar (continue usando igual)
+- **Mesmo Google Cloud Console:** não crie outro projeto nem outra credencial OAuth.
+- **Mesmo `YOUTUBE_CLIENT_SECRET` (`credentials/client_secret.json`):** continua idêntico para os dois canais.
+- **Mesmos tokens de IA/render:** `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`, `NVIDIA_API_KEY` e `HF_TOKEN` continuam os mesmos.
+- **Importante:** confirme no Google Cloud Console → **Google Auth Platform → Público-alvo** se o status está **Em produção** (se estiver em *"Testando"*, os tokens dos dois canais vencem a cada 7 dias).
+- **Cota compartilhada:** o mesmo projeto Google Cloud tem ~10.000 unidades/dia (~6 uploads somando os dois canais). Com 2 Shorts no Canal Roblox + 2 Shorts no Canal Curiosidades (4/dia), você fica dentro da cota gratuita.
+
+### 3. O que você PRECISA gerar (1 token novo + 1 secret no GitHub)
+1. Na sua máquina, dentro da pasta do repositório, rode:
+   ```bash
+   python scripts/upload_youtube.py --auth-only --channel curiosidades
+   ```
+2. O navegador vai abrir a tela de login do Google:
+   - Entre com a sua conta Google.
+   - **Na etapa seguinte, o Google vai mostrar uma lista com seus canais:** escolha **especificamente o novo canal de Curiosidades** (não escolha o canal de Roblox!).
+   - Clique em **Avançado → Acessar** (se aparecer aviso de app não verificado) e depois em **Permitir**.
+3. O script salvará o arquivo **`credentials/youtube_token_curiosidades.json`** (sem mexer no `youtube_token.json` do canal Roblox).
+4. No GitHub do repositório (**Settings → Secrets and variables → Actions → New repository secret**):
+   - Crie o secret obrigatório **`YOUTUBE_TOKEN_CURIOSIDADES`** e cole todo o JSON de `credentials/youtube_token_curiosidades.json`.
+   - *(Opcional — Facebook do Canal 2)* Se quiser publicar os Shorts de Curiosidades em uma **2ª Página do Facebook**, crie também **`FB_PAGE_ID_CURIOSIDADES`** e **`FB_PAGE_ACCESS_TOKEN_CURIOSIDADES`**. Se não configurar, o workflow pula o Facebook automaticamente no canal Curiosidades (nunca posta na página do Roblox).
+
+### 4. Testar o primeiro envio no Canal 2
+1. Rode em **Actions → Render & Upload YouTube Short → Run workflow**:
+   - `channel`: `curiosidades`
+   - `project_path`: `projects/curiosidade-<seu-piloto>/project.json`
+   - `privacy`: `private`
+   - `upload`: `true`
+2. Confirme no YouTube Studio do **novo canal** que o Short apareceu lá como privado (e **não** no canal Roblox) antes de agendar em `public`.

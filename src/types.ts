@@ -1,4 +1,5 @@
 export type AspectRatio = '9:16' | '16:9';
+export type ChannelId = 'roblox' | 'curiosidades';
 export type MotionPreset = 'zoom_in' | 'zoom_out' | 'pan_left' | 'pan_right' | 'static';
 export type ProjectCategory = 'roblox' | 'curiosidade' | 'longo' | 'papercraft' | 'outro';
 export type PublishState = 'published' | 'scheduled' | 'ready_queue' | 'draft';
@@ -35,6 +36,7 @@ export interface YoutubeMetadata {
 
 export interface ProjectManifest {
   title: string;
+  channel?: ChannelId;
   status?: string;
   aspect?: AspectRatio | string;
   voice?: string;
@@ -42,7 +44,7 @@ export interface ProjectManifest {
   voice_pitch?: string;
   bgm?: string;
   caption_style?: 'word_highlight' | 'static' | string;
-  caption_preset?: 'default' | 'roblox' | 'papercraft' | 'vox' | string;
+  caption_preset?: 'default' | 'roblox' | 'cinematic' | 'papercraft' | 'vox' | string;
   transition?: string;
   transition_duration?: number;
   transition_sfx?: string;
@@ -56,6 +58,7 @@ export interface ProjectManifest {
 }
 
 export interface UploadRecord {
+  channel?: ChannelId;
   video_id?: string;
   post_id?: string;
   url?: string;
@@ -171,7 +174,7 @@ export interface ReferencesPayload {
   tracks: ReferenceTrack[];
 }
 
-export type AssetStyle = 'roblox' | 'papercraft' | 'bgm' | 'sfx' | 'archive' | 'shared';
+export type AssetStyle = 'roblox' | 'cinematic' | 'papercraft' | 'bgm' | 'sfx' | 'archive' | 'shared';
 export type AssetKind = 'image' | 'audio' | 'video';
 
 export interface AssetLibraryItem {
@@ -213,6 +216,7 @@ export interface GeneratedAnglePlan {
   angleStrategy: string;
   slug: string;
   title: string;
+  channel?: ChannelId;
   category: 'roblox' | 'curiosidade' | 'longo';
   aspect: AspectRatio;
   visualStyle: string;

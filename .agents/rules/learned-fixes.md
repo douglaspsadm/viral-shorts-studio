@@ -2,15 +2,17 @@
 
 > Living rulebook updated whenever a visual, pacing, or render issue is caught during review (`contact_sheet.jpg` or rendered `.mp4`). Agents MUST consult this file before producing new projects so fixed mistakes never repeat.
 
-## 1. Visual Separation & Prompt Safety
-- **Never contaminate Roblox prompts with Papercraft on safety retries:** `scripts/generate_images.py` previously prepended `"Whimsical miniature tabletop paper craft toy diorama"` on Cloudflare HTTP `400` (`3030`) retries regardless of niche. Always route `roblox-*` retries to a safe `3D blocky plastic toy game scene` prefix instead.
-- **No papercraft in `roblox-*` projects:** Every `roblox-*` visual prompt MUST use `3D blocky Roblox game aesthetic`. Any mention of `papercraft` or `paper craft` fails strict editorial validation for unpublished projects.
-- **No hands/anatomy close-ups without framing guardrails:** When a scene shows characters holding objects or gesturing, keep medium/wide framing (`centered main subject`, clear blocky hands for Roblox or simple folded-paper shapes for Papercraft) and inspect the rendered `.contact_sheet.jpg` before marking `status: "ready"`.
+## 1. Two-Channel Isolation & Visual Separation
+- **Channel 1 (`roblox`) vs Channel 2 (`curiosidades`) MUST NEVER share audiences or tokens:** Keep Channel 1 (`roblox-*`, `especial-*`, `longo-roblox-*`) exclusively on `3D blocky Roblox game aesthetic` + `category_id: "20"` + `YOUTUBE_TOKEN`. Keep Channel 2 (`curiosidade-*`) exclusively on **Dark Cinematic Photorealistic Documentary** (`cinematic`) + `category_id: "27"`/`"24"` + `YOUTUBE_TOKEN_CURIOSIDADES`, with **ZERO** `#roblox` hashtags/tags/mentions and **ZERO** `papercraft`. Never cross-fallback YouTube or Facebook tokens between channels.
+- **Never contaminate prompts on Cloudflare `3030` safety retries:** `scripts/generate_images.py` routes `roblox-*` retries to `3D blocky plastic toy game scene`, legacy `papercraft-*` retries to `paper craft toy diorama`, and `curiosidade-*` retries to `Atmospheric cinematic documentary still frame`.
+- **No papercraft in `roblox-*` or new `curiosidade-*` projects:** Every `roblox-*` visual prompt MUST use `3D blocky Roblox game aesthetic`; every new `curiosidade-*` visual prompt MUST use dark cinematic documentary photography (`contains_synthetic_media: true`).
+- **No hands/anatomy close-ups without framing guardrails:** Keep medium/wide framing (`centered main subject`, clear blocky hands for Roblox or natural documentary framing for Curiosidades) and inspect the rendered `.contact_sheet.jpg` before marking `status: "ready"`.
 
-## 2. Narration & Captions
-- **Never say "Roblox" in spoken `narration`:** Use `"nesse servidor"`, `"nessa cidade"`, `"nesse mundo"`, or `"nesse jogo"`. Keep `#roblox` only in YouTube metadata (`title`, `description`, `tags`).
-- **Prefer dynamic word-by-word captions:** Use `"caption_style": "word_highlight"` (default in `render_short.py`) paired with niche presets (`roblox`, `papercraft`, `vox`) so viewers track spoken words without static blocks lagging behind cuts.
-- **High-conversion CTAs (no generic `"Comenta aí!"` or cold yes/no questions):** Avoid ending with robotic `"Comenta aí!"` or flat yes/no questions (`"Você moraria lá?"`) that trigger instant swipes. Close Scene 6 directly on a polarizing 50/50 moral dilemma (`"Você puxava ele pra balsa ou deixava lá?"`) or fast A-vs-B trade-off choice (`"Espanha ou França?"`) answerable in 1–3 words, and pair with a ready-to-pin first comment in `decisions.md`.
+## 2. Narration, Pacing & Captions
+- **Use 10–12 short scenes (`3.5–4.5 s` each) for Curiosity Shorts:** Avoid 6 long scenes (~8 s each) that force Wan 2.2 `3.5 s` animated clips to loop visibly and stall mid-video retention. Tell 1 deep micro-story or *"E se..."* scenario (no generic lists) with a pattern interrupt around 15–20 s.
+- **Never say "Roblox" in spoken `narration`:** Use `"nesse servidor"`, `"nessa cidade"`, `"nesse mundo"`, or `"nesse jogo"`. Keep `#roblox` strictly on Channel 1 (`roblox`) metadata.
+- **Prefer dynamic word-by-word captions:** Use `"caption_style": "word_highlight"` (default in `render_short.py`) paired with channel presets (`roblox`, `cinematic`, `vox`) so viewers track spoken words without static blocks lagging behind cuts.
+- **High-conversion CTAs (no generic `"Comenta aí!"` or cold yes/no questions):** Avoid ending with robotic `"Comenta aí!"` or flat yes/no questions (`"Você moraria lá?"`) that trigger instant swipes. Close directly on a polarizing 50/50 moral dilemma (`"Você puxava ele pra balsa ou deixava lá?"`) or fast A-vs-B trade-off choice (`"Espanha ou França?"`) answerable in 1–3 words, and pair with a ready-to-pin first comment in `decisions.md`.
 
 ## 3. Asset Reuse & Compiled Videos
 - **Shared assets must resolve from `REPO_ROOT`:** Compiled 16:9 videos and multi-angle batches referencing `projects/<other>/assets/...` or `assets/library/...` are supported across `render_short.py`, `generate_images.py`, and `animate_scenes.py`.

@@ -30,10 +30,12 @@ ASPECT_SPECS: dict[str, dict[str, int]] = {
     "9:16": {"w": 1080, "h": 1920, "font_size": 74, "margin_v": 430},
     "16:9": {"w": 1920, "h": 1080, "font_size": 58, "margin_v": 90},
 }
+VALID_CHANNELS = {"roblox", "curiosidades"}
 # Cores em formato ASS (&HAABBGGRR)
 CAPTION_PRESETS: dict[str, dict[str, Any]] = {
     "default": {"base": "&H00FFFFFF", "highlight": "&H0000FFFF", "outline": "&H00000000", "outline_w": 7},
     "roblox": {"base": "&H00FFFFFF", "highlight": "&H0000EAFF", "outline": "&H00000000", "outline_w": 8},
+    "cinematic": {"base": "&H00FFFFFF", "highlight": "&H0000C8FF", "outline": "&H000D1117", "outline_w": 8},
     "papercraft": {"base": "&H00F5F9FC", "highlight": "&H0000D4FF", "outline": "&H00181D26", "outline_w": 7},
     "vox": {"base": "&H00FFFFFF", "highlight": "&H0000D8FF", "outline": "&H0014171F", "outline_w": 7},
 }
@@ -75,14 +77,34 @@ def validate_project(data: dict[str, Any]) -> list[str]:
 
 
 def validate_editorial_rules(data: dict[str, Any], project_dir: Path) -> list[str]:
-    """Regras fixas do canal (AGENTS.md):
+    """Regras fixas dos 2 canais (AGENTS.md):
     - Nunca falar a palavra 'Roblox' na narração (narration).
-    - Projetos roblox-* não podem usar estética papercraft no prompt visual.
+    - Projetos roblox-* (Canal 1) não podem usar estética papercraft no prompt visual.
+    - Projetos curiosidade-* / canal curiosidades (Canal 2) não podem usar papercraft (salvo legado papercraft-*),
+      nem usar #roblox / category_id '20' (Gaming).
     - Quando o bloco 'youtube' existir, made_for_kids deve ser booleano explícito.
     """
     issues: list[str] = []
     slug = project_dir.name.lower()
-    is_roblox_slug = slug.startswith("roblox-")
+
+    raw_channel = data.get("channel")
+    explicit_channel = ""
+    if raw_channel is not None and str(raw_channel).strip():
+        explicit_channel = str(raw_channel).strip().lower()
+        if explicit_channel not in VALID_CHANNELS:
+            issues.append(f"Canal inválido '{raw_channel}'. Use: roblox ou curiosidades.")
+
+    channel = (
+        explicit_channel
+        if explicit_channel in VALID_CHANNELS
+        else (
+            "roblox"
+            if slug.startswith(("roblox-", "especial-", "longo-roblox"))
+            else ("curiosidades" if (slug.startswith(("curiosidade-", "longo-")) or "-curiosidade" in slug) else "roblox")
+        )
+    )
+    is_roblox = channel == "roblox"
+    is_curiosidade = channel == "curiosidades"
 
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         if not isinstance(scene, dict):
@@ -90,14 +112,26 @@ def validate_editorial_rules(data: dict[str, Any], project_dir: Path) -> list[st
         narration = str(scene.get("narration", ""))
         if re.search(r"\broblox\b", narration, re.I):
             issues.append(f"Cena {idx}: proibição de falar a palavra 'Roblox' na narração.")
-        if is_roblox_slug:
-            prompts = f"{scene.get('visual_prompt', '')} {scene.get('motion_prompt', '')}".lower()
+        prompts = f"{scene.get('visual_prompt', '')} {scene.get('motion_prompt', '')}".lower()
+        if is_roblox and ("papercraft" in prompts or "paper craft" in prompts):
+            issues.append(f"Cena {idx}: projeto Roblox não pode usar estética papercraft (use 3D blocky).")
+        if is_curiosidade and not slug.startswith("papercraft-"):
             if "papercraft" in prompts or "paper craft" in prompts:
-                issues.append(f"Cena {idx}: projeto Roblox não pode usar estética papercraft (use 3D blocky).")
+                issues.append(f"Cena {idx}: canal de Curiosidades não usa mais papercraft (use cinematográfico sombrio).")
+            if re.search(r"\broblox\b", prompts, re.I):
+                issues.append(f"Cena {idx}: canal de Curiosidades não pode mencionar Roblox no prompt visual.")
 
     yt = data.get("youtube")
-    if isinstance(yt, dict) and not isinstance(yt.get("made_for_kids"), bool):
-        issues.append("youtube.made_for_kids (booleano) é obrigatório.")
+    if isinstance(yt, dict):
+        if not isinstance(yt.get("made_for_kids"), bool):
+            issues.append("youtube.made_for_kids (booleano) é obrigatório.")
+        if is_curiosidade:
+            if str(yt.get("category_id") or "").strip() == "20":
+                issues.append("Canal de Curiosidades não deve usar category_id '20' (Jogos); use '27' (Educação) ou '24' (Entretenimento).")
+            tags_str = " ".join(str(t) for t in (yt.get("tags") or []))
+            yt_text = f"{yt.get('title', '')} {yt.get('description', '')} {tags_str}"
+            if re.search(r"(?:\broblox\b|#roblox)", yt_text, re.I):
+                issues.append("Canal de Curiosidades não pode usar tags ou menções #roblox nos metadados do YouTube.")
 
     return issues
 
@@ -107,12 +141,14 @@ def detect_caption_preset(data: dict[str, Any], project_dir: Path) -> str:
     if explicit in CAPTION_PRESETS:
         return explicit
     slug = project_dir.name.lower()
-    if slug.startswith("roblox-"):
+    if slug.startswith(("roblox-", "especial-", "longo-roblox")):
         return "roblox"
     if "-vox-" in slug or slug.startswith("vox-"):
         return "vox"
-    if slug.startswith(("curiosidade-", "papercraft-", "especial-")):
+    if slug.startswith("papercraft-"):
         return "papercraft"
+    if slug.startswith(("curiosidade-", "longo-")):
+        return "cinematic"
     return "default"
 
 

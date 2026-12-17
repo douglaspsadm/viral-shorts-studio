@@ -4,7 +4,7 @@ Biblioteca local reutilizável de assets + buscador gratuito no Internet Archive
 
 Uso:
   python3 scripts/asset_library.py index
-  python3 scripts/asset_library.py search-local --query "oceano" --style papercraft
+  python3 scripts/asset_library.py search-local --query "oceano" --style cinematic
   python3 scripts/asset_library.py search-archive --query "vintage ocean map" --media image --limit 8
 """
 
@@ -36,8 +36,10 @@ def classify_style(rel_path: str, prompt_text: str = "") -> str:
     low = f"{norm} {prompt_text}".lower()
     if "roblox-" in low or ("blocky" in low and "papercraft" not in low):
         return "roblox"
-    if "papercraft" in low or "curiosidade-" in low:
+    if "papercraft" in low or "paper craft" in low:
         return "papercraft"
+    if "cinematic" in low or "documentary" in low or "photorealistic" in low or "curiosidade-" in low:
+        return "cinematic"
     return "shared"
 
 
@@ -176,7 +178,7 @@ def main() -> int:
 
     p_local = sub.add_parser("search-local", help="Busca assets locais já gerados para reaproveitamento")
     p_local.add_argument("--query", default="", help="Palavras-chave (ex.: oceano, arena, castelo)")
-    p_local.add_argument("--style", default="", help="Filtrar por estilo: roblox, papercraft, sfx, bgm, archive")
+    p_local.add_argument("--style", default="", help="Filtrar por estilo: roblox, cinematic, papercraft, sfx, bgm, archive")
     p_local.add_argument("--limit", type=int, default=15)
 
     p_arc = sub.add_parser("search-archive", help="Busca mídia pública gratuita no Internet Archive (archive.org)")

@@ -14,7 +14,7 @@ import {
 import type { ArchiveSearchItem, AssetLibraryPayload } from '../types.ts';
 
 type LibraryMode = 'local' | 'archive';
-type StyleFilter = 'all' | 'bgm' | 'sfx' | 'roblox' | 'papercraft' | 'archive';
+type StyleFilter = 'all' | 'bgm' | 'sfx' | 'roblox' | 'cinematic' | 'papercraft' | 'archive';
 
 function formatBytes(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 B';
@@ -25,7 +25,8 @@ function formatBytes(bytes: number): string {
 
 function styleLabel(style: string): string {
   if (style === 'roblox') return 'Roblox 3D';
-  if (style === 'papercraft') return 'Papercraft';
+  if (style === 'cinematic') return 'Cinematográfico';
+  if (style === 'papercraft') return 'Papercraft (Legado)';
   if (style === 'bgm') return 'Trilha BGM';
   if (style === 'sfx') return 'SFX Transição';
   if (style === 'archive') return 'Archive.org';
@@ -245,12 +246,12 @@ export function AssetsView() {
           <p className="text-xs text-slate-500 mt-1">Estética 3D blocky</p>
         </div>
         <div className="p-4 sm:p-5">
-          <p className="text-xs text-slate-500">Acervo Papercraft e Archive</p>
+          <p className="text-xs text-slate-500">Acervo Curiosidades e Archive</p>
           <p className="text-2xl font-bold font-mono tabular-nums text-slate-900 mt-1">
-            {(counts.papercraft || 0) + (counts.archive || 0)}
+            {(counts.cinematic || 0) + (counts.archive || 0) + (counts.papercraft || 0)}
           </p>
           <p className="text-xs text-slate-500 mt-1 font-mono tabular-nums">
-            {counts.papercraft || 0} Papercraft · {counts.archive || 0} Archive
+            {counts.cinematic || 0} Cinematográfico · {counts.archive || 0} Archive · {counts.papercraft || 0} Legado
           </p>
         </div>
       </section>
@@ -281,7 +282,8 @@ export function AssetsView() {
                   { id: 'bgm', label: `BGM (${counts.bgm || 0})` },
                   { id: 'sfx', label: `SFX (${counts.sfx || 0})` },
                   { id: 'roblox', label: `Roblox (${counts.roblox || 0})` },
-                  { id: 'papercraft', label: `Papercraft (${counts.papercraft || 0})` },
+                  { id: 'cinematic', label: `Cinematográfico (${counts.cinematic || 0})` },
+                  { id: 'papercraft', label: `Legado (${counts.papercraft || 0})` },
                   { id: 'archive', label: `Archive (${counts.archive || 0})` },
                 ] as const
               ).map((tab) => (

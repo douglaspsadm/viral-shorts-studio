@@ -18,7 +18,7 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
 
   if (!open) return null;
 
-  const prefix = category === 'roblox' ? 'roblox-' : category === 'curiosidade' ? 'curiosidade-' : 'longo-';
+  const prefix = category === 'roblox' ? 'roblox-' : category === 'curiosidade' ? 'curiosidade-' : 'especial-';
   const aspect: AspectRatio = category === 'longo' ? '16:9' : '9:16';
 
   const normalizedTail = slugTail
@@ -45,6 +45,7 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
         body: JSON.stringify({
           slug: fullSlug,
           title: title.trim() || fullSlug,
+          channel: category === 'curiosidade' ? 'curiosidades' : 'roblox',
           category,
           aspect,
           hook: hook.trim(),
@@ -90,13 +91,13 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
 
         <form onSubmit={handleSubmit} className="p-5 space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Formato e estética visual</label>
+            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Canal e estética visual</label>
             <div className="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 rounded-lg">
               {(
                 [
-                  { id: 'roblox', label: 'Roblox 3D (9:16)' },
-                  { id: 'curiosidade', label: 'Curiosidade (9:16)' },
-                  { id: 'longo', label: 'Longo (16:9)' },
+                  { id: 'roblox', label: 'Canal 1 · Roblox' },
+                  { id: 'curiosidade', label: 'Canal 2 · Curiosidade' },
+                  { id: 'longo', label: 'Canal 1 · Longo 16:9' },
                 ] as const
               ).map((opt) => (
                 <button
@@ -114,9 +115,9 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
               ))}
             </div>
             <p className="text-xs text-slate-500 mt-1.5">
-              {category === 'roblox'
-                ? 'Aplica automaticamente prompts 3D blocky estilo jogo Roblox (nunca papercraft).'
-                : 'Aplica automaticamente estética Papercraft Pop-Up conforme regra fixa do canal.'}
+              {category === 'curiosidade'
+                ? 'Canal 2 (Curiosidades): aplica estética cinematográfica sombria (sem #roblox e sem papercraft).'
+                : 'Canal 1 (Roblox): aplica prompts 3D blocky para Shorts 9:16 ou Especiais 16:9 (nunca papercraft).'}
             </p>
           </div>
 

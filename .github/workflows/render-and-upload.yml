@@ -4,9 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       project_path:
-        description: "project.json (vazio = próximo da fila: status 'ready' e sem upload.json)"
+        description: "project.json (vazio = próximo da fila do canal escolhido: status 'ready' e sem upload.json)"
         required: false
         default: ""
+      channel:
+        description: "Canal alvo quando project_path estiver vazio (roblox ou curiosidades)"
+        required: true
+        default: "roblox"
+        type: choice
+        options: [roblox, curiosidades]
       privacy:
         description: "Privacidade no YouTube (usado só se upload=true)"
         required: true
@@ -31,9 +37,11 @@ on:
     branches: [main]
     paths: ["projects/**/project.json"]   # push = só renderiza para conferência, NUNCA sobe
   schedule:
-    - cron: "17 15 * * 1-6"               # 12h17 BRT (Seg-Sáb): Short 1 (9:16) — minuto fora de pico do GitHub Actions
-    - cron: "17 21 * * 1-6"               # 18h17 BRT (Seg-Sáb): Short 2 (9:16)
-    - cron: "17 13 * * 0"                 # 10h17 BRT (Domingo): Vídeo Longo (16:9)
+    - cron: "17 15 * * 1-6"               # 12h17 BRT (Seg-Sáb): Canal 1 Roblox Short 1 (9:16)
+    - cron: "17 21 * * 1-6"               # 18h17 BRT (Seg-Sáb): Canal 1 Roblox Short 2 (9:16)
+    - cron: "17 13 * * 0"                 # 10h17 BRT (Domingo): Canal 1 Roblox Vídeo Longo (16:9)
+    - cron: "37 15 * * 1-6"               # 12h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 1 (9:16)
+    - cron: "37 21 * * 1-6"               # 18h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 2 (9:16)
 
 concurrency:
   group: shorts-pipeline                   # nunca dois jobs ao mesmo tempo (evita upload duplicado)
@@ -71,6 +79,14 @@ jobs:
         run: |
           PROJECT_PATH=""
           DOW_BRT=$(TZ=America/Sao_Paulo date +%u)
+          TARGET_CHANNEL="${{ inputs.channel || 'roblox' }}"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "37 "*) TARGET_CHANNEL="curiosidades" ;;
+              *) TARGET_CHANNEL="roblox" ;;
+            esac
+          fi
+
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.project_path }}" ]; then
             PROJECT_PATH="${{ inputs.project_path }}"
             [ -d "$PROJECT_PATH" ] && PROJECT_PATH="${PROJECT_PATH%/}/project.json"
@@ -89,10 +105,24 @@ jobs:
           PY
           )
           else
-            # Fila mista: Domingo BRT (DOW=7) prioriza 16:9 com fallback para 9:16; Seg-Sáb seleciona 9:16 (ou sem aspect).
-            PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" python3 - <<'PY'
+            # Fila isolada por canal: Domingo BRT (DOW=7) prioriza 16:9 no canal alvo; Seg-Sáb seleciona 9:16.
+            PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" TARGET_CHANNEL="$TARGET_CHANNEL" python3 - <<'PY'
           import json, os, pathlib
 
+          VALID_CHANNELS = ("roblox", "curiosidades")
+
+          def resolve_channel(data, slug):
+              ch = str(data.get("channel") or "").strip().lower()
+              if ch in VALID_CHANNELS:
+                  return ch
+              low = slug.lower()
+              if low.startswith(("roblox-", "especial-", "longo-roblox")):
+                  return "roblox"
+              if low.startswith(("curiosidade-", "longo-")) or "-curiosidade" in low:
+                  return "curiosidades"
+              return "roblox"
+
+          target_channel = os.environ.get("TARGET_CHANNEL") or "roblox"
           is_sunday_schedule = os.environ.get("EVENT_NAME") == "schedule" and os.environ.get("DOW_BRT") == "7"
           longs, shorts = [], []
           for p in sorted(pathlib.Path("projects").glob("*/project.json")):
@@ -101,6 +131,8 @@ jobs:
               try:
                   data = json.loads(p.read_text(encoding="utf-8"))
                   if data.get("status") != "ready":
+                      continue
+                  if resolve_channel(data, p.parent.name) != target_channel:
                       continue
                   aspect = data.get("aspect") or "9:16"
                   if aspect == "16:9":
@@ -120,18 +152,32 @@ jobs:
           )
           fi
           if [ -z "$PROJECT_PATH" ]; then
-            echo "::notice::Nenhum projeto para processar."
+            echo "::notice::Nenhum projeto para processar (canal=${TARGET_CHANNEL})."
             echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           SLUG=$(basename "$(dirname "$PROJECT_PATH")")
-          ASPECT=$(PROJECT_PATH="$PROJECT_PATH" python3 - <<'PY'
+          META_OUT=$(PROJECT_PATH="$PROJECT_PATH" python3 - <<'PY'
           import json, os, pathlib
-          data = json.loads(pathlib.Path(os.environ["PROJECT_PATH"]).read_text(encoding="utf-8"))
+          p = pathlib.Path(os.environ["PROJECT_PATH"])
+          data = json.loads(p.read_text(encoding="utf-8"))
           aspect = data.get("aspect") or "9:16"
-          print(aspect if aspect in ("9:16", "16:9") else "9:16")
+          if aspect not in ("9:16", "16:9"):
+              aspect = "9:16"
+          ch = str(data.get("channel") or "").strip().lower()
+          if ch not in ("roblox", "curiosidades"):
+              slug = p.parent.name.lower()
+              if slug.startswith(("roblox-", "especial-", "longo-roblox")):
+                  ch = "roblox"
+              elif slug.startswith(("curiosidade-", "longo-")) or "-curiosidade" in slug:
+                  ch = "curiosidades"
+              else:
+                  ch = "roblox"
+          print(f"{aspect}|{ch}")
           PY
           )
+          ASPECT="${META_OUT%%|*}"
+          CHANNEL="${META_OUT##*|}"
           MAX_CLIPS=3
           [ "$ASPECT" = "16:9" ] && MAX_CLIPS=6
           {
@@ -141,6 +187,7 @@ jobs:
             echo "output_mp4=renders/${SLUG}.mp4"
             echo "slug=$SLUG"
             echo "aspect=$ASPECT"
+            echo "channel=$CHANNEL"
             echo "max_clips=$MAX_CLIPS"
           } >> "$GITHUB_OUTPUT"
           # Upload acontece no schedule (sempre) ou no dispatch com upload=true. Push nunca sobe.
@@ -149,7 +196,7 @@ jobs:
           else
             echo "do_upload=false" >> "$GITHUB_OUTPUT"
           fi
-          echo "Alvo: $PROJECT_PATH (aspect=$ASPECT, max_clips=$MAX_CLIPS)"
+          echo "Alvo: $PROJECT_PATH (channel=$CHANNEL, aspect=$ASPECT, max_clips=$MAX_CLIPS)"
 
       - name: Animar cenas (padrão no cron/dispatch, com fallback sem animação)
         id: animate
@@ -191,15 +238,23 @@ jobs:
         env:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          YOUTUBE_TOKEN_CURIOSIDADES: ${{ secrets.YOUTUBE_TOKEN_CURIOSIDADES }}
+          TARGET_CHANNEL: ${{ steps.target.outputs.channel }}
           PRIVACY: ${{ inputs.privacy || vars.SCHEDULE_PRIVACY || 'public' }}
           PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
-          if [ -z "$YOUTUBE_TOKEN" ]; then
-            echo "::error::Secret YOUTUBE_TOKEN não configurado."
+          if [ "$TARGET_CHANNEL" = "curiosidades" ]; then
+            if [ -z "$YOUTUBE_TOKEN_CURIOSIDADES" ]; then
+              echo "::error::Secret YOUTUBE_TOKEN_CURIOSIDADES não configurado para o canal Curiosidades."
+              exit 1
+            fi
+          elif [ -z "$YOUTUBE_TOKEN" ]; then
+            echo "::error::Secret YOUTUBE_TOKEN não configurado para o canal Roblox."
             exit 1
           fi
           # Credenciais só em variável de ambiente: nada é gravado em disco
           CMD=(python3 scripts/upload_youtube.py --non-interactive
+               --channel "$TARGET_CHANNEL"
                --video "${{ steps.target.outputs.output_mp4 }}"
                --project "${{ steps.target.outputs.project_path }}"
                --privacy "$PRIVACY")
@@ -213,13 +268,22 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_CURIOSIDADES: ${{ secrets.FB_PAGE_ID_CURIOSIDADES }}
+          FB_PAGE_ACCESS_TOKEN_CURIOSIDADES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_CURIOSIDADES }}
+          TARGET_CHANNEL: ${{ steps.target.outputs.channel }}
           PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
-          if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
+          if [ "$TARGET_CHANNEL" = "curiosidades" ]; then
+            if [ -z "$FB_PAGE_ID_CURIOSIDADES" ] || [ -z "$FB_PAGE_ACCESS_TOKEN_CURIOSIDADES" ]; then
+              echo "::notice::FB_PAGE_ID_CURIOSIDADES/FB_PAGE_ACCESS_TOKEN_CURIOSIDADES não configurados; pulando Facebook do canal Curiosidades."
+              exit 0
+            fi
+          elif [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
             echo "::notice::FB_PAGE_ID/FB_PAGE_ACCESS_TOKEN não configurados; pulando upload no Facebook."
             exit 0
           fi
           CMD=(python3 scripts/upload_facebook.py
+               --channel "$TARGET_CHANNEL"
                --video "${{ steps.target.outputs.output_mp4 }}"
                --project "${{ steps.target.outputs.project_path }}"
                --aspect "${{ steps.target.outputs.aspect }}")
