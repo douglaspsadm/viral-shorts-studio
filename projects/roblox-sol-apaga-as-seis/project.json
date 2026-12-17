@@ -1,0 +1,94 @@
+{
+  "title": "O Sol Apaga às Seis e Ele Quebrou Minha Lanterna",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky de Sobrevivência e Dilema Moral 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Regra ambiental com contagem de horário — sol apaga às 6h e vilão rouba a lanterna"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Às seis em ponto o sol apaga, e ele roubou minha lanterna.",
+      "caption": "ELE ROUBOU MINHA LANTERNA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic fiery golden-orange sunset sky over a colorful Roblox town plaza with a tall glowing clocktower behind, a smug tall blocky bully in a crimson-and-gold varsity jacket and dark sunglasses triumphantly snatching a small flashlight away from a determined blocky boy with spiky black hair and a cyan-and-lime striped hooded jacket while shocked blocky citizens watch nearby, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera toward the crimson-and-gold varsity bully snatching the flashlight from the cyan-hoodie blocky boy as the orange sunset deepens behind the town clocktower"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nessa cidade, quando o relógio bate seis, tudo vira breu total e quem fica sem luz congela igual estátua.",
+      "caption": "SEM LUZ CONGELA NA HORA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sudden deep midnight-blue blackout across a colorful Roblox town street where panicked blocky citizens huddle under glowing handheld flashlight cones while one unlucky blocky citizen caught outside the light stands frozen solid inside glowing translucent icy blue frost crystal like a statue, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O valentão da rua quebrou minha lanterna de pilha, riu da minha cara e saiu desfilando o holofote dourado dele.",
+      "caption": "QUEBROU E RIU DE MIM",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic twilight Roblox plaza pavement with a broken shattered plastic flashlight lying in the foreground while the arrogant blocky bully in a crimson-and-gold varsity jacket laughs over his shoulder marching proudly away shining an oversized gleaming golden spotlight beam, leaving the calm cyan-hoodie blocky boy behind in the dim dusk, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Smooth pull-back camera from the broken flashlight on the plaza pavement revealing the crimson-and-gold bully striding away with his oversized golden spotlight"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Só que em vez de comprar pilhas, eu passei a tarde inteira carregando meu casaco de tinta neon debaixo do sol.",
+      "caption": "TINTA NEON CARREGADA NO SOL",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright radiant afternoon sunlight on a colorful Roblox house rooftop terrace, the calm focused blocky boy with spiky black hair holding a paintbrush beside bright glowing cans of neon-cyan and lime luminescent paint while painting thick vivid luminous stripes onto his hooded jacket soaking up strong golden sunbeams, centered main subject, no text, no watermark, no numbers",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Quando deu seis horas, a pilha cara dele acabou no meio da praça, e eu virei o único farol vivo da cidade.",
+      "caption": "VIREI O ÚNICO FAROL VIVO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, epic high-contrast pitch-black night in the Roblox town square, the shocked crimson-and-gold varsity bully clutching his dead flickering golden spotlight with tiny sparks as icy blue frost creeps up his boots while nearby the calm spiky-haired blocky boy steps forward with his entire cyan-and-lime neon hooded jacket blazing brilliantly like a radiant living beacon lighting up the dark square, centered main subject, no text, no watermark, no numbers",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in camera as the bully's golden spotlight sputters dark with frost creeping up his boots while the cyan-hoodie blocky boy blazes brightly with neon light"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Agora ele implora pra andar do meu lado antes de congelar de vez. Você dividia a luz ou deixava ele congelado?",
+      "caption": "DIVIDIA A LUZ OU DEIXAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vivid dark-indigo night in the quiet Roblox plaza illuminated purely by a radiant cyan-and-lime halo glowing from the calm smiling spiky-haired blocky boy in his blazing neon hooded jacket standing in the foreground while just outside the bright circle of light the panicked half-frosted crimson-and-gold varsity bully reaches out desperately begging to step closer, centered main subject, no text, no watermark, no numbers",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Sol Apaga às Seis e Ele Quebrou Minha Lanterna 🔦❄️ #roblox #shorts",
+    "description": "Nessa cidade do Roblox o sol apaga às seis em ponto e quem fica sem luz congela igual estátua!\n\nDepois de ele quebrar sua lanterna e rir de você, você dividia a luz do casaco neon ou deixava ele congelado?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime",
+      "apagao roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
