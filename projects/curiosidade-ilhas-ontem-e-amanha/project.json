@@ -1,0 +1,97 @@
+{
+  "title": "As Duas Ilhas Reais Que Vivem em Dias Diferentes",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "papercraft",
+  "transition": "fade",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_papercraft_loop.mp3",
+  "transition_sfx": "assets/sfx/pop_virada.mp3",
+  "reference_notes": {
+    "format": "Curiosidade Real Geográfica em Estética Papercraft Pop-Up",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "papercraft",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Contradição geográfica verificável — Ilhas Diomede separadas por 4 km e 21 horas"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existem duas ilhas reais separadas por quatro quilômetros, mas em dias diferentes.",
+      "caption": "DUAS ILHAS EM DIAS DIFERENTES",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, dramatic split lighting with warm sunset amber twilight on the left and bright crisp golden sunrise on the right casting colored indigo and peach ambient shadows, miniature Arctic diorama of two snow-capped rocky folded cardstock islands facing each other across a narrow layered turquoise-and-indigo paper sea channel divided down the middle by a delicate red-and-gold dotted paper seam, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in over the narrow layered turquoise paper channel between the sunset-lit left snowy island and sunrise-lit right snowy island, dead-matte lighting preserved"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Elas são as Ilhas Diomede, no gelado Estreito de Bering, bem entre a Rússia e o Alasca.",
+      "caption": "ILHAS DIOMEDE NO BERING",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, crisp cool Arctic daylight with soft slate-blue ambient shadows, miniature pop-up geographical map diorama showing folded cream-and-ice-blue snow-covered cardstock coastlines of two continents curving close together across a layered cyan-and-navy paper strait with two tiny rugged snow-topped oval paper islands centered right inside the narrow sea gap, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "No meio desse canal estreito passa a Linha Internacional de Data, criando vinte e uma horas de diferença no relógio.",
+      "caption": "21 HORAS DE DIFERENÇA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, dramatic split night-and-day lighting with deep starry indigo shadows on the left and warm golden daylight shadows on the right, miniature papercraft ocean diorama centered on a crisp sculpted scarlet-and-cream folded paper ribbon divider rising along the narrow sea channel separating a tiny crescent paper moon over a twilight snow island on the left from a bright golden paper sun rising over a sunlit snow island on the right, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, slow macro pull-back from the scarlet-and-cream paper date line separating the moonlit twilight island and sunlit morning island"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Por isso, enquanto um lado ainda está no domingo à tarde, quem olha pela janela já vê a segunda-feira amanhecendo.",
+      "caption": "DOMINGO OLHANDO PRA SEGUNDA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, cozy warm golden-amber dusk lighting in the foreground and bright crisp pale-gold morning sunlight across the water with soft violet and teal ambient shadows, miniature cliffside Arctic village of tiny pastel ochre and teal folded cardstock wooden houses nestled on snowy paper terraces overlooking the narrow rippling paper sea toward the larger sunlit snow-capped island glowing across the strait, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "No inverno o mar entre elas congela e vira uma ponte de gelo, mas atravessar a pé é proibido por lei.",
+      "caption": "PONTE DE GELO PROIBIDA",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, crisp icy winter side lighting with cool cobalt-lavender ambient shadows, miniature winter papercraft diorama where the narrow strait between the two snowy rocky cardstock islands is completely frozen solid with interlocking layers of cut pale-blue and cream cardstock ice slabs forming a natural frozen bridge marked across the center by tiny red-and-white folded paper boundary marker posts, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Gentle handcrafted papercraft diorama animation, smooth macro push-in across the interlocking pale-blue folded cardstock ice bridge stretching between the two snowy islands"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Uma fica no futuro e a outra no passado. Se pudesse morar ali, escolheria a ilha de ontem ou de amanhã?",
+      "caption": "ONTEM OU AMANHÃ?",
+      "visual_prompt": "Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage details, atmospheric twin-sky lighting with warm glowing peach-violet sunset clouds on the left transitioning into bright golden-apricot sunrise paper clouds on the right with rich indigo ambient shadows, wide serene miniature papercraft panorama of both snow-dusted rocky paper islands resting peacefully side by side in the narrow glowing Arctic channel, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "As Duas Ilhas Reais Que Vivem em Dias Diferentes 🏝️⏰ #roblox #shorts",
+    "description": "No Estreito de Bering ficam as Ilhas Diomede: separadas por apenas 4 km entre Rússia e Alasca, mas com 21 horas de diferença no relógio!\n\nSe pudesse morar ali, você escolheria a ilha de ontem ou a ilha de amanhã?\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "tags": [
+      "curiosidades",
+      "ilhas diomede",
+      "estreito de bering",
+      "fuso horario",
+      "lugares reais",
+      "papercraft",
+      "shorts",
+      "roblox"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
