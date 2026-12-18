@@ -216,13 +216,15 @@ def _call_nvidia(
     model: str,
 ) -> bytes:
     url = f"https://ai.api.nvidia.com/v1/genai/{model}"
+    is_flux2 = "flux.2" in model.lower() or "klein" in model.lower()
     payload: dict[str, Any] = {
         "prompt": prompt,
         "width": width,
         "height": height,
-        "seed": 0,
-        "steps": 4 if ("schnell" in model.lower() or "klein" in model.lower()) else 20,
+        "steps": 4 if (is_flux2 or "schnell" in model.lower()) else 20,
     }
+    if not is_flux2:
+        payload["seed"] = 0
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Accept": "application/json",
