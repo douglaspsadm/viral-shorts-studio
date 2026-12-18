@@ -13,15 +13,18 @@
 - **Never say "Roblox" in spoken `narration`:** Use `"nesse servidor"`, `"nessa cidade"`, `"nesse mundo"`, or `"nesse jogo"`. Keep `#roblox` strictly on Channel 1 (`roblox`) metadata.
 - **Prefer dynamic word-by-word captions:** Use `"caption_style": "word_highlight"` (default in `render_short.py`) paired with channel presets (`roblox`, `cinematic`, `vox`) so viewers track spoken words without static blocks lagging behind cuts.
 - **High-conversion CTAs (no generic `"Comenta aí!"` or cold yes/no questions):** Avoid ending with robotic `"Comenta aí!"` or flat yes/no questions (`"Você moraria lá?"`) that trigger instant swipes. Close directly on a polarizing 50/50 moral dilemma (`"Você puxava ele pra balsa ou deixava lá?"`) or fast A-vs-B trade-off choice (`"Espanha ou França?"`) answerable in 1–3 words, and pair with a ready-to-pin first comment in `decisions.md`.
+- **Keep channel voice pitch distinct:** Use `"voice_pitch": "+6Hz"` for Channel 1 (`roblox`) and documentary `"voice_pitch": "-2Hz"` (or `"+0Hz"`) for Channel 2 (`curiosidades`). Never reuse Roblox's `"+6Hz"` pitch on dark cinematic curiosities.
 
-## 3. Asset Reuse & Compiled Videos
+## 3. Asset Reuse, Generation Workflow & Compiled Videos
+- **Generate images via `.github/workflows/generate-images.yml` (never local no-key fallback):** `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`, and `NVIDIA_API_KEY` live in GitHub Actions Secrets, not in local VMs. `scripts/generate_images.py` blocks silent anonymous AI Horde (`320×576`) fallback unless `--allow-anon-horde` is explicitly passed. Always push `project.json` as `"status": "draft"` and dispatch `gh workflow run generate-images.yml --ref <branch> -f project_path=projects/<slug>/project.json -f provider=auto -f mark_ready=false` sequentially (1 project at a time due to `concurrency: group: image-gen`). Use `-f force=true` (or delete defective files) because `generate_images.py` skips existing files >10 KB by default.
 - **Shared assets must resolve from `REPO_ROOT`:** Compiled 16:9 videos and multi-angle batches referencing `projects/<other>/assets/...` or `assets/library/...` are supported across `render_short.py`, `generate_images.py`, and `animate_scenes.py`.
 - **Check local library before generating new images:** Run `python3 scripts/asset_library.py search-local --query "<topic>"` first to reuse verified textures, backgrounds, and Archive.org media.
 
 ## 4. Visual QA Loop (Mandatory Before `status: "ready"`)
-1. Render locally (`render_short.py --strict`), which automatically outputs `<output>.contact_sheet.jpg`.
-2. Inspect every scene cell in `<output>.contact_sheet.jpg` for: cropped subjects, unwanted text/watermarks inside artwork, wrong visual aesthetic, or broken framing.
-3. If any scene fails, regenerate only that scene's image/prompt, re-render, and append a concise rule to this file if the failure mode could recur.
+1. Keep `"status": "draft"` until image generation and Visual QA pass (`mark_ready` defaults to `false` in `generate-images.yml`).
+2. Render locally (`render_short.py --strict`), which automatically rejects low-resolution images (`< 512×768` for `9:16`, `< 768×512` for `16:9`) on unpublished projects and outputs `<output>.contact_sheet.jpg`.
+3. Inspect every scene cell in `<output>.contact_sheet.jpg` for: cropped subjects, unwanted text/watermarks inside artwork, wrong visual aesthetic, or broken framing.
+4. If any scene fails, regenerate only that scene's image/prompt via `generate-images.yml` (`-f force=true` or delete that file), re-render, and append a concise rule to this file if the failure mode could recur.
 
 ## 5. Scheduling & Anti-Double-Posting
 - **Always schedule by default via `scripts/next_slot.py`:** Never post immediately when future slots exist, and never inspect only the current branch (unmerged PR branches hold future scheduled slots). `scripts/next_slot.py` scans both local `projects/` and `refs/remotes/origin/*` and `render-and-upload.yml` auto-schedules whenever `publish_now` is `false` (default).

@@ -12,6 +12,7 @@ import json
 import math
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
@@ -183,10 +184,66 @@ def resolve_bgm(project_dir: Path, rel: str | None) -> Path | None:
     return local
 
 
-def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | None = None) -> list[str]:
+def probe_image_dimensions(img_path: Path) -> tuple[int, int] | None:
+    """Retorna (width, height) via Pillow, header PNG/JPEG (zero-deps) ou ffprobe."""
+    try:
+        from PIL import Image  # type: ignore
+
+        with Image.open(img_path) as im:
+            return int(im.width), int(im.height)
+    except Exception:
+        pass
+
+    try:
+        raw = img_path.read_bytes()
+        if raw.startswith(b"\x89PNG\r\n\x1a\n") and len(raw) >= 24:
+            w, h = struct.unpack(">II", raw[16:24])
+            if w > 0 and h > 0:
+                return int(w), int(h)
+        if raw.startswith(b"\xff\xd8"):
+            idx = 2
+            size = len(raw)
+            while idx + 4 <= size:
+                if raw[idx] != 0xFF:
+                    idx += 1
+                    continue
+                while idx < size and raw[idx] == 0xFF:
+                    idx += 1
+                if idx >= size:
+                    break
+                marker = raw[idx]
+                idx += 1
+                if marker in (0xD8, 0xD9):
+                    continue
+                if idx + 2 > size:
+                    break
+                seg_len = struct.unpack(">H", raw[idx : idx + 2])[0]
+                if seg_len < 2 or idx + seg_len > size:
+                    break
+                if marker in (0xC0, 0xC1, 0xC2) and seg_len >= 7:
+                    h, w = struct.unpack(">HH", raw[idx + 3 : idx + 7])
+                    if w > 0 and h > 0:
+                        return int(w), int(h)
+                idx += seg_len
+    except Exception:
+        pass
+
+    if shutil.which("ffprobe"):
+        return probe_dimensions(img_path)
+    return None
+
+
+def check_assets(
+    data: dict[str, Any],
+    project_dir: Path,
+    warnings: list[str] | None = None,
+    enforce_min_resolution: bool = False,
+) -> list[str]:
     """Retorna só os problemas FATAIS. Clipe animado ausente com imagem válida vira aviso
     (o render usa Ken Burns na imagem) - é o caso normal no GitHub Actions, onde *.mp4 não é versionado."""
     missing: list[str] = []
+    aspect = str(data.get("aspect") or "9:16")
+    min_w, min_h = (768, 512) if aspect == "16:9" else (512, 768)
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         img = resolve_asset(project_dir, scene.get("image"))
         vid = resolve_asset(project_dir, scene.get("video"))
@@ -199,6 +256,15 @@ def check_assets(data: dict[str, Any], project_dir: Path, warnings: list[str] | 
             missing.append(f"Cena {idx}: nenhum asset encontrado -> {alvo}")
         elif vid is not None and not vid_ok and warnings is not None:
             warnings.append(f"Cena {idx}: clipe animado ausente ({vid.name}); usando a imagem com Ken Burns")
+        if enforce_min_resolution and img_ok and img is not None and not vid_ok:
+            dims = probe_image_dimensions(img)
+            if dims is not None:
+                w, h = dims
+                if w < min_w or h < min_h:
+                    missing.append(
+                        f"Cena {idx}: imagem em baixa resolução ({w}x{h}, mínimo {min_w}x{min_h}) -> {img.name}. "
+                        "Regenere via .github/workflows/generate-images.yml (-f force=true)."
+                    )
     bgm = resolve_bgm(project_dir, data.get("bgm"))
     if bgm is not None and not bgm.exists():
         missing.append(f"bgm não encontrado -> {bgm}")
@@ -673,7 +739,12 @@ def render_project(
             raise ValueError("Violação de regra editorial do canal:\n- " + "\n- ".join(editorial_issues))
         warnings.extend(editorial_issues)
 
-    missing = check_assets(data, project_dir, warnings)
+    missing = check_assets(
+        data,
+        project_dir,
+        warnings,
+        enforce_min_resolution=(strict and not is_legacy_published),
+    )
     for w in warnings:
         print(f"[aviso] {w}", file=sys.stderr)
     if missing:
@@ -864,7 +935,11 @@ def main() -> int:
             print(f"[aviso] {issue}", file=sys.stderr)
 
     if args.strict:
-        errors += check_assets(data, project_path.parent)
+        errors += check_assets(
+            data,
+            project_path.parent,
+            enforce_min_resolution=(not is_legacy_published),
+        )
     if errors:
         print("[erro] Falha na validação do projeto:", file=sys.stderr)
         for err in errors:
