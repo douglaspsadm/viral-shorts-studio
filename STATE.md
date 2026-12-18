@@ -1,7 +1,7 @@
 # STATE.md — Session State (`viral-shorts-studio`)
 
-- **Repo:** `douglaspsadm/viral-shorts-studio` · **Atualizado:** 2026-12-17
-- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos**, **Assets** (227 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (9 vídeos + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
+- **Repo:** `douglaspsadm/viral-shorts-studio` · **Atualizado:** 2026-12-18
+- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos**, **Assets** (243 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (9 vídeos + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
 
 ## Arquitetura de 2 Canais Independentes
 - **Canal 1 (`channel: "roblox"`):** exclusivamente `roblox-*` (`9:16`) e `especial-*` / `longo-roblox-*` (`16:9`). Estética **3D Blocky Roblox**, `caption_preset: "roblox"`, `category_id: "20"`, `YOUTUBE_TOKEN` (+ `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`). Crons: Seg–Sáb `12h17`/`18h17 BRT`, Dom `10h17 BRT`.
@@ -20,10 +20,11 @@
 
 ## Fila & Publicação
 - **Fila pendente (`status: "ready"`, sem `upload.json`):** 0 Shorts (`9:16`), 0 Longos (`16:9`).
-- **Últimos produzidos/agendados:** `curiosidade-casa-em-dois-paises` (19/12 12h17 BRT), `roblox-tudo-que-rouba-cresce` (18/12 18h17 BRT), `curiosidade-ilhas-ontem-e-amanha` (18/12 12h17 BRT), `roblox-sol-apaga-as-seis` (17/12 18h17 BRT), `curiosidade-ilha-troca-pais` (17/12 12h17 BRT), `roblox-agua-sobe-todo-minuto` (16/12 18h17 BRT), `curiosidade-cidade-subterranea-coober-pedy` (16/12 12h17 BRT).
+- **Últimos produzidos/agendados:** `curiosidade-sala-mais-silenciosa` (18/12 18h37 BRT, Cinematográfico Sombrio), `roblox-toda-promessa-vira-corrente` (18/12 12h17 BRT), `curiosidade-casa-em-dois-paises` (19/12 12h17 BRT), `roblox-tudo-que-rouba-cresce` (18/12 18h17 BRT), `curiosidade-ilhas-ontem-e-amanha` (18/12 12h17 BRT), `roblox-sol-apaga-as-seis` (17/12 18h17 BRT), `curiosidade-ilha-troca-pais` (17/12 12h17 BRT).
 - **Testes:** `node --test tests/validate.test.mjs` (24 testes) + `npm run lint` + `npm run build` + `node scripts/governance/check-all.mjs`.
 
 ## Marcos Recentes
+- **2026-12-18 (Teste Ao Vivo dos 2 Canais & Piloto Cinematográfico):** validados de ponta a ponta os novos secrets `YOUTUBE_TOKEN` e `YOUTUBE_TOKEN_CURIOSIDADES` em runs sequenciais do `render-and-upload.yml` após QA visual em `.contact_sheet.jpg`: Canal 1 `roblox-toda-promessa-vira-corrente` (`47.9s`, YT `V6wEDOD08-I` + FB `3285965928275361`, `2026-12-18T15:17:00Z` / `12h17 BRT`, run `50289279987`) e Canal 2 `curiosidade-sala-mais-silenciosa` (`50.1s`, 10 cenas Cinematográfico Sombrio, YT `g2IQk8uniy8`, `2026-12-18T21:37:00Z` / `18h37 BRT`, FB pulado sem cruzar página, run `50289924687`); biblioteca reindexada (243 itens).
 - **2026-12-17 (Separação em 2 Canais, Cinematográfico & Agendamento Automático Integrado — PRs #8, #9, #10):** isolados Canal 1 (`roblox`) e Canal 2 (`curiosidades`) em uploaders, workflow (`17` vs `37` crons + `YOUTUBE_TOKEN_CURIOSIDADES`), `render_short.py`, `generate_images.py`, `asset_library.py`, `server*.ts`, `src/*`, `AGENTS.md`, `references/` e `docs/GUIA-PASSO-A-PASSO.md`; padrão de Curiosidades migrado para **Cinematográfico Fotorrealista / Sombrio** (`10–12 cenas` de `3.5–4.5 s`); `scripts/next_slot.py` integrado com `--channel roblox|curiosidades` e `publish_now=false` padrão.
 - **2026-12-17 (Agendamento Automático & Shorts Diários — PRs #8 e #9):** agendados `roblox-sol-apaga-as-seis` (YT `241nZS8HheU`), `curiosidade-ilhas-ontem-e-amanha` (YT `MPMaSeP5e0I`), `roblox-tudo-que-rouba-cresce` (YT `5iadsEmPLX0`), `curiosidade-casa-em-dois-paises` (YT `963s-6k621I`); biblioteca reindexada (227 itens).
 - **2026-12-16 (Shorts Diários & Upgrade de CTA):** adicionada regra de CTA 50/50 em `.agents/rules/learned-fixes.md`; produzidos, revisados em QA visual e agendados `roblox-agua-sobe-todo-minuto` (16/12 18h17 BRT, YT `NxtIWl1umE8`, FB `1518304223573747`) e `curiosidade-ilha-troca-pais` (17/12 12h17 BRT, YT `PYL2Z7vC0vc`, FB `1039676051805391`).
