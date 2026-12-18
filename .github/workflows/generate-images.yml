@@ -20,9 +20,14 @@ on:
           - aihorde
           - hf
       mark_ready:
-        description: "Marcar status='ready' após gerar todas as imagens e validar --strict?"
+        description: "Marcar status='ready' após gerar imagens? (padrão false: faça QA visual em .contact_sheet.jpg antes)"
         required: true
-        default: true
+        default: false
+        type: boolean
+      force:
+        description: "Sobrescrever imagens já existentes no projeto? (--force)"
+        required: false
+        default: false
         type: boolean
 
 concurrency:
@@ -64,9 +69,14 @@ jobs:
             exit 0
           fi
           [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
+          FORCE_FLAG=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
           python3 scripts/generate_images.py \
             --project "$PROJ" \
-            --provider "${{ inputs.provider }}"
+            --provider "${{ inputs.provider }}" \
+            $FORCE_FLAG
 
       - name: Validar --strict e marcar status=ready
         if: ${{ inputs.project_path != '' }}

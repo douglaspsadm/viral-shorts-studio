@@ -432,6 +432,22 @@ def resolve_provider_chain(provider_arg: str, creds: dict[str, str]) -> list[str
     return chosen
 
 
+def has_authenticated_provider(providers: list[str], creds: dict[str, str]) -> bool:
+    """Retorna True se algum provedor da cadeia possui credenciais reais configuradas."""
+    for provider in providers:
+        if provider == "cloudflare" and creds.get("cf_account_id") and creds.get("cf_api_token"):
+            return True
+        if provider == "nvidia" and creds.get("nvidia_api_key"):
+            return True
+        if provider == "aihorde":
+            horde_key = (creds.get("ai_horde_api_key") or "").strip()
+            if horde_key and horde_key != DEFAULT_AI_HORDE_KEY:
+                return True
+        if provider == "hf" and creds.get("hf_token"):
+            return True
+    return False
+
+
 def generate_missing_images(
     project_path: Path,
     providers: list[str],
@@ -440,6 +456,8 @@ def generate_missing_images(
     nvidia_model: str,
     spaces: list[str],
     dry_run: bool = False,
+    force: bool = False,
+    allow_anon_horde: bool = False,
 ) -> int:
     data: dict[str, Any] = json.loads(project_path.read_text(encoding="utf-8"))
     project_dir = project_path.parent
@@ -456,7 +474,10 @@ def generate_missing_images(
         norm = str(rel).replace("\\", "/")
         target = (project_dir / norm).resolve()
         shared = (REPO_ROOT / norm).resolve()
-        if (target.exists() and target.stat().st_size > 10_000) or (shared.exists() and shared.stat().st_size > 10_000):
+        if not force and (
+            (target.exists() and target.stat().st_size > 10_000)
+            or (shared.exists() and shared.stat().st_size > 10_000)
+        ):
             continue
         prompt = str(scene.get("visual_prompt") or "").strip()
         if not prompt:
@@ -464,8 +485,10 @@ def generate_missing_images(
             return 1
         missing_jobs.append((idx, target, prompt))
 
+    anon_horde_only = not has_authenticated_provider(providers, creds)
+
     if dry_run:
-        print(json.dumps({
+        payload: dict[str, Any] = {
             "ok": True,
             "dry_run": True,
             "aspect": aspect,
@@ -475,12 +498,36 @@ def generate_missing_images(
             "nvidia_model": nvidia_model,
             "missing_count": len(missing_jobs),
             "missing_scenes": [j[0] for j in missing_jobs],
-        }, ensure_ascii=False, indent=2))
+            "force": force,
+            "uses_anon_horde_only": anon_horde_only,
+        }
+        if anon_horde_only:
+            payload["warning"] = "Sem chaves Cloudflare/NVIDIA no ambiente; use .github/workflows/generate-images.yml"
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0
 
     if not missing_jobs:
         print("[ok] Todas as imagens do projeto já existem; nada a gerar.")
         return 0
+
+    if anon_horde_only and not allow_anon_horde:
+        rel_proj = (
+            project_path.relative_to(REPO_ROOT).as_posix()
+            if project_path.is_relative_to(REPO_ROOT)
+            else f"projects/{project_slug}/project.json"
+        )
+        print(
+            "[erro] Nenhuma chave autenticada encontrada neste ambiente "
+            "(CLOUDFLARE_ACCOUNT_ID/CLOUDFLARE_API_TOKEN ou NVIDIA_API_KEY).\n"
+            "Esses secrets ficam no GitHub Actions. Fallback silencioso para AI Horde anônimo "
+            "(lento e 320x576) foi bloqueado.\n"
+            "Use o workflow oficial:\n"
+            f"  gh workflow run generate-images.yml --ref <branch> -f project_path={rel_proj} "
+            "-f provider=auto -f mark_ready=false\n"
+            "(Em emergência explícita, passe --allow-anon-horde.)",
+            file=sys.stderr,
+        )
+        return 1
 
     generated_count = 0
     for idx, target, prompt in missing_jobs:
@@ -618,6 +665,12 @@ def main() -> int:
     )
     parser.add_argument("--token-file", default="credentials/hf_token.txt", help="Fallback local para HF_TOKEN")
     parser.add_argument("--dry-run", action="store_true", help="Lista cenas sem imagem e provedores ativos sem chamar APIs")
+    parser.add_argument("--force", action="store_true", help="Regenera imagens mesmo que os arquivos já existam no disco")
+    parser.add_argument(
+        "--allow-anon-horde",
+        action="store_true",
+        help="Permite fallback explícito ao AI Horde anônimo (320x576) sem chaves Cloudflare/NVIDIA",
+    )
     args = parser.parse_args()
 
     creds = {
@@ -655,6 +708,8 @@ def main() -> int:
         nvidia_model=args.nvidia_model,
         spaces=spaces,
         dry_run=args.dry_run,
+        force=args.force,
+        allow_anon_horde=args.allow_anon_horde,
     )
 
 
