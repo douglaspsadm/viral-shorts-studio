@@ -45,8 +45,9 @@ on:
     - cron: "17 15 * * 1-6"               # 12h17 BRT (Seg-Sáb): Canal 1 Roblox Short 1 (9:16)
     - cron: "17 21 * * 1-6"               # 18h17 BRT (Seg-Sáb): Canal 1 Roblox Short 2 (9:16)
     - cron: "17 13 * * 0"                 # 10h17 BRT (Domingo): Canal 1 Roblox Vídeo Longo (16:9)
-    - cron: "37 15 * * 1-6"               # 12h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 1 (9:16)
-    - cron: "37 21 * * 1-6"               # 18h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 2 (9:16)
+    - cron: "37 15 * * 1-6"               # 12h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 1 (9:16, novos ou 1 legado/dia)
+    - cron: "37 21 * * 1-6"               # 18h37 BRT (Seg-Sáb): Canal 2 Curiosidades Short 2 (9:16, somente novos)
+    - cron: "37 13 * * 0"                 # 10h37 BRT (Domingo): Canal 2 Curiosidades Vídeo Longo (16:9)
 
 concurrency:
   group: shorts-pipeline                   # nunca dois jobs ao mesmo tempo (evita upload duplicado)
@@ -110,11 +111,17 @@ jobs:
           PY
           )
           else
-            # Fila isolada por canal: Domingo BRT (DOW=7) prioriza 16:9 no canal alvo; Seg-Sáb seleciona 9:16.
-            PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" TARGET_CHANNEL="$TARGET_CHANNEL" python3 - <<'PY'
+            # Fila isolada por canal:
+            # - Domingo BRT (DOW=7) prioriza 16:9 no canal alvo; Seg-Sáb seleciona 9:16.
+            # - No Canal 2 (curiosidades), projetos novos (sem upload.json) têm prioridade.
+            #   Projetos legados de curiosidades (upload.json só do canal roblox) migram no máximo 1 por dia
+            #   (apenas no 1º slot diário 12h37 BRT ou domingo 10h37 BRT, e só se o dia BRT estiver livre).
+            PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" SCHEDULE_CRON="${{ github.event.schedule }}" TARGET_CHANNEL="$TARGET_CHANNEL" python3 - <<'PY'
           import json, os, pathlib
+          from datetime import datetime, timedelta, timezone
 
           VALID_CHANNELS = ("roblox", "curiosidades")
+          BRT = timezone(timedelta(hours=-3))
 
           def resolve_channel(data, slug):
               ch = str(data.get("channel") or "").strip().lower()
@@ -127,12 +134,39 @@ jobs:
                   return "curiosidades"
               return "roblox"
 
+          def parse_iso(raw):
+              if not raw or not isinstance(raw, str):
+                  return None
+              try:
+                  dt = datetime.fromisoformat(raw.strip().replace("Z", "+00:00"))
+                  return dt.astimezone(timezone.utc) if dt.tzinfo else None
+              except Exception:
+                  return None
+
           target_channel = os.environ.get("TARGET_CHANNEL") or "roblox"
-          is_sunday_schedule = os.environ.get("EVENT_NAME") == "schedule" and os.environ.get("DOW_BRT") == "7"
-          longs, shorts = [], []
+          event_name = os.environ.get("EVENT_NAME") or ""
+          sched_cron = os.environ.get("SCHEDULE_CRON") or ""
+          is_sunday_schedule = event_name == "schedule" and os.environ.get("DOW_BRT") == "7"
+          today_brt = datetime.now(timezone.utc).astimezone(BRT).date()
+
+          # Verifica se já há vídeo publicado/agendado hoje (BRT) no canal alvo
+          channel_has_today = False
+          for up in pathlib.Path("projects").glob("*/upload.json"):
+              try:
+                  rec = json.loads(up.read_text(encoding="utf-8"))
+                  rec_ch = str(rec.get("channel") or "roblox").strip().lower()
+                  if rec_ch != target_channel:
+                      continue
+                  dt = parse_iso(rec.get("publish_at")) or parse_iso(rec.get("uploaded_at"))
+                  if dt and dt.astimezone(BRT).date() == today_brt:
+                      channel_has_today = True
+                      break
+              except Exception:
+                  pass
+
+          new_longs, new_shorts = [], []
+          legacy_longs, legacy_shorts = [], []
           for p in sorted(pathlib.Path("projects").glob("*/project.json")):
-              if (p.parent / "upload.json").exists():
-                  continue
               try:
                   data = json.loads(p.read_text(encoding="utf-8"))
                   if data.get("status") != "ready":
@@ -140,17 +174,36 @@ jobs:
                   if resolve_channel(data, p.parent.name) != target_channel:
                       continue
                   aspect = data.get("aspect") or "9:16"
-                  if aspect == "16:9":
-                      longs.append(p.as_posix())
+                  up_path = p.parent / "upload.json"
+                  if not up_path.exists():
+                      (new_longs if aspect == "16:9" else new_shorts).append(p.as_posix())
                   else:
-                      shorts.append(p.as_posix())
+                      rec = json.loads(up_path.read_text(encoding="utf-8"))
+                      rec_ch = str(rec.get("channel") or "roblox").strip().lower()
+                      if rec_ch != target_channel:
+                          (legacy_longs if aspect == "16:9" else legacy_shorts).append(p.as_posix())
               except Exception:
                   pass
 
+          # No cron de curiosidades, migração de legados roda no máx. 1/dia (apenas no slot das 12h37 ou domingo 10h37 e sem outro vídeo no mesmo dia BRT)
+          allow_legacy = True
+          if event_name == "schedule" and target_channel == "curiosidades":
+              is_first_daily_slot = sched_cron in ("37 15 * * 1-6", "37 13 * * 0")
+              allow_legacy = is_first_daily_slot and (not channel_has_today)
+
+          chosen = ""
           if is_sunday_schedule:
-              chosen = longs[0] if longs else (shorts[0] if shorts else "")
+              if new_longs:
+                  chosen = new_longs[0]
+              elif allow_legacy and legacy_longs:
+                  chosen = legacy_longs[0]
+              elif new_shorts:
+                  chosen = new_shorts[0]
           else:
-              chosen = shorts[0] if shorts else ""
+              if new_shorts:
+                  chosen = new_shorts[0]
+              elif allow_legacy and legacy_shorts:
+                  chosen = legacy_shorts[0]
           if chosen:
               print(chosen)
           PY
@@ -178,11 +231,20 @@ jobs:
                   ch = "curiosidades"
               else:
                   ch = "roblox"
-          print(f"{aspect}|{ch}")
+          is_legacy_mig = "false"
+          up_path = p.parent / "upload.json"
+          if up_path.exists():
+              try:
+                  rec = json.loads(up_path.read_text(encoding="utf-8"))
+                  rec_ch = str(rec.get("channel") or "roblox").strip().lower()
+                  if rec_ch != ch:
+                      is_legacy_mig = "true"
+              except Exception:
+                  pass
+          print(f"{aspect}|{ch}|{is_legacy_mig}")
           PY
           )
-          ASPECT="${META_OUT%%|*}"
-          CHANNEL="${META_OUT##*|}"
+          IFS='|' read -r ASPECT CHANNEL IS_LEGACY_MIG <<< "$META_OUT"
           MAX_CLIPS=3
           [ "$ASPECT" = "16:9" ] && MAX_CLIPS=6
           {
@@ -193,6 +255,7 @@ jobs:
             echo "slug=$SLUG"
             echo "aspect=$ASPECT"
             echo "channel=$CHANNEL"
+            echo "is_legacy_migration=$IS_LEGACY_MIG"
             echo "max_clips=$MAX_CLIPS"
           } >> "$GITHUB_OUTPUT"
           # Upload acontece no schedule (sempre) ou no dispatch com upload=true. Push nunca sobe.
@@ -204,20 +267,24 @@ jobs:
           RESOLVED_PUBLISH_AT=""
           if [ "$DO_UPLOAD" = "true" ] && [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             git fetch --no-tags --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' 2>/dev/null || true
+            MAX_PER_DAY_ARGS=()
+            if [ "$IS_LEGACY_MIG" = "true" ]; then
+              MAX_PER_DAY_ARGS=(--max-per-day 1)
+            fi
             if [ "${{ inputs.publish_now }}" = "true" ]; then
               echo "::notice::publish_now=true: publicação imediata solicitada explicitamente."
             elif [ -n "${{ inputs.publish_at }}" ]; then
-              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT" --channel "$CHANNEL" --validate-slot "${{ inputs.publish_at }}")
+              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT" --channel "$CHANNEL" "${MAX_PER_DAY_ARGS[@]}" --validate-slot "${{ inputs.publish_at }}")
               if [ "$RESOLVED_PUBLISH_AT" != "${{ inputs.publish_at }}" ]; then
                 echo "::warning::Slot ${{ inputs.publish_at }} indisponível/ocupado; reagendado automaticamente para $RESOLVED_PUBLISH_AT."
               fi
             else
-              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT" --channel "$CHANNEL")
-              echo "::notice::Agendamento automático selecionado ($CHANNEL): $RESOLVED_PUBLISH_AT"
+              RESOLVED_PUBLISH_AT=$(python3 scripts/next_slot.py --aspect "$ASPECT" --channel "$CHANNEL" "${MAX_PER_DAY_ARGS[@]}")
+              echo "::notice::Agendamento automático selecionado ($CHANNEL, legacy=$IS_LEGACY_MIG): $RESOLVED_PUBLISH_AT"
             fi
           fi
           echo "publish_at=$RESOLVED_PUBLISH_AT" >> "$GITHUB_OUTPUT"
-          echo "Alvo: $PROJECT_PATH (channel=$CHANNEL, aspect=$ASPECT, max_clips=$MAX_CLIPS, publish_at=$RESOLVED_PUBLISH_AT)"
+          echo "Alvo: $PROJECT_PATH (channel=$CHANNEL, aspect=$ASPECT, legacy_migration=$IS_LEGACY_MIG, max_clips=$MAX_CLIPS, publish_at=$RESOLVED_PUBLISH_AT)"
 
       - name: Animar cenas (padrão no cron/dispatch, com fallback sem animação)
         id: animate
@@ -295,8 +362,12 @@ jobs:
           PUBLISH_AT: ${{ steps.target.outputs.publish_at }}
         run: |
           if [ "$TARGET_CHANNEL" = "curiosidades" ]; then
-            if [ -z "$FB_PAGE_ID_CURIOSIDADES" ] || [ -z "$FB_PAGE_ACCESS_TOKEN_CURIOSIDADES" ]; then
-              echo "::notice::FB_PAGE_ID_CURIOSIDADES/FB_PAGE_ACCESS_TOKEN_CURIOSIDADES não configurados; pulando Facebook do canal Curiosidades."
+            if [ -n "$FB_PAGE_ID_CURIOSIDADES" ] && [ -n "$FB_PAGE_ACCESS_TOKEN_CURIOSIDADES" ]; then
+              echo "::notice::Publicando no Facebook dedicado do canal Curiosidades."
+            elif [ -n "$FB_PAGE_ID" ] && [ -n "$FB_PAGE_ACCESS_TOKEN" ]; then
+              echo "::notice::FB_PAGE_ID_CURIOSIDADES não configurado; usando Página principal do Facebook (FB_PAGE_ID) para o canal Curiosidades."
+            else
+              echo "::notice::Nenhum segredo de Página do Facebook configurado; pulando upload no Facebook."
               exit 0
             fi
           elif [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then

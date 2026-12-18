@@ -59,6 +59,23 @@ def channel_fb_env(channel: str) -> tuple[str, str]:
     return "FB_PAGE_ID", "FB_PAGE_ACCESS_TOKEN"
 
 
+def resolve_fb_credentials(channel: str) -> tuple[str, str, str, str, bool]:
+    """Resolve credenciais do Facebook para o canal.
+    Para 'curiosidades', usa FB_PAGE_*_CURIOSIDADES se configurado; caso contrário,
+    faz fallback automático para a Página principal (FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN)."""
+    primary_id_env, primary_token_env = channel_fb_env(channel)
+    page_id = os.environ.get(primary_id_env, "").strip()
+    token = os.environ.get(primary_token_env, "").strip()
+    if page_id and token:
+        return page_id, token, primary_id_env, primary_token_env, False
+    if channel == "curiosidades":
+        shared_id = os.environ.get("FB_PAGE_ID", "").strip()
+        shared_token = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
+        if shared_id and shared_token:
+            return shared_id, shared_token, "FB_PAGE_ID", "FB_PAGE_ACCESS_TOKEN", True
+    return "", "", primary_id_env, primary_token_env, False
+
+
 def _http_json(url: str, data: bytes | None = None, headers: dict[str, str] | None = None) -> dict[str, Any]:
     req = urllib.request.Request(url, data=data, headers=headers or {}, method="POST")
     try:
@@ -271,6 +288,7 @@ def main() -> int:
         project_data = json.loads(project_path.read_text(encoding="utf-8"))
         channel = resolve_channel(project_data, project_path.parent, args.channel)
         page_id_env, token_env = channel_fb_env(channel)
+        page_id, token, resolved_page_id_env, resolved_token_env, uses_shared_page = resolve_fb_credentials(channel)
         aspect = args.aspect or project_data.get("aspect") or "9:16"
         if aspect not in ("9:16", "16:9"):
             aspect = "9:16"
@@ -286,6 +304,10 @@ def main() -> int:
                 "channel": channel,
                 "page_id_env": page_id_env,
                 "token_env": token_env,
+                "resolved_page_id_env": resolved_page_id_env,
+                "resolved_token_env": resolved_token_env,
+                "uses_shared_page": uses_shared_page,
+                "fallback_page_id_env": "FB_PAGE_ID" if channel == "curiosidades" else None,
                 "aspect": aspect,
                 "kind": kind,
                 "meta": meta,
@@ -299,11 +321,10 @@ def main() -> int:
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             return 0
 
-        page_id = os.environ.get(page_id_env, "").strip()
-        token = os.environ.get(token_env, "").strip()
         if not page_id or not token:
+            fallback_hint = " (ou FB_PAGE_ID e FB_PAGE_ACCESS_TOKEN como página compartilhada)" if channel == "curiosidades" else ""
             raise RuntimeError(
-                f"Variáveis {page_id_env} e {token_env} são obrigatórias para publicar no Facebook (canal '{channel}')."
+                f"Variáveis {page_id_env} e {token_env}{fallback_hint} são obrigatórias para publicar no Facebook (canal '{channel}')."
             )
 
         if not args.video:

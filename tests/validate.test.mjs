@@ -405,7 +405,7 @@ with tempfile.TemporaryDirectory() as tmp:
   assert.equal(res.archive_url, 'https://archive.org/details/vintage-map-1900');
 });
 
-test('processo de referência (references/) possui 3 trilhas x 3 vídeos com specs e thumbnails locais', () => {
+test('processo de referência (references/) possui 4 trilhas x 3 vídeos com specs e thumbnails locais', () => {
   const readmePath = path.join(ROOT, 'references', 'README.md');
   const catalogPath = path.join(ROOT, 'references', 'catalog.json');
   assert.ok(fs.existsSync(readmePath), 'Falta references/README.md');
@@ -415,7 +415,7 @@ test('processo de referência (references/) possui 3 trilhas x 3 vídeos com spe
   assert.ok(Array.isArray(catalog.tracks), 'catalog.tracks deve ser um array');
   assert.deepEqual(
     catalog.tracks.map((t) => t.id),
-    ['roblox-shorts', 'roblox-longos', 'curiosidades-shorts'],
+    ['roblox-shorts', 'roblox-longos', 'curiosidades-shorts', 'curiosidades-longos'],
   );
 
   const seenChannels = new Set();
@@ -431,17 +431,21 @@ test('processo de referência (references/) possui 3 trilhas x 3 vídeos com spe
   }
 });
 
-test('pacote gratuito de áudio compartilhado (SFX e BGM) e catálogo da biblioteca estão íntegros', () => {
+test('pacote gratuito de áudio compartilhado (6 SFX e 5 BGM) e catálogo da biblioteca estão íntegros', () => {
   const expectedSfx = [
     'assets/sfx/whoosh_suave.mp3',
     'assets/sfx/impacto_seco.mp3',
     'assets/sfx/pop_virada.mp3',
     'assets/sfx/riser_tensao.mp3',
+    'assets/sfx/swoosh_cinematico.mp3',
+    'assets/sfx/sub_drop_revelacao.mp3',
   ];
   const expectedBgm = [
     'assets/bgm/roblox_tensao_loop.mp3',
     'assets/bgm/curiosidade_papercraft_loop.mp3',
     'assets/bgm/especial_longo_ambiente.mp3',
+    'assets/bgm/curiosidade_cinematic_loop.mp3',
+    'assets/bgm/curiosidade_longo_doc_loop.mp3',
   ];
 
   for (const rel of expectedSfx) {
@@ -460,8 +464,8 @@ test('pacote gratuito de áudio compartilhado (SFX e BGM) e catálogo da bibliot
   const catalog = JSON.parse(readText(catalogPath));
   const bgmIndexed = catalog.items.filter((i) => i.style === 'bgm');
   const sfxIndexed = catalog.items.filter((i) => i.style === 'sfx');
-  assert.ok(bgmIndexed.length >= 3, 'Catalogo deve indexar ao menos 3 trilhas BGM como style=bgm');
-  assert.ok(sfxIndexed.length >= 4, 'Catalogo deve indexar ao menos 4 efeitos SFX como style=sfx');
+  assert.ok(bgmIndexed.length >= 5, 'Catalogo deve indexar ao menos 5 trilhas BGM como style=bgm');
+  assert.ok(sfxIndexed.length >= 6, 'Catalogo deve indexar ao menos 6 efeitos SFX como style=sfx');
 });
 
 test('configuração de economia de tokens (Antigravity) e exceções de áudio no .gitignore estão presentes', () => {
@@ -677,3 +681,60 @@ print(json.dumps({
   assert.match(renderWf, /publish_now:/, 'render-and-upload.yml deve expor flag publish_now (default false)');
   assert.match(renderWf, /scripts\/next_slot\.py[^\n]*--channel "\$CHANNEL"/, 'render-and-upload.yml deve passar --channel "$CHANNEL" ao scripts/next_slot.py');
 });
+
+test('Canal 2 suporta fallback para Página principal do Facebook, migração de legados em 1/dia e cron de domingo 10h37', () => {
+  const pyCheck = `
+import json, os, sys
+from datetime import datetime, timezone
+sys.path.insert(0, ${JSON.stringify(path.join(ROOT, 'scripts'))})
+import next_slot as ns
+import upload_facebook as uf
+
+# 1) Fallback do Facebook no Canal 2 para FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN
+os.environ.pop("FB_PAGE_ID_CURIOSIDADES", None)
+os.environ.pop("FB_PAGE_ACCESS_TOKEN_CURIOSIDADES", None)
+os.environ["FB_PAGE_ID"] = "123456789"
+os.environ["FB_PAGE_ACCESS_TOKEN"] = "tok_shared"
+pid, tok, p_env, t_env, shared = uf.resolve_fb_credentials("curiosidades")
+
+# 2) next_slot --max-per-day 1 espaça estritamente 1 slot por dia BRT (pula 2º slot do mesmo dia)
+now = datetime(2026, 12, 18, 12, 0, tzinfo=timezone.utc)  # Sex 09h00 BRT
+uploads = [
+    {"slug": "curiosidade-hoje", "channel": "curiosidades", "publish_at": "2026-12-18T21:37:00Z"},
+    {"slug": "curiosidade-antigo-roblox", "channel": "roblox", "publish_at": "2026-12-19T15:17:00Z"},
+]
+one_per_day = ns.find_next_slots("9:16", now, uploads, count=3, channel="curiosidades", max_per_day=1)
+same_day_res, same_day_reason = ns.resolve_slot(
+    "9:16", now, uploads, requested="2026-12-18T15:37:00Z", channel="curiosidades", max_per_day=1
+)
+
+print(json.dumps({
+    "fb_pid": pid,
+    "fb_p_env": p_env,
+    "fb_t_env": t_env,
+    "fb_shared": shared,
+    "one_per_day": one_per_day,
+    "same_day_res": same_day_res,
+    "same_day_reason": bool(same_day_reason),
+}, ensure_ascii=False))
+`;
+  const res = JSON.parse(run(['-c', pyCheck]));
+  assert.equal(res.fb_pid, '123456789');
+  assert.equal(res.fb_p_env, 'FB_PAGE_ID');
+  assert.equal(res.fb_t_env, 'FB_PAGE_ACCESS_TOKEN');
+  assert.equal(res.fb_shared, true);
+  // 18/12 já tem curiosidade-hoje às 21:37Z -> pula 18/12 inteiro; 19/12 é livre (antigo era canal roblox); pula Dom 20/12; pega 21/12 e 22/12 (1/dia)
+  assert.deepEqual(res.one_per_day, [
+    '2026-12-19T15:37:00Z',
+    '2026-12-21T15:37:00Z',
+    '2026-12-22T15:37:00Z',
+  ]);
+  assert.equal(res.same_day_res, '2026-12-19T15:37:00Z');
+  assert.equal(res.same_day_reason, true);
+
+  const renderWf = readText(path.join(ROOT, '.github', 'workflows', 'render-and-upload.yml'));
+  assert.match(renderWf, /cron:\s*"37 13 \* \* 0"/, 'render-and-upload.yml deve ter cron de domingo 10h37 BRT para Canal 2');
+  assert.match(renderWf, /--max-per-day 1/, 'render-and-upload.yml deve aplicar --max-per-day 1 em migrações de legados');
+  assert.match(renderWf, /usando Página principal do Facebook/i, 'render-and-upload.yml deve fazer fallback para a Página principal do Facebook no Canal 2');
+});
+

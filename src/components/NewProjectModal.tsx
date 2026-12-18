@@ -8,8 +8,10 @@ interface NewProjectModalProps {
   onCreated: (project: ProjectDetail) => void;
 }
 
+type ModalPreset = 'roblox' | 'roblox_longo' | 'curiosidade' | 'curiosidade_longo';
+
 export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalProps) {
-  const [category, setCategory] = useState<'roblox' | 'curiosidade' | 'longo'>('roblox');
+  const [preset, setPreset] = useState<ModalPreset>('roblox');
   const [slugTail, setSlugTail] = useState('');
   const [title, setTitle] = useState('');
   const [hook, setHook] = useState('');
@@ -18,8 +20,18 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
 
   if (!open) return null;
 
-  const prefix = category === 'roblox' ? 'roblox-' : category === 'curiosidade' ? 'curiosidade-' : 'especial-';
-  const aspect: AspectRatio = category === 'longo' ? '16:9' : '9:16';
+  const isCuriosidade = preset === 'curiosidade' || preset === 'curiosidade_longo';
+  const isLong = preset === 'roblox_longo' || preset === 'curiosidade_longo';
+  const prefix =
+    preset === 'roblox'
+      ? 'roblox-'
+      : preset === 'roblox_longo'
+        ? 'especial-'
+        : preset === 'curiosidade'
+          ? 'curiosidade-'
+          : 'longo-';
+  const aspect: AspectRatio = isLong ? '16:9' : '9:16';
+  const category: 'roblox' | 'curiosidade' | 'longo' = isLong ? 'longo' : isCuriosidade ? 'curiosidade' : 'roblox';
 
   const normalizedTail = slugTail
     .toLowerCase()
@@ -45,7 +57,7 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
         body: JSON.stringify({
           slug: fullSlug,
           title: title.trim() || fullSlug,
-          channel: category === 'curiosidade' ? 'curiosidades' : 'roblox',
+          channel: isCuriosidade ? 'curiosidades' : 'roblox',
           category,
           aspect,
           hook: hook.trim(),
@@ -91,21 +103,22 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
 
         <form onSubmit={handleSubmit} className="p-5 space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Canal e estética visual</label>
-            <div className="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 rounded-lg">
+            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Canal e formato</label>
+            <div className="grid grid-cols-2 gap-1.5 p-1 bg-slate-100 rounded-lg">
               {(
                 [
-                  { id: 'roblox', label: 'Canal 1 · Roblox' },
-                  { id: 'curiosidade', label: 'Canal 2 · Curiosidade' },
-                  { id: 'longo', label: 'Canal 1 · Longo 16:9' },
+                  { id: 'roblox', label: 'Canal 1 · Roblox Short (9:16)' },
+                  { id: 'roblox_longo', label: 'Canal 1 · Roblox Longo (16:9)' },
+                  { id: 'curiosidade', label: 'Canal 2 · Curiosidade (9:16)' },
+                  { id: 'curiosidade_longo', label: 'Canal 2 · Doc Longo (16:9)' },
                 ] as const
               ).map((opt) => (
                 <button
                   key={opt.id}
                   type="button"
-                  onClick={() => setCategory(opt.id)}
+                  onClick={() => setPreset(opt.id)}
                   className={`px-2.5 py-2 rounded-md text-xs font-medium transition-colors whitespace-nowrap cursor-pointer ${
-                    category === opt.id
+                    preset === opt.id
                       ? 'bg-white text-slate-900 shadow-sm'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
@@ -115,8 +128,10 @@ export function NewProjectModal({ open, onClose, onCreated }: NewProjectModalPro
               ))}
             </div>
             <p className="text-xs text-slate-500 mt-1.5">
-              {category === 'curiosidade'
-                ? 'Canal 2 (Curiosidades): aplica estética cinematográfica sombria (sem #roblox e sem papercraft).'
+              {isCuriosidade
+                ? isLong
+                  ? 'Canal 2 (Doc Longo 16:9): estética cinematográfica sombria, BGM documental dedicada, voz -2Hz e zero #roblox.'
+                  : 'Canal 2 (Curiosidade 9:16): cria 10 cenas rápidas em cinematográfico sombrio, BGM/SFX dedicados e zero #roblox.'
                 : 'Canal 1 (Roblox): aplica prompts 3D blocky para Shorts 9:16 ou Especiais 16:9 (nunca papercraft).'}
             </p>
           </div>

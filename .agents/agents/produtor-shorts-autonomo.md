@@ -20,7 +20,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
 
 0. **Regras aprendidas (obrigatório):** leia `.agents/rules/learned-fixes.md` para evitar erros já corrigidos.
 1. **Referência & Tendências (obrigatório):**
-   - Consulte `references/catalog.json` + `references/<trilha>/spec.md` (`roblox-shorts`, `roblox-longos` ou `curiosidades-shorts`).
+   - Consulte `references/catalog.json` + `references/<trilha>/spec.md` (`roblox-shorts`, `roblox-longos`, `curiosidades-shorts` ou `curiosidades-longos`).
    - Rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (fallback web se bloqueado).
    - Com URL/`.mp4` de referência: `python3 scripts/analyze_video.py --url "<URL>" --extract-frames tmp/ref_frames --write-spec projects/<slug>/reference_spec.md`.
    - Registre `## Pesquisa de tendências` (mín. 3 vídeos recentes + padrão viral escolhido) em `projects/<slug>/decisions.md`. Evite temas já existentes em `projects/`.
@@ -30,14 +30,15 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
      - **Canal 1 (`channel: "roblox"` — Shorts `9:16`):** 6 cenas por Short (100–140 palavras), `animate: true` em 3 cenas intercaladas (1, 3, 5) e Ken Burns variado nas demais.
      - **Canal 1 (`channel: "roblox"` — Domingo Longo `16:9`, 8–10 min):** reaproveite assets de Shorts Roblox publicados + até 12 imagens novas (`animate: true` em no máx. 6 cenas).
      - **Canal 2 (`channel: "curiosidades"` — Shorts `9:16`):** **10–12 cenas curtas (`3.5–4.5 s` cada, `45–55 s` total)** em micro-história ou cenário *"E se..."* (nunca lista genérica), quebra de padrão no meio e `animate: true` em até 3 cenas-chave (ex.: 1, 5, 8).
+     - **Canal 2 (`channel: "curiosidades"` — Domingo Doc Longo `16:9`, 8–12 min):** siga `references/curiosidades-longos/spec.md` (18–24 cenas em 4–6 capítulos com progressão de escala, reaproveitando assets cinematográficos compatíveis + até 12 imagens novas).
    - **Separação visual e editorial obrigatória dos 2 canais:**
      - **Canal 1 (`roblox-*` / `especial-*` / `longo-roblox-*`):** sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`; `category_id: "20"`, `#roblox #shorts` nos metadados, `contains_synthetic_media: false`, `YOUTUBE_TOKEN`.
-     - **Canal 2 (`curiosidade-*`):** sempre **Cinematográfico Fotorrealista / Sombrio (Documentário)** — **PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` no título, descrição, tags ou prompt; `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, `YOUTUBE_TOKEN_CURIOSIDADES`.
+     - **Canal 2 (`curiosidade-*` / `longo-*` não-Roblox):** sempre **Cinematográfico Fotorrealista / Sombrio (Documentário)** — **PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` no título, descrição, tags ou prompt; `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, `YOUTUBE_TOKEN_CURIOSIDADES` (no Facebook, vídeos novos compartilham automaticamente a Página principal `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN` quando `FB_PAGE_ID_CURIOSIDADES` não estiver definido).
    - **Motion & Áudio compartilhado (pacote gratuito já no repo):**
      - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `cinematic` | `vox`).
-     - `transition`: `"smoothleft"` (Roblox) ou `"fadeblack"` (Curiosidade) ou `"fade"` (Longo), `transition_duration: 0.22`.
-     - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"` (Roblox) ou `"assets/bgm/especial_longo_ambiente.mp3"` (Curiosidade/Longo).
-     - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"` (Roblox) ou `"assets/sfx/impacto_seco.mp3"` (Curiosidade/Longo).
+     - `transition`: `"smoothleft"` (Roblox) ou `"fadeblack"` (Curiosidade `9:16`/`16:9`) ou `"fade"` (Longo Roblox), `transition_duration: 0.22`.
+     - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"` (Roblox Short), `"assets/bgm/especial_longo_ambiente.mp3"` (Roblox Longo), `"assets/bgm/curiosidade_cinematic_loop.mp3"` (Curiosidade Short) ou `"assets/bgm/curiosidade_longo_doc_loop.mp3"` (Curiosidade Longo `16:9`).
+     - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"` (Roblox Short), `"assets/sfx/impacto_seco.mp3"` (Roblox Longo) ou `"assets/sfx/swoosh_cinematico.mp3"` / `"assets/sfx/sub_drop_revelacao.mp3"` (Curiosidades).
    - **Regra fixa de narração e COPPA:** `made_for_kids: false`, **nunca** falando `"Roblox"` em `narration`.
 4. **Biblioteca & Geração de Imagens (antes de renderizar):**
    - Consulte `python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|cinematic>` (ou `search-archive` no Archive.org) para reaproveitar assets compatíveis.
@@ -54,7 +55,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    - Dispare `.github/workflows/render-and-upload.yml` via `gh workflow run` **sequencialmente (1 vídeo por vez; aguarde concluir antes do próximo)** com `upload=true`, `privacy=public`, `animate=true` e `channel=roblox|curiosidades`:
      - **Sempre agendado por padrão (`publish_now=false`):** omita `publish_at` (o workflow resolve o próximo slot livre do canal via `scripts/next_slot.py`) ou passe o slot retornado:
        - Canal 1 (`roblox`): Seg–Sáb `15:17:00Z`/`21:17:00Z`; Domingo `13:17:00Z`.
-       - Canal 2 (`curiosidades`): Seg–Sáb `15:37:00Z`/`21:37:00Z`.
+       - Canal 2 (`curiosidades`): Seg–Sáb `15:37:00Z`/`21:37:00Z` (migrações legadas em `--max-per-day 1`, 1/dia às `15:37:00Z`); Domingo `13:37:00Z` (`16:9`).
      - **Publicação imediata (`publish_now=true`)** SOMENTE se o usuário pedir explicitamente para postar na hora.
 7. **Relatório enxuto:** canal (`roblox` ou `curiosidades`), slug, título, duração, gancho, horários agendados (ou postado na hora se explícito).
 

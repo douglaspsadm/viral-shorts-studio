@@ -1,6 +1,35 @@
 {
-  "total": 243,
+  "total": 247,
   "items": [
+    {
+      "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 481115,
+      "tags": [
+        "bgm",
+        "cinematic",
+        "curiosidade",
+        "loop"
+      ],
+      "description": "curiosidade cinematic loop"
+    },
+    {
+      "path": "assets/bgm/curiosidade_longo_doc_loop.mp3",
+      "source": "assets/bgm",
+      "style": "bgm",
+      "kind": "audio",
+      "bytes": 721023,
+      "tags": [
+        "bgm",
+        "curiosidade",
+        "doc",
+        "longo",
+        "loop"
+      ],
+      "description": "curiosidade longo doc loop"
+    },
     {
       "path": "assets/bgm/curiosidade_papercraft_loop.mp3",
       "source": "assets/bgm",
@@ -81,6 +110,33 @@
         "tensao"
       ],
       "description": "riser tensao"
+    },
+    {
+      "path": "assets/sfx/sub_drop_revelacao.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 11328,
+      "tags": [
+        "drop",
+        "revelacao",
+        "sfx",
+        "sub"
+      ],
+      "description": "sub drop revelacao"
+    },
+    {
+      "path": "assets/sfx/swoosh_cinematico.mp3",
+      "source": "assets/sfx",
+      "style": "sfx",
+      "kind": "audio",
+      "bytes": 7985,
+      "tags": [
+        "cinematico",
+        "sfx",
+        "swoosh"
+      ],
+      "description": "swoosh cinematico"
     },
     {
       "path": "assets/sfx/whoosh_suave.mp3",

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Gerador determinístico e 100% gratuito (FFmpeg lavfi) do pacote inicial de áudios compartilhados:
-- assets/sfx/: 4 efeitos de transição (whoosh, impacto, pop, riser)
-- assets/bgm/: 3 trilhas ambientes suaves por nicho (Roblox, Curiosidades Papercraft, Especial 16:9)
+Gerador determinístico e 100% gratuito (FFmpeg lavfi) do pacote de áudios compartilhados (2 canais):
+- assets/sfx/: 6 efeitos de transição (whoosh, impacto, pop, riser, swoosh cinematográfico, sub-drop revelação)
+- assets/bgm/: 5 trilhas ambientes por canal (Roblox, Curiosidades Cinematográfico, Documentário 16:9, Especial 16:9, Papercraft legado)
 
 Uso:
   python3 scripts/generate_audio_assets.py
@@ -77,6 +77,32 @@ AUDIO_SPECS: list[dict[str, str]] = [
             "volume=0.80"
         ),
     },
+    {
+        "rel_path": "assets/sfx/swoosh_cinematico.mp3",
+        "kind": "sfx",
+        "label": "Swoosh Cinematográfico (transição fadeblack · Canal 2)",
+        "duration": "0.42",
+        "lavfi": (
+            "anoisesrc=color=brown:amplitude=0.75:duration=0.42,"
+            "bandpass=f=360:width_type=h:width=480,"
+            "afade=t=in:st=0:d=0.18:curve=qsin,"
+            "afade=t=out:st=0.20:d=0.22:curve=exp,"
+            "volume=0.90"
+        ),
+    },
+    {
+        "rel_path": "assets/sfx/sub_drop_revelacao.mp3",
+        "kind": "sfx",
+        "label": "Sub-Drop Revelação (quebra de padrão · Canal 2)",
+        "duration": "0.65",
+        "lavfi": (
+            "aevalsrc=exprs='0.72*sin(2*PI*(95-62*t)*t)*exp(-4.2*t)+0.25*sin(2*PI*42*t)*exp(-3.2*t)':s=44100:d=0.65,"
+            "lowpass=f=180,"
+            "afade=t=in:st=0:d=0.012,"
+            "afade=t=out:st=0.40:d=0.25,"
+            "volume=0.95"
+        ),
+    },
     # --- Shared BGM Loops (assets/bgm/) ---
     {
         "rel_path": "assets/bgm/roblox_tensao_loop.mp3",
@@ -131,6 +157,44 @@ AUDIO_SPECS: list[dict[str, str]] = [
             "afade=t=in:st=0:d=2.0,"
             "afade=t=out:st=42.5:d=2.5,"
             "volume=0.42"
+        ),
+    },
+    {
+        "rel_path": "assets/bgm/curiosidade_cinematic_loop.mp3",
+        "kind": "bgm",
+        "label": "Curiosidade Cinematográfico Sombrio (loop 30s · Canal 2)",
+        "duration": "30",
+        "lavfi": (
+            "aevalsrc=exprs='"
+            "0.24*sin(2*PI*55.00*t)*(0.78+0.22*sin(2*PI*0.16*t))"
+            "+0.15*sin(2*PI*110.00*t)*(0.68+0.32*sin(2*PI*0.25*t))"
+            "+0.10*sin(2*PI*130.81*t)*(0.60+0.40*sin(2*PI*0.12*t))"
+            "+0.07*sin(2*PI*164.81*t)*exp(-1.6*mod(t,2.5))"
+            "+0.05*sin(2*PI*261.63*t)*exp(-2.4*mod(t+1.25,2.5))"
+            "':s=44100:d=30,"
+            "lowpass=f=760,"
+            "afade=t=in:st=0:d=1.6,"
+            "afade=t=out:st=28.0:d=2.0,"
+            "volume=0.46"
+        ),
+    },
+    {
+        "rel_path": "assets/bgm/curiosidade_longo_doc_loop.mp3",
+        "kind": "bgm",
+        "label": "Documentário Sombrio 16:9 (loop 45s · Canal 2)",
+        "duration": "45",
+        "lavfi": (
+            "aevalsrc=exprs='"
+            "0.22*sin(2*PI*65.41*t)*(0.82+0.18*sin(2*PI*0.09*t))"
+            "+0.14*sin(2*PI*98.00*t)*(0.74+0.26*sin(2*PI*0.14*t))"
+            "+0.10*sin(2*PI*155.56*t)*(0.65+0.35*sin(2*PI*0.11*t))"
+            "+0.06*sin(2*PI*196.00*t)*exp(-1.3*mod(t,4.0))"
+            "+0.04*sin(2*PI*233.08*t)*(0.5+0.5*sin(2*PI*0.07*t))"
+            "':s=44100:d=45,"
+            "lowpass=f=880,"
+            "afade=t=in:st=0:d=2.2,"
+            "afade=t=out:st=42.2:d=2.8,"
+            "volume=0.44"
         ),
     },
 ]

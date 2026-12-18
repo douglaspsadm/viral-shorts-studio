@@ -468,28 +468,191 @@ export function generateThreeAnglesFromReference(
 
   const isRobloxLong = track.id === 'roblox-longos';
   const isRobloxShort = track.id === 'roblox-shorts';
-  const isCuriosidade = track.id === 'curiosidades-shorts';
+  const isCuriosidadeLong = track.id === 'curiosidades-longos';
+  const isCuriosidadeShort = track.id === 'curiosidades-shorts';
+  const isCuriosidade = isCuriosidadeShort || isCuriosidadeLong;
 
-  const aspect = isRobloxLong ? '16:9' : '9:16';
-  const category: 'roblox' | 'curiosidade' | 'longo' = isRobloxLong
-    ? 'longo'
-    : isRobloxShort
-      ? 'roblox'
-      : 'curiosidade';
+  const aspect = isRobloxLong || isCuriosidadeLong ? '16:9' : '9:16';
+  const category: 'roblox' | 'curiosidade' | 'longo' =
+    isRobloxLong || isCuriosidadeLong ? 'longo' : isRobloxShort ? 'roblox' : 'curiosidade';
   const channel: ChannelId = isCuriosidade ? 'curiosidades' : 'roblox';
 
   const stylePrefix = isCuriosidade
-    ? 'Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody shadows'
+    ? `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody shadows`
     : `${aspect === '9:16' ? 'Vertical 9:16' : 'Horizontal 16:9'}, 3D blocky Roblox game aesthetic, vibrant cinematic game lighting, expressive blocky character silhouette`;
 
-  const defaultBgm =
-    isRobloxLong || isCuriosidade ? 'assets/bgm/especial_longo_ambiente.mp3' : 'assets/bgm/roblox_tensao_loop.mp3';
+  const defaultBgm = isCuriosidadeLong
+    ? 'assets/bgm/curiosidade_longo_doc_loop.mp3'
+    : isCuriosidadeShort
+      ? 'assets/bgm/curiosidade_cinematic_loop.mp3'
+      : isRobloxLong
+        ? 'assets/bgm/especial_longo_ambiente.mp3'
+        : 'assets/bgm/roblox_tensao_loop.mp3';
 
-  const defaultSfx = isCuriosidade ? 'assets/sfx/impacto_seco.mp3' : 'assets/sfx/whoosh_suave.mp3';
+  const defaultSfx = isCuriosidade ? 'assets/sfx/swoosh_cinematico.mp3' : 'assets/sfx/whoosh_suave.mp3';
   const defaultTransition = isCuriosidade ? 'fadeblack' : isRobloxLong ? 'fade' : 'smoothleft';
   const defaultCaptionPreset = isCuriosidade ? 'cinematic' : 'roblox';
 
-  const angleTemplates = isCuriosidade
+  const angleTemplates = isCuriosidadeLong
+    ? [
+        {
+          angleName: 'Ângulo 1 · Ensaio Científico "E Se..." (10–14 min)',
+          angleStrategy: 'Simula cronologicamente um cenário extremo em 2ª pessoa (hora 1 → dia 3 → limite final) no padrão Ciência Todo Dia.',
+          slugPrefix: 'longo',
+          slugSuffix: 'ensaio-e-se',
+          title: `O Que Aconteceria Se Você Enfrentasse ${seedSafe}?`,
+          hookType: 'Cenário hipotético visceral em 2ª pessoa com escalada cronológica',
+          scenes: [
+            {
+              caption: 'MINUTO ZERO',
+              narration: `Imagine cruzar o limite de ${seedSafe} agora mesmo — nos primeiros minutos tudo parece sob controle, até o seu corpo perceber o perigo real.`,
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'wide widescreen cinematic opening of a solitary figure entering an ominous fog-shrouded landmark illuminated by warm amber rim light',
+            },
+            {
+              caption: 'CAPÍTULO 1 · O IMPACTO',
+              narration: 'Na primeira hora, a mudança é silenciosa e quase invisível, mas sensores físicos já registram o ponto sem volta.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'widescreen moody documentary laboratory instruments and shadowy atmospheric mist over dark stone',
+            },
+            {
+              caption: 'CAPÍTULO 2 · A VIRADA',
+              narration: 'É exatamente na metade do percurso que acontece o efeito que quase ninguém prevê e que derruba qualquer plano de fuga.',
+              motion: 'zoom_out',
+              animate: true,
+              promptDetail: 'dramatic chiaroscuro wide shot of storm clouds breaking over dark basalt cliffs with cold slate light',
+            },
+            {
+              caption: 'CAPÍTULO 3 · PROVA REAL',
+              narration: 'Registros históricos e medições recentes mostram como expedições reais lidaram com esse exato fenômeno.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'archival documentary desk with weathered expedition maps, compass and moody amber spotlight',
+            },
+            {
+              caption: 'CAPÍTULO 4 · O LIMITE',
+              narration: 'No estágio final, a natureza impõe uma barreira absoluta que explica por que o acesso segue restrito até hoje.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'grand symmetrical atmospheric shot of an imposing forbidden horizon in deep twilight fog',
+            },
+            {
+              caption: 'DILEMA FINAL',
+              narration: 'Diante de tudo isso: você aceitaria uma expedição guiada até lá ou prefere ver só de longe?',
+              motion: 'static',
+              animate: false,
+              promptDetail: 'clean dark documentary closing wide frame under brooding twilight clouds with subtle golden rim light',
+            },
+          ],
+        },
+        {
+          angleName: 'Ângulo 2 · Documentário de Lugares Proibidos (Compilado + Exclusivo)',
+          angleStrategy: 'Reúne episódios reais do Canal 2 em ordem crescente de risco + capítulo exclusivo inédito em 16:9 (padrão Mundo Incógnito).',
+          slugPrefix: 'longo',
+          slugSuffix: 'lugares-proibidos',
+          title: `Lugares Reais Proibidos Ligados a ${seedSafe} (e Por Que Ninguém Entra)`,
+          hookType: 'Promessa de escalada documental com capítulo final exclusivo',
+          scenes: [
+            {
+              caption: 'ACESSO NEGADO',
+              narration: 'Existem pontos reais no mapa onde nenhum turista pode pisar — e o último lugar deste dossiê é o mais extremo de todos.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'widescreen iron perimeter gate fading into dense twilight forest mist with subtle warning beacon',
+            },
+            {
+              caption: 'CAPÍTULO 1 · A BARREIRA',
+              narration: 'No primeiro caso, não é nenhuma lenda que afasta curiosos: são leis rígidas e perigos físicos documentados há décadas.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'wide aerial atmospheric view of an isolated rocky island surrounded by dark churning ocean',
+            },
+            {
+              caption: 'CAPÍTULO 2 · SUBSOLO',
+              narration: 'Se a superfície já parece hostil, o próximo capítulo desce metros abaixo da terra onde a luz solar nunca chegou.',
+              motion: 'zoom_out',
+              animate: true,
+              promptDetail: 'widescreen deep subterranean cavern corridor illuminated by a narrow golden expedition flashlight beam',
+            },
+            {
+              caption: 'CAPÍTULO 3 · ANOMALIA',
+              narration: 'Aqui, condições químicas e geológicas criaram um ecossistema que desafia tudo o que aprendemos na escola.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'moody steaming dark volcanic lake and mineral formations under brooding overcast sky',
+            },
+            {
+              caption: 'CAPÍTULO FINAL EXCLUSIVO',
+              narration: 'E agora o caso mais impressionante do especial: uma anomalia real que obrigou cientistas a lacrar a entrada.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'dramatic heavy steel bunker vault door built into dark snow-covered mountain rock at blue hour',
+            },
+            {
+              caption: 'QUAL IMPRESSIONOU MAIS?',
+              narration: 'Entre todos esses lugares reais fechados ao público, qual você teria coragem de visitar com permissão oficial?',
+              motion: 'static',
+              animate: false,
+              promptDetail: 'cinematic dark horizon over misty mountain peaks at dusk with moody documentary grading',
+            },
+          ],
+        },
+        {
+          angleName: 'Ângulo 3 · Maratona Documental Noturna (Mistérios Sem Resposta)',
+          angleStrategy: 'Ritmo grave e imersivo conectando anomalias reais para máximo watch time em TV e sessões noturnas (padrão Zona Curiosa).',
+          slugPrefix: 'longo',
+          slugSuffix: 'misterios-reais',
+          title: `Mistérios Reais Que a Ciência Ainda Investiga: ${seedSafe}`,
+          hookType: 'Imersão documental sombria com narrativa contínua sem pausas mortas',
+          scenes: [
+            {
+              caption: 'SEM RESPOSTA FINAL',
+              narration: `Mesmo com satélites e sensores modernos, fenômenos ligados a ${seedSafe} continuam desafiando explicações definitivas.`,
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'widescreen moody night sky over ancient stone ruins bathed in faint silver moonlight and low fog',
+            },
+            {
+              caption: 'OS PRIMEIROS RELATOS',
+              narration: 'Tudo começa em registros antigos que por muito tempo foram tratados como exagero, até medições modernas confirmarem os sinais.',
+              motion: 'pan_right',
+              animate: false,
+              promptDetail: 'cinematic close-up of aged leather expedition journals and monochrome archival photographs under dim warm lamp',
+            },
+            {
+              caption: 'HIPÓTESE 1 vs 2',
+              narration: 'Duas linhas científicas disputam a explicação principal — mas cada uma delas deixa uma peça crucial fora do lugar.',
+              motion: 'zoom_out',
+              animate: true,
+              promptDetail: 'dark minimalist research room with glowing amber waveform monitors and deep obsidian shadows',
+            },
+            {
+              caption: 'NOVAS EXPEDIÇÕES',
+              narration: 'Sensores autônomos enviados nos últimos anos trouxeram dados inéditos que tornaram o enigma ainda mais profundo.',
+              motion: 'pan_left',
+              animate: false,
+              promptDetail: 'wide atmospheric shot of underwater submersible lights cutting through pitch-black abyssal ocean water',
+            },
+            {
+              caption: 'O QUE SABEMOS HOJE',
+              narration: 'O que já está provado é ainda mais fascinante do que qualquer mito — e abre portas para descobertas futuras.',
+              motion: 'zoom_in',
+              animate: true,
+              promptDetail: 'dramatic beam of twilight piercing heavy storm clouds over a vast untouched wilderness canyon',
+            },
+            {
+              caption: 'QUAL SUA TEORIA?',
+              narration: 'Você acredita que a ciência vai desvendar esse mistério ainda nesta década ou ele vai continuar aberto?',
+              motion: 'static',
+              animate: false,
+              promptDetail: 'calm symmetrical nocturnal documentary horizon under deep indigo clouds and faint stars',
+            },
+          ],
+        },
+      ]
+    : isCuriosidadeShort
     ? [
         {
           angleName: 'Ângulo 1 · Micro-História & Mistério Real',

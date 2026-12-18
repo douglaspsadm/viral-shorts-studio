@@ -784,9 +784,101 @@ async function startServer() {
 
     const defaultBgm =
       body.bgm ||
-      (aspect === '16:9' || isCuriosidade ? 'assets/bgm/especial_longo_ambiente.mp3' : 'assets/bgm/roblox_tensao_loop.mp3');
+      (isCuriosidade
+        ? aspect === '16:9'
+          ? 'assets/bgm/curiosidade_longo_doc_loop.mp3'
+          : 'assets/bgm/curiosidade_cinematic_loop.mp3'
+        : aspect === '16:9'
+          ? 'assets/bgm/especial_longo_ambiente.mp3'
+          : 'assets/bgm/roblox_tensao_loop.mp3');
     const defaultSfx =
-      body.transition_sfx || (isCuriosidade ? 'assets/sfx/impacto_seco.mp3' : 'assets/sfx/whoosh_suave.mp3');
+      body.transition_sfx || (isCuriosidade ? 'assets/sfx/swoosh_cinematico.mp3' : 'assets/sfx/whoosh_suave.mp3');
+
+    const defaultCuriosidadeShortScenes: ProjectManifest['scenes'] = [
+      {
+        image: 'assets/cena_01.jpg',
+        narration: hookText,
+        caption: 'CHOQUE INICIAL',
+        visual_prompt: `${stylePrefix}, dramatic chiaroscuro opening frame, centered main subject, no text, no watermark`,
+        motion: 'zoom_in',
+        animate: true,
+        motion_prompt: 'Slow atmospheric documentary push-in toward the focal subject',
+      },
+      {
+        image: 'assets/cena_02.jpg',
+        narration: 'No mapa comum, quase ninguém repara onde esse lugar fica.',
+        caption: 'ONDE FICA',
+        visual_prompt: `${stylePrefix}, moody wide establishing shot under overcast mist, centered main subject, no text, no watermark`,
+        motion: 'zoom_out',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_03.jpg',
+        narration: 'Nos primeiros instantes, tudo parece calmo e inofensivo.',
+        caption: 'CALMA APARENTE',
+        visual_prompt: `${stylePrefix}, eerie tranquil wide composition bathed in warm amber rim light, centered main subject, no text, no watermark`,
+        motion: 'pan_right',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_04.jpg',
+        narration: 'Mas o mecanismo real ali dentro muda o ambiente por completo.',
+        caption: 'O MECANISMO REAL',
+        visual_prompt: `${stylePrefix}, detailed macro documentary close-up revealing physical texture, centered main subject, no text, no watermark`,
+        motion: 'zoom_in',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_05.jpg',
+        narration: 'E aqui vem a quebra de padrão que quase ninguém espera.',
+        caption: 'QUEBRA DE PADRÃO',
+        visual_prompt: `${stylePrefix}, sudden high-contrast dramatic angle with cold slate shadows and amber rim light, centered main subject, no text, no watermark`,
+        motion: 'pan_left',
+        animate: true,
+        motion_prompt: 'Tense slow lateral drift highlighting the unexpected twist',
+      },
+      {
+        image: 'assets/cena_06.jpg',
+        narration: 'Sem referência comum, o corpo e os sentidos reagem na hora.',
+        caption: 'REAÇÃO IMEDIATA',
+        visual_prompt: `${stylePrefix}, intense atmospheric perspective fading into obsidian shadow, centered main subject, no text, no watermark`,
+        motion: 'zoom_in',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_07.jpg',
+        narration: 'Medições reais confirmaram esse efeito em registros documentados.',
+        caption: 'A PROVA REAL',
+        visual_prompt: `${stylePrefix}, moody documentary laboratory or archival proof scene lit by warm spotlight, centered main subject, no text, no watermark`,
+        motion: 'pan_right',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_08.jpg',
+        narration: 'É por isso que o risco escala rápido se alguém fica tempo demais.',
+        caption: 'O RISCO OCULTO',
+        visual_prompt: `${stylePrefix}, dramatic low-angle silhouette in misty shadows with subtle amber warning light, centered main subject, no text, no watermark`,
+        motion: 'zoom_out',
+        animate: true,
+        motion_prompt: 'Eerie slow pull-back revealing the imposing scale of the environment',
+      },
+      {
+        image: 'assets/cena_09.jpg',
+        narration: 'Até hoje, o acesso segue restrito e pouca gente encarou o teste.',
+        caption: 'ACESSO RESTRITO',
+        visual_prompt: `${stylePrefix}, locked atmospheric threshold overlooking forbidden misty horizon at twilight, centered main subject, no text, no watermark`,
+        motion: 'pan_left',
+        animate: false,
+      },
+      {
+        image: 'assets/cena_10.jpg',
+        narration: 'Se recebesse o convite hoje: entrava lá dentro ou ficava de fora?',
+        caption: 'ENTRAVA OU FICAVA FORA?',
+        visual_prompt: `${stylePrefix}, symmetrical closing documentary frame under brooding twilight clouds, centered main subject, no text, no watermark`,
+        motion: 'static',
+        animate: false,
+      },
+    ];
 
     const scenes: ProjectManifest['scenes'] =
       Array.isArray(body.scenes) && body.scenes.length > 0
@@ -799,59 +891,61 @@ async function startServer() {
             animate: Boolean(sc.animate),
             ...(sc.motion_prompt ? { motion_prompt: sc.motion_prompt } : {}),
           }))
-        : [
-            {
-              image: 'assets/cena_01.jpg',
-              narration: hookText,
-              caption: 'GANCHO INICIAL',
-              visual_prompt: `${stylePrefix}, dramatic opening frame, centered main subject, no text, no watermark`,
-              motion: 'zoom_in',
-              animate: true,
-              motion_prompt: 'Smooth cinematic push-in toward the main subject',
-            },
-            {
-              image: 'assets/cena_02.jpg',
-              narration: 'Contexto rápido da regra ou descoberta que muda tudo.',
-              caption: 'A REGRA ESCONDIDA',
-              visual_prompt: `${stylePrefix}, clear establishing composition, centered main subject, no text, no watermark`,
-              motion: 'pan_right',
-              animate: false,
-            },
-            {
-              image: 'assets/cena_03.jpg',
-              narration: 'Desenvolvimento com escalada visual e tensão crescente.',
-              caption: 'TUDO MUDOU ALI',
-              visual_prompt: `${stylePrefix}, rising tension mid-shot, centered main subject, no text, no watermark`,
-              motion: 'zoom_out',
-              animate: true,
-              motion_prompt: 'Controlled pull-back revealing the wider scene',
-            },
-            {
-              image: 'assets/cena_04.jpg',
-              narration: 'Virada principal com detalhe concreto e surpreendente.',
-              caption: 'A GRANDE VIRADA',
-              visual_prompt: `${stylePrefix}, high-contrast climax moment, centered main subject, no text, no watermark`,
-              motion: 'pan_left',
-              animate: false,
-            },
-            {
-              image: 'assets/cena_05.jpg',
-              narration: 'Consequência visual imediata que recompensa quem ficou até aqui.',
-              caption: 'RESULTADO FINAL',
-              visual_prompt: `${stylePrefix}, payoff shot with strong lighting contrast, centered main subject, no text, no watermark`,
-              motion: 'zoom_in',
-              animate: true,
-              motion_prompt: 'Smooth focus push-in highlighting the final reveal',
-            },
-            {
-              image: 'assets/cena_06.jpg',
-              narration: 'Se estivesse lá agora, encarava o desafio ou saía fora?',
-              caption: 'ENCARAVA OU SAÍA?',
-              visual_prompt: `${stylePrefix}, clean closing composition, centered main subject, no text, no watermark`,
-              motion: 'static',
-              animate: false,
-            },
-          ];
+        : isCuriosidade && aspect === '9:16'
+          ? defaultCuriosidadeShortScenes
+          : [
+              {
+                image: 'assets/cena_01.jpg',
+                narration: hookText,
+                caption: 'GANCHO INICIAL',
+                visual_prompt: `${stylePrefix}, dramatic opening frame, centered main subject, no text, no watermark`,
+                motion: 'zoom_in',
+                animate: true,
+                motion_prompt: 'Smooth cinematic push-in toward the main subject',
+              },
+              {
+                image: 'assets/cena_02.jpg',
+                narration: 'Contexto rápido da regra ou descoberta que muda tudo.',
+                caption: 'A REGRA ESCONDIDA',
+                visual_prompt: `${stylePrefix}, clear establishing composition, centered main subject, no text, no watermark`,
+                motion: 'pan_right',
+                animate: false,
+              },
+              {
+                image: 'assets/cena_03.jpg',
+                narration: 'Desenvolvimento com escalada visual e tensão crescente.',
+                caption: 'TUDO MUDOU ALI',
+                visual_prompt: `${stylePrefix}, rising tension mid-shot, centered main subject, no text, no watermark`,
+                motion: 'zoom_out',
+                animate: true,
+                motion_prompt: 'Controlled pull-back revealing the wider scene',
+              },
+              {
+                image: 'assets/cena_04.jpg',
+                narration: 'Virada principal com detalhe concreto e surpreendente.',
+                caption: 'A GRANDE VIRADA',
+                visual_prompt: `${stylePrefix}, high-contrast climax moment, centered main subject, no text, no watermark`,
+                motion: 'pan_left',
+                animate: false,
+              },
+              {
+                image: 'assets/cena_05.jpg',
+                narration: 'Consequência visual imediata que recompensa quem ficou até aqui.',
+                caption: 'RESULTADO FINAL',
+                visual_prompt: `${stylePrefix}, payoff shot with strong lighting contrast, centered main subject, no text, no watermark`,
+                motion: 'zoom_in',
+                animate: true,
+                motion_prompt: 'Smooth focus push-in highlighting the final reveal',
+              },
+              {
+                image: 'assets/cena_06.jpg',
+                narration: 'Se estivesse lá agora, encarava o desafio ou saía fora?',
+                caption: 'ENCARAVA OU SAÍA?',
+                visual_prompt: `${stylePrefix}, clean closing composition, centered main subject, no text, no watermark`,
+                motion: 'static',
+                animate: false,
+              },
+            ];
 
     const manifest: ProjectManifest = {
       title,
@@ -860,11 +954,11 @@ async function startServer() {
       aspect,
       voice: 'pt-BR-AntonioNeural',
       voice_rate: '+0%',
-      voice_pitch: '+6Hz',
+      voice_pitch: isCuriosidade ? '-2Hz' : '+6Hz',
       bgm: defaultBgm,
       caption_style: body.caption_style || 'word_highlight',
       caption_preset: body.caption_preset || (isCuriosidade ? 'cinematic' : 'roblox'),
-      transition: body.transition || (isCuriosidade ? 'fadeblack' : 'smoothleft'),
+      transition: body.transition || (isCuriosidade ? 'fadeblack' : aspect === '16:9' ? 'fade' : 'smoothleft'),
       transition_duration:
         typeof body.transition_duration === 'number' && body.transition_duration > 0 ? body.transition_duration : 0.22,
       transition_sfx: defaultSfx,
@@ -873,7 +967,9 @@ async function startServer() {
           ? aspect === '16:9'
             ? 'Vídeo Longo 16:9 — Especial Roblox 3D Blocky'
             : 'Roblox Storytime / Micro-Ficção 3D Blocky'
-          : 'Curiosidade Real em Estética Cinematográfica Sombria',
+          : aspect === '16:9'
+            ? 'Documentário Longo 16:9 — Curiosidades Cinematográfico Sombrio'
+            : 'Micro-Documentário Cinematográfico Fotorrealista Sombrio (10 cenas)',
         skills_used: ['youtube-trend-hunter', 'ganchos-shorts', 'ctas-shorts', 'one-take', 'shot-plan'],
         hook_type: 'Consequência primeiro / Contradição',
       },
@@ -881,7 +977,7 @@ async function startServer() {
       youtube: {
         title: aspect === '9:16' ? `${title} #shorts` : title,
         description: `${title}\n\nEncarava ou saía fora nessa situação?\n\n${aspect === '9:16' ? '#Shorts ' : ''}${isRoblox ? '#Roblox #RobloxBrasil' : '#Curiosidades #FatosReais'}`,
-        tags: isRoblox ? ['roblox', 'shorts', 'roblox brasil', 'storytime'] : ['curiosidades', 'fatos reais', 'misterios', 'shorts'],
+        tags: isRoblox ? ['roblox', 'shorts', 'roblox brasil', 'storytime'] : ['curiosidades', 'fatos reais', 'misterios', 'documentario'],
         category_id: isRoblox ? '20' : '27',
         language: 'pt-BR',
         made_for_kids: false,

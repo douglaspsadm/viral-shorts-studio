@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-18",
   "process_doc": "references/README.md",
   "tracks": [
     {
       "id": "roblox-shorts",
-      "name": "Shorts de Histórias Roblox",
+      "name": "Shorts de Histórias Roblox (Canal 1)",
+      "channel": "roblox",
       "aspect": "9:16",
       "visual_style": "3D Blocky Roblox (proibido papercraft)",
       "caption_preset": "roblox",
@@ -56,7 +57,8 @@
     },
     {
       "id": "roblox-longos",
-      "name": "Vídeos Longos de Histórias Roblox",
+      "name": "Vídeos Longos de Histórias Roblox (Canal 1)",
+      "channel": "roblox",
       "aspect": "16:9",
       "visual_style": "3D Blocky Roblox (compilados 16:9 ou pillarbox desfocado de Shorts)",
       "caption_preset": "roblox",
@@ -132,17 +134,17 @@
           "hook_pattern": "Segredo oculto no mundo real ('cidade secreta debaixo da terra') com forte imagem mental imediata"
         },
         {
-          "id": "TLkop8bMnt0",
-          "title": "Os 10 lugares mais surreais da Natureza! 😳🌎",
-          "channel": "Não faz sentido",
-          "channel_url": "https://www.youtube.com/@n%C3%A3ofazsentidoyt",
-          "url": "https://www.youtube.com/shorts/TLkop8bMnt0",
-          "views": 349000,
-          "views_label": "349 mil visualizações",
-          "published_at": "há 1 dia",
+          "id": "kg7kn5z407E",
+          "title": "ABIGAIL: O Segredo Proibido Da Área 51!",
+          "channel": "Fatos Desconhecidos",
+          "channel_url": "https://www.youtube.com/@fatosdesconhecidos",
+          "url": "https://www.youtube.com/shorts/kg7kn5z407E",
+          "views": 344000,
+          "views_label": "344 mil visualizações",
+          "published_at": "Evergreen",
           "duration": "Short (<60s)",
-          "thumbnail": "references/curiosidades-shorts/thumbnails/ref_02_TLkop8bMnt0.jpg",
-          "hook_pattern": "Lista visual de alto contraste ('lugares mais surreais') com escalada rápida de impacto"
+          "thumbnail": "references/curiosidades-shorts/thumbnails/ref_02_kg7kn5z407E.jpg",
+          "hook_pattern": "Dossiê sombrio focado em 1 único mistério proibido com tensão narrativa contínua (sem lista genérica)"
         },
         {
           "id": "4J08xJvCGVo",
@@ -156,6 +158,59 @@
           "duration": "Short (<60s)",
           "thumbnail": "references/curiosidades-shorts/thumbnails/ref_03_4J08xJvCGVo.jpg",
           "hook_pattern": "Contradição verificável ('tão bizarros que parecem mentira') com prova geográfica concreta"
+        }
+      ]
+    },
+    {
+      "id": "curiosidades-longos",
+      "name": "Vídeos Longos de Curiosidades & Documentários (Canal 2)",
+      "channel": "curiosidades",
+      "aspect": "16:9",
+      "visual_style": "Cinematográfico Fotorrealista / Sombrio (Documentário 16:9 ou compilados com pillarbox desfocado)",
+      "caption_preset": "cinematic",
+      "caption_style": "word_highlight",
+      "transition": "fadeblack",
+      "target_duration": "10–30+ min (capítulos documentais encadeados)",
+      "spec_path": "references/curiosidades-longos/spec.md",
+      "videos": [
+        {
+          "id": "dKWpPPMiuYY",
+          "title": "O que acontece se você NUNCA dormir?",
+          "channel": "Ciência Todo Dia",
+          "channel_url": "https://www.youtube.com/@CienciaTodoDia",
+          "url": "https://www.youtube.com/watch?v=dKWpPPMiuYY",
+          "views": 3021427,
+          "views_label": "3.021.427 visualizações",
+          "published_at": "Evergreen",
+          "duration": "12:35",
+          "thumbnail": "references/curiosidades-longos/thumbnails/ref_01_dKWpPPMiuYY.jpg",
+          "hook_pattern": "Ensaio científico 'E se...' em 2ª pessoa com escalada cronológica passo a passo de altíssimo RPM"
+        },
+        {
+          "id": "UL43Y41io4o",
+          "title": "Os 20 Lugares Proibidos do Mundo (e Por Que Ninguém Pode Entrar)",
+          "channel": "Mundo Incógnito",
+          "channel_url": "https://www.youtube.com/@omundoincognito",
+          "url": "https://www.youtube.com/watch?v=UL43Y41io4o",
+          "views": 290219,
+          "views_label": "290.219 visualizações",
+          "published_at": "há 1 mês",
+          "duration": "53:19",
+          "thumbnail": "references/curiosidades-longos/thumbnails/ref_02_UL43Y41io4o.jpg",
+          "hook_pattern": "Documentário faceless em capítulos de lugares proibidos reais com transição suave e promessa de segredo"
+        },
+        {
+          "id": "gFpAH_WVZ7g",
+          "title": "Mistérios de civilizações antigas que a ciência ainda não consegue EXPLICAR",
+          "channel": "Zona Curiosa",
+          "channel_url": "https://www.youtube.com/@zonacuriosaa1",
+          "url": "https://www.youtube.com/watch?v=gFpAH_WVZ7g",
+          "views": 97564,
+          "views_label": "97.564 visualizações",
+          "published_at": "há 12 dias",
+          "duration": "1:09:54",
+          "thumbnail": "references/curiosidades-longos/thumbnails/ref_03_gFpAH_WVZ7g.jpg",
+          "hook_pattern": "Maratona documental sombria de mistérios sem resposta definitiva, ideal para watch time noturno contínuo"
         }
       ]
     }

@@ -279,16 +279,20 @@ def main() -> int:
         if not project_path.exists():
             raise FileNotFoundError(f"project.json não encontrado: {project_path}")
 
-        record_path = project_path.parent / "upload.json"
-        if record_path.exists() and not args.force:
-            prev = json.loads(record_path.read_text(encoding="utf-8"))
-            print(json.dumps({"ok": True, "skipped": "already_uploaded", **prev}, ensure_ascii=False))
-            return 0
-
         project_data = json.loads(project_path.read_text(encoding="utf-8"))
         channel = resolve_channel(project_data, project_path.parent, args.channel)
         token_env, default_token_path = channel_token_config(channel)
         token_path = Path(args.token) if args.token else default_token_path
+
+        record_path = project_path.parent / "upload.json"
+        prev_record: dict[str, Any] | None = None
+        if record_path.exists():
+            prev_record = json.loads(record_path.read_text(encoding="utf-8"))
+            prev_channel = str(prev_record.get("channel") or "roblox").strip().lower()
+            if prev_channel == channel and not args.force:
+                print(json.dumps({"ok": True, "skipped": "already_uploaded", **prev_record}, ensure_ascii=False))
+                return 0
+
         publish_at = validate_publish_at(args.publish_at)
         body = build_metadata(project_data, args.privacy, publish_at)
 
@@ -315,10 +319,10 @@ def main() -> int:
         video_id = response["id"]
         final_privacy = response.get("status", {}).get("privacyStatus")
         returned_publish_at = response.get("status", {}).get("publishAt")
-        record = {
+        record: dict[str, Any] = {
             "channel": channel,
             "video_id": video_id,
-            "url": f"https://youtube.com/shorts/{video_id}",
+            "url": f"https://youtube.com/shorts/{video_id}" if (project_data.get("aspect") or "9:16") == "9:16" else f"https://youtube.com/watch?v={video_id}",
             "requested_privacy": body["status"]["privacyStatus"],
             "returned_privacy": final_privacy,
             "publish_at": publish_at,
@@ -326,6 +330,14 @@ def main() -> int:
             "uploaded_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "title": body["snippet"]["title"],
         }
+        if prev_record is not None:
+            prev_channel = str(prev_record.get("channel") or "roblox").strip().lower()
+            if prev_channel != channel:
+                legacy_history = list(prev_record.get("legacy_uploads") or [])
+                prev_snapshot = {k: v for k, v in prev_record.items() if k != "legacy_uploads"}
+                prev_snapshot.setdefault("channel", prev_channel)
+                legacy_history.append(prev_snapshot)
+                record["legacy_uploads"] = legacy_history
         record_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
         if publish_at and not returned_publish_at:
             print(

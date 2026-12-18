@@ -5,6 +5,7 @@ Este diretório centraliza o **Processo Oficial de Referência** dos 2 canais in
 1. **`references/roblox-shorts/`** — **Canal 1 (`roblox`):** Shorts `9:16` de Histórias Roblox (*3D Blocky*, 40–52 s, 6 cenas)
 2. **`references/roblox-longos/`** — **Canal 1 (`roblox`):** Vídeos Longos `16:9` de Histórias Roblox (compilados e histórias estendidas de 8–20+ min)
 3. **`references/curiosidades-shorts/`** — **Canal 2 (`curiosidades`):** Shorts `9:16` de Curiosidades Reais (*Cinematográfico Fotorrealista / Sombrio*, 45–55 s, 10–12 cenas)
+4. **`references/curiosidades-longos/`** — **Canal 2 (`curiosidades`):** Vídeos Longos `16:9` de Curiosidades & Documentários (*Cinematográfico Sombrio*, 10–30+ min em capítulos ou ensaio *"E se..."*)
 
 ---
 

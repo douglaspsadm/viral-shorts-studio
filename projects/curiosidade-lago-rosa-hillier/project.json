@@ -1,5 +1,6 @@
 {
   "title": "O Lago Rosa Que Não é Pintado",
+  "channel": "curiosidades",
   "status": "ready",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
@@ -71,18 +72,16 @@
     }
   ],
   "youtube": {
-    "title": "O Lago Rosa Que Não é Pintado 🩷 #roblox #shorts",
-    "description": "O Lago Hillier, na Austrália, é rosa de verdade: algas e microrganismos que gostam de sal produzem o pigmento.\n\nVocê mergulharia num lago rosa?\n\n#Shorts #Roblox #RobloxBrasil #Curiosidades #Papercraft",
+    "title": "O Lago Rosa Que Não é Pintado 🩷 #shorts",
+    "description": "O Lago Hillier, na Austrália, é rosa de verdade: algas e microrganismos que gostam de sal produzem o pigmento.\n\nVocê mergulharia num lago rosa?\n\n#Shorts #Curiosidades #Papercraft",
     "tags": [
-      "roblox",
       "shorts",
-      "roblox brasil",
       "curiosidades",
       "lago hillier",
       "lago rosa",
       "papercraft"
     ],
-    "category_id": "20",
+    "category_id": "27",
     "language": "pt-BR",
     "made_for_kids": false,
     "contains_synthetic_media": false
