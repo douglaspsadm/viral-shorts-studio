@@ -1,12 +1,22 @@
 {
-  "video_id": "1537035354980601",
-  "post_id": "122113117467569600",
-  "url": "https://www.facebook.com/reel/1537035354980601",
+  "video_id": "1993895658240882",
+  "post_id": "122113118457569600",
+  "url": "https://www.facebook.com/reel/1993895658240882",
   "kind": "reel",
   "video_state": "SCHEDULED",
   "channel": "curiosidades",
   "aspect": "9:16",
   "title": "E Se Todos os Insetos do Mundo Sumissem? 🐝",
-  "publish_at": "2026-12-19T21:37:00Z",
-  "uploaded_at": "2026-12-18T21:11:19Z"
+  "publish_at": "2026-12-21T15:37:00Z",
+  "uploaded_at": "2026-12-18T21:15:34Z",
+  "superseded_duplicates": [
+    {
+      "video_id": "1537035354980601",
+      "post_id": "122113117467569600",
+      "url": "https://www.facebook.com/reel/1537035354980601",
+      "publish_at": "2026-12-19T21:37:00Z",
+      "uploaded_at": "2026-12-18T21:11:19Z",
+      "reason": "Concurrent external run 50388351983 uploaded before -2Hz pitch fix; cancel/delete in Meta Business Suite"
+    }
+  ]
 }

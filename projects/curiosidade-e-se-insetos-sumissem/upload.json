@@ -1,11 +1,20 @@
 {
   "channel": "curiosidades",
-  "video_id": "lEqFbyL3RvE",
-  "url": "https://youtube.com/shorts/lEqFbyL3RvE",
+  "video_id": "nTVEiGU6j9Y",
+  "url": "https://youtube.com/shorts/nTVEiGU6j9Y",
   "requested_privacy": "private",
   "returned_privacy": "private",
-  "publish_at": "2026-12-19T21:37:00Z",
-  "returned_publish_at": "2026-12-19T21:37:00Z",
-  "uploaded_at": "2026-12-18T21:11:10Z",
-  "title": "E Se Todos os Insetos do Mundo Sumissem? 🐝 #shorts"
+  "publish_at": "2026-12-21T15:37:00Z",
+  "returned_publish_at": "2026-12-21T15:37:00Z",
+  "uploaded_at": "2026-12-18T21:15:25Z",
+  "title": "E Se Todos os Insetos do Mundo Sumissem? 🐝 #shorts",
+  "superseded_duplicates": [
+    {
+      "video_id": "lEqFbyL3RvE",
+      "url": "https://youtube.com/shorts/lEqFbyL3RvE",
+      "publish_at": "2026-12-19T21:37:00Z",
+      "uploaded_at": "2026-12-18T21:11:10Z",
+      "reason": "Concurrent external run 50388351983 uploaded before -2Hz pitch fix; cancel/delete in YouTube Studio"
+    }
+  ]
 }
