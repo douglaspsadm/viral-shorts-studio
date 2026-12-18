@@ -1,11 +1,11 @@
 {
   "title": "E Se Todos os Insetos do Mundo Sumissem?",
   "channel": "curiosidades",
-  "status": "ready",
+  "status": "draft",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
   "voice_rate": "+12%",
-  "voice_pitch": "+6Hz",
+  "voice_pitch": "-2Hz",
   "caption_style": "word_highlight",
   "caption_preset": "cinematic",
   "transition": "fadeblack",
