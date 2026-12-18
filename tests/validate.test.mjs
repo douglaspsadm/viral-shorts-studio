@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
@@ -737,4 +738,113 @@ print(json.dumps({
   assert.match(renderWf, /--max-per-day 1/, 'render-and-upload.yml deve aplicar --max-per-day 1 em migrações de legados');
   assert.match(renderWf, /usando Página principal do Facebook/i, 'render-and-upload.yml deve fazer fallback para a Página principal do Facebook no Canal 2');
 });
+
+test('fluxo generate-images.yml e guardrails contra AI Horde anônimo 320x576 e mark_ready prematuro', () => {
+  const helpOut = run([path.join(ROOT, 'scripts', 'generate_images.py'), '--help']);
+  assert.match(helpOut, /--force/);
+  assert.match(helpOut, /--allow-anon-horde/);
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'vss-guardrail-'));
+  try {
+    const assetsDir = path.join(tmpDir, 'assets');
+    fs.mkdirSync(assetsDir, { recursive: true });
+    const projFile = path.join(tmpDir, 'project.json');
+    fs.writeFileSync(
+      projFile,
+      JSON.stringify({
+        title: 'Teste Guardrail',
+        channel: 'roblox',
+        status: 'draft',
+        aspect: '9:16',
+        voice: 'pt-BR-AntonioNeural',
+        scenes: [
+          {
+            image: 'assets/cena_01.jpg',
+            narration: 'Nessa cidade todo bloco guarda um segredo antigo.',
+            visual_prompt: '3D blocky Roblox game aesthetic city square at dusk',
+            motion: 'zoom_in',
+          },
+        ],
+        youtube: {
+          title: 'Teste Guardrail #roblox #shorts',
+          description: 'Descricao teste #roblox #shorts',
+          tags: ['roblox', 'shorts'],
+          category_id: '20',
+          made_for_kids: false,
+        },
+      }),
+      'utf-8',
+    );
+
+    // 1) Sem chaves no ambiente, generate_images.py bloqueia fallback silencioso ao AI Horde anônimo
+    let blocked = false;
+    try {
+      run(
+        [
+          path.join(ROOT, 'scripts', 'generate_images.py'),
+          '--project',
+          projFile,
+          '--token-file',
+          path.join(tmpDir, 'nonexistent_token.txt'),
+        ],
+        {
+          stdio: 'pipe',
+          env: {
+            ...process.env,
+            CLOUDFLARE_ACCOUNT_ID: '',
+            CLOUDFLARE_API_TOKEN: '',
+            NVIDIA_API_KEY: '',
+            AI_HORDE_API_KEY: '',
+            HF_TOKEN: '',
+          },
+        },
+      );
+    } catch (err) {
+      blocked = true;
+      assert.match(String(err.stderr), /generate-images\.yml/);
+    }
+    assert.ok(blocked, 'generate_images.py deve recusar fallback silencioso ao AI Horde anônimo sem chaves');
+
+    // 2) Imagem 320x576 deve falhar em render_short.py --validate-only --strict para projeto não publicado
+    const makeJpeg = (w, h, dst) => {
+      run([
+        '-c',
+        `from PIL import Image; Image.new("RGB", (${w}, ${h}), (20, 30, 40)).save(${JSON.stringify(dst)}, format="JPEG", quality=92)`,
+      ]);
+    };
+    const imgPath = path.join(assetsDir, 'cena_01.jpg');
+    makeJpeg(320, 576, imgPath);
+
+    let lowResFailed = false;
+    try {
+      run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', projFile, '--validate-only', '--strict'], {
+        stdio: 'pipe',
+      });
+    } catch (err) {
+      lowResFailed = true;
+      assert.match(String(err.stderr), /baixa resolução/i);
+    }
+    assert.ok(lowResFailed, 'render_short.py --strict deve bloquear imagem 320x576 em projeto não publicado');
+
+    // 3) Imagem 768x1344 deve passar
+    makeJpeg(768, 1344, imgPath);
+    const okOut = run([path.join(ROOT, 'scripts', 'render_short.py'), '--project', projFile, '--validate-only', '--strict']);
+    assert.match(okOut, /\[ok\] Manifesto válido/);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+
+  const imagesWf = readText(path.join(ROOT, '.github', 'workflows', 'generate-images.yml'));
+  assert.match(imagesWf, /^\s*force:/m, 'generate-images.yml deve expor input force');
+  assert.match(imagesWf, /mark_ready:[\s\S]*?default:\s*false/, 'generate-images.yml deve ter mark_ready default false');
+
+  for (const docRel of [
+    'AGENTS.md',
+    path.join('.agents', 'agents', 'produtor-shorts-autonomo.md'),
+    path.join('.agents', 'rules', 'learned-fixes.md'),
+  ]) {
+    assert.match(readText(path.join(ROOT, docRel)), /generate-images\.yml/, `${docRel} deve citar generate-images.yml`);
+  }
+});
+
 

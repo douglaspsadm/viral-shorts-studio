@@ -32,23 +32,30 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
      - **Canal 2 (`channel: "curiosidades"` — Shorts `9:16`):** **10–12 cenas curtas (`3.5–4.5 s` cada, `45–55 s` total)** em micro-história ou cenário *"E se..."* (nunca lista genérica), quebra de padrão no meio e `animate: true` em até 3 cenas-chave (ex.: 1, 5, 8).
      - **Canal 2 (`channel: "curiosidades"` — Domingo Doc Longo `16:9`, 8–12 min):** siga `references/curiosidades-longos/spec.md` (18–24 cenas em 4–6 capítulos com progressão de escala, reaproveitando assets cinematográficos compatíveis + até 12 imagens novas).
    - **Separação visual e editorial obrigatória dos 2 canais:**
-     - **Canal 1 (`roblox-*` / `especial-*` / `longo-roblox-*`):** sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`; `category_id: "20"`, `#roblox #shorts` nos metadados, `contains_synthetic_media: false`, `YOUTUBE_TOKEN`.
-     - **Canal 2 (`curiosidade-*` / `longo-*` não-Roblox):** sempre **Cinematográfico Fotorrealista / Sombrio (Documentário)** — **PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` no título, descrição, tags ou prompt; `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, `YOUTUBE_TOKEN_CURIOSIDADES` (no Facebook, vídeos novos compartilham automaticamente a Página principal `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN` quando `FB_PAGE_ID_CURIOSIDADES` não estiver definido).
+     - **Canal 1 (`roblox-*` / `especial-*` / `longo-roblox-*`):** sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`; `voice_pitch: "+6Hz"`, `category_id: "20"`, `#roblox #shorts` nos metadados, `contains_synthetic_media: false`, `YOUTUBE_TOKEN`.
+     - **Canal 2 (`curiosidade-*` / `longo-*` não-Roblox):** sempre **Cinematográfico Fotorrealista / Sombrio (Documentário)** — **PROIBIDO** `papercraft` e **PROIBIDO** `#roblox`/`roblox` no título, descrição, tags ou prompt; `voice_pitch: "-2Hz"` (ou `"+0Hz"` documental), `category_id: "27"` (Educação) ou `"24"` (Entretenimento), `contains_synthetic_media: true`, `YOUTUBE_TOKEN_CURIOSIDADES` (no Facebook, vídeos novos compartilham automaticamente a Página principal `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN` quando `FB_PAGE_ID_CURIOSIDADES` não estiver definido).
    - **Motion & Áudio compartilhado (pacote gratuito já no repo):**
      - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `cinematic` | `vox`).
      - `transition`: `"smoothleft"` (Roblox) ou `"fadeblack"` (Curiosidade `9:16`/`16:9`) ou `"fade"` (Longo Roblox), `transition_duration: 0.22`.
      - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"` (Roblox Short), `"assets/bgm/especial_longo_ambiente.mp3"` (Roblox Longo), `"assets/bgm/curiosidade_cinematic_loop.mp3"` (Curiosidade Short) ou `"assets/bgm/curiosidade_longo_doc_loop.mp3"` (Curiosidade Longo `16:9`).
      - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"` (Roblox Short), `"assets/sfx/impacto_seco.mp3"` (Roblox Longo) ou `"assets/sfx/swoosh_cinematico.mp3"` / `"assets/sfx/sub_drop_revelacao.mp3"` (Curiosidades).
-   - **Regra fixa de narração e COPPA:** `made_for_kids: false`, **nunca** falando `"Roblox"` em `narration`.
-4. **Biblioteca & Geração de Imagens (antes de renderizar):**
+   - **Regra fixa de narração e COPPA:** `made_for_kids: false`, **nunca** falando `"Roblox"` em `narration`. Comece **sempre** com `"status": "draft"`.
+4. **Biblioteca & Geração de Imagens via GitHub Actions (antes de renderizar):**
    - Consulte `python3 scripts/asset_library.py search-local --query "<tema>" --style <roblox|cinematic>` (ou `search-archive` no Archive.org) para reaproveitar assets compatíveis.
-   - Gere imagens ausentes em lote: `python3 scripts/generate_images.py --project projects/<slug>/project.json` (Cloudflare `flux-2-klein-4b` → NVIDIA NIM → AI Horde). Assunto centralizado, sem texto/marca d'água, mesma identidade visual em todas as cenas. Sem provedor disponível, pare em `draft`.
-5. **Validação, Render & QA Visual (Contact Sheet):**
+   - Commite `projects/<slug>/project.json` em `"status": "draft"`, faça `git push` na branch de feature e dispare `.github/workflows/generate-images.yml` (**sequencialmente, 1 projeto por vez** devido a `concurrency: group: image-gen`):
+     ```bash
+     gh workflow run generate-images.yml --ref <branch> \
+       -f project_path=projects/<slug>/project.json \
+       -f provider=auto \
+       -f mark_ready=false
+     ```
+     (Use `-f force=true` para sobrescrever imagens já existentes defeituosas; depois faça `git pull --rebase`.) Assunto centralizado, sem texto/marca d'água, mesma identidade visual em todas as cenas. Só rode `scripts/generate_images.py` localmente se `CLOUDFLARE_API_TOKEN` ou `NVIDIA_API_KEY` estiver explicitamente presente no ambiente.
+5. **Validação, Render & QA Visual (Contact Sheet — obrigatório antes de `ready`):**
    ```bash
    python3 scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --validate-only --strict
    python3 scripts/render_short.py --project projects/<slug>/project.json --aspect <9:16|16:9> --output renders/<slug>.mp4 --strict
    ```
-   Inspecione `renders/<slug>.contact_sheet.jpg` (`shot-plan/references/review-and-delivery.md`). Se alguma cena falhar (texto indesejado, enquadramento, estética errada), regenere só ela, re-renderize e salve a regra em `.agents/rules/learned-fixes.md`. Short > 58 s: corte narração e re-renderize (máx. 2 tentativas).
+   Inspecione `renders/<slug>.contact_sheet.jpg` (`shot-plan/references/review-and-delivery.md`). Se alguma cena falhar (texto indesejado, enquadramento, estética errada ou baixa resolução), regenere só ela via `generate-images.yml`, re-renderize e salve a regra em `.agents/rules/learned-fixes.md`. Short > 58 s: corte narração e re-renderize (máx. 2 tentativas). Só marque `"status": "ready"` após aprovar o `.contact_sheet.jpg`.
 6. **Fila & Agendamento Obrigatório Isolado por Canal (GitHub Actions):**
    - Mude `status` para `"ready"`, commite apenas `projects/<slug>/` e faça push.
    - Consulte `python3 scripts/next_slot.py --aspect <9:16|16:9> --channel <roblox|curiosidades> --count 2 --json` para confirmar slots livres (inclusive em PRs abertos).
@@ -61,5 +68,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
 
 ## Proibido
 - Rodar `upload_youtube.py`/`upload_facebook.py` com credenciais locais ou ler `credentials/`/`.env`.
+- Rodar `scripts/generate_images.py` localmente sem `CLOUDFLARE_API_TOKEN`/`NVIDIA_API_KEY` (não cair no AI Horde anônimo `320×576`).
+- Marcar `"status": "ready"` (ou usar `mark_ready=true`) antes de renderizar com `--strict` e inspecionar `.contact_sheet.jpg`.
 - Falar `"Roblox"` na `narration`; usar `papercraft` em projetos novos; colocar `#roblox` ou `category_id: "20"` em `curiosidade-*`; criar `project.json` sem `## Pesquisa de tendências`.
 - Reproduzir vídeo de terceiros, afirmar fato sem fonte ou criar variações mínimas do mesmo roteiro.
