@@ -26,3 +26,11 @@
 ## 5. Scheduling & Anti-Double-Posting
 - **Always schedule by default via `scripts/next_slot.py`:** Never post immediately when future slots exist, and never inspect only the current branch (unmerged PR branches hold future scheduled slots). `scripts/next_slot.py` scans both local `projects/` and `refs/remotes/origin/*` and `render-and-upload.yml` auto-schedules whenever `publish_now` is `false` (default).
 - **Never dispatch two `render-and-upload.yml` runs at the same time:** Because the workflow shares `concurrency: group: shorts-pipeline`, dispatching a second run while the first is still `pending` cancels the earlier run. Wait for each upload run to finish before dispatching the next.
+
+## 6. Free-Tier Quotas & Daily Cadence (2 Shorts/day per Channel)
+- **Target steady-state cadence (4 Shorts/day total = 2 Roblox + 2 Curiosidades):** Supported after the 17 legacy Curiosidades migrations finish (while migrating legacy projects, Channel 2 strictly caps at 1/day on `12h37 BRT` / Sunday `10h37 BRT`; once new `curiosidade-*` projects enter the queue, both `12h37` and `18h37 BRT` run automatically).
+- **YouTube Data API v3 (`10,000` units/day shared GCP project):** 4 uploads/day consume `~6,400` units (`1,600`/upload). Never trigger more than **5 total uploads in the same UTC/PT day** across both channels (including manual pre-scheduling batches).
+- **Image generation (`32–36` images/day at 4 Shorts/day):** Approaches Cloudflare Workers AI's `10,000` Neurons/day free tier (especially alongside a Sunday 16:9 Long). Always check `asset_library.py search-local` / Archive.org first to reuse verified assets, and keep `NVIDIA_API_KEY` (free tier) configured as the primary fallback before HF Spaces / AI Horde.
+- **Hugging Face ZeroGPU (`animate_scenes.py`):** 4 Shorts/day (up to 12 animated scenes) will frequently exhaust free ZeroGPU minutes on afternoon runs; this is expected and safe because `render-and-upload.yml` automatically falls back to Ken Burns + transitions + SFX without failing upload.
+- **GitHub Actions & Facebook:** Well within limits (`~240 min/month` vs `2,000` free private minutes / unlimited public; 4 Reels/day is well within Facebook Graph API limits).
+

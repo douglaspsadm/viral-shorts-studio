@@ -21,6 +21,7 @@
 ## Fila & Publicação
 - **Fila pendente novos (`status: "ready"`, sem `upload.json`):** 0 Shorts (`9:16`), 0 Longos (`16:9`).
 - **Fila de migração Canal 2 Curiosidades (estritamente 1/dia no cron `12h37 BRT` + Dom `10h37 BRT`, sem duplicar Facebook):** 16 Shorts `curiosidade-*` (`19/12` a `06/01`) + 1 Longo `16:9` (`longo-9-lugares-reais-impossiveis`, Dom `20/12 10h37 BRT`), todos limpos de `#roblox` e `category_id: "20"`.
+- **Cadência & limites gratuitos (detalhado em `docs/GUIA-PASSO-A-PASSO.md` Passo 7 e `.agents/rules/learned-fixes.md` §6):** **2 Shorts/dia por canal (4/dia total)** suportado após acabar a migração 1/dia dos legados — YouTube API `~6.400/10.000 u/dia` (máx. 5 uploads/dia somando lotes manuais), Cloudflare `32–36 img/dia` perto de `10k Neurons/dia` (recomendado `NVIDIA_API_KEY` + reuso na biblioteca/Archive.org), HF ZeroGPU cai com segurança para Ken Burns se zerar à tarde, Actions/Facebook com folga.
 - **Últimos produzidos/agendados:** `curiosidade-sala-mais-silenciosa` (18/12 18h37 BRT, Cinematográfico Sombrio), `roblox-toda-promessa-vira-corrente` (18/12 12h17 BRT), `curiosidade-casa-em-dois-paises` (19/12 12h17 BRT), `roblox-tudo-que-rouba-cresce` (18/12 18h17 BRT), `curiosidade-ilhas-ontem-e-amanha` (18/12 12h17 BRT), `roblox-sol-apaga-as-seis` (17/12 18h17 BRT), `curiosidade-ilha-troca-pais` (17/12 12h17 BRT).
 - **Testes:** `node --test tests/validate.test.mjs` (25 testes) + `npm run lint` + `npm run build` + `node scripts/governance/check-all.mjs`.
 

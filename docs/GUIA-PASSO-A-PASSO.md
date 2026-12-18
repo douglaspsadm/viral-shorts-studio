@@ -109,7 +109,7 @@ Você **não** precisa criar outro e-mail Google nem outro projeto no Google Clo
 3. O script salvará o arquivo **`credentials/youtube_token_curiosidades.json`** (sem mexer no `youtube_token.json` do canal Roblox).
 4. No GitHub do repositório (**Settings → Secrets and variables → Actions → New repository secret**):
    - Crie o secret obrigatório **`YOUTUBE_TOKEN_CURIOSIDADES`** e cole todo o JSON de `credentials/youtube_token_curiosidades.json`.
-   - *(Opcional — Facebook do Canal 2)* Se quiser publicar os Shorts de Curiosidades em uma **2ª Página do Facebook**, crie também **`FB_PAGE_ID_CURIOSIDADES`** e **`FB_PAGE_ACCESS_TOKEN_CURIOSIDADES`**. Se não configurar, o workflow pula o Facebook automaticamente no canal Curiosidades (nunca posta na página do Roblox).
+   - *(Opcional — Facebook separado do Canal 2)* Se quiser publicar os Shorts de Curiosidades em uma **2ª Página do Facebook**, crie também **`FB_PAGE_ID_CURIOSIDADES`** e **`FB_PAGE_ACCESS_TOKEN_CURIOSIDADES`**. Se não configurar, os **vídeos novos** do Canal 2 compartilham automaticamente a Página principal (`FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`), enquanto vídeos antigos já postados (`facebook_upload.json` existente) não são duplicados.
 
 ### 4. Testar o primeiro envio no Canal 2
 1. Rode em **Actions → Render & Upload YouTube Short → Run workflow**:
@@ -118,3 +118,22 @@ Você **não** precisa criar outro e-mail Google nem outro projeto no Google Clo
    - `privacy`: `private`
    - `upload`: `true`
 2. Confirme no YouTube Studio do **novo canal** que o Short apareceu lá como privado (e **não** no canal Roblox) antes de agendar em `public`.
+
+---
+
+## Passo 7 — Limites Gratuitos & Cadência Diária (2 Shorts/dia por canal)
+
+O sistema suporta **2 Shorts por dia em cada canal (4 Shorts/dia no total)** mais **1 Vídeo Longo (`16:9`) no domingo por canal**, com a seguinte regra automática de transição no Canal 2:
+- **Durante a migração dos 17 vídeos antigos de Curiosidades:** o cron trava em **1 vídeo por dia** (`12h37 BRT` Seg–Sáb e `10h37 BRT` Dom; o slot das `18h37 BRT` fica pausado para legados).
+- **Depois que acabarem os legados (ou quando houver vídeos novos prontos):** os **2 horários diários do Canal 2** (`12h37` e `18h37 BRT`) passam a publicar automaticamente sem precisar alterar nada no workflow.
+
+### Teto de cada serviço gratuito com 4 Shorts/dia (~32–36 imagens/dia)
+
+| Serviço | Limite Gratuito | Uso com 4 Shorts/dia | Comportamento / Recomendação |
+| --- | --- | --- | --- |
+| **YouTube Data API v3** (GCP compartilhado) | `10.000` unidades/dia (~6 uploads de `1.600` u.) | `~6.400` unidades/dia (4 uploads) | Aguenta com folga. **Nunca** dispare mais de **5 uploads totais no mesmo dia** (somando crons + agendamentos manuais), pois a cota só renova à meia-noite (horário do Pacífico). |
+| **Cloudflare Workers AI** (`flux-2-klein-4b`) | `10.000` Neurons/dia | `32–36` imagens/dia (2×6 Roblox + 2×10–12 Curiosidades) | Fica próximo do teto diário (especialmente em dias com Vídeo Longo). Se zerar, `generate_images.py` cai automaticamente para **NVIDIA NIM → HF Spaces → AI Horde**. Recomendado configurar a **`NVIDIA_API_KEY` gratuita** nos Secrets e reaproveitar cenas da biblioteca local / Archive.org sempre que possível. |
+| **Hugging Face ZeroGPU** (`animate_scenes.py`) | Poucos minutos de GPU/dia (~3–6 clipes curtos) | Até `12` cenas animadas/dia (4×3) | Costuma bater o limite nos vídeos da tarde, **sem quebrar a publicação**: o workflow detecta o limite automaticamente e renderiza o vídeo com **Ken Burns + transições + SFX**. |
+| **GitHub Actions** | Ilimitado (repo público) / `2.000` min/mês (privado) | `~240` min/mês (`~2 min` por Short) | Muito abaixo do limite. |
+| **Facebook Graph API** | Bem acima de 4 Reels/dia | `4` Reels/dia na mesma Página | Tecnicamente dentro do limite sem restrições da API. |
+
