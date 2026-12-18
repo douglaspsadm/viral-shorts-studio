@@ -34,7 +34,7 @@ PREDICT_TIMEOUT_SEC = int(os.environ.get("IMAGE_GEN_TIMEOUT", os.environ.get("HF
 AI_HORDE_TIMEOUT_SEC = int(os.environ.get("AI_HORDE_TIMEOUT", "240"))
 
 DEFAULT_CF_MODEL = os.environ.get("CLOUDFLARE_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
-DEFAULT_NVIDIA_MODEL = os.environ.get("NVIDIA_IMAGE_MODEL", "black-forest-labs/flux.1-schnell")
+DEFAULT_NVIDIA_MODEL = os.environ.get("NVIDIA_IMAGE_MODEL", "black-forest-labs/flux.2-klein-4b")
 DEFAULT_AI_HORDE_KEY = "0000000000"
 
 DEFAULT_IMAGE_SPACES = [
@@ -221,7 +221,7 @@ def _call_nvidia(
         "width": width,
         "height": height,
         "seed": 0,
-        "steps": 4 if "schnell" in model.lower() else 20,
+        "steps": 4 if ("schnell" in model.lower() or "klein" in model.lower()) else 20,
     }
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -242,6 +242,12 @@ def _call_nvidia(
         b64_img = parsed["artifacts"][0].get("base64")
         if b64_img:
             return _decode_base64_image(str(b64_img))
+    if isinstance(parsed.get("data"), list) and parsed["data"]:
+        first = parsed["data"][0]
+        if isinstance(first, dict):
+            b64_img = first.get("b64_json") or first.get("base64") or first.get("image")
+            if b64_img:
+                return _decode_base64_image(str(b64_img))
     if parsed.get("image"):
         return _decode_base64_image(str(parsed["image"]))
     raise RuntimeError(f"Resposta NVIDIA NIM sem imagem: chaves={list(parsed.keys())}")

@@ -142,12 +142,12 @@ O sistema suporta **2 Shorts por dia em cada canal (4 Shorts/dia no total)** mai
 ## Passo 8 — Criar a `NVIDIA_API_KEY` gratuita (fallback rápido de imagens)
 
 1. Acesse [build.nvidia.com](https://build.nvidia.com/) e clique em **Login / Sign Up** (pode criar conta gratuita com seu e-mail e verificar telefone se solicitado — não precisa cadastrar cartão).
-2. Após entrar, abra diretamente a página do modelo [FLUX.1-schnell no catálogo NVIDIA](https://build.nvidia.com/black-forest-labs/flux_1-schnell) (ou clique no ícone do seu perfil no canto superior direito → **API Keys**).
+2. Após entrar, abra diretamente a página do modelo [FLUX.2-klein-4b no catálogo NVIDIA](https://build.nvidia.com/black-forest-labs/flux.2-klein-4b) (ou clique no ícone do seu perfil no canto superior direito → **API Keys**).
 3. Clique em **Get API Key** → **Generate Key** (ou **+ Generate API Key**), dê um nome (ex.: `viral-shorts-studio`) e **copie a chave** que começa com **`nvapi-...`** (ela só aparece completa na hora da criação).
 4. **No GitHub Actions:** abra o repositório → **Settings → Secrets and variables → Actions → New repository secret**:
    - **Name:** `NVIDIA_API_KEY`
    - **Secret:** cole a chave `nvapi-...` e salve.
 5. *(Opcional — para uso local na sua máquina)* Salve apenas a chave `nvapi-...` dentro de `credentials/nvidia_api_key.txt` (já ignorado pelo `.gitignore`) ou defina `NVIDIA_API_KEY=nvapi-...` no seu `.env` local.
-6. O `scripts/generate_images.py` já reconhece a chave automaticamente usando o modelo `black-forest-labs/flux.1-schnell` sempre que o Cloudflare atingir o limite diário.
+6. O `scripts/generate_images.py` já reconhece a chave automaticamente usando o modelo `black-forest-labs/flux.2-klein-4b` (mesma família FLUX.2 do Cloudflare, mantendo o estilo visual consistente) sempre que o Cloudflare atingir o limite diário.
 
 
