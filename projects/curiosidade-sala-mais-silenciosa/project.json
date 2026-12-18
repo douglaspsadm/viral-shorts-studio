@@ -1,0 +1,130 @@
+{
+  "title": "A Sala Mais Silenciosa do Mundo",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/especial_longo_ambiente.mp3",
+  "bgm_volume": 0.16,
+  "transition_sfx": "assets/sfx/impacto_seco.mp3",
+  "reference_notes": {
+    "format": "Micro-Documentário Cinematográfico Fotorrealista Sombrio (10 cenas curtas com quebra de padrão e dilema 50/50)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Choque sensorial em lugar real documentado — câmara anecoica onde seu corpo vira barulho"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma sala real onde o silêncio faz você ouvir seu sangue.",
+      "caption": "SALA ONDE OUVE SEU SANGUE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, heavy thick steel acoustic vault door opening slowly into a pitch-dark geometric fiberglass wedge chamber, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric push-in camera through the heavy steel vault doorway illuminated by a warm amber rim light revealing deep dark acoustic wedges inside"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela é uma câmara anecoica que absorve quase cem por cento do som.",
+      "caption": "ABSORVE QUASE TODO O SOM",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, wide architectural view of dark matte charcoal fiberglass sound-absorbing geometric wedges covering walls and ceiling above a suspended steel wire-mesh floor, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Nos primeiros dois minutos, a paz parece o maior alívio do mundo.",
+      "caption": "DOIS MINUTOS DE PAZ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, lone calm human silhouette sitting quietly on a simple metal chair in the center of the dark acoustic wedge chamber bathed in a single soft overhead amber beam, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Aos cinco minutos, seus ouvidos se ajustam e o seu corpo vira barulho.",
+      "caption": "SEU CORPO VIRA BARULHO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, atmospheric dramatic close-up side profile of a person listening intently in the dark acoustic room with fine dust motes suspended in a warm golden shaft of light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o pior não é o silêncio. É que você perde o equilíbrio.",
+      "caption": "VOCÊ PERDE O EQUILÍBRIO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with cool slate-blue and warm amber rim light, tilted slightly disorienting cinematic perspective inside the dark acoustic wedge chamber showing a seated person gripping the metal armrests of the chair in deep shadow, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Subtle disorienting slow drift camera inside the dark acoustic wedge chamber as shadows shift subtly around the seated silhouette gripping the chair"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Sem nenhum eco nas paredes, seu cérebro não sabe mais onde você está.",
+      "caption": "SEM ECO O CÉREBRO TRAVA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep obsidian shadows with subtle warm amber edge highlight, abstract symmetric rows of dark matte acoustic wedges disappearing into an endless pitch-black void with zero reflection, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "O coração soa como um tambor, e cada piscada parece um estalo alto.",
+      "caption": "CORAÇÃO SOA COMO TAMBOR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, dramatic macro documentary view of a moody glowing amber oscilloscope waveform pulse reflected on a dark metal laboratory console outside a soundproof window, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Se apagarem a luz, muitas pessoas começam a ouvir vozes que não existem.",
+      "caption": "NO ESCURO VÊM ALUCINAÇÕES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows, near-pitch-black dark acoustic chamber with subtle misty shadow silhouette of a lone person standing frozen beside a tiny distant dim amber-red wall indicator light, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Eerie slow pull-back camera inside the near-dark chamber as atmospheric shadows loom around the lone silhouette lit only by a tiny amber-red light"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "No laboratório de Minneapolis, a maioria pede pra sair antes de trinta minutos.",
+      "caption": "SAEM ANTES DE 30 MINUTOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber corridor light, heavy industrial acoustic laboratory door slightly ajar seen from a dim quiet research hallway as warm golden light spills onto the threshold of the dark wedge chamber, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Por cem mil reais, você entrava no escuro ou recusava na hora?",
+      "caption": "ENTRAVA OU RECUSAVA?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light, haunting straight-on documentary view of the lone empty metal chair waiting in the exact center of the dark geometric acoustic wedge chamber, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A sala onde o silêncio faz você ouvir seu próprio sangue #Shorts",
+    "description": "Dentro da câmara anecoica mais silenciosa do mundo, sem eco e sem luz, seu próprio corpo vira barulho e o cérebro perde o equilíbrio.\n\nPor cem mil reais, você ficaria lá dentro no escuro ou recusava na hora?\n\n#Shorts #Curiosidades #FatosReais #Ciencia #Psicologia",
+    "tags": [
+      "curiosidades",
+      "fatos reais",
+      "camara anecoica",
+      "psicologia",
+      "ciencia",
+      "silencio absoluto",
+      "documentario curto",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

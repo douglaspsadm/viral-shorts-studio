@@ -1,0 +1,95 @@
+{
+  "title": "Toda Promessa Quebrada Vira Corrente",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "bgm_volume": 0.14,
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime / Micro-Ficção 3D Blocky com Regra de Justiça Poética e Dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Regra absurda com consequência física imediata — promessa quebrada vira corrente de ferro"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, toda promessa que você quebra vira uma corrente de ferro no seu pé.",
+      "caption": "PROMESSA QUEBRADA VIRA CORRENTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant dramatic twilight lighting in a colorful Roblox town plaza, a blocky Roblox boy protagonist with messy spiky brown hair wearing a bright blue hoodie and jeans looking down in shock as a heavy glowing iron shackle chain snaps around an arrogant rival citizen's ankle on the cobblestone street, centered medium-wide shot, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in camera on the shocked spiky-hair blue-hoodie Roblox boy as glowing iron chains lock onto the rival's ankle in the vibrant plaza"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Por isso os ricos andam leves, porque nunca prometem nada pra ninguém. Só que eu prometi pro meu amigo devolver a chave do cofre dele.",
+      "caption": "PROMETI DEVOLVER A CHAVE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright afternoon daylight on a lively Roblox plaza street with tall colorful blocky buildings, wealthy smiling blocky citizens walking lightly past while the friendly spiky-brown-hair blue-hoodie Roblox protagonist holds a glowing golden vault key while talking earnestly with his smiling blocky friend, centered medium-wide shot, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O chefe da praça tomou a chave de mim no caminho e riu, porque agora o peso ia cair nas minhas costas.",
+      "caption": "ROUBOU MINHA CHAVE RINDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, tense golden-hour lighting in the Roblox cobblestone plaza, an arrogant tall blocky villain boss wearing a dark crimson coat, black top hat and gold-rimmed glasses snatching the glowing golden key from the surprised blue-hoodie spiky-brown-hair Roblox boy and laughing triumphantly, centered medium-wide shot, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back camera as the grinning dark-crimson-coat boss snatches the glowing golden key away from the stunned blue-hoodie protagonist"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quando o relógio bateu meia-noite, duas correntes pesadas travaram meus tornozelos no chão enquanto ele me chamava de bobo.",
+      "caption": "DUAS CORRENTES NO MEU PÉ",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic midnight moonlit Roblox plaza under a glowing tall clock tower at midnight, two thick heavy iron chains locked tightly around the blue-hoodie spiky-brown-hair protagonist's ankles pinning him to the pavement while the dark-crimson-coat top-hat boss points and mocks him holding the golden key, centered medium-wide shot, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que eu puxei o contrato que ele assinou ontem na frente de todos, prometendo devolver tudo que perdessem na praça. Na hora, cem correntes despencaram nele.",
+      "caption": "CEM CORRENTES CAÍRAM NELE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, explosive dramatic blue and gold sparks in the night Roblox plaza, the calm smiling blue-hoodie spiky-brown-hair protagonist holding up a glowing white parchment contract paper while dozens of giant gleaming iron chains rain down and pile heavily onto the panicked dark-crimson-coat top-hat boss burying him up to his chest as blocky townspeople gasp, centered medium-wide shot, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in camera as glowing sparks erupt from the raised contract and massive iron chains crash down pinning the panicked crimson-coat boss"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ele travou no meio da rua implorando pra eu soltar a chave. Você perdoava ele ou deixava preso até devolver tudo?",
+      "caption": "PERDOAVA OU DEIXAVA PRESO?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, crisp golden sunrise lighting in the colorful Roblox town plaza, the confident smiling blue-hoodie spiky-brown-hair protagonist standing free and holding the recovered golden key in the foreground while behind him the humbled dark-crimson-coat boss kneels trapped in heavy iron chains begging under watching blocky townspeople, centered medium-wide shot, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa cidade, cada promessa quebrada vira corrente #roblox #shorts",
+    "description": "Ele achou que o peso ia cair só em mim — até lembrar do contrato que assinou na praça.\n\nDepois de ele rir e travar seus pés, você perdoava ou deixava preso até devolver tudo?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "historias roblox",
+      "roblox brasil",
+      "nessa cidade",
+      "shorts"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
