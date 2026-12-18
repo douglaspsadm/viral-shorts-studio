@@ -1,0 +1,125 @@
+{
+  "title": "E Se Todos os Insetos do Mundo Sumissem?",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "E se... documentário sombrio com quebra de padrão",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Você já pensou no que acontece se todos os insetos do mundo sumissem amanhã de manhã?",
+      "caption": "E SE OS INSETOS SUMISSEM?",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, extreme macro of a bee on a flower at sunrise, dew, fading golden light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow cinematic documentary camera move, subtle atmospheric motion"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "No primeiro dia, parece uma maravilha. Sem mosquitos, sem pernilongos, sem picadas.",
+      "caption": "DIA 1: SILÊNCIO",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, quiet suburban backyard at dawn, empty air, a person relaxing in a hammock, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas as flores param de ser polinizadas. Três em cada quatro culturas dependem deles.",
+      "caption": "FLORES SEM POLINIZAÇÃO",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, vast farm field of wilting crops under gray sky, drone view, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Em semanas, os pássaros e peixes que comem insetos começam a passar fome.",
+      "caption": "A FOME NA CADEIA",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, a hungry songbird on a bare branch in cold fog, shallow depth of field, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "E aqui vem a virada: o maior problema nem é a comida. É o lixo.",
+      "caption": "A VIRADA: O LIXO",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, forest floor covered with piles of dead leaves and carcasses not decomposing, eerie light, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow cinematic documentary camera move, subtle atmospheric motion"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Sem besouros e moscas, folhas, animais mortos e fezes simplesmente param de se decompor.",
+      "caption": "NADA APODRECE",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, dense forest floor buried in thick layers of dry litter, cinematic haze, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Florestas viram pilhas secas e inflamáveis, e os incêndios ficam muito piores.",
+      "caption": "FLORESTAS EM CHAMAS",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, wildfire spreading through a dry forest at dusk, orange glow, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow cinematic documentary camera move, subtle atmospheric motion"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Em poucos meses, o solo perde nutrientes e as plantações começam a falhar no mundo inteiro.",
+      "caption": "SOLO MORTO",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, cracked barren farmland under a dim red sun, wide shot, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Nós sobreviveríamos por um tempo, mas a mesa de todo mundo ficaria quase vazia.",
+      "caption": "MESA VAZIA",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, an empty dinner table in a dim kitchen with a single plate, window light, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Então me diz: você aceitaria um mundo sem picadas, mas sem comida, ou ainda prefere os pernilongos?",
+      "caption": "SEM PICADAS OU COM COMIDA?",
+      "visual_prompt": "Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, split composition, a mosquito on skin in warm light versus an empty plate in cold light, dramatic contrast, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Todos os Insetos do Mundo Sumissem? 🐝 #shorts",
+    "description": "Sem insetos, o problema não é só a falta de comida: nada mais apodrece, e as florestas viram barril de pólvora.\n\nVocê aceitaria um mundo sem picadas, mas sem comida?\n\n#Shorts #Curiosidades #ESe",
+    "tags": [
+      "curiosidades",
+      "e se",
+      "insetos",
+      "meio ambiente",
+      "polinizacao",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

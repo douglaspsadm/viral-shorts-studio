@@ -1,0 +1,92 @@
+{
+  "title": "Menti pro Guarda e Perdi Minha Sombra",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "channel": "roblox",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra absurda e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, quem mente uma única vez perde a própria sombra na hora. E eu menti pro guarda da ponte.",
+      "caption": "PERDI MINHA SOMBRA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dusk lighting over a colorful stone bridge, a blocky girl with long pink braids, teal hoodie and a glowing white lantern standing on the bridge looking down at the empty ground where her shadow vanished while the grumpy blocky guard with gray helmet and a big brass key ring stares shocked, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow push-in on the girl as her shadow peels off the ground and slides away"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Minha sombra saiu correndo pela praça e começou a fazer as maldades que eu só pensava.",
+      "caption": "ELA FUGIU CORRENDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon plaza, a black flat blocky shadow character running happily past fruit stalls, a small pink-haired blocky kid chasing far behind, family friendly, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Ela puxou o tapete do padeiro, soltou todas as galinhas e ainda deu um tchau pra mim.",
+      "caption": "SOMBRA FEZ BAGUNÇA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, chaotic colorful plaza, the black blocky shadow figure waving cheekily while white blocky chickens scatter and a baker slips on a rug, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Pull-back following the shadow as chickens scatter across the plaza"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Aí eu entendi: pra ela voltar, eu tinha que contar a verdade em voz alta pra cidade inteira.",
+      "caption": "VERDADE EM VOZ ALTA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, town square at golden hour, a small pink-haired blocky kid standing on a stone fountain waving arms while a crowd of friendly blocky villagers listens, family friendly, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu confessei tudo. Na mesma hora a sombra voltou voando e grudou nos meus pés, mais comportada.",
+      "caption": "ELA VOLTOU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, radiant sunset, the dark shadow flying across the plaza and snapping back to the feet of a blocky girl with long pink braids, teal hoodie and a glowing white lantern with cyan sparkles while citizens cheer, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in as the shadow zooms back and attaches to the girl's feet with sparkles"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Agora ela me segue quietinha. Se fosse você, confessava na hora ou deixava a sombra aprontar mais um pouco?",
+      "caption": "CONFESSAVA OU DEIXAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm evening plaza, a blocky girl with long pink braids, teal hoodie and a glowing white lantern smiling with a calm shadow at her feet while the guard tips his helmet, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Menti pro Guarda e Perdi Minha Sombra 😱 #roblox #shorts",
+    "description": "Nessa cidade do Roblox, mentir uma vez faz sua sombra fugir — e ela apronta pelos dois!\n\nVocê confessava na hora ou deixava a sombra aprontar mais um pouco?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

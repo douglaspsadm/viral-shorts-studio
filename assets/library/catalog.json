@@ -1,5 +1,5 @@
 {
-  "total": 247,
+  "total": 263,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -576,6 +576,136 @@
         "fogo"
       ],
       "description": "O FOGO ESTÁ DIMINUINDO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and calm dawn rose-and-indi"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_01.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 241308,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "E SE OS INSETOS SUMISSEM? Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, extreme macro of a bee on a flower at sunrise, dew, fading golden light, centered main"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_02.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 323155,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "DIA 1: SILÊNCIO Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, quiet suburban backyard at dawn, empty air, a person relaxing in a hammock, centered main subjec"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_03.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 394702,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "FLORES SEM POLINIZAÇÃO Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, vast farm field of wilting crops under gray sky, drone view, centered main subject, no te"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_04.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 297847,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "A FOME NA CADEIA Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, a hungry songbird on a bare branch in cold fog, shallow depth of field, centered main subject, "
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_05.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 318791,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "A VIRADA: O LIXO Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, forest floor covered with piles of dead leaves and carcasses not decomposing, eerie light, cent"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_06.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 267320,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "NADA APODRECE Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, dense forest floor buried in thick layers of dry litter, cinematic haze, centered main subject, no"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_07.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 331626,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "FLORESTAS EM CHAMAS Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, wildfire spreading through a dry forest at dusk, orange glow, centered main subject, no text"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_08.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 308120,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "SOLO MORTO Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, cracked barren farmland under a dim red sun, wide shot, centered main subject, no text, no watermark"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_09.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 208494,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "MESA VAZIA Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, an empty dinner table in a dim kitchen with a single plate, window light, centered main subject, no t"
+    },
+    {
+      "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_10.jpg",
+      "source": "projects/curiosidade-e-se-insetos-sumissem",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 279886,
+      "tags": [
+        "curiosidade",
+        "insetos",
+        "sumissem"
+      ],
+      "description": "SEM PICADAS OU COM COMIDA? Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, split composition, a mosquito on skin in warm light versus an empty plate in cold lig"
     },
     {
       "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_01.jpg",
@@ -3106,6 +3236,90 @@
         "sol"
       ],
       "description": "DIVIDIA A LUZ OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, vivid dark-indigo night in the quiet Roblox plaza illuminated purely by a radiant cyan-and-lime halo glowing from the calm smiling spiky-haired bl"
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_01.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 76447,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "PERDI MINHA SOMBRA Vertical 9:16, 3D blocky Roblox game aesthetic, dusk lighting over a colorful stone bridge, a blocky girl with long pink braids, teal hoodie and a glowing white lantern standing on the bridge looking d"
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_02.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 104101,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "ELA FUGIU CORRENDO Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon plaza, a black flat blocky shadow character running happily past fruit stalls, a small pink-haired blocky kid chasing far behind, family f"
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_03.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 169985,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "SOMBRA FEZ BAGUNÇA Vertical 9:16, 3D blocky Roblox game aesthetic, chaotic colorful plaza, the black blocky shadow figure waving cheekily while white blocky chickens scatter and a baker slips on a rug, centered main subj"
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_04.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 194150,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "VERDADE EM VOZ ALTA Vertical 9:16, 3D blocky Roblox game aesthetic, town square at golden hour, a small pink-haired blocky kid standing on a stone fountain waving arms while a crowd of friendly blocky villagers listens, "
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_05.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136209,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "ELA VOLTOU Vertical 9:16, 3D blocky Roblox game aesthetic, radiant sunset, the dark shadow flying across the plaza and snapping back to the feet of a blocky girl with long pink braids, teal hoodie and a glowing white lan"
+    },
+    {
+      "path": "projects/roblox-sombra-que-fugiu/assets/cena_06.jpg",
+      "source": "projects/roblox-sombra-que-fugiu",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119635,
+      "tags": [
+        "fugiu",
+        "que",
+        "roblox",
+        "sombra"
+      ],
+      "description": "CONFESSAVA OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm evening plaza, a blocky girl with long pink braids, teal hoodie and a glowing white lantern smiling with a calm shadow at her feet while the gua"
     },
     {
       "path": "projects/roblox-sombra-vendida/assets/cena_01.jpg",
