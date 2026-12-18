@@ -4,8 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       project_path:
-        description: "Caminho do project.json (ex: projects/curiosidade-vox-cofre-artico/project.json)"
-        required: true
+        description: "Caminho do project.json (deixe vazio para testar apenas a chave do provedor escolhido)"
+        required: false
+        default: ""
         type: string
       provider:
         description: "Provedor de imagem (auto = cloudflare -> nvidia -> aihorde)"
@@ -49,7 +50,7 @@ jobs:
         run: |
           pip install -q -r requirements.txt pillow
 
-      - name: Gerar imagens ausentes via API gratuita
+      - name: Gerar imagens ausentes via API gratuita (ou testar chave do provedor)
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -58,12 +59,17 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           PROJ="${{ inputs.project_path }}"
+          if [ -z "$PROJ" ]; then
+            python3 scripts/generate_images.py --test-provider "${{ inputs.provider }}"
+            exit 0
+          fi
           [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
           python3 scripts/generate_images.py \
             --project "$PROJ" \
             --provider "${{ inputs.provider }}"
 
       - name: Validar --strict e marcar status=ready
+        if: ${{ inputs.project_path != '' }}
         run: |
           PROJ="${{ inputs.project_path }}"
           [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"
@@ -85,6 +91,7 @@ jobs:
           fi
 
       - name: Commitar imagens e project.json
+        if: ${{ inputs.project_path != '' }}
         run: |
           PROJ="${{ inputs.project_path }}"
           [ -d "$PROJ" ] && PROJ="${PROJ%/}/project.json"

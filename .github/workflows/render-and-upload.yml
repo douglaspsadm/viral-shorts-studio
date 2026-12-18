@@ -113,9 +113,10 @@ jobs:
           else
             # Fila isolada por canal:
             # - Domingo BRT (DOW=7) prioriza 16:9 no canal alvo; Seg-Sáb seleciona 9:16.
-            # - No Canal 2 (curiosidades), projetos novos (sem upload.json) têm prioridade.
-            #   Projetos legados de curiosidades (upload.json só do canal roblox) migram no máximo 1 por dia
-            #   (apenas no 1º slot diário 12h37 BRT ou domingo 10h37 BRT, e só se o dia BRT estiver livre).
+            # - No Canal 2 (curiosidades), enquanto houver vídeos legados (upload.json só do canal roblox):
+            #   * 12h37 BRT (Seg-Sáb) e 10h37 BRT (Dom) publicam 1 legado por dia (mesclando com os novos);
+            #   * 18h37 BRT (Seg-Sáb) publica sempre um vídeo novo (sem upload.json).
+            #   * Assim que acabarem os legados, 12h37 e 18h37 passam a publicar 2 novos/dia automaticamente.
             PROJECT_PATH=$(DOW_BRT="$DOW_BRT" EVENT_NAME="${{ github.event_name }}" SCHEDULE_CRON="${{ github.event.schedule }}" TARGET_CHANNEL="$TARGET_CHANNEL" python3 - <<'PY'
           import json, os, pathlib
           from datetime import datetime, timedelta, timezone
@@ -149,17 +150,17 @@ jobs:
           is_sunday_schedule = event_name == "schedule" and os.environ.get("DOW_BRT") == "7"
           today_brt = datetime.now(timezone.utc).astimezone(BRT).date()
 
-          # Verifica se já há vídeo publicado/agendado hoje (BRT) no canal alvo
-          channel_has_today = False
+          # Verifica se já migrou algum legado hoje (BRT) no canal alvo (para manter máx. 1 legado/dia sem bloquear novo às 18h37)
+          legacy_migrated_today = False
           for up in pathlib.Path("projects").glob("*/upload.json"):
               try:
                   rec = json.loads(up.read_text(encoding="utf-8"))
                   rec_ch = str(rec.get("channel") or "roblox").strip().lower()
-                  if rec_ch != target_channel:
+                  if rec_ch != target_channel or not rec.get("legacy_uploads"):
                       continue
                   dt = parse_iso(rec.get("publish_at")) or parse_iso(rec.get("uploaded_at"))
                   if dt and dt.astimezone(BRT).date() == today_brt:
-                      channel_has_today = True
+                      legacy_migrated_today = True
                       break
               except Exception:
                   pass
@@ -185,22 +186,27 @@ jobs:
               except Exception:
                   pass
 
-          # No cron de curiosidades, migração de legados roda no máx. 1/dia (apenas no slot das 12h37 ou domingo 10h37 e sem outro vídeo no mesmo dia BRT)
-          allow_legacy = True
-          if event_name == "schedule" and target_channel == "curiosidades":
-              is_first_daily_slot = sched_cron in ("37 15 * * 1-6", "37 13 * * 0")
-              allow_legacy = is_first_daily_slot and (not channel_has_today)
+          # No cron de curiosidades:
+          # - 12h37 BRT (37 15) / Dom 10h37 (37 13): prioriza 1 legado/dia (enquanto houver) para mesclar com novo às 18h37; sem legados, pega novo.
+          # - 18h37 BRT (37 21): sempre exclusivo para vídeo novo (nunca posta legado).
+          is_cur_schedule = event_name == "schedule" and target_channel == "curiosidades"
+          is_first_daily_slot = sched_cron in ("37 15 * * 1-6", "37 13 * * 0")
+          allow_legacy = (not is_cur_schedule) or (is_first_daily_slot and (not legacy_migrated_today))
 
           chosen = ""
           if is_sunday_schedule:
-              if new_longs:
+              if is_cur_schedule and allow_legacy and legacy_longs:
+                  chosen = legacy_longs[0]
+              elif new_longs:
                   chosen = new_longs[0]
               elif allow_legacy and legacy_longs:
                   chosen = legacy_longs[0]
               elif new_shorts:
                   chosen = new_shorts[0]
           else:
-              if new_shorts:
+              if is_cur_schedule and is_first_daily_slot and allow_legacy and legacy_shorts:
+                  chosen = legacy_shorts[0]
+              elif new_shorts:
                   chosen = new_shorts[0]
               elif allow_legacy and legacy_shorts:
                   chosen = legacy_shorts[0]

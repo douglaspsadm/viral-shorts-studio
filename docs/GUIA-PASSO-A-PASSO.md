@@ -123,17 +123,31 @@ Você **não** precisa criar outro e-mail Google nem outro projeto no Google Clo
 
 ## Passo 7 — Limites Gratuitos & Cadência Diária (2 Shorts/dia por canal)
 
-O sistema suporta **2 Shorts por dia em cada canal (4 Shorts/dia no total)** mais **1 Vídeo Longo (`16:9`) no domingo por canal**, com a seguinte regra automática de transição no Canal 2:
-- **Durante a migração dos 17 vídeos antigos de Curiosidades:** o cron trava em **1 vídeo por dia** (`12h37 BRT` Seg–Sáb e `10h37 BRT` Dom; o slot das `18h37 BRT` fica pausado para legados).
-- **Depois que acabarem os legados (ou quando houver vídeos novos prontos):** os **2 horários diários do Canal 2** (`12h37` e `18h37 BRT`) passam a publicar automaticamente sem precisar alterar nada no workflow.
+O sistema suporta **2 Shorts por dia em cada canal (4 Shorts/dia no total)** mais **1 Vídeo Longo (`16:9`) no domingo por canal**, com mesclagem automática no Canal 2:
+- **Enquanto houver vídeos antigos de Curiosidades na fila:** às **`12h37 BRT`** sobe **1 vídeo antigo** por dia (e no domingo às `10h37 BRT` o antigo longo) e às **`18h37 BRT`** sobe **1 vídeo novo** — mesclando **1 antigo + 1 novo por dia**. (Se não houver vídeo novo pronto no dia, sobe apenas o antigo das `12h37`.)
+- **Depois que acabarem todos os antigos:** tanto `12h37` quanto `18h37 BRT` passam a subir **2 vídeos novos por dia** automaticamente, sem alterar nada no workflow.
 
 ### Teto de cada serviço gratuito com 4 Shorts/dia (~32–36 imagens/dia)
 
 | Serviço | Limite Gratuito | Uso com 4 Shorts/dia | Comportamento / Recomendação |
 | --- | --- | --- | --- |
 | **YouTube Data API v3** (GCP compartilhado) | `10.000` unidades/dia (~6 uploads de `1.600` u.) | `~6.400` unidades/dia (4 uploads) | Aguenta com folga. **Nunca** dispare mais de **5 uploads totais no mesmo dia** (somando crons + agendamentos manuais), pois a cota só renova à meia-noite (horário do Pacífico). |
-| **Cloudflare Workers AI** (`flux-2-klein-4b`) | `10.000` Neurons/dia | `32–36` imagens/dia (2×6 Roblox + 2×10–12 Curiosidades) | Fica próximo do teto diário (especialmente em dias com Vídeo Longo). Se zerar, `generate_images.py` cai automaticamente para **NVIDIA NIM → HF Spaces → AI Horde**. Recomendado configurar a **`NVIDIA_API_KEY` gratuita** nos Secrets e reaproveitar cenas da biblioteca local / Archive.org sempre que possível. |
+| **Cloudflare Workers AI** (`flux-2-klein-4b`) | `10.000` Neurons/dia | `32–36` imagens/dia (2×6 Roblox + 2×10–12 Curiosidades) | Fica próximo do teto diário (especialmente em dias com Vídeo Longo). Se zerar, `generate_images.py` cai automaticamente para **NVIDIA NIM → HF Spaces → AI Horde**. Recomendado configurar a **`NVIDIA_API_KEY` gratuita** (Passo 8) e reaproveitar cenas da biblioteca local / Archive.org sempre que possível. |
 | **Hugging Face ZeroGPU** (`animate_scenes.py`) | Poucos minutos de GPU/dia (~3–6 clipes curtos) | Até `12` cenas animadas/dia (4×3) | Costuma bater o limite nos vídeos da tarde, **sem quebrar a publicação**: o workflow detecta o limite automaticamente e renderiza o vídeo com **Ken Burns + transições + SFX**. |
 | **GitHub Actions** | Ilimitado (repo público) / `2.000` min/mês (privado) | `~240` min/mês (`~2 min` por Short) | Muito abaixo do limite. |
 | **Facebook Graph API** | Bem acima de 4 Reels/dia | `4` Reels/dia na mesma Página | Tecnicamente dentro do limite sem restrições da API. |
+
+---
+
+## Passo 8 — Criar a `NVIDIA_API_KEY` gratuita (fallback rápido de imagens)
+
+1. Acesse [build.nvidia.com](https://build.nvidia.com/) e clique em **Login / Sign Up** (pode criar conta gratuita com seu e-mail e verificar telefone se solicitado — não precisa cadastrar cartão).
+2. Após entrar, abra diretamente a página do modelo [FLUX.1-schnell no catálogo NVIDIA](https://build.nvidia.com/black-forest-labs/flux_1-schnell) (ou clique no ícone do seu perfil no canto superior direito → **API Keys**).
+3. Clique em **Get API Key** → **Generate Key** (ou **+ Generate API Key**), dê um nome (ex.: `viral-shorts-studio`) e **copie a chave** que começa com **`nvapi-...`** (ela só aparece completa na hora da criação).
+4. **No GitHub Actions:** abra o repositório → **Settings → Secrets and variables → Actions → New repository secret**:
+   - **Name:** `NVIDIA_API_KEY`
+   - **Secret:** cole a chave `nvapi-...` e salve.
+5. *(Opcional — para uso local na sua máquina)* Salve apenas a chave `nvapi-...` dentro de `credentials/nvidia_api_key.txt` (já ignorado pelo `.gitignore`) ou defina `NVIDIA_API_KEY=nvapi-...` no seu `.env` local.
+6. O `scripts/generate_images.py` já reconhece a chave automaticamente usando o modelo `black-forest-labs/flux.1-schnell` sempre que o Cloudflare atingir o limite diário.
+
 

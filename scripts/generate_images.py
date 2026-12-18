@@ -554,11 +554,48 @@ def generate_missing_images(
     return 0
 
 
+def test_provider(provider: str, creds: dict[str, str], cf_model: str, nvidia_model: str) -> int:
+    target = provider.strip().lower()
+    if target == "auto":
+        target = "nvidia" if creds.get("nvidia_api_key") else "cloudflare"
+    prompt = "Dark cinematic documentary photograph of a quiet foggy mountain road at dusk, photorealistic, no text"
+    if target == "nvidia":
+        key = creds.get("nvidia_api_key") or ""
+        if not key:
+            print("[erro] NVIDIA_API_KEY ausente neste ambiente.", file=sys.stderr)
+            return 1
+        img_bytes = _call_nvidia(prompt, 768, 1024, key, nvidia_model)
+        if len(img_bytes) <= 10_000:
+            print(f"[erro] NVIDIA NIM retornou payload muito pequeno ({len(img_bytes)} bytes).", file=sys.stderr)
+            return 1
+        print(f"[ok] Provedor 'nvidia' ({nvidia_model}) respondeu com imagem válida ({len(img_bytes) // 1024} KB).")
+        return 0
+    if target == "cloudflare":
+        acc = creds.get("cf_account_id") or ""
+        tok = creds.get("cf_api_token") or ""
+        if not (acc and tok):
+            print("[erro] CLOUDFLARE_ACCOUNT_ID/CLOUDFLARE_API_TOKEN ausentes neste ambiente.", file=sys.stderr)
+            return 1
+        img_bytes = _call_cloudflare(prompt, 768, 1024, acc, tok, cf_model)
+        if len(img_bytes) <= 10_000:
+            print(f"[erro] Cloudflare retornou payload muito pequeno ({len(img_bytes)} bytes).", file=sys.stderr)
+            return 1
+        print(f"[ok] Provedor 'cloudflare' ({cf_model}) respondeu com imagem válida ({len(img_bytes) // 1024} KB).")
+        return 0
+    print(f"[erro] --test-provider suporta 'nvidia', 'cloudflare' ou 'auto' (recebido: {target!r}).", file=sys.stderr)
+    return 1
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Gera imagens ausentes de um project.json via APIs gratuitas (Cloudflare Workers AI, NVIDIA NIM, AI Horde, HF ZeroGPU)."
     )
-    parser.add_argument("--project", required=True, help="Caminho do project.json")
+    parser.add_argument("--project", required=False, default="", help="Caminho do project.json")
+    parser.add_argument(
+        "--test-provider",
+        default="",
+        help="Executa teste rápido de 1 imagem (nvidia, cloudflare ou auto) sem alterar projetos",
+    )
     parser.add_argument(
         "--provider",
         default=os.environ.get("IMAGE_PROVIDER", "auto"),
@@ -575,11 +612,6 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="Lista cenas sem imagem e provedores ativos sem chamar APIs")
     args = parser.parse_args()
 
-    project_path = Path(args.project).resolve()
-    if not project_path.exists():
-        print(f"[erro] Arquivo não encontrado: {project_path}", file=sys.stderr)
-        return 1
-
     creds = {
         "cf_account_id": _read_secret("CLOUDFLARE_ACCOUNT_ID", "credentials/cloudflare_account_id.txt"),
         "cf_api_token": _read_secret("CLOUDFLARE_API_TOKEN", "credentials/cloudflare_api_token.txt"),
@@ -587,6 +619,18 @@ def main() -> int:
         "ai_horde_api_key": _read_secret("AI_HORDE_API_KEY", "credentials/ai_horde_api_key.txt"),
         "hf_token": _read_secret("HF_TOKEN", args.token_file),
     }
+
+    if args.test_provider:
+        return test_provider(args.test_provider, creds, args.cf_model, args.nvidia_model)
+
+    if not args.project:
+        print("[erro] Informe --project <caminho/project.json> ou --test-provider <nvidia|cloudflare>.", file=sys.stderr)
+        return 1
+
+    project_path = Path(args.project).resolve()
+    if not project_path.exists():
+        print(f"[erro] Arquivo não encontrado: {project_path}", file=sys.stderr)
+        return 1
 
     try:
         providers = resolve_provider_chain(args.provider, creds)
