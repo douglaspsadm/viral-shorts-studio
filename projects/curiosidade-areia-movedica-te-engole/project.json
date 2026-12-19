@@ -1,0 +1,125 @@
+{
+  "title": "Se Você Cair na Areia Movediça, Ela Te Engole?",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "E se... / Contradição verificável em documentário sombrio (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Se você pisar numa areia movediça hoje, ela consegue mesmo te engolir inteiro como nos filmes?",
+      "caption": "ELA TE ENGOLE INTEIRO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, close-up of a muddy hiking boot sinking into rippling wet dark sand along a misty riverbank at dusk, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow tense push-in on wet dark sand rippling around a hiker's boot in moody mist"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nos primeiros segundos, o chão firme vira líquido debaixo dos seus pés e você afunda até os joelhos.",
+      "caption": "O CHÃO VIRA LÍQUIDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer seen from behind knee-deep in shimmering wet coastal mudflat under dramatic overcast twilight sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Isso acontece porque água subterrânea saturada reduz o atrito entre os grãos de areia e argila.",
+      "caption": "ÁGUA SUBTERRÂNEA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dark scientific cross-section style macro view of water seeping upward through glistening sand and clay grains, dramatic side lighting, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quando você entra em pânico e tenta puxar a perna com força, cria um vácuo que te prende ainda mais.",
+      "caption": "O VÁCUO TE PRENDE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense medium shot of wet dark sand clinging tightly around a traveler's boots with swirling mud ripples in moody twilight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas aqui vem o fato que ninguém conta: pela física, é praticamente impossível afundar inteiro nela.",
+      "caption": "IMPOSSÍVEL AFUNDAR INTEIRO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic wide shot of a vast misty estuary sandbank with shafts of cold light piercing dark storm clouds, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow cinematic documentary pan across a dark misty sandbank as light breaks through clouds"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A areia movediça é quase duas vezes mais densa que o corpo humano. Você boia como na água salgada.",
+      "caption": "DUAS VEZES MAIS DENSA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody documentary shot of a heavy stone resting half-submerged and buoyant on dense dark wet silt, crisp water reflections, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Você para na altura da cintura ou do peito. O perigo real nunca foi ser engolido pela areia.",
+      "caption": "VOCÊ PARA NA CINTURA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, silhouette of a hiker waist-deep in wet coastal sand staying calmly above the surface, atmospheric fog and rim lighting, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "O verdadeiro risco é ficar preso sem conseguir sair enquanto a maré sobe ou o calor desidrata.",
+      "caption": "O PERIGO É A MARÉ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous incoming ocean tide rolling across dark wet tidal flats at dusk, moody foam and low storm clouds, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric pan as dark ocean tide waves roll inward across wet sand"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Para escapar, o segredo é jogar o peso pra trás, deitar devagar e fazer movimentos lentos com as pernas.",
+      "caption": "DEITE DEVAGAR PRA SAIR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, documentary wide angle of a calm traveler leaning backward flat onto damp sand to distribute weight, soft golden-blue twilight, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Se acontecesse com você numa trilha vazia: você mantinha a calma pra boiar ou entrava em pânico na hora?",
+      "caption": "CALMA OU PÂNICO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric solitary mudflat trail fading into misty dusk horizon with fresh footprints stopping near shimmering wet sand, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Se Você Cair na Areia Movediça, Ela Te Engole? 🏜️ #shorts",
+    "description": "Nos filmes, a areia movediça engole qualquer pessoa em segundos. Na física real, ela é quase duas vezes mais densa que o corpo humano — o perigo verdadeiro é outro.\n\nSe acontecesse numa trilha vazia: calma pra boiar ou pânico na hora?\n\n#Shorts #Curiosidades #FatosReais #ESe",
+    "tags": [
+      "curiosidades",
+      "areia movedica",
+      "e se",
+      "ciencia",
+      "fatos reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
