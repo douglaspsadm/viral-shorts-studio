@@ -1,0 +1,341 @@
+{
+  "title": "4 Fenômenos Reais Que Levam o Corpo ao Limite (O Último Parece Impossível)",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/curiosidade_longo_doc_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo Canal 2 (Compilado Documental + Dossiê Exclusivo sobre Privação de Sono)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Escalada + dossiê científico inédito hora por hora"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Quatro fenômenos reais que levam o corpo humano e o planeta ao limite — e no último capítulo, o que acontece hora por hora se você nunca mais dormir.",
+      "caption": "4 FENÔMENOS NO LIMITE",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic wide view of a dark atmospheric documentary archive table illuminated by a single overhead spotlight showing a dimly lit hourglass, foggy ocean chart, and anechoic foam wall shadow behind, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow suspenseful documentary push-in toward the spotlighted hourglass on the dark wooden archive table"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Da sala tão silenciosa que faz você ouvir o próprio sangue até a física real da areia movediça, cada capítulo desmonta um mito que todo mundo acreditava.",
+      "caption": "CIÊNCIA E FATOS REAIS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, wide cinematic shot of a lone researcher standing in a dark corridor overlooking four massive misty glass panels bathed in cold blue and amber chiaroscuro light, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_01.jpg",
+      "narration": "Capítulo um: o silêncio absoluto. Existe uma sala real onde o silêncio faz você ouvir seu sangue.",
+      "caption": "SALA ONDE OUVE SEU SANGUE",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric documentary push-in introducing the chamber"
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_02.jpg",
+      "narration": "Ela é uma câmara anecoica que absorve quase cem por cento do som.",
+      "caption": "ABSORVE QUASE TODO O SOM",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_03.jpg",
+      "narration": "Nos primeiros dois minutos, a paz parece o maior alívio do mundo.",
+      "caption": "DOIS MINUTOS DE PAZ",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_04.jpg",
+      "narration": "Aos cinco minutos, seus ouvidos se ajustam e o seu corpo vira barulho.",
+      "caption": "SEU CORPO VIRA BARULHO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_05.jpg",
+      "narration": "Mas o pior não é o silêncio. É que você perde o equilíbrio.",
+      "caption": "VOCÊ PERDE O EQUILÍBRIO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_06.jpg",
+      "narration": "Sem nenhum eco nas paredes, seu cérebro não sabe mais onde você está.",
+      "caption": "SEM ECO O CÉREBRO TRAVA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_07.jpg",
+      "narration": "O coração soa como um tambor, e cada piscada parece um estalo alto.",
+      "caption": "CORAÇÃO SOA COMO TAMBOR",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_08.jpg",
+      "narration": "Se apagarem a luz, muitas pessoas começam a ouvir vozes que não existem.",
+      "caption": "NO ESCURO VÊM ALUCINAÇÕES",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_09.jpg",
+      "narration": "No laboratório de Minneapolis, a maioria pede pra sair antes de trinta minutos.",
+      "caption": "SAEM ANTES DE 30 MINUTOS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-sala-mais-silenciosa/assets/cena_10.jpg",
+      "narration": "Por cem mil reais, você entrava no escuro ou recusava na hora?",
+      "caption": "ENTRAVA OU RECUSAVA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_01.jpg",
+      "narration": "Se o silêncio extremo engana o cérebro, o próximo fenômeno engana os olhos no chão. Capítulo dois. A areia movediça te engole inteiro como nos filmes?",
+      "caption": "ELA TE ENGOLE INTEIRO?",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_02.jpg",
+      "narration": "Nos primeiros segundos, o chão vira líquido e você afunda rápido.",
+      "caption": "O CHÃO VIRA LÍQUIDO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_03.jpg",
+      "narration": "Água subterrânea tira o atrito entre areia e argila.",
+      "caption": "ÁGUA SUBTERRÂNEA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_04.jpg",
+      "narration": "Puxar a perna com força cria um vácuo que te prende mais.",
+      "caption": "O VÁCUO TE PRENDE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_05.jpg",
+      "narration": "Mas a física esconde uma virada: é quase impossível afundar inteiro.",
+      "caption": "IMPOSSÍVEL AFUNDAR INTEIRO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_06.jpg",
+      "narration": "Ela é duas vezes mais densa que você: seu corpo boia.",
+      "caption": "DUAS VEZES MAIS DENSA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_07.jpg",
+      "narration": "Você trava antes de submergir. O risco real não é a areia.",
+      "caption": "VOCÊ TRAVA NA SUPERFÍCIE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_08.jpg",
+      "narration": "O perigo mesmo é ficar preso enquanto a maré sobe.",
+      "caption": "O PERIGO É A MARÉ",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_09.jpg",
+      "narration": "Pra sair, deite pra trás devagar e mova as pernas sem pressa.",
+      "caption": "DEITE DEVAGAR PRA SAIR",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-areia-movedica-te-engole/assets/cena_10.jpg",
+      "narration": "Sozinho numa trilha: você mantinha a calma ou entrava em pânico?",
+      "caption": "CALMA OU PÂNICO?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_01.jpg",
+      "narration": "Agora saímos do corpo humano para o colapso do planeta inteiro em poucas semanas. Capítulo três. Você já pensou no que acontece se todos os insetos do mundo sumissem amanhã de manhã?",
+      "caption": "E SE OS INSETOS SUMISSEM?",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_02.jpg",
+      "narration": "No primeiro dia, parece uma maravilha. Sem mosquitos, sem pernilongos, sem picadas.",
+      "caption": "DIA 1: SILÊNCIO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_03.jpg",
+      "narration": "Mas as flores param de ser polinizadas. Três em cada quatro culturas dependem deles.",
+      "caption": "FLORES SEM POLINIZAÇÃO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_04.jpg",
+      "narration": "Em semanas, os pássaros e peixes que comem insetos começam a passar fome.",
+      "caption": "A FOME NA CADEIA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_05.jpg",
+      "narration": "E aqui vem a virada: o maior problema nem é a comida. É o lixo.",
+      "caption": "A VIRADA: O LIXO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_06.jpg",
+      "narration": "Sem besouros e moscas, folhas, animais mortos e fezes simplesmente param de se decompor.",
+      "caption": "NADA APODRECE",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_07.jpg",
+      "narration": "Florestas viram pilhas secas e inflamáveis, e os incêndios ficam muito piores.",
+      "caption": "FLORESTAS EM CHAMAS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_08.jpg",
+      "narration": "Em poucos meses, o solo perde nutrientes e as plantações começam a falhar no mundo inteiro.",
+      "caption": "SOLO MORTO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_09.jpg",
+      "narration": "Nós sobreviveríamos por um tempo, mas a mesa de todo mundo ficaria quase vazia.",
+      "caption": "MESA VAZIA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_10.jpg",
+      "narration": "Então me diz: você aceitaria um mundo sem picadas, mas sem comida, ou ainda prefere os pernilongos?",
+      "caption": "SEM PICADAS OU COM COMIDA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Capítulo quatro, dossiê exclusivo: o que acontece com o seu cérebro hora por hora se você simplesmente parar de dormir?",
+      "caption": "CAPÍTULO 4: NUNCA MAIS DORMIR",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dim dark bedroom at night, a glowing red bedside alarm clock beside the silhouette of an exhausted person sitting on the edge of a bed bathed in cold blue moonlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow tense push-in toward the exhausted silhouette beside the glowing red bedside clock"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Depois de vinte e quatro horas acordado, seu tempo de reação cai tanto quanto o de alguém embriagado, e o córtex pré-frontal começa a desligar por frações de segundo.",
+      "caption": "24 HORAS ACORDADO",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, moody wide shot from inside a car showing a dimly lit empty highway at dawn through rain-streaked windshield glass with blurred dashboard glow, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Em quarenta e oito horas, entram os microssonos: seu cérebro apaga por até trinta segundos mesmo com os olhos abertos, sem você perceber.",
+      "caption": "48 HORAS: MICROSSONOS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark atmospheric study desk under a single warm tungsten desk lamp, an open weathered notebook beside a cold cup of black coffee in deep moody shadows, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Subtle cinematic pan across the study desk illuminated by a single warm lamp in deep darkness"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O sistema imunológico despenca e proteínas tóxicas que só são limpas durante o sono profundo começam a se acumular entre os neurônios.",
+      "caption": "ACÚMULO DE TOXINAS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark cinematic scientific macro visualization of delicate glowing neural pathways fading through thick moody blue haze and floating microscopic particles, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ao passar de setenta e duas horas, a percepção quebra: sombras periféricas ganham forma, sons comuns distorcem e a paranoia dispara.",
+      "caption": "72 HORAS: PERCEPÇÃO QUEBRA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, eerie dimly lit concrete hallway at night with dramatic long shadows stretching across the floor under one flickering overhead fluorescent bulb, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow unsettling documentary drift down the shadowed concrete hallway under soft flickering light"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "No experimento mais famoso já documentado, em mil novecentos e sessenta e quatro, o estudante Randy Gardner aguentou onze dias sem dormir sob supervisão médica — e mal conseguia lembrar o início de uma frase.",
+      "caption": "11 DIAS SEM DORMIR (1964)",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, vintage 1960s dark documentary sleep research laboratory with analog paper EEG chart recorders, warm tungsten lamps, and moody clinical shadows, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Dormir não é perda de tempo: é a manutenção biológica obrigatória que impede o seu cérebro de entrar em colapso.",
+      "caption": "MANUTENÇÃO OBRIGATÓRIA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, serene wide documentary shot of a quiet dark bedroom window with soft blue moonlight pouring calmly across dark wooden floorboards, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Calm slow push-in toward the moonlit bedroom window with drifting gentle dust motes"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Entre ficar quarenta e cinco minutos na sala mais silenciosa do mundo ou passar setenta e duas horas sem dormir, qual desafio você encarava?",
+      "caption": "SILÊNCIO OU SEM DORMIR?",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic split-lighting documentary composition contrasting a heavy dark anechoic chamber steel doorway on the left against a dim moonlit midnight window on the right, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "4 Fenômenos Reais Que Levam o Corpo ao Limite (O Último Parece Impossível)",
+    "description": "Da sala mais silenciosa do planeta ao que acontece hora por hora se você simplesmente nunca mais dormir.\n\nCapítulos:\n00:00 Abertura — 4 Fenômenos no Limite\n• Cap. 1: A sala mais silenciosa do mundo\n• Cap. 2: A física real da areia movediça\n• Cap. 3: E se todos os insetos sumissem?\n• Cap. 4 (EXCLUSIVO): O que acontece se você nunca mais dormir?\n\nQual desafio você encarava: 45 minutos no silêncio absoluto ou 72 horas sem dormir?\n\n#Curiosidades #Documentario #Ciencia #FatosReais",
+    "tags": [
+      "curiosidades",
+      "documentario",
+      "ciencia",
+      "fatos reais",
+      "e se",
+      "sono",
+      "areia movedica"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

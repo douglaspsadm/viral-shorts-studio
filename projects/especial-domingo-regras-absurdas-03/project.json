@@ -1,0 +1,366 @@
+{
+  "title": "7 Cidades Com Regras Absurdas (No Final, Cada Elogio Tira 1 Dia de Vida)",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+4Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "fade",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/especial_longo_ambiente.mp3",
+  "transition_sfx": "assets/sfx/impacto_seco.mp3",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo (Compilado Expandido + Capítulo 7 Inédito em 3D Blocky)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "one-take",
+      "shot-plan"
+    ],
+    "hook_type": "Promessa + regra absurda (7 cidades impossíveis + capítulo final inédito onde cada elogio rouba 1 dia)"
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Sete cidades com regras impossíveis — e no último capítulo inédito, cada elogio rouba um dia da sua vida.",
+      "caption": "7 CIDADES COM REGRAS ABSURDAS",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic wide shot of a floating blocky city plaza above glowing clouds with seven neon portal arches arranged in a semicircle, a blocky kid in a blue hoodie with a yellow star patch standing at center facing the seventh golden portal, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Continuous smooth push-in past the blue-hoodie blocky kid toward the glowing seventh golden portal arch"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Hoje você vai ver as seis histórias mais tensas da semana — da moeda que rouba sorte até a promessa que vira corrente — e no final uma história inédita onde receber um elogio é uma armadilha.",
+      "caption": "6 HISTÓRIAS + FINAL INÉDITO",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, wide medium shot of a blocky kid in a blue hoodie with a yellow star patch pointing toward glowing floating holographic portals across a colorful blocky sky bridge over sunlit clouds, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_01.jpg",
+      "narration": "Capítulo um: a moeda que rouba a sorte. Ele roubou minha única moeda e perdeu tudo em dez segundos.",
+      "caption": "ROUBOU E PERDEU TUDO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Subtle dramatic push-in introducing the new city rule"
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_02.jpg",
+      "narration": "Nesse servidor, cada jogador nasce com uma moeda dourada que controla toda a sua sorte no mapa.",
+      "caption": "UMA MOEDA CONTROLA A SORTE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_03.jpg",
+      "narration": "O jogador mais rico da praça riu da minha cara e arrancou minha única moeda da minha mão.",
+      "caption": "ARRANCOU MINHA ÚNICA MOEDA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_04.jpg",
+      "narration": "Ele correu direto para o baú lendário achando que ia dobrar o prêmio, mas a moeda ficou vermelha.",
+      "caption": "A MOEDA FICOU VERMELHA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_05.jpg",
+      "narration": "O que ele não leu nas regras é que moeda roubada zera a sorte do ladrão e transfere tudo para a vítima.",
+      "caption": "TRANSFERIU TODA A SORTE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-moeda-que-rouba-sorte/assets/cena_06.jpg",
+      "narration": "Meu inventário encheu de itens raros e ele ficou sem nada. Você devolveria a moeda ou deixaria ele aprender?",
+      "caption": "VOCÊ DEVOLVERIA A MOEDA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_01.jpg",
+      "narration": "Se perder a sorte já é difícil, imagina ter um limite de passos por dia. Capítulo dois. Eu acordei com apenas dez passos nessa cidade, enquanto o líder da praça tinha dez mil.",
+      "caption": "EU SÓ TINHA 10 PASSOS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_02.jpg",
+      "narration": "Aqui, cada passo que você dá gasta energia. Quem chega a zero vira estátua no meio da rua.",
+      "caption": "QUEM ZERA VIRA ESTÁTUA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_03.jpg",
+      "narration": "O campeão da cidade marcou uma corrida até a torre central só para me humilhar na frente de todos.",
+      "caption": "MARCOU CORRIDA ATÉ A TORRE",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_04.jpg",
+      "narration": "Ele saiu correndo e gastou quase toda a reserva na subida. Eu dei só três passos até o carrinho de trilhos ao lado.",
+      "caption": "SÓ TRÊS PASSOS ATÉ O TRILHO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_05.jpg",
+      "narration": "Sem dar mais nenhum passo, eu deslizei direto até o topo. Faltando um metro, o último brilho dele apagou.",
+      "caption": "FALTANDO UM METRO ELE CONGELOU",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_06.jpg",
+      "narration": "Venci a corrida ainda com sete passos sobrando. Como você atravessaria essa cidade sem gastar os seus? Comenta aí!",
+      "caption": "COMO VOCÊ ATRAVESSARIA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_01.jpg",
+      "narration": "Agora imagina quando parar de andar significa afundar. Capítulo três. Faltam cinco minutos para a água engolir essa cidade inteira, e todo mundo riu da minha balsa de madeira.",
+      "caption": "RIRAM DA MINHA BALSA",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Subtle dramatic push-in introducing the new city rule"
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_02.jpg",
+      "narration": "Aqui, a chuva não para e o mar sobe um metro a cada minuto. Quem ficar embaixo perde tudo.",
+      "caption": "A ÁGUA SOBE TODO MINUTO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_03.jpg",
+      "narration": "O cara mais rico da praça trancou a torre de ferro dele e gritou que só quem tivesse ouro podia entrar.",
+      "caption": "TRANCOU A TORRE DE FERRO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_04.jpg",
+      "narration": "Enquanto todos se apertavam naquele prédio pesado, eu amarrei quatro tambores azuis na minha jangada simples no quintal.",
+      "caption": "AMARREI QUATRO TAMBORES",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_05.jpg",
+      "narration": "Quando a onda gigante chegou, a torre pesada ficou submersa no fundo, mas a minha balsa subiu leve junto com a maré.",
+      "caption": "A TORRE AFUNDOU E EU SUBI",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_06.jpg",
+      "narration": "Ele fechou a porta na minha cara e agora pede carona lá de cima do poste. Você puxava ele pra balsa ou deixava lá?",
+      "caption": "PUXAVA OU DEIXAVA NO POSTE?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_01.jpg",
+      "narration": "Mas nada prepara ninguém para a cidade onde o sol desliga às seis em ponto. Capítulo quatro. Às seis em ponto o sol apaga, e ele roubou minha lanterna.",
+      "caption": "ELE ROUBOU MINHA LANTERNA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_02.jpg",
+      "narration": "Nessa cidade, quando o relógio bate seis, tudo vira breu total e quem fica sem luz congela igual estátua.",
+      "caption": "SEM LUZ CONGELA NA HORA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_03.jpg",
+      "narration": "O valentão da rua quebrou minha lanterna de pilha, riu da minha cara e saiu desfilando o holofote dourado dele.",
+      "caption": "QUEBROU E RIU DE MIM",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_04.jpg",
+      "narration": "Só que em vez de comprar pilhas, eu passei a tarde inteira carregando meu casaco de tinta neon debaixo do sol.",
+      "caption": "TINTA NEON CARREGADA NO SOL",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_05.jpg",
+      "narration": "Quando deu seis horas, a pilha cara dele acabou no meio da praça, e eu virei o único farol vivo da cidade.",
+      "caption": "VIREI O ÚNICO FAROL VIVO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_06.jpg",
+      "narration": "Agora ele implora pra andar do meu lado antes de congelar de vez. Você dividia a luz ou deixava ele congelado?",
+      "caption": "DIVIDIA A LUZ OU DEIXAVA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_01.jpg",
+      "narration": "Na quinta cidade, a regra pune quem pega o que não é seu de um jeito bizarro. Capítulo cinco. Ele roubou o meu único biscoito nessa cidade e não fazia ideia de que tudo que você pega sem pedir cresce dez vezes.",
+      "caption": "ROUBOU E CRESCEU 10 VEZES",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_02.jpg",
+      "narration": "Aqui, quem pega algo emprestado devolve normal. Mas se for roubado, o objeto vira gigante em segundos na sua mão.",
+      "caption": "OBJETO ROUBADO VIRA GIGANTE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_03.jpg",
+      "narration": "O valentão do beco riu da regra, arrancou minha mochila amarela das costas e saiu correndo pela praça.",
+      "caption": "ARRANCOU MINHA MOCHILA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_04.jpg",
+      "narration": "Na esquina seguinte, a mochila inflou do tamanho de um ônibus escolar. Ele ficou preso embaixo sem conseguir mexer um dedo.",
+      "caption": "VIROU UM ÔNIBUS NA ESQUINA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_05.jpg",
+      "narration": "Eu cheguei caminhando tranquilo, peguei meu biscoito de volta e a mochila encolheu na mesma hora na frente da rua inteira.",
+      "caption": "ENCOLHEU NA FRENTE DE TODOS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_06.jpg",
+      "narration": "Agora ele tá jurando que nunca mais rouba ninguém. Você aceitava as desculpas dele ou deixava ele carregando a mochila gigante?",
+      "caption": "ACEITAVA OU DEIXAVA PRESO?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_01.jpg",
+      "narration": "Antes do capítulo inédito, olha o que acontece quando cada promessa vira ferro de verdade. Capítulo seis. Nessa cidade, toda promessa que você quebra vira uma corrente de ferro no seu pé.",
+      "caption": "PROMESSA QUEBRADA VIRA CORRENTE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_02.jpg",
+      "narration": "Por isso os ricos andam leves, porque nunca prometem nada pra ninguém. Só que eu prometi pro meu amigo devolver a chave do cofre dele.",
+      "caption": "PROMETI DEVOLVER A CHAVE",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_03.jpg",
+      "narration": "O chefe da praça tomou a chave de mim no caminho e riu, porque agora o peso ia cair nas minhas costas.",
+      "caption": "ROUBOU MINHA CHAVE RINDO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_04.jpg",
+      "narration": "Quando o relógio bateu meia-noite, duas correntes pesadas travaram meus tornozelos no chão enquanto ele me chamava de bobo.",
+      "caption": "DUAS CORRENTES NO MEU PÉ",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_05.jpg",
+      "narration": "Só que eu puxei o contrato que ele assinou ontem na frente de todos, prometendo devolver tudo que perdessem na praça. Na hora, cem correntes despencaram nele.",
+      "caption": "CEM CORRENTES CAÍRAM NELE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_06.jpg",
+      "narration": "Ele travou no meio da rua implorando pra eu soltar a chave. Você perdoava ele ou deixava preso até devolver tudo?",
+      "caption": "PERDOAVA OU DEIXAVA PRESO?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Capítulo sete, história inédita: nessa cidade, cada elogio que você recebe rouba um dia inteiro do seu relógio de vida.",
+      "caption": "CAPÍTULO 7: CADA ELOGIO ROUBA 1 DIA",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, wide shot of a colorful blocky town square with floating glowing hourglasses above citizens, a blocky girl with a bright green scarf and small brown backpack covering her ears suspiciously while walking past smiling villagers, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow push-in toward the green-scarf blocky girl as glowing golden hourglass dust floats around the square"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Por isso os moradores vivem reclamando de tudo pra se proteger, enquanto o prefeito usa elogios falsos pra tirar rivais do caminho.",
+      "caption": "ELOGIOS SÃO ARMADILHAS",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky street scene, grumpy citizens muttering defensively while on a balcony a flashy blocky mayor in a shiny gold suit holding a golden microphone grins widely aiming compliments downward, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Quando eu descobri o cofre dele, o prefeito subiu no palco com um megafone e começou a me elogiar sem parar diante da praça inteira.",
+      "caption": "O PREFEITO ATACOU NO PALCO",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic dusk plaza stage with bright spotlights, a flashy blocky mayor in a shiny gold suit holding a golden microphone shouting into a megaphone while pointing at a blocky girl with a bright green scarf and small brown backpack standing shocked in the crowd, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in toward the gold-suit mayor shouting on stage with glowing soundwave rings radiating toward the crowd"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Meu relógio caiu de anos para poucas horas em segundos. Todo mundo achou que eu ia sumir ali mesmo.",
+      "caption": "MEU RELÓGIO QUASE ZEROU",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic close-wide shot at dusk, a blocky girl with a bright green scarf and small brown backpack stumbling backward as a holographic golden timer ring floating around her flickers dimly while blocky citizens gasp, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Mas eu liguei o microfone de retorno dele no máximo. A própria voz dele ecoou pela praça inteira elogiando a si mesmo sem parar, e o relógio dourado dele zerou na hora.",
+      "caption": "ELE CAIU NO PRÓPRIO ECO",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, radiant golden sunset plaza, a blocky girl with a bright green scarf and small brown backpack flipping a giant red audio switch connected to massive speakers while a flashy blocky mayor in a shiny gold suit holding a golden microphone freezes panicked as his glowing gold hourglass shatters into cyan sparkles, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as the speakers pulse and the gold-suit mayor's hourglass shatters into glowing sparkles"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Desde aquele dia ninguém mais elogia ninguém de graça nessa cidade. Dessas sete regras absurdas, qual delas você jamais sobreviveria?",
+      "caption": "QUAL REGRA VOCÊ EVITARIA?",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm peaceful evening blocky town square, a blocky girl with a bright green scarf and small brown backpack waving calmly beside a fountain while citizens smile quietly holding polite thumbs-up signs without speaking, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "7 Cidades Com Regras Absurdas (Capítulo Final Inédito) 🗿 #roblox",
+    "description": "Sete cidades com regras absurdas — e no capítulo 7 inédito, cada elogio rouba 1 dia inteiro do seu relógio de vida!\n\nCapítulos:\n00:00 Abertura — 7 Cidades Impossíveis\n• Cap. 1: A moeda que rouba a sorte\n• Cap. 2: Passos contados por dia\n• Cap. 3: A água sobe todo minuto\n• Cap. 4: O sol apaga às seis\n• Cap. 5: Tudo que rouba cresce\n• Cap. 6: Toda promessa vira corrente\n• Cap. 7 (INÉDITO): Cada elogio tira 1 dia de vida\n\nQual dessas 7 regras você jamais sobreviveria?\n\n#Roblox #RobloxBrasil #HistoriasRoblox #EspecialDeDomingo",
+    "tags": [
+      "roblox",
+      "historia roblox",
+      "historias animadas roblox",
+      "roblox brasil",
+      "compilacao roblox",
+      "especial de domingo"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
