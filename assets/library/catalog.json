@@ -1,5 +1,5 @@
 {
-  "total": 279,
+  "total": 297,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -2152,6 +2152,248 @@
         "regras"
       ],
       "description": "QUAL DAS 7 FOI A MAIS INJUSTA? 3D blocky Roblox game aesthetic, final victory shot of the blocky teen in the dark blue jacket standing peacefully in the golden sunset plaza surrounded by cheering blocky citizens as the h"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_01.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 154127,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "PROMESSA QUEBRADA VIRA CORRENTE"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_02.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 116739,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "PROMETI DEVOLVER A CHAVE"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_03.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 183599,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "CAPÍTULO 7: CADA ELOGIO ROUBA 1 DIA Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, wide shot of a colorful blocky town square with floating glowing hourglasses above citizens, a blocky girl"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_04.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 186428,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELOGIOS SÃO ARMADILHAS Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky street scene, grumpy citizens muttering defensively while on a balcony a flashy blocky mayor in a shiny"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_05.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 160836,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "O PREFEITO ATACOU NO PALCO Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic dusk plaza stage with bright spotlights, a flashy blocky mayor in a shiny gold suit holding a golden micro"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_06.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 178961,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "MEU RELÓGIO QUASE ZEROU Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful evening town square, a blocky toy character with a bright green scarf and small brown backpack standing surpr"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_07.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 145617,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELE CAIU NO PRÓPRIO ECO Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, radiant golden sunset plaza, a blocky girl with a bright green scarf and small brown backpack flipping a giant red aud"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_08.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 209292,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "QUAL REGRA VOCÊ EVITARIA? Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm peaceful evening blocky town square, a blocky girl with a bright green scarf and small brown backpack waving ca"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_01.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 192155,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "E SE OS INSETOS SUMISSEM?"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_02.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 307613,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "DIA 1: SILÊNCIO"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_03.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 243648,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "CAPÍTULO 4: NUNCA MAIS DORMIR Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dim dark bedroom at night, a glow"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_04.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 250152,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "24 HORAS ACORDADO Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, moody wide shot from inside a car showing a d"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_05.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 210650,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "48 HORAS: MICROSSONOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark atmospheric study desk under a singl"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_06.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254907,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "ACÚMULO DE TOXINAS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark cinematic scientific macro visualizatio"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_07.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 276502,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "72 HORAS: PERCEPÇÃO QUEBRA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, eerie dimly lit concrete hallway at "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_08.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 267287,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "11 DIAS SEM DORMIR (1964) Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, vintage 1960s dark documentary sleep "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_09.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 214328,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "MANUTENÇÃO OBRIGATÓRIA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, serene wide documentary shot of a quiet "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_10.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 177840,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "SILÊNCIO OU SEM DORMIR? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic split-lighting documentary com"
     },
     {
       "path": "projects/roblox-3-palavras/assets/animated/cena_01.mp4",
