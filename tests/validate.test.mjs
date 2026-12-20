@@ -807,10 +807,16 @@ test('fluxo generate-images.yml e guardrails contra AI Horde anônimo 320x576 e 
 
     // 2) Imagem 320x576 deve falhar em render_short.py --validate-only --strict para projeto não publicado
     const makeJpeg = (w, h, dst) => {
-      run([
-        '-c',
-        `from PIL import Image; Image.new("RGB", (${w}, ${h}), (20, 30, 40)).save(${JSON.stringify(dst)}, format="JPEG", quality=92)`,
-      ]);
+      const buf = Buffer.alloc(17);
+      buf[0] = 0xff; buf[1] = 0xd8; // SOI
+      buf[2] = 0xff; buf[3] = 0xc0; // SOF0
+      buf.writeUInt16BE(11, 4);     // segment length
+      buf[6] = 8;                   // precision
+      buf.writeUInt16BE(h, 7);
+      buf.writeUInt16BE(w, 9);
+      buf[11] = 1;                  // components
+      buf[15] = 0xff; buf[16] = 0xd9; // EOI
+      fs.writeFileSync(dst, buf);
     };
     const imgPath = path.join(assetsDir, 'cena_01.jpg');
     makeJpeg(320, 576, imgPath);

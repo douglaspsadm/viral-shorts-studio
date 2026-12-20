@@ -1,17 +1,24 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Produced, visually verified, and scheduled both 2026-12-19 daily Shorts on branch `feat/daily-shorts-2026-12-19` using the full Actions-first workflow (`draft` -> sequential `generate-images.yml` -> local `--strict` render + `.contact_sheet.jpg` QA -> `ready` -> sequential `render-and-upload.yml`). Library reindexed to `279` items. PR ready for Human Owner N3 merge approval.
+- **Current state / stage:** Prepared a full 6-project production batch in `status: "draft"` covering all 4 formats across both channels (2 Roblox Shorts, 2 Curiosidades Shorts, 1 Roblox Sunday 16:9 Special, and 1 Curiosidades Sunday 16:9 Documentary) based on live 2026-12-20 trend research, plus made Test #26 zero-dependency (no Python Pillow required). All 26 tests, build, and lint pass.
 - **Completed (with evidence):**
-  - **Channel 1 (`roblox`) — `projects/roblox-nao-pode-olhar-pra-tras/`:** *"Nessa Cidade Quem Olha pra Trás Vira Estátua"* (`42.0s`, 6 scenes `768×1344` via `generate-images.yml` run `50545809790`, 3/6 scenes animated via Wan 2.2 ZeroGPU in `render-and-upload.yml` run `50546811967`). Visual QA passed on `.contact_sheet.jpg`. Scheduled for `2026-12-21T15:17:00Z` (`12h17 BRT`): YT `87GMXpAlqwE`, FB `1525237242836848`.
-  - **Channel 2 (`curiosidades`) — `projects/curiosidade-areia-movedica-te-engole/`:** *"Se Você Cair na Areia Movediça, Ela Te Engole?"* (`41.9s`, documentary `-2Hz`, `voice_rate: "+6%"`, 10 dark cinematic scenes `768×1344` via `generate-images.yml` run `50545939013`, 3/10 scenes animated via Wan 2.2 ZeroGPU in `render-and-upload.yml` run `50547292497`). Visual QA passed on `.contact_sheet.jpg` after trimming narration from initial `66.7s` draft to `41.9s`. Scheduled for `2026-12-21T21:37:00Z` (`18h37 BRT`): YT `c-XL64_5wC8`, FB `1526504492714857` (shared Page fallback).
-  - **Asset library:** Reindexed `assets/library/catalog.json` to `279` items.
-  - **Previous milestones (on `main` `b737035`):** PR #12 (image-gen Actions guardrails), PR #13 (`roblox-sombra-que-fugiu` & `curiosidade-e-se-insetos-sumissem`), and scheduled migration of `curiosidade-caverna-floresta-vietna`.
-- **In progress:** Opening PR for `feat/daily-shorts-2026-12-19` -> `main` (awaiting Human Owner N3 approval to merge).
-- **Blockers & awaiting approval:** Explicit Human Owner approval required to merge PR into `main` (N3).
-- **Decisions taken (and rationale):** Trimmed narration and bumped `voice_rate` to `+6%` on `curiosidade-areia-movedica-te-engole` so the 10-beat documentary lands at `41.9s` (~4.2s/beat) instead of `66.7s`. Kept `publish_now=false` default so both Shorts auto-scheduled cleanly without colliding with existing `2026-12-19` and `2026-12-21T15:37Z` slots.
-- **Skills used (§2.2.1 I):** `none`.
-- **Files touched:** `projects/roblox-nao-pode-olhar-pra-tras/{project.json,decisions.md,assets/cena_01..06.jpg,upload.json,facebook_upload.json}`, `projects/curiosidade-areia-movedica-te-engole/{project.json,decisions.md,assets/cena_01..10.jpg,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - **Channel 1 (`roblox`) — 2 new `9:16` Shorts (`draft`, 6 scenes each, `+6Hz`, `3D blocky Roblox game aesthetic`):**
+    - `projects/roblox-nao-pode-apontar-o-dedo/` (`project.json` + `decisions.md`, 133 words, 6 missing images).
+    - `projects/roblox-nao-pode-pisar-na-sombra/` (`project.json` + `decisions.md`, 135 words, 6 missing images).
+  - **Channel 2 (`curiosidades`) — 2 new `9:16` Shorts (`draft`, 10 rapid dark cinematic scenes each, `-2Hz`, `+6%`, `category_id: "27"`, `contains_synthetic_media: true`):**
+    - `projects/curiosidade-pedras-andam-deserto/` (`project.json` + `decisions.md`, 152 words, 10 missing images — Racetrack Playa GPS 2013/2014).
+    - `projects/curiosidade-cidade-submersa-china/` (`project.json` + `decisions.md`, 141 words, 10 missing images — Shicheng / Qiandao Lake 1959).
+  - **Sunday `16:9` Specials for 2026-12-27 (`draft`):**
+    - Channel 1: `projects/especial-domingo-regras-absurdas-03/` (39 scenes = 36 verified `768×1344` reused scenes from 6 unpublished-in-special Roblox Shorts + only 3 new widescreen scenes).
+    - Channel 2: `projects/longo-e-se-eletricidade-acabasse/` (12 widescreen dark cinematic scenes across 4 chronological chapters following `references/curiosidades-longos/spec.md`, 612 words).
+  - **Validation & Test #26 fix:** Verified all 6 projects with `render_short.py --validate-only`, `validate_editorial_rules()`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`, and `generate_images.py --dry-run`. Updated `makeJpeg` in `tests/validate.test.mjs` Test #26 to pure Node Buffer SOF0 so `26/26` tests pass even without Pillow.
+- **In progress:** Awaiting push to GitHub so `.github/workflows/generate-images.yml` can generate high-res images sequentially (`mark_ready=false`) using GitHub Actions Secrets (`CLOUDFLARE_API_TOKEN` + `NVIDIA_API_KEY`), followed by visual QA on `.contact_sheet.jpg` before marking `status: "ready"`.
+- **Blockers & awaiting approval:** Sandbox has no `git`/`gh` credentials or image provider API keys; Human Owner commits/pushes and dispatches `generate-images.yml` (1 project at a time).
+- **Decisions taken (and rationale):** Kept all 6 new projects in `status: "draft"` per PR #12 guardrails (never running local no-key AI Horde `320×576`). Excluded `roblox-moeda-que-rouba-sorte` (`756×1344`) from `especial-domingo-regras-absurdas-03` so every reused scene meets the `>= 768×512` `16:9` `--strict` resolution floor.
+- **Skills used (§2.2.1 I):** `none` (followed `AGENTS.md`, `produtor-shorts-autonomo.md`, `learned-fixes.md`, and `references/*/spec.md` directly).
+- **Files touched:** `projects/{roblox-nao-pode-apontar-o-dedo,roblox-nao-pode-pisar-na-sombra,curiosidade-pedras-andam-deserto,curiosidade-cidade-submersa-china,especial-domingo-regras-absurdas-03,longo-e-se-eletricidade-acabasse}/{project.json,decisions.md}`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && npm run lint && npm run build && node scripts/governance/check-all.mjs`
-- **Open risks:** Daily quota budget stays healthy (only 2 manual uploads triggered on `2026-12-19` UTC). Previous 2026-12-18 note still applies if not yet cleaned up: duplicate `lEqFbyL3RvE` / FB `1537035354980601` in YouTube Studio / Meta Business Suite.
-- **Next step:** Human Owner reviews and merges the PR for `feat/daily-shorts-2026-12-19` into `main`.
+  - Sequential image generation after push: `gh workflow run generate-images.yml --ref <branch> -f project_path=projects/<slug>/project.json -f provider=auto -f mark_ready=false`
+- **Open risks:** All 6 projects total 47 new images (6+6+10+10+3+12); with both `CLOUDFLARE_API_TOKEN` and `NVIDIA_API_KEY` (`flux.2-klein-4b`) configured in GitHub Secrets, generating sequentially across 1–2 days stays comfortably within free tiers.
+- **Next step:** Push changes to GitHub, run `generate-images.yml` sequentially (starting with `roblox-nao-pode-apontar-o-dedo` for the `21/12 18h17 BRT` slot, then `roblox-nao-pode-pisar-na-sombra` and `curiosidade-pedras-andam-deserto`), inspect `.contact_sheet.jpg`, mark `ready`, and schedule via `render-and-upload.yml`.
