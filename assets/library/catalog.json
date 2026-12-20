@@ -1,5 +1,5 @@
 {
-  "total": 263,
+  "total": 279,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -150,6 +150,146 @@
         "whoosh"
       ],
       "description": "whoosh suave"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_01.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 262678,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "ELA TE ENGOLE INTEIRO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, close-up of a muddy hiking boot sinking into rip"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_02.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 312555,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "O CHÃO VIRA LÍQUIDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer seen from behind knee-deep in shimmer"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_03.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 285297,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "ÁGUA SUBTERRÂNEA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dark scientific cross-section style macro view of wate"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_04.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 235412,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "O VÁCUO TE PRENDE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense medium shot of wet dark sand clinging tightly a"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_05.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 279247,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "IMPOSSÍVEL AFUNDAR INTEIRO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic wide shot of a vast misty estuary s"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_06.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 335220,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "DUAS VEZES MAIS DENSA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody documentary shot of a heavy stone resting h"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_07.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 233368,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "VOCÊ TRAVA NA SUPERFÍCIE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, silhouette of a hiker waist-deep in wet coasta"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_08.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 265786,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "O PERIGO É A MARÉ Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous incoming ocean tide rolling across dark wet t"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_09.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254570,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "DEITE DEVAGAR PRA SAIR Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, documentary wide angle of a calm traveler leanin"
+    },
+    {
+      "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_10.jpg",
+      "source": "projects/curiosidade-areia-movedica-te-engole",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 240784,
+      "tags": [
+        "areia",
+        "curiosidade",
+        "engole",
+        "movedica"
+      ],
+      "description": "CALMA OU PÂNICO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric solitary mudflat trail fading into misty d"
     },
     {
       "path": "projects/curiosidade-casa-em-dois-paises/assets/cena_01.jpg",
@@ -2576,6 +2716,102 @@
         "sorte"
       ],
       "description": "VOCÊ DEVOLVERIA A MOEDA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm triumphant golden sunset lighting in the Roblox plaza, the blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneake"
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_01.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 129095,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "OLHOU PRA TRÁS, VIROU PEDRA Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dusk cobblestone street with glowing streetlamps, a blocky kid with messy orange hair, navy jacket with a yellow sta"
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_02.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122944,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "NUNCA VIRE O PESCOÇO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, bright colorful blocky town avenue in afternoon light, several blocky citizens walking strictly straight ahead with stiff p"
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_03.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 157097,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "O TRUQUE DA MOEDA Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, busy colorful blocky town plaza, a smug blocky bully in a red varsity jacket and golden cap grinning while tossing a shiny gol"
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_04.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 146543,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "A PRAÇA INTEIRA PAROU Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, tense blocky town square, a blocky kid with messy orange hair, navy jacket with a yellow star patch, and a small pocket mi"
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_05.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 152232,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "CAIU NO PRÓPRIO TRUQUE Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, radiant golden hour blocky plaza, a blocky kid with messy orange hair, navy jacket with a yellow star patch, and a small "
+    },
+    {
+      "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_06.jpg",
+      "source": "projects/roblox-nao-pode-olhar-pra-tras",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 163596,
+      "tags": [
+        "nao",
+        "olhar",
+        "pode",
+        "pra",
+        "roblox",
+        "tras"
+      ],
+      "description": "DESCONGELAVA OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm sunset blocky town square, the gray stone statue of a smug blocky bully in a red varsity jacket and golden cap sta"
     },
     {
       "path": "projects/roblox-nivel-zero-espelho/assets/cena_01.jpg",
