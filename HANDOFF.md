@@ -1,16 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Resolved PR #15 merge conflicts with `main` (preserving PR #15's published `especial-domingo-regras-absurdas-03` and `longo-dossie-sombrio-01`, and renaming `main`'s unpublished 27/12 Roblox special draft to `especial-domingo-regras-absurdas-04`). Ready to merge PR #15, followed immediately by PR #16.
+- **Current state / stage:** Merged PR #15 (`1499496`, preserving published `especial-domingo-regras-absurdas-03` + `longo-dossie-sombrio-01` and renaming the new 27/12 draft to `especial-domingo-regras-absurdas-04`) and completed PR #16 (`feat/batch-2026-12-21-and-actions-archive`): 4 Shorts scheduled, Sunday documentary `longo-e-se-eletricidade-acabasse` marked `ready`, asset catalog at `344` items, and `57/57` GitHub Actions artifacts archived to Google Drive (`0` active).
 - **Completed (with evidence):**
-  - **PR #15 Sunday `16:9` Specials (2026-12-20):** `especial-domingo-regras-absurdas-03` (44 scenes, YT `O0WveeQrXQw` / FB `2730117047419121`, `2026-12-20T13:17:00Z`) and `longo-dossie-sombrio-01` (40 scenes, YT `yEthdRi_7tc` / FB `1506607804855953`, `2026-12-20T13:37:00Z`).
-  - **Orientation-agnostic check:** `scripts/render_short.py` + `.agents/rules/learned-fixes.md` updated (`min(w,h) >= 512`, `max(w,h) >= 768`).
-  - **Conflict resolution:** Moved `main`'s unpublished 39-scene draft to `projects/especial-domingo-regras-absurdas-04/` (updated internal paths, validated `--strict`).
-- **In progress:** Merging PR #15 -> `main` (Human Owner N3 approved), then merging PR #16.
+  - **PR #15 merged (`1499496`):** `especial-domingo-regras-absurdas-03` (YT `O0WveeQrXQw` / FB `2730117047419121`), `longo-dossie-sombrio-01` (YT `yEthdRi_7tc` / FB `1506607804855953`), orientation-agnostic `check_assets()` in `scripts/render_short.py`, `assets/library/catalog.json` (`344` items), and `especial-domingo-regras-absurdas-04` (`draft`, 39 scenes, `--validate-only --strict` OK).
+  - **PR #16 scheduled Shorts (`render-and-upload.yml`, sequential):**
+    - `roblox-nao-pode-apontar-o-dedo`: YT `DzC8aYj8am0` / FB `1691765905721794` (`2026-12-21T21:17:00Z`, `47.4s`, run `50803453091`).
+    - `roblox-nao-pode-pisar-na-sombra`: YT `ja5qPjHdAdk` / FB `1194140789770047` (`2026-12-22T15:17:00Z`, `46.1s`, run `50804204788`).
+    - `curiosidade-pedras-andam-deserto`: YT `HiIgdDM7Af4` / FB `1016461948205487` (`2026-12-22T15:37:00Z`, `57.1s`, run `50804989897`).
+    - `curiosidade-cidade-submersa-china`: YT `wXjFBVw6Yts` / FB `2091941341509131` (`2026-12-22T21:37:00Z`, `56.9s`, run `50806014473`).
+  - **Sunday `16:9` queue (2026-12-27):** `longo-e-se-eletricidade-acabasse` (`ready`, 12/12 OK, Sun `10h37 BRT`); `especial-domingo-regras-absurdas-04` (`draft`, 3/3 new OK, Sun `10h17 BRT`).
+  - **Drive backup & Actions cleanup:** `scripts/archive_actions_artifacts.py`, `retention-days: 1`, documented in `produtor-shorts-autonomo.md`, `learned-fixes.md`, `AGENTS.md`. Archived `57/57` artifacts (~1,016 MB) to `YouTube /github-actions-backup/{roblox|curiosidades}`; `0` active in Actions.
+- **In progress:** Merging PR #16 -> `main` (Human Owner N3 approved).
 - **Blockers & awaiting approval:** None.
-- **Decisions taken (and rationale):** Kept published `-03` intact and renamed unpublished draft to `-04` to avoid colliding with YouTube upload `O0WveeQrXQw`.
-- **Skills used (§2.2.1 I):** `github`.
-- **Files touched:** `STATE.md`, `HANDOFF.md`, `assets/library/catalog.json`, `projects/especial-domingo-regras-absurdas-03/*`, `projects/especial-domingo-regras-absurdas-04/*`, `projects/longo-dossie-sombrio-01/*`, `scripts/render_short.py`, `.agents/rules/learned-fixes.md`.
+- **Decisions taken (and rationale):** Merged PR #15 first after renaming `main`'s unpublished `-03` draft to `-04`, preserving all YouTube uploads and avoiding merge/slug collisions.
+- **Skills used (§2.2.1 I):** `gdrive`, `github`.
+- **Files touched:** `STATE.md`, `HANDOFF.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `AGENTS.md`, `.github/workflows/render-and-upload.yml`, `scripts/archive_actions_artifacts.py`, `scripts/render_short.py`, `assets/library/catalog.json`, `projects/*`.
 - **Resume commands:**
+  - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None.
-- **Next step:** Merge PR #15, then rebase/merge PR #16 and verify `gh pr list --state open` is empty.
+- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on 2027-01-01 (`0` active artifacts remain).
+- **Next step:** Mark `especial-domingo-regras-absurdas-04` as `ready` before Sun `2026-12-27` after reviewing its reused scenes if desired, and optionally confirm renaming Drive folder `"YouTube "` vs `"drive"`.

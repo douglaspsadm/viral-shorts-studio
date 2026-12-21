@@ -324,7 +324,7 @@ jobs:
           path: |
             ${{ steps.target.outputs.output_mp4 }}
             renders/${{ steps.target.outputs.slug }}.render.json
-          retention-days: 14
+          retention-days: 1  # Limite 0.5 GB/mês do GitHub Free; backup definitivo vai ao Google Drive via scripts/archive_actions_artifacts.py --delete
 
       - name: Upload para o YouTube
         id: upload
