@@ -22,7 +22,7 @@
 
 ## 4. Visual QA Loop (Mandatory Before `status: "ready"`)
 1. Keep `"status": "draft"` until image generation and Visual QA pass (`mark_ready` defaults to `false` in `generate-images.yml`).
-2. Render locally (`render_short.py --strict`), which automatically rejects low-resolution images (`< 512×768` for `9:16`, `< 768×512` for `16:9`) on unpublished projects and outputs `<output>.contact_sheet.jpg`.
+2. Render locally (`render_short.py --strict`), which automatically rejects low-resolution images (`min(w,h) < 512` or `max(w,h) < 768` — orientation-agnostic so reused `9:16` Shorts pass inside `16:9` compiled Longs) on unpublished projects and outputs `<output>.contact_sheet.jpg`.
 3. Inspect every scene cell in `<output>.contact_sheet.jpg` for: cropped subjects, unwanted text/watermarks inside artwork, wrong visual aesthetic, or broken framing.
 4. If any scene fails, regenerate only that scene's image/prompt via `generate-images.yml` (`-f force=true` or delete that file), re-render, and append a concise rule to this file if the failure mode could recur.
 

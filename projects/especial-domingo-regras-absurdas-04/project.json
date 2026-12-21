@@ -1,0 +1,323 @@
+{
+  "title": "6 Cidades Com Regras Impossíveis (Na Última, Olhar pra Trás Vira Pedra)",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "fade",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/especial_longo_ambiente.mp3",
+  "transition_sfx": "assets/sfx/impacto_seco.mp3",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo Canal 1 (6 Histórias Expandidas com Pontes Sem Pausa)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic wide-angle view of a grand floating blocky plaza above glowing sunset clouds with six tall neon portal arches arranged in a semicircle, a blocky hero kid in a bright cyan hoodie standing in the center facing the glowing stone sixth portal, centered main subject, no text, no watermark",
+      "narration": "Seis cidades com regras impossíveis — e na última, basta uma olhada pra trás pra virar estátua de pedra pra sempre.",
+      "caption": "6 CIDADES COM REGRAS IMPOSSÍVEIS",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth cinematic push-in toward the blocky hero standing before six glowing neon portal arches above sunset clouds"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, medium wide shot of the blocky hero in a bright cyan hoodie standing beside a glowing holographic map of six miniature floating blocky islands showing waves, twilight clocks, chains, and stone statues, centered main subject, no text, no watermark",
+      "narration": "Hoje você vai acompanhar as seis histórias mais tensas da semana em sequência, de quem acordou com apenas dez passos no relógio até a cidade onde o sol apaga às seis em ponto. Fica até a sexta história porque o truque final foi o mais sujo de todos.",
+      "caption": "MARATONA DE 6 HISTÓRIAS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_01.jpg",
+      "narration": "Nossa primeira parada começa num amanhecer tenso. Eu acordei com apenas dez passos marcados no meu contador nessa cidade, enquanto o líder da praça exibia orgulhoso dez mil passos brilhando acima da cabeça.",
+      "caption": "HISTÓRIA 1: PASSOS CONTADOS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_02.jpg",
+      "narration": "Aqui, cada passo que você dá gasta energia vital. Quem administra bem sobrevive tranquilo, mas quem chega a zero congela no mesmo segundo igual uma estátua bem no meio da rua.",
+      "caption": "CHEGOU A ZERO, CONGELA NA HORA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_03.jpg",
+      "narration": "O campeão da praça decidiu transformar meu azar em espetáculo e marcou uma corrida até o topo da torre central só pra me humilhar na frente de todo o bairro.",
+      "caption": "MARCOU CORRIDA PRA ME HUMILHAR",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_04.jpg",
+      "narration": "Assim que o apito tocou, ele disparou morro acima gastando quase toda a reserva numa corrida maluca. Eu respirei fundo e gastei exatamente três passos até o carrinho de trilhos estacionado ao lado.",
+      "caption": "GASTEI SÓ TRÊS PASSOS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_05.jpg",
+      "narration": "Sem dar mais nenhum passo no chão, eu deslizei pelos trilhos direto até o topo da torre. Faltando menos de um metro pra linha de chegada, o último brilho do campeão apagou e ele travou ofegante.",
+      "caption": "DESLIZEI DIRETO ATÉ O TOPO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-passos-contados/assets/cena_06.jpg",
+      "narration": "Cruzei a linha de chegada ainda com sete passos sobrando na minha conta. Mas se contar passos já dá nervoso, espere até ver a cidade onde o próprio mar não para de subir.",
+      "caption": "VENCI COM 7 PASSOS SOBRANDO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_01.jpg",
+      "narration": "Na segunda história, faltavam cinco minutos para a água engolir essa cidade inteira, e todo mundo da rua riu da minha balsa simples de madeira no quintal.",
+      "caption": "HISTÓRIA 2: A ÁGUA SOBE TODO MINUTO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow dramatic push-in over rising turquoise floodwaters toward the humble wooden raft in the blocky street"
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_02.jpg",
+      "narration": "Nesse servidor, a chuva nunca para e o nível do mar sobe um metro inteiro a cada minuto. Quem insiste em ficar nos andares de baixo perde absolutamente tudo.",
+      "caption": "O MAR SOBE UM METRO POR MINUTO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_03.jpg",
+      "narration": "O morador mais rico da praça trancou os portões da sua torre gigante de ferro e gritou da sacada que só quem pagasse em barras de ouro teria direito de entrar.",
+      "caption": "TRANCOU A TORRE DE FERRO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_04.jpg",
+      "narration": "Enquanto dezenas de jogadores se espremiam naquele prédio pesado, eu trabalhei em silêncio e amarrei quatro tambores azuis bem firmes debaixo da minha jangada simples.",
+      "caption": "AMARREI QUATRO TAMBORES AZUIS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_05.jpg",
+      "narration": "Quando a grande onda invadiu a avenida, a torre pesada de ferro ficou presa no fundo debaixo da água, mas a minha balsa flutuou leve acompanhando toda a subida da maré.",
+      "caption": "A BALSA SUBIU COM A MARÉ",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-agua-sobe-todo-minuto/assets/cena_06.jpg",
+      "narration": "O mesmo milionário que bateu a porta na minha cara terminou pendurado no alto de um poste pedindo carona. E se a água já assusta, na próxima cidade o relógio traz algo ainda pior.",
+      "caption": "PEDIU CARONA DE CIMA DO POSTE",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_01.jpg",
+      "narration": "Terceira história: às seis horas em ponto o sol apaga de uma vez, e bem antes do crepúsculo o valentão da rua roubou a minha lanterna.",
+      "caption": "HISTÓRIA 3: O SOL APAGA ÀS SEIS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_02.jpg",
+      "narration": "Nessa cidade, assim que o ponteiro bate seis da tarde, o céu vira breu absoluto. Qualquer jogador que fique sem uma fonte de luz por perto congela instantaneamente.",
+      "caption": "SEM LUZ VOCÊ CONGELA",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_03.jpg",
+      "narration": "Ele quebrou a minha lanterna simples de pilha no meio da calçada, riu da minha cara e saiu desfilando confiante com o holofote dourado gigante dele.",
+      "caption": "QUEBROU A MINHA LANTERNA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_04.jpg",
+      "narration": "Só que em vez de gastar dinheiro comprando pilhas caras, eu passei a tarde inteira estendendo meu casaco pintado com tinta neon debaixo do sol forte pra carregar energia.",
+      "caption": "CARREGUEI MEU CASACO NO SOL",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_05.jpg",
+      "narration": "Quando o sino bateu seis horas e a escuridão desceu, a bateria cara do holofote dele morreu no meio da praça. Meu casaco acendeu inteiro e eu virei o único farol vivo da cidade.",
+      "caption": "VIREI O ÚNICO FAROL VIVO",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in as the neon-coated blocky hero glows brightly in pitch darkness while the bully's spotlight flickers out"
+    },
+    {
+      "image": "projects/roblox-sol-apaga-as-seis/assets/cena_06.jpg",
+      "narration": "Ele precisou implorar pra caminhar do meu lado antes de congelar no meio da rua. Agora prepare-se pra quarta cidade, onde roubar um simples biscoito vira pesadelo gigante.",
+      "caption": "IMPLOROU PRA ANDAR DO MEU LADO",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_01.jpg",
+      "narration": "Quarta história: ele roubou o meu único biscoito nessa cidade e não fazia a menor ideia de que tudo o que você pega sem pedir cresce dez vezes de tamanho.",
+      "caption": "HISTÓRIA 4: TUDO QUE ROUBA CRESCE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_02.jpg",
+      "narration": "Aqui a lei física do mapa é simples: quem pede emprestado devolve no tamanho normal. Mas se o objeto for roubado, ele infla feito um gigante em poucos segundos na sua mão.",
+      "caption": "ROUBOU, INFLA EM SEGUNDOS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_03.jpg",
+      "narration": "O valentão do beco achou que a regra era exagero, arrancou a minha mochila amarela direto das minhas costas e saiu correndo rindo pela praça central.",
+      "caption": "ARRANCOU MINHA MOCHILA AMARELA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_04.jpg",
+      "narration": "Antes mesmo de dobrar a esquina, a mochila cresceu até ficar do tamanho de um ônibus escolar inteiro. Ele despencou preso embaixo sem conseguir mexer um dedo.",
+      "caption": "DO TAMANHO DE UM ÔNIBUS",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_05.jpg",
+      "narration": "Eu cheguei caminhando tranquilo, abri o zíper gigante e peguei meu biscoito de volta. No mesmo instante a mochila voltou ao tamanho normal na frente da rua inteira.",
+      "caption": "ENCOLHEU NA FRENTE DE TODOS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-tudo-que-rouba-cresce/assets/cena_06.jpg",
+      "narration": "A vergonha foi tão grande que ele jurou nunca mais encostar nas coisas de ninguém. E falando em juramentos, na quinta história toda promessa quebrada cobra um preço bem pesado.",
+      "caption": "JUROU NUNCA MAIS ROUBAR",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_01.jpg",
+      "narration": "Quinta história: nessa cidade, cada promessa que você quebra vira automaticamente uma corrente pesada de ferro presa no seu pé.",
+      "caption": "HISTÓRIA 5: PROMESSA VIRA CORRENTE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_02.jpg",
+      "narration": "Por isso os moradores mais ricos andam sempre leves, porque recusam prometer qualquer favor. Só que eu tinha prometido pro meu melhor amigo devolver a chave do cofre dele até meia-noite.",
+      "caption": "PROMETI DEVOLVER A CHAVE",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_03.jpg",
+      "narration": "Sabendo disso, o chefe da praça arrancou a chave da minha mão no meio do caminho e riu, porque agora o peso da quebra de promessa cairia todo nas minhas costas.",
+      "caption": "TOMOU A CHAVE NO CAMINHO",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_04.jpg",
+      "narration": "Quando o sino bateu meia-noite, duas correntes enormes travaram meus tornozelos no chão enquanto ele zombava dizendo que eu era bobo por confiar nas pessoas.",
+      "caption": "DUAS CORRENTES NO MEU PÉ",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_05.jpg",
+      "narration": "Só que ele esqueceu do contrato público que tinha assinado no dia anterior prometendo devolver qualquer item perdido na praça. Quando eu mostrei o papel pra todos, cem correntes despencaram em cima dele.",
+      "caption": "CEM CORRENTES CAÍRAM NELE",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic dramatic push-in as dozens of heavy glowing iron chains materialize around the stunned blocky boss in the plaza"
+    },
+    {
+      "image": "projects/roblox-toda-promessa-vira-corrente/assets/cena_06.jpg",
+      "narration": "Ele ficou cravado no asfalto implorando pra devolver a chave e se livrar do peso. E agora chegamos à sexta e última história, onde um simples reflexo vira sentença de pedra.",
+      "caption": "TRAVADO NO MEIO DA RUA",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_01.jpg",
+      "narration": "Sexta história: nessa cidade, qualquer pessoa que olhar pra trás enquanto caminha na rua vira estátua de pedra no mesmo instante.",
+      "caption": "HISTÓRIA 6: NÃO OLHE PRA TRÁS",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_02.jpg",
+      "narration": "Todo mundo anda rigorosamente em linha reta, com o pescoço duro olhando pro horizonte, mesmo quando escuta alguém chamando pelo próprio nome atrás das costas.",
+      "caption": "NUNCA VIRE O PESCOÇO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_03.jpg",
+      "narration": "Mas o valentão da praça inventou um golpe sujo pra congelar novatos: ele se aproxima em silêncio e joga uma moeda brilhante atrás dos seus pés só pra te fazer virar no susto.",
+      "caption": "O TRUQUE SUJO DA MOEDA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_04.jpg",
+      "narration": "Quando passei pela fonte, ele jogou a moeda atrás do meu calcanhar e gritou que eu tinha derrubado minha carteira. A praça inteira prendeu a respiração esperando eu me virar.",
+      "caption": "A PRAÇA INTEIRA PAROU",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_05.jpg",
+      "narration": "Sem mover o pescoço, eu puxei um espelhinho de bolso, vi pelo reflexo ele correndo atrás de mim e gritei bem alto: cuidado com o guarda! Ele olhou pra trás no susto e virou pedra pura.",
+      "caption": "CAIU NO PRÓPRIO TRUQUE",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as the hero uses a pocket mirror while the bully behind freezes mid-turn into a gray stone statue"
+    },
+    {
+      "image": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_06.jpg",
+      "narration": "Agora ele virou a nova estátua oficial bem ao lado da fonte da praça, enquanto a cidade inteira finalmente anda em paz.",
+      "caption": "VIROU ESTÁTUA NA FONTE",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "visual_prompt": "Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic golden hour lighting, sweeping wide view of the blocky hero in a bright cyan hoodie sitting calmly on the edge of the floating plaza watching the six glowing portals fade into a starry sunset sky, centered main subject, no text, no watermark",
+      "narration": "Dessas seis cidades impossíveis, qual regra você sobreviveria mais fácil e qual te derrotaria no primeiro minuto? Escolhe a número 1 até a 6 nos comentários e se inscreve pro especial do próximo domingo!",
+      "caption": "QUAL REGRA VOCÊ SOBREVIVERIA?",
+      "motion": "zoom_out",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "6 Cidades Com Regras Impossíveis (Na Última, Olhar pra Trás Vira Pedra) 🗿 #roblox",
+    "description": "Especial de Domingo com as 6 histórias mais tensas da semana em sequência!\n\nCapítulos:\n00:00 Introdução — 6 Cidades Impossíveis\n00:35 História 1 — Acordei Com Apenas 10 Passos\n01:30 História 2 — A Água Sobe 1 Metro Todo Minuto\n02:25 História 3 — Às Seis em Ponto o Sol Apaga\n03:20 História 4 — Tudo Que Você Rouba Cresce 10x\n04:15 História 5 — Toda Promessa Quebrada Vira Corrente\n05:10 História 6 — Quem Olha pra Trás Vira Estátua\n\nQual dessas 6 cidades (1 a 6) você sobreviveria mais fácil? Comenta o número!\n\n#Roblox #RobloxBrasil #HistoriasRoblox #EspecialDeDomingo",
+    "tags": [
+      "roblox",
+      "roblox brasil",
+      "historias roblox",
+      "compilado roblox",
+      "cidades com regras absurdas",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

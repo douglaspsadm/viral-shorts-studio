@@ -1,5 +1,5 @@
 {
-  "total": 279,
+  "total": 344,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -542,6 +542,146 @@
         "proibido"
       ],
       "description": "URSOS POLARES NA RUA Vertical 9:16, 3D blocky game aesthetic, bright dramatic Arctic sunlight, blocky explorer avatar in red winter parka standing alert on a snowy road as a huge majestic blocky white polar bear walks ca"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_01.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 299711,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "CIDADE INTACTA DEBAIXO D'ÁGUA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, majestic ancient Chinese stone"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_02.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 267138,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "SHICHENG, A CIDADE DO LEÃO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, wide eerie underwater view of a s"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_03.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 238573,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "CINCO PORTÕES GIGANTES DE PÉ Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, monumental submerged stone city"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_04.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 207042,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "DRAGÕES ESCULPIDOS INTACTOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, detailed close-up of an ancient "
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_05.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 266113,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "INUNDADA DE PROPÓSITO EM 1959 Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, monumental 1950s concrete hydroelectric d"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_06.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 237164,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "300 MIL PESSOAS SAÍRAM DE CASA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, quiet mist-shrouded ancient Chinese vall"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_07.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 217729,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "ESQUECIDA POR 40 ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, aerial moody dusk view of calm dark emerald Qiand"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_08.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 247894,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "A ÁGUA CONGELOU O TEMPO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, lone scuba diver hovering calmly wit"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_09.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 238843,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "ATÉ A MADEIRA RESISTIU Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, eerie underwater perspective of ancie"
+    },
+    {
+      "path": "projects/curiosidade-cidade-submersa-china/assets/cena_10.jpg",
+      "source": "projects/curiosidade-cidade-submersa-china",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 222413,
+      "tags": [
+        "china",
+        "cidade",
+        "curiosidade",
+        "submersa"
+      ],
+      "description": "MERGULHAVA OU FICAVA NO BARCO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, haunting wide silhouette of a"
     },
     {
       "path": "projects/curiosidade-cidade-subterranea-coober-pedy/assets/cena_01.jpg",
@@ -1442,6 +1582,146 @@
       "description": "VELEJARIA SEM TERRA À VISTA? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper coll"
     },
     {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_01.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 286170,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "PEDRAS QUE ANDAM SOZINHAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody twilight lighting, shallow depth of field, 35mm film grain, heavy jagged dark boulder resting at"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_02.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 288947,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "RASTROS SEM NENHUMA PEGADA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, wide low-angle view of Racetrack Playa dry l"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_03.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 245172,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "70 ANOS DE MISTÉRIO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, solitary desert valley framed by dark distant jagge"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_04.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 374927,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "O VENTO NÃO EXPLICAVA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, close-up of a massive rough gray dolomite boulder"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_05.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 235844,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "SENSORES DE GPS EM 2013 Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, weathered rugged researcher crouching in a mist"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_06.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 280330,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "UM LAGO CONGELA À NOITE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, shallow dark desert lakebed frozen overnight in"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_07.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 311551,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "PLACAS FINAS COMO VIDRO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic macro shot of thin translucent desert "
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_08.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 279057,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "A BRISA EMPURRA AS PLACAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, massive dark boulder gliding slowly through w"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_09.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 339395,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "O SOL APAGA TODA A PISTA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, sweeping arid desert playa drying back into cr"
+    },
+    {
+      "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_10.jpg",
+      "source": "projects/curiosidade-pedras-andam-deserto",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 248931,
+      "tags": [
+        "andam",
+        "curiosidade",
+        "deserto",
+        "pedras"
+      ],
+      "description": "ACAMPAVA LÁ OU PASSAVA LONGE? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted boulder and its endless "
+    },
+    {
       "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_01.jpg",
       "source": "projects/curiosidade-polvo-tres-coracoes",
       "style": "papercraft",
@@ -2154,6 +2434,446 @@
       "description": "QUAL DAS 7 FOI A MAIS INJUSTA? 3D blocky Roblox game aesthetic, final victory shot of the blocky teen in the dark blue jacket standing peacefully in the golden sunset plaza surrounded by cheering blocky citizens as the h"
     },
     {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_01.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 154127,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "PROMESSA QUEBRADA VIRA CORRENTE"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_02.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 116739,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "PROMETI DEVOLVER A CHAVE"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_03.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 183599,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "CAPÍTULO 7: CADA ELOGIO ROUBA 1 DIA Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, wide shot of a colorful blocky town square with floating glowing hourglasses above citizens, a blocky girl"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_04.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 186428,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELOGIOS SÃO ARMADILHAS Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky street scene, grumpy citizens muttering defensively while on a balcony a flashy blocky mayor in a shiny"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_05.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 160836,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "O PREFEITO ATACOU NO PALCO Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, dramatic dusk plaza stage with bright spotlights, a flashy blocky mayor in a shiny gold suit holding a golden micro"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_06.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 178961,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "MEU RELÓGIO QUASE ZEROU Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful evening town square, a blocky toy character with a bright green scarf and small brown backpack standing surpr"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_07.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 145617,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "ELE CAIU NO PRÓPRIO ECO Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, radiant golden sunset plaza, a blocky girl with a bright green scarf and small brown backpack flipping a giant red aud"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-03/assets/cena_08.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-03",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 209292,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "QUAL REGRA VOCÊ EVITARIA? Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm peaceful evening blocky town square, a blocky girl with a bright green scarf and small brown backpack waving ca"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-04/assets/cena_01.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-04",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 158761,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "HISTÓRIA 6: NÃO OLHE PRA TRÁS"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-04/assets/cena_02.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-04",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 146837,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "NUNCA VIRE O PESCOÇO"
+    },
+    {
+      "path": "projects/especial-domingo-regras-absurdas-04/assets/cena_03.jpg",
+      "source": "projects/especial-domingo-regras-absurdas-04",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 158823,
+      "tags": [
+        "absurdas",
+        "domingo",
+        "especial",
+        "regras"
+      ],
+      "description": "QUAL REGRA VOCÊ SOBREVIVERIA? Horizontal 16:9, 3D blocky Roblox game aesthetic, vibrant cinematic golden hour lighting, sweeping wide view of the blocky hero in a bright cyan hoodie sitting calmly on the edge of the floa"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_01.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 192155,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "E SE OS INSETOS SUMISSEM?"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_02.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "shared",
+      "kind": "image",
+      "bytes": 307613,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "DIA 1: SILÊNCIO"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_03.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 243648,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "CAPÍTULO 4: NUNCA MAIS DORMIR Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dim dark bedroom at night, a glow"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_04.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 250152,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "24 HORAS ACORDADO Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, moody wide shot from inside a car showing a d"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_05.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 210650,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "48 HORAS: MICROSSONOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark atmospheric study desk under a singl"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_06.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254907,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "ACÚMULO DE TOXINAS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark cinematic scientific macro visualizatio"
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_07.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 276502,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "72 HORAS: PERCEPÇÃO QUEBRA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, eerie dimly lit concrete hallway at "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_08.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 267287,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "11 DIAS SEM DORMIR (1964) Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, vintage 1960s dark documentary sleep "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_09.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 214328,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "MANUTENÇÃO OBRIGATÓRIA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, serene wide documentary shot of a quiet "
+    },
+    {
+      "path": "projects/longo-dossie-sombrio-01/assets/cena_10.jpg",
+      "source": "projects/longo-dossie-sombrio-01",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 177840,
+      "tags": [
+        "dossie",
+        "longo",
+        "sombrio"
+      ],
+      "description": "SILÊNCIO OU SEM DORMIR? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic split-lighting documentary com"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_01.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 337295,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "E SE TODA A ELETRICIDADE ACABASSE? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sweeping aerial dusk view of a sprawling metropolis "
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_02.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 381302,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "CAPÍTULO 1: PRIMEIROS 60 SEGUNDOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide moody shot of a busy rainy city intersection at "
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_03.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 245533,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "CÉUS E HOSPITAIS EM EMERGÊNCIA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie silent airport control tower overlooking a complet"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_04.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 308709,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "CAPÍTULO 2: PRIMEIRAS 24 HORAS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, cavernous silent industrial water pumping station with m"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_05.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 386864,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "A VIA LÁCTEA SOBRE OS PRÉDIOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking haunting wide shot of pitch-black city skysc"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_06.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 272837,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "O FIM DA REFRIGERAÇÃO E DOS CARTÕES Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark silent supermarket aisle dimly lit by foggy mo"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_07.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 297346,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "CAPÍTULO 3: A PRIMEIRA SEMANA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental shadowy cooling towers of a silent power plant"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_08.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 257840,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "O ÊXODO DAS GRANDES CIDADES Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide cinematic view of a misty empty highway leading away f"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_09.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 251367,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "LIVROS DE PAPEL VALEM MAIS QUE OURO Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warm flickering candlelight illuminating thick weat"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_10.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 378230,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "CAPÍTULO 4: UM ANO DEPOIS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, evocative overgrown city avenue one year after abandonment wi"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_11.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 335402,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "A NOVA HUMANIDADE SEM ENERGIA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, small peaceful rural riverside settlement at twilight glo"
+    },
+    {
+      "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_12.jpg",
+      "source": "projects/longo-e-se-eletricidade-acabasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 308009,
+      "tags": [
+        "acabasse",
+        "eletricidade",
+        "longo"
+      ],
+      "description": "FICAVA NA CIDADE OU IA PRO INTERIOR? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone lantern glowing softly on a misty hilltop ove"
+    },
+    {
       "path": "projects/roblox-3-palavras/assets/animated/cena_01.mp4",
       "source": "projects/roblox-3-palavras",
       "style": "roblox",
@@ -2718,6 +3438,96 @@
       "description": "VOCÊ DEVOLVERIA A MOEDA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm triumphant golden sunset lighting in the Roblox plaza, the blocky Roblox boy avatar with messy black hair, teal zip-up jacket and white sneake"
     },
     {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_01.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 151962,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "APONTOU O DEDO, TROCOU DE LUGAR Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky school courtyard at midday, a shocked blocky kid with messy green hair and a blue denim vest ove"
+    },
+    {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_02.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139792,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "MÃOS SEMPRE NO BOLSO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, bright colorful blocky school hallway lined with lockers, several blocky students walking cautiously with both blocky hands"
+    },
+    {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_03.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 149157,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "QUEBROU O TROFÉU DE OURO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky school lobby, a shattered shiny golden trophy scattered on the tiled floor while a smug blocky bully in"
+    },
+    {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_04.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 143976,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "ESPEREI ELE PASSAR RINDO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, messy blocky school cafeteria covered in spilled trays and soapy bubbles, a blocky kid with messy green hair and a blue"
+    },
+    {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_05.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 147226,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "CAIU NA PRÓPRIA REGRA Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, bright school cafeteria doorway, a swirling golden magical swap flash trading places between a blocky kid with messy green"
+    },
+    {
+      "path": "projects/roblox-nao-pode-apontar-o-dedo/assets/cena_06.jpg",
+      "source": "projects/roblox-nao-pode-apontar-o-dedo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 156039,
+      "tags": [
+        "apontar",
+        "dedo",
+        "nao",
+        "pode",
+        "roblox"
+      ],
+      "description": "DESFAZIA OU DEIXAVA LIMPAR? Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm sunny blocky school corridor looking through the glass cafeteria doors, the blocky kid with messy green hair an"
+    },
+    {
       "path": "projects/roblox-nao-pode-olhar-pra-tras/assets/cena_01.jpg",
       "source": "projects/roblox-nao-pode-olhar-pra-tras",
       "style": "roblox",
@@ -2812,6 +3622,96 @@
         "tras"
       ],
       "description": "DESCONGELAVA OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm sunset blocky town square, the gray stone statue of a smug blocky bully in a red varsity jacket and golden cap sta"
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_01.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119214,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "PISOU NA SOMBRA, VIROU SERVO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, sunny colorful blocky town plaza with long crisp shadows on stone tiles, a shocked blocky kid in a blue baseball ca"
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_02.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 143269,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "TODO MUNDO PULA AS SOMBRAS Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, bright blocky street in afternoon sun, playful blocky townsfolk leaping carefully over long dark shadows stretched ac"
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_03.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119946,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "ESTICOU A SOMBRA NO PORTÃO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky school entrance gate, an arrogant rich blocky bully wearing a shiny gold crown and black cape standin"
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_04.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 170672,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "OBRIGOU TODO MUNDO A OBEDECER Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, blocky schoolyard, the smug crowned blocky bully in a black cape relaxing on a bench while three grumpy blocky stu"
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_05.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119577,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "PISOU NA MINHA SOMBRA Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, golden sunset blocky schoolyard, a clever blocky kid in a blue baseball cap and teal backpack shining a bright flashlight "
+    },
+    {
+      "path": "projects/roblox-nao-pode-pisar-na-sombra/assets/cena_06.jpg",
+      "source": "projects/roblox-nao-pode-pisar-na-sombra",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 161111,
+      "tags": [
+        "nao",
+        "pisar",
+        "pode",
+        "roblox",
+        "sombra"
+      ],
+      "description": "DEVOLVER TUDO OU ORDEM PIOR? Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm sunset blocky town square, the embarrassed crowned blocky bully in a black cape struggling to carry a towering"
     },
     {
       "path": "projects/roblox-nivel-zero-espelho/assets/cena_01.jpg",
