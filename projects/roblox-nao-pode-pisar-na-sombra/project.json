@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Quem Pisa na Sombra Vira Servo Dela",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra de sombra e reviravolta inteligente no pôr do sol",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, se você pisar na sombra de alguém, tem que obedecer uma ordem dela até o sol se pôr.",
+      "caption": "PISOU NA SOMBRA, VIROU SERVO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, sunny colorful blocky town plaza with long crisp shadows on stone tiles, a shocked blocky kid in a blue baseball cap and teal backpack freezing mid-step as his sneaker touches a glowing purple shadow cast by another blocky character, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in as the blue-cap blocky kid freezes when his shoe touches a glowing purple shadow on the plaza floor"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo mundo pula calçadas e anda grudado na parede pra nunca encostar o tênis na sombra de ninguém.",
+      "caption": "TODO MUNDO PULA AS SOMBRAS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, bright blocky street in afternoon sun, playful blocky townsfolk leaping carefully over long dark shadows stretched across the sidewalk while hugging the colorful shop walls, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas o garoto mais rico da escola ligou um holofote gigante no portão pra esticar a sombra dele na entrada inteira.",
+      "caption": "ESTICOU A SOMBRA NO PORTÃO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, colorful blocky school entrance gate, an arrogant rich blocky bully wearing a shiny gold crown and black cape standing proudly in front of a massive bright spotlight casting a huge dark shadow blocking the entire school walkway, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow menacing push-in on the crowned blocky bully standing in front of a bright spotlight casting a giant shadow across the gate"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quem tentava entrar pisava sem querer e era obrigado a carregar a mochila dele e dar o lanche da semana.",
+      "caption": "OBRIGOU TODO MUNDO A OBEDECER",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, blocky schoolyard, the smug crowned blocky bully in a black cape relaxing on a bench while three grumpy blocky students carry his oversized golden backpacks and lunch trays, while a blocky kid in a blue baseball cap and teal backpack watches thoughtfully from the shade of a tree, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que eu peguei uma lanterna potente, escondi atrás de mim perto da saída e estiquei minha sombra bem atrás dos pés dele. Ele deu um passo pra trás e caiu na armadilha.",
+      "caption": "PISOU NA MINHA SOMBRA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, golden sunset blocky schoolyard, a clever blocky kid in a blue baseball cap and teal backpack shining a bright flashlight from behind himself to cast a long glowing cyan shadow right under the heels of the surprised crowned blocky bully in a black cape stepping backward onto it, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as the hero's bright flashlight casts a glowing cyan shadow right beneath the startled crowned bully's heels"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mandei ele devolver cada lanche e carregar a mochila da escola inteira. Você mandava ele devolver tudo ou dava uma ordem ainda pior?",
+      "caption": "DEVOLVER TUDO OU ORDEM PIOR?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant cinematic lighting, warm sunset blocky town square, the embarrassed crowned blocky bully in a black cape struggling to carry a towering stack of colorful school backpacks for cheering blocky students while the blocky kid in a blue baseball cap and teal backpack smiles in the foreground, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Quem Pisa na Sombra Vira Servo Dela 🌑 #roblox #shorts",
+    "description": "Nessa cidade, se você pisar na sombra de alguém tem que obedecer uma ordem até o pôr do sol — e o garoto mais rico tentou travar o portão inteiro da escola.\n\nVocê mandava ele devolver tudo ou dava uma ordem ainda pior?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

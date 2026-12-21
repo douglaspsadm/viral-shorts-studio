@@ -1,0 +1,126 @@
+{
+  "title": "Por Que Essas Pedras de 300 Kg Andam Sozinhas no Deserto?",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Dossiê Científico Sombrio em 10 cenas rápidas com virada no meio e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "No Vale da Morte, pedras de trezentos quilos se arrastam sozinhas pelo deserto.",
+      "caption": "PEDRAS QUE ANDAM SOZINHAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody twilight lighting, shallow depth of field, 35mm film grain, heavy jagged dark boulder resting at the end of a long deep curved drag track carved across cracked flat desert mud at dusk under brooding clouds, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow ominous push-in along a deep drag trail in cracked desert mud leading to a heavy solitary boulder at twilight"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Elas deixam rastros de centenas de metros na lama seca, sem nenhuma pegada em volta.",
+      "caption": "RASTROS SEM NENHUMA PEGADA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, wide low-angle view of Racetrack Playa dry lakebed showing multiple mysterious parallel stone tracks winding across untouched hexagonal mud cracks, cold blue hour light, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Por mais de setenta anos, ninguém jamais viu uma única pedra se mexer ao vivo.",
+      "caption": "70 ANOS DE MISTÉRIO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, solitary desert valley framed by dark distant jagged mountains at dusk with silent motionless rocks scattered on the flat clay floor, eerie stillness, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Falaram em furacões, magnetismo e até fraude. Mas o vento ali nunca derrubaria tanto peso.",
+      "caption": "O VENTO NÃO EXPLICAVA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, close-up of a massive rough gray dolomite boulder half-embedded in hard cracked desert earth while fine dust drifts across its face in sharp side light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "A virada veio em 2013, quando cientistas esconderam sensores de GPS dentro de quinze rochas.",
+      "caption": "SENSORES DE GPS EM 2013",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, weathered rugged researcher crouching in a misty desert dawn setting up a tripod time-lapse camera aimed at remote desert boulders, atmospheric rim light, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow documentary pan across a desert time-lapse camera setup watching silent boulders at cold dawn"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "No inverno raro, a chuva forma um lago raso que congela numa lâmina fina durante a noite.",
+      "caption": "UM LAGO CONGELA À NOITE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, shallow dark desert lakebed frozen overnight into a thin glassy mirror of ice reflecting starry night clouds around a dark boulder, crisp frost textures, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Quando o sol nasce, o gelo quebra em placas gigantes finas como vidro de janela.",
+      "caption": "PLACAS FINAS COMO VIDRO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic macro shot of thin translucent desert ice sheets fracturing into jagged floating glass-like panes over shallow muddy water at cold sunrise, golden rim highlights, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Basta uma brisa leve pra empurrar essas placas enormes, que arrastam as pedras na lama lisa.",
+      "caption": "A BRISA EMPURRA AS PLACAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, massive dark boulder gliding slowly through wet slick mud as wide thin floating ice sheets press relentlessly against its base in misty morning sun, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Subtle hypnotic drift as wide translucent ice sheets slowly push a heavy boulder through wet reflective desert mud"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Depois o sol evapora toda a água e apaga a pista, deixando só o rastro impossível.",
+      "caption": "O SOL APAGA TODA A PISTA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, sweeping arid desert playa drying back into cracked clay under harsh warm afternoon shadows with a fresh sinuous stone track curving toward the horizon, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você acampava no frio do deserto pra ver andando ao vivo ou não chegava perto?",
+      "caption": "ACAMPAVA LÁ OU PASSAVA LONGE?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted boulder and its endless curved trail stretching into a deep indigo desert twilight horizon, haunting quiet beauty, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Por Que Essas Pedras de 300 Kg Andam Sozinhas no Deserto? 🪨 #shorts",
+    "description": "Em Racetrack Playa, no Vale da Morte, pedras de até 300 kg deixam rastros de centenas de metros sem nenhuma pegada em volta. Em 2013, sensores de GPS finalmente revelaram o mecanismo real.\n\nVocê acampava no frio do deserto pra ver andando ao vivo ou passava longe?\n\n#Shorts #Curiosidades #FatosReais #Misterios #Ciencia",
+    "tags": [
+      "curiosidades",
+      "pedras que andam",
+      "vale da morte",
+      "misterios reais",
+      "ciencia",
+      "fatos reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

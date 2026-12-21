@@ -1,0 +1,143 @@
+{
+  "title": "O Que Aconteceria Se Toda a Eletricidade do Mundo Acabasse Hoje?",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/curiosidade_longo_doc_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Documentário Longo 16:9 Canal 2 — Ensaio Científico 'E se...' em 4 capítulos cronológicos (12 cenas widescreen inéditas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Imagine olhar pela janela agora mesmo e ver o planeta inteiro mergulhar no escuro ao mesmo tempo. Nenhuma tomada funciona, nenhum celular liga e nem mesmo os geradores de emergência conseguem partir. O que realmente aconteceria com a humanidade se toda a eletricidade artificial desaparecesse hoje — minuto por minuto, do primeiro segundo até um ano depois?",
+      "caption": "E SE TODA A ELETRICIDADE ACABASSE?",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sweeping aerial dusk view of a sprawling metropolis as waves of city lights extinguish sector by sector into pitch blackness under brooding storm clouds, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow dramatic aerial push-in over a vast city skyline plunging into complete darkness under heavy twilight clouds"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Capítulo um: os primeiros sessenta segundos. O primeiro impacto não seria o escuro, mas o silêncio repentino. O zumbido constante de geladeiras, transformadores, ventiladores e servidores some de uma vez. Metrôs param nos túneis, semáforos apagam nos cruzamentos mais movimentados e milhões de pessoas ficam presas em elevadores sem luz nem ventilação.",
+      "caption": "CAPÍTULO 1: PRIMEIROS 60 SEGUNDOS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide moody shot of a busy rainy city intersection at twilight frozen in sudden gridlock with dead traffic signals and dark high-rise towers looming above, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "No céu, milhares de aviões comerciais enfrentam o momento mais crítico. Sem radares de solo nem comunicação elétrica, o tráfego aéreo inteiro entra em colapso imediato. Nos hospitais, sem baterias ou geradores funcionando, salas cirúrgicas e equipamentos de suporte à vida entram em emergência total em questão de instantes.",
+      "caption": "CÉUS E HOSPITAIS EM EMERGÊNCIA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie silent airport control tower overlooking a completely dark mist-covered runway at dusk with grounded silhouettes of passenger aircraft, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Capítulo dois: as primeiras vinte e quatro horas. Muita gente acha que o maior problema seria ficar sem internet, mas a verdade é muito mais básica: a água encanada para de chegar. Quase todas as grandes cidades dependem de bombas elétricas gigantes para empurrar água tratada até os bairros e para os andares altos dos prédios.",
+      "caption": "CAPÍTULO 2: PRIMEIRAS 24 HORAS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, cavernous silent industrial water pumping station with massive rusted steel pipes and motionless turbines illuminated only by a thin beam of cold daylight from a high window, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow eerie documentary push-in through a quiet dark water pumping station illuminated by a narrow shaft of cold light"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Ao cair da primeira noite, as cidades grandes ficam completamente irreconhecíveis. Sem poluição luminosa, a Via Láctea reaparece brilhando sobre arranha-céus silenciosos pela primeira vez em mais de um século. Só que nas ruas o clima não é de paz: caixas eletrônicos, cartões e postos de combustível param de funcionar ao mesmo tempo.",
+      "caption": "A VIA LÁCTEA SOBRE OS PRÉDIOS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking haunting wide shot of pitch-black city skyscrapers silhouetted against a crystal-clear star-filled Milky Way night sky with zero urban light pollution, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Nos supermercados, a corrida começa antes do amanhecer. Sem refrigeração, toneladas de carnes, laticínios e alimentos frescos começam a estragar nas primeiras vinte e quatro horas. Dinheiro digital deixa de existir na prática, e quem tem papel-moeda ou comida enlatada percebe rápido que a economia moderna era sustentada por fios invisíveis.",
+      "caption": "O FIM DA REFRIGERAÇÃO E DOS CARTÕES",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark silent supermarket aisle dimly lit by foggy morning sunlight through front glass doors showing half-empty shelves and darkened freezer cases, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Capítulo três: a primeira semana. É aqui que o cenário vira sobrevivência pura. Sem bombas de esgoto nem tratamento de água, o risco de contaminação dispara nos centros urbanos. Ao mesmo tempo, um perigo silencioso surge nas usinas nucleares: sem refrigeração elétrica contínua nas piscinas de combustível, sistemas passivos precisam conter o superaquecimento.",
+      "caption": "CAPÍTULO 3: A PRIMEIRA SEMANA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental shadowy cooling towers of a silent power plant standing beside a foggy misty river under heavy gray storm clouds, solemn documentary mood, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow solemn pan across misty silent industrial cooling towers under heavy overcast skies"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Sem combustível bombeado nos postos nem caminhões abastecendo as capitais, as grandes metrópoles deixam de ser habitáveis para milhões de pessoas. Começa um êxodo histórico das cidades para o interior, em busca de rios, poços artesianos, lenha e terras cultiváveis. Bicicletas, cavalos e caminhadas voltam a ser o transporte principal.",
+      "caption": "O ÊXODO DAS GRANDES CIDADES",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide cinematic view of a misty empty highway leading away from a distant dark city skyline toward forested hills at dawn with abandoned cars parked along the shoulder, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "No primeiro mês, toda a memória digital da humanidade — fotos na nuvem, bibliotecas online, mapas e registros bancários — se torna inacessível. De repente, livros impressos em papel sobre medicina básica, agricultura, purificação de água e carpintaria passam a valer mais do que ouro ou diamantes.",
+      "caption": "LIVROS DE PAPEL VALEM MAIS QUE OURO",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warm flickering candlelight illuminating thick weathered hardcover reference books and hand-drawn paper maps spread across a dark wooden table inside a quiet stone room, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Capítulo quatro: um ano depois. A Terra entra num ritmo que não via há duzentos anos. Sem fábricas, carros elétricos ou iluminação artificial, o ar nas antigas capitais fica cristalino, rios urbanos começam a clarear e animais selvagens voltam a ocupar avenidas silenciosas cobertas por mato alto.",
+      "caption": "CAPÍTULO 4: UM ANO DEPOIS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, evocative overgrown city avenue one year after abandonment with creeping green vines climbing silent glass facades and wild deer crossing wet mossy asphalt in misty golden dawn light, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric drift across an overgrown quiet city avenue reclaimed by vines and morning mist"
+    },
+    {
+      "image": "assets/cena_11.jpg",
+      "narration": "A humanidade não desapareceria, mas precisaria se reorganizar em pequenas comunidades autossuficientes próximas a fontes naturais de água. Ferramentas manuais, moinhos d'água, conservação de alimentos no sal e relógios solares voltariam a ditar o cotidiano. Em um único dia sem eletricidade, descobriríamos que toda a nossa era moderna é muito mais frágil do que parece.",
+      "caption": "A NOVA HUMANIDADE SEM ENERGIA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, small peaceful rural riverside settlement at twilight glowing warmly with woodsmoke chimneys, oil lanterns, and a wooden waterwheel turning gently in a dark forest stream, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_12.jpg",
+      "narration": "Se o apagão global acontecesse hoje à noite: você ficava tentando resistir na sua cidade ou pegava o essencial e partia pro interior na primeira hora? Deixa sua escolha nos comentários e se inscreve pra não perder o próximo dossiê de domingo.",
+      "caption": "FICAVA NA CIDADE OU IA PRO INTERIOR?",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone lantern glowing softly on a misty hilltop overlooking a vast darkened valley under a luminous starry night sky, haunting contemplative finale, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Que Aconteceria Se Toda a Eletricidade do Mundo Acabasse Hoje? ⚡",
+    "description": "Imagine o planeta inteiro mergulhando no escuro ao mesmo tempo — sem tomadas, sem baterias e sem geradores. Neste documentário passo a passo, exploramos o que a física e a engenharia mostram sobre um apagão global permanente, do primeiro minuto até um ano depois.\n\nCapítulos:\n00:00 Abertura — O Dia Em Que o Planeta Apagou\n00:25 Capítulo 1 — Os Primeiros 60 Segundos\n01:25 Capítulo 2 — As Primeiras 24 Horas (Água e Via Láctea)\n02:55 Capítulo 3 — A Primeira Semana e o Êxodo\n04:25 Capítulo 4 — Um Ano Depois\n\nSe acontecesse hoje à noite: você resistia na cidade ou partia pro interior na primeira hora?\n\n#Curiosidades #Ciencia #ESe #Documentario #FatosReais",
+    "tags": [
+      "curiosidades",
+      "e se a eletricidade acabasse",
+      "apagao global",
+      "ciencia",
+      "documentario",
+      "sobrevivencia",
+      "fatos reais"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

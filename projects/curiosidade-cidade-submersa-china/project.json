@@ -1,0 +1,126 @@
+{
+  "title": "A Cidade de 600 Anos Intacta 40 Metros Debaixo d'Água",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Dossiê Histórico Submerso em 10 cenas rápidas cinematográficas sombrias com virada no meio",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "A quarenta metros debaixo de um lago na China existe uma cidade inteira intacta.",
+      "caption": "CIDADE INTACTA DEBAIXO D'ÁGUA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, majestic ancient Chinese stone archway looming out of deep dark turquoise lake water illuminated by faint shafts of cold surface light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric underwater push-in toward a massive ancient Chinese stone archway emerging from deep dark water"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Shicheng, a Cidade do Leão, erguida há mais de seiscentos anos.",
+      "caption": "SHICHENG, A CIDADE DO LEÃO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, wide eerie underwater view of a submerged ancient stone street lined with traditional Ming dynasty walls and moss-dusted pillars in deep quiet water, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Lá embaixo ainda estão de pé cinco portões gigantes e mais de duzentos arcos de pedra.",
+      "caption": "CINCO PORTÕES GIGANTES DE PÉ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, monumental submerged stone city gate with heavy weathered timber beams and carved masonry standing upright on the dark lakebed, subtle suspended silt particles, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Dragões e fênix esculpidos nas paredes parecem ter sido feitos ontem.",
+      "caption": "DRAGÕES ESCULPIDOS INTACTOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, detailed close-up of an ancient intricately carved stone dragon relief on a submerged archway lit sharply by a single diver flashlight beam in dark water, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas ela não afundou num terremoto. Em 1959, o próprio governo inundou tudo de propósito.",
+      "caption": "INUNDADA DE PROPÓSITO EM 1959",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, monumental 1950s concrete hydroelectric dam holding back a vast foggy dark mountain reservoir under heavy overcast storm clouds, stark historical atmosphere, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow dramatic documentary pan across a towering concrete dam and dark misty reservoir waters"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Quase trezentas mil pessoas tiveram que abandonar suas casas pra construir uma hidrelétrica.",
+      "caption": "300 MIL PESSOAS SAÍRAM DE CASA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, quiet mist-shrouded ancient Chinese valley village with empty stone courtyards as rising dark floodwaters begin creeping over the lower steps at twilight, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "A cidade desapareceu sob o Lago Qiandao e ficou esquecida por mais de quarenta anos.",
+      "caption": "ESQUECIDA POR 40 ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, aerial moody dusk view of calm dark emerald Qiandao Lake dotted with misty forested islands hiding deep waters beneath, haunting stillness, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Quando mergulhadores voltaram em 2001, descobriram o impensável: a água congelou o tempo.",
+      "caption": "A ÁGUA CONGELOU O TEMPO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, lone scuba diver hovering calmly with a bright beam illuminating a perfectly preserved submerged stone temple facade in dark abyssal lake water, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric underwater drift as a scuba diver's beam sweeps across a preserved submerged stone temple facade"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Sem vento, sem chuva e sem sol lá no fundo, até as escadas de madeira resistiram.",
+      "caption": "ATÉ A MADEIRA RESISTIU",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, eerie underwater perspective of ancient carved stone stairs and preserved wooden lintels descending silently into dark blue-green depths, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você mergulhava quarenta metros no escuro pra explorar essa cidade ou ficava no barco?",
+      "caption": "MERGULHAVA OU FICAVA NO BARCO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, haunting wide silhouette of a submerged ancient Chinese archway disappearing into deep dark lake water while faint light ripples far above on the surface, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cidade de 600 Anos Intacta 40 Metros Debaixo d'Água 🌊 #shorts",
+    "description": "Shicheng, a Cidade do Leão na China, foi inundada de propósito em 1959 para a construção de uma hidrelétrica. A 40 metros de profundidade, sem sol nem vento, arcos, dragões esculpidos e até vigas de madeira continuam intactos.\n\nVocê mergulhava 40 metros no escuro pra ver ou ficava no barco?\n\n#Shorts #Curiosidades #Historia #FatosReais #LugaresIncriveis",
+    "tags": [
+      "curiosidades",
+      "cidade submersa",
+      "shicheng",
+      "historia real",
+      "misterios",
+      "fatos reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

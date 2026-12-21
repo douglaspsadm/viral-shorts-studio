@@ -1,18 +1,16 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Merged PR #14 (`dcf412d`, 2026-12-19 daily Shorts) and produced, visually verified, and scheduled both Sunday (`2026-12-20`) `16:9` Long specials on branch `feat/sunday-longs-2026-12-20` via sequential GitHub Actions runs. Asset library reindexed to `297` items. Opening PR #15 (awaiting Human Owner N3 approval to merge).
+- **Current state / stage:** Resolved PR #15 merge conflicts with `main` (preserving PR #15's published `especial-domingo-regras-absurdas-03` and `longo-dossie-sombrio-01`, and renaming `main`'s unpublished 27/12 Roblox special draft to `especial-domingo-regras-absurdas-04`). Ready to merge PR #15, followed immediately by PR #16.
 - **Completed (with evidence):**
-  - **PR #14 merged to `main` (`dcf412d`):** `roblox-nao-pode-olhar-pra-tras` (`21/12 12h17 BRT`) and `curiosidade-areia-movedica-te-engole` (`21/12 18h37 BRT`).
-  - **Orientation-agnostic resolution check (`scripts/render_short.py`, `.agents/rules/learned-fixes.md`):** Updated `check_assets()` from `(768, 512)`/`(512, 768)` to `min(w, h) >= 512` and `max(w, h) >= 768`, so reused crisp vertical Shorts (`756×1344` from `roblox-moeda-que-rouba-sorte`) pass inside `16:9` compiled Longs while still blocking low-res `320×576`/`576×320`.
-  - **Channel 1 (`roblox`, `16:9`) — `projects/especial-domingo-regras-absurdas-03/`:** *"7 Cidades Com Regras Absurdas (Capítulo Final Inédito)"* (`44` scenes = 6 reused Shorts + 2 opening + 6 exclusive Ch. 7 *"Elogio = -1 dia"*, `8` new `1344×768` images via Cloudflare runs `50616603076` & `50616922207` after softening scene 42 for Cloudflare `3030` and removing gibberish signs in `cena_08.jpg`). Rendered & scheduled via run `50617098378` (`370.8s` / `6m11s`, `1920×1080`, `2/44` animated ZeroGPU): YT `O0WveeQrXQw`, FB `2730117047419121`, slot **`2026-12-20T13:17:00Z`** (`10h17 BRT`).
-  - **Channel 2 (`curiosidades`, `16:9`) — `projects/longo-dossie-sombrio-01/`:** *"4 Fenômenos Reais Que Levam o Corpo ao Limite (O Último Parece Impossível)"* (`40` scenes = 3 reused Dark Cinematic Shorts + 2 opening + 8 exclusive Ch. 4 *"Nunca mais dormir"*, `10` new `1344×768` images via Cloudflare run `50616752446`, documentary `-2Hz`). Rendered & scheduled via run `50618755012` (`268.0s` / `4m28s`, `1920×1080`, `0/40` ZeroGPU safe Ken Burns fallback): YT `yEthdRi_7tc`, FB `1506607804855953` (shared Page fallback), slot **`2026-12-20T13:37:00Z`** (`10h37 BRT`).
-  - **Asset library:** Reindexed `assets/library/catalog.json` to `297` items.
-- **In progress:** Running verification suite and opening PR #15 (`feat/sunday-longs-2026-12-20` -> `main`).
-- **Blockers & awaiting approval:** Explicit Human Owner approval required to merge PR #15 into `main` (N3).
-- **Decisions taken (and rationale):** Visually inspected 100% of the 18 new `16:9` scenes via compact QA grids (`roblox_16x9_qa.jpg`, `cur_16x9_qa.jpg`, plus regenerated `cena_08.jpg`) and validated all 84 scenes with `--validate-only --strict --aspect 16:9` before offloading full `1080p` encoding to GitHub Actions.
-- **Skills used (§2.2.1 I):** `none`.
-- **Files touched:** `scripts/render_short.py`, `.agents/rules/learned-fixes.md`, `projects/especial-domingo-regras-absurdas-03/{project.json,decisions.md,assets/cena_01..08.jpg,upload.json,facebook_upload.json}`, `projects/longo-dossie-sombrio-01/{project.json,decisions.md,assets/cena_01..10.jpg,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - **PR #15 Sunday `16:9` Specials (2026-12-20):** `especial-domingo-regras-absurdas-03` (44 scenes, YT `O0WveeQrXQw` / FB `2730117047419121`, `2026-12-20T13:17:00Z`) and `longo-dossie-sombrio-01` (40 scenes, YT `yEthdRi_7tc` / FB `1506607804855953`, `2026-12-20T13:37:00Z`).
+  - **Orientation-agnostic check:** `scripts/render_short.py` + `.agents/rules/learned-fixes.md` updated (`min(w,h) >= 512`, `max(w,h) >= 768`).
+  - **Conflict resolution:** Moved `main`'s unpublished 39-scene draft to `projects/especial-domingo-regras-absurdas-04/` (updated internal paths, validated `--strict`).
+- **In progress:** Merging PR #15 -> `main` (Human Owner N3 approved), then merging PR #16.
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Kept published `-03` intact and renamed unpublished draft to `-04` to avoid colliding with YouTube upload `O0WveeQrXQw`.
+- **Skills used (§2.2.1 I):** `github`.
+- **Files touched:** `STATE.md`, `HANDOFF.md`, `assets/library/catalog.json`, `projects/especial-domingo-regras-absurdas-03/*`, `projects/especial-domingo-regras-absurdas-04/*`, `projects/longo-dossie-sombrio-01/*`, `scripts/render_short.py`, `.agents/rules/learned-fixes.md`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && npm run lint && npm run build && node scripts/governance/check-all.mjs`
-- **Open risks:** Two manual uploads executed on `2026-12-20` UTC (healthy within 5/day GCP quota). Note: HF ZeroGPU ran at `2/44` on Canal 1 and `0/40` on Canal 2 (expected safe Ken Burns fallback on Sunday `16:9`).
-- **Next step:** Human Owner reviews and merges PR #15 into `main`.
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** None.
+- **Next step:** Merge PR #15, then rebase/merge PR #16 and verify `gh pr list --state open` is empty.
