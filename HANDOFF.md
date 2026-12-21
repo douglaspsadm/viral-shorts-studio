@@ -1,24 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Prepared a full 6-project production batch in `status: "draft"` covering all 4 formats across both channels (2 Roblox Shorts, 2 Curiosidades Shorts, 1 Roblox Sunday 16:9 Special, and 1 Curiosidades Sunday 16:9 Documentary) based on live 2026-12-20 trend research, plus made Test #26 zero-dependency (no Python Pillow required). All 26 tests, build, and lint pass.
+- **Current state / stage:** Completed sequential image generation for all 6 batch projects (47 images), visually QA'd and scheduled all 4 daily Shorts across both channels on `feat/batch-2026-12-21-and-actions-archive`, marked the Sunday `16:9` documentary `longo-e-se-eletricidade-acabasse` as `ready`, and built/ran the Google Drive archive + GitHub Actions cleanup workflow (`0` active artifacts remaining, `57/57` archived = ~1,016 MB).
 - **Completed (with evidence):**
-  - **Channel 1 (`roblox`) — 2 new `9:16` Shorts (`draft`, 6 scenes each, `+6Hz`, `3D blocky Roblox game aesthetic`):**
-    - `projects/roblox-nao-pode-apontar-o-dedo/` (`project.json` + `decisions.md`, 133 words, 6 missing images).
-    - `projects/roblox-nao-pode-pisar-na-sombra/` (`project.json` + `decisions.md`, 135 words, 6 missing images).
-  - **Channel 2 (`curiosidades`) — 2 new `9:16` Shorts (`draft`, 10 rapid dark cinematic scenes each, `-2Hz`, `+6%`, `category_id: "27"`, `contains_synthetic_media: true`):**
-    - `projects/curiosidade-pedras-andam-deserto/` (`project.json` + `decisions.md`, 152 words, 10 missing images — Racetrack Playa GPS 2013/2014).
-    - `projects/curiosidade-cidade-submersa-china/` (`project.json` + `decisions.md`, 141 words, 10 missing images — Shicheng / Qiandao Lake 1959).
-  - **Sunday `16:9` Specials for 2026-12-27 (`draft`):**
-    - Channel 1: `projects/especial-domingo-regras-absurdas-03/` (39 scenes = 36 verified `768×1344` reused scenes from 6 unpublished-in-special Roblox Shorts + only 3 new widescreen scenes).
-    - Channel 2: `projects/longo-e-se-eletricidade-acabasse/` (12 widescreen dark cinematic scenes across 4 chronological chapters following `references/curiosidades-longos/spec.md`, 612 words).
-  - **Validation & Test #26 fix:** Verified all 6 projects with `render_short.py --validate-only`, `validate_editorial_rules()`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`, and `generate_images.py --dry-run`. Updated `makeJpeg` in `tests/validate.test.mjs` Test #26 to pure Node Buffer SOF0 so `26/26` tests pass even without Pillow.
-- **In progress:** Awaiting push to GitHub so `.github/workflows/generate-images.yml` can generate high-res images sequentially (`mark_ready=false`) using GitHub Actions Secrets (`CLOUDFLARE_API_TOKEN` + `NVIDIA_API_KEY`), followed by visual QA on `.contact_sheet.jpg` before marking `status: "ready"`.
-- **Blockers & awaiting approval:** Sandbox has no `git`/`gh` credentials or image provider API keys; Human Owner commits/pushes and dispatches `generate-images.yml` (1 project at a time).
-- **Decisions taken (and rationale):** Kept all 6 new projects in `status: "draft"` per PR #12 guardrails (never running local no-key AI Horde `320×576`). Excluded `roblox-moeda-que-rouba-sorte` (`756×1344`) from `especial-domingo-regras-absurdas-03` so every reused scene meets the `>= 768×512` `16:9` `--strict` resolution floor.
-- **Skills used (§2.2.1 I):** `none` (followed `AGENTS.md`, `produtor-shorts-autonomo.md`, `learned-fixes.md`, and `references/*/spec.md` directly).
-- **Files touched:** `projects/{roblox-nao-pode-apontar-o-dedo,roblox-nao-pode-pisar-na-sombra,curiosidade-pedras-andam-deserto,curiosidade-cidade-submersa-china,especial-domingo-regras-absurdas-03,longo-e-se-eletricidade-acabasse}/{project.json,decisions.md}`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`.
+  - **Images generated sequentially on `main` (`generate-images.yml`, `provider=auto`, `mark_ready=false`):** runs `50698079669`, `50698198162`, `50698326082`, `50698481517`, `50698659792`, `50698780030` (all `missing=0`, `768x1344` / `1344x768`).
+  - **Visual QA & scheduling via `render-and-upload.yml` (`feat/batch-2026-12-21-and-actions-archive`, sequential):**
+    - `roblox-nao-pode-apontar-o-dedo`: YT `DzC8aYj8am0` / FB `1691765905721794` (`2026-12-21T21:17:00Z`, `47.4s`, run `50803453091`).
+    - `roblox-nao-pode-pisar-na-sombra`: YT `ja5qPjHdAdk` / FB `1194140789770047` (`2026-12-22T15:17:00Z`, `46.1s`, run `50804204788`).
+    - `curiosidade-pedras-andam-deserto`: YT `HiIgdDM7Af4` / FB `1016461948205487` (`2026-12-22T15:37:00Z`, `57.1s`, run `50804989897`).
+    - `curiosidade-cidade-submersa-china`: YT `wXjFBVw6Yts` / FB `2091941341509131` (`2026-12-22T21:37:00Z`, `56.9s`, run `50806014473`).
+  - **Sunday `16:9` QA:** `longo-e-se-eletricidade-acabasse` (12/12 scenes OK, `--validate-only --strict` pass, `status: "ready"` for Sun `2026-12-27T13:37:00Z`); `especial-domingo-regras-absurdas-03` (3/3 new scenes OK, kept `draft` due to slug collision with open PR #15).
+  - **GitHub Actions storage cleanup & Drive automation:** Created `scripts/archive_actions_artifacts.py`, lowered `retention-days` to `1` in `.github/workflows/render-and-upload.yml`, persisted rule in `.agents/agents/produtor-shorts-autonomo.md`, `.agents/rules/learned-fixes.md`, and `AGENTS.md`. Archived `57/57` artifacts (`22` roblox + `35` curiosidades, exact byte-verified + manifests) to Google Drive `YouTube /github-actions-backup/` (`1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`) and deleted all from Actions (`total_count == 0`).
+- **In progress:** Opening PR for `feat/batch-2026-12-21-and-actions-archive` (awaiting Human Owner review/merge).
+- **Blockers & awaiting approval:** Open PR #15 (`feat/sunday-longs-2026-12-20`) already published a different `especial-domingo-regras-absurdas-03` (`O0WveeQrXQw`); merge PR #15 first (N3), then rename `main`'s new 39-scene draft to `especial-domingo-regras-absurdas-04`. Also confirm Drive folder name (`"YouTube "` used since no `"drive"` folder existed).
+- **Decisions taken (and rationale):** Held Sunday `16:9` uploads today to respect the 5 uploads/day shared GCP YouTube API cap (4 manual Shorts + 1 scheduled `15:37Z` legacy cron = 5). Skipped reindexing `assets/library/catalog.json` to avoid merge conflict with PR #15.
+- **Skills used (§2.2.1 I):** `gdrive`, `github`.
+- **Files touched:** `scripts/archive_actions_artifacts.py`, `.github/workflows/render-and-upload.yml`, `.agents/agents/produtor-shorts-autonomo.md`, `.agents/rules/learned-fixes.md`, `AGENTS.md`, `STATE.md`, `HANDOFF.md`, `projects/{roblox-nao-pode-apontar-o-dedo,roblox-nao-pode-pisar-na-sombra,curiosidade-pedras-andam-deserto,curiosidade-cidade-submersa-china}/{project.json,upload.json,facebook_upload.json}`, `projects/longo-e-se-eletricidade-acabasse/project.json`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && npm run lint && npm run build && node scripts/governance/check-all.mjs`
-  - Sequential image generation after push: `gh workflow run generate-images.yml --ref <branch> -f project_path=projects/<slug>/project.json -f provider=auto -f mark_ready=false`
-- **Open risks:** All 6 projects total 47 new images (6+6+10+10+3+12); with both `CLOUDFLARE_API_TOKEN` and `NVIDIA_API_KEY` (`flux.2-klein-4b`) configured in GitHub Secrets, generating sequentially across 1–2 days stays comfortably within free tiers.
-- **Next step:** Push changes to GitHub, run `generate-images.yml` sequentially (starting with `roblox-nao-pode-apontar-o-dedo` for the `21/12 18h17 BRT` slot, then `roblox-nao-pode-pisar-na-sombra` and `curiosidade-pedras-andam-deserto`), inspect `.contact_sheet.jpg`, mark `ready`, and schedule via `render-and-upload.yml`.
+  - `python3 scripts/archive_actions_artifacts.py --delete`
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on 2027-01-01, though active artifact count is now `0`.
+- **Next step:** Human Owner merges PR #15 and this PR (N3), renames the remaining draft Roblox special to `especial-domingo-regras-absurdas-04`, and reindexes `assets/library/catalog.json`.
