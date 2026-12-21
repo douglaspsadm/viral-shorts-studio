@@ -64,11 +64,20 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
        - Canal 1 (`roblox`): Seg–Sáb `15:17:00Z`/`21:17:00Z`; Domingo `13:17:00Z`.
        - Canal 2 (`curiosidades`): Seg–Sáb `15:37:00Z`/`21:37:00Z` (migrações legadas em `--max-per-day 1`, 1/dia às `15:37:00Z`); Domingo `13:37:00Z` (`16:9`).
      - **Publicação imediata (`publish_now=true`)** SOMENTE se o usuário pedir explicitamente para postar na hora.
-7. **Relatório enxuto:** canal (`roblox` ou `curiosidades`), slug, título, duração, gancho, horários agendados (ou postado na hora se explícito).
+7. **Backup no Google Drive & Limpeza do GitHub Actions (obrigatório — os 2 canais):**
+   - O GitHub Free inclui apenas `0.5 GB/mês` de armazenamento no Actions (o workflow `render-and-upload.yml` usa `retention-days: 1` como rede de segurança).
+   - Após cada lote/execução de `render-and-upload.yml`, rode:
+     ```bash
+     python3 scripts/archive_actions_artifacts.py --delete
+     ```
+     O script baixa cada artifact ativo, envia para o Google Drive em `YouTube /github-actions-backup/{roblox|curiosidades}` (`backup`: `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`, `roblox`: `1meJDAVYLmEmRCt-LBGLXvbP9dWWRIxCv`, `curiosidades`: `1LT2TohUxsde6oa3FFyrsQa5aBFiyiRcv`), valida a existência e o tamanho exato em bytes no Drive, **só então** deleta o artifact do GitHub Actions e sobe o `manifest-*.json`.
+   - Confirme `total_count == 0` (ou apenas runs em andamento): `gh api repos/douglaspsadm/viral-shorts-studio/actions/artifacts --jq '.total_count'`.
+8. **Relatório enxuto:** canal (`roblox` ou `curiosidades`), slug, título, duração, gancho, horários agendados (ou postado na hora se explícito) e resumo da limpeza do Actions / backup no Drive.
 
 ## Proibido
 - Rodar `upload_youtube.py`/`upload_facebook.py` com credenciais locais ou ler `credentials/`/`.env`.
 - Rodar `scripts/generate_images.py` localmente sem `CLOUDFLARE_API_TOKEN`/`NVIDIA_API_KEY` (não cair no AI Horde anônimo `320×576`).
 - Marcar `"status": "ready"` (ou usar `mark_ready=true`) antes de renderizar com `--strict` e inspecionar `.contact_sheet.jpg`.
+- Deletar artifacts do GitHub Actions sem antes confirmar upload e tamanho exato em bytes no Google Drive (`scripts/archive_actions_artifacts.py --delete`).
 - Falar `"Roblox"` na `narration`; usar `papercraft` em projetos novos; colocar `#roblox` ou `category_id: "20"` em `curiosidade-*`; criar `project.json` sem `## Pesquisa de tendências`.
 - Reproduzir vídeo de terceiros, afirmar fato sem fonte ou criar variações mínimas do mesmo roteiro.

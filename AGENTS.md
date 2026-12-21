@@ -21,6 +21,7 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
      - **Canal 2 (`curiosidades`):** Seg–Sáb `12:37`/`18:37 BRT` (`15:37Z`/`21:37Z`, `9:16` — legados apenas no slot `12:37` em 1/dia); Domingo `10:37 BRT` (`13:37Z`, `16:9`).
   2. **Nunca poste na hora nem 2 vídeos juntos**, salvo se o usuário pedir explicitamente publicação imediata (`publish_now=true`). Respeite o teto compartilhado da cota GCP (máx. 4–5/dia somando os dois canais).
 - **Anti-duplicação em PRs:** ao disparar `render-and-upload.yml` em branch de feature, só faça merge na `main` após o workflow gravar `upload.json` na branch.
+- **Backup no Google Drive & limpeza do Actions (os 2 canais):** o GitHub Free limita armazenamento de artifacts em `0.5 GB/mês` (`retention-days: 1` em `render-and-upload.yml`). Após execuções de upload (ou ao limpar backlog), rode `python3 scripts/archive_actions_artifacts.py --delete` para salvar cada artifact em `YouTube /github-actions-backup/{roblox|curiosidades}` no Drive, confirmar tamanho exato em bytes e deletar do Actions.
 
 ## 2. Economia de Tokens (Antigravity)
 - Siga `.agents/rules/token-efficiency.md` e respeite `.geminiignore` (não varra `_arquivo/`, `node_modules/`, `renders/`, nem binários em `projects/*/assets/`).
