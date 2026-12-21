@@ -242,8 +242,7 @@ def check_assets(
     """Retorna só os problemas FATAIS. Clipe animado ausente com imagem válida vira aviso
     (o render usa Ken Burns na imagem) - é o caso normal no GitHub Actions, onde *.mp4 não é versionado."""
     missing: list[str] = []
-    aspect = str(data.get("aspect") or "9:16")
-    min_w, min_h = (768, 512) if aspect == "16:9" else (512, 768)
+    min_short, min_long = 512, 768
     for idx, scene in enumerate(data.get("scenes", []), start=1):
         img = resolve_asset(project_dir, scene.get("image"))
         vid = resolve_asset(project_dir, scene.get("video"))
@@ -260,9 +259,9 @@ def check_assets(
             dims = probe_image_dimensions(img)
             if dims is not None:
                 w, h = dims
-                if w < min_w or h < min_h:
+                if min(w, h) < min_short or max(w, h) < min_long:
                     missing.append(
-                        f"Cena {idx}: imagem em baixa resolução ({w}x{h}, mínimo {min_w}x{min_h}) -> {img.name}. "
+                        f"Cena {idx}: imagem em baixa resolução ({w}x{h}, mínimo {min_short}x{min_long}) -> {img.name}. "
                         "Regenere via .github/workflows/generate-images.yml (-f force=true)."
                     )
     bgm = resolve_bgm(project_dir, data.get("bgm"))

@@ -1,24 +1,16 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Prepared a full 6-project production batch in `status: "draft"` covering all 4 formats across both channels (2 Roblox Shorts, 2 Curiosidades Shorts, 1 Roblox Sunday 16:9 Special, and 1 Curiosidades Sunday 16:9 Documentary) based on live 2026-12-20 trend research, plus made Test #26 zero-dependency (no Python Pillow required). All 26 tests, build, and lint pass.
+- **Current state / stage:** Resolved PR #15 merge conflicts with `main` (preserving PR #15's published `especial-domingo-regras-absurdas-03` and `longo-dossie-sombrio-01`, and renaming `main`'s unpublished 27/12 Roblox special draft to `especial-domingo-regras-absurdas-04`). Ready to merge PR #15, followed immediately by PR #16.
 - **Completed (with evidence):**
-  - **Channel 1 (`roblox`) — 2 new `9:16` Shorts (`draft`, 6 scenes each, `+6Hz`, `3D blocky Roblox game aesthetic`):**
-    - `projects/roblox-nao-pode-apontar-o-dedo/` (`project.json` + `decisions.md`, 133 words, 6 missing images).
-    - `projects/roblox-nao-pode-pisar-na-sombra/` (`project.json` + `decisions.md`, 135 words, 6 missing images).
-  - **Channel 2 (`curiosidades`) — 2 new `9:16` Shorts (`draft`, 10 rapid dark cinematic scenes each, `-2Hz`, `+6%`, `category_id: "27"`, `contains_synthetic_media: true`):**
-    - `projects/curiosidade-pedras-andam-deserto/` (`project.json` + `decisions.md`, 152 words, 10 missing images — Racetrack Playa GPS 2013/2014).
-    - `projects/curiosidade-cidade-submersa-china/` (`project.json` + `decisions.md`, 141 words, 10 missing images — Shicheng / Qiandao Lake 1959).
-  - **Sunday `16:9` Specials for 2026-12-27 (`draft`):**
-    - Channel 1: `projects/especial-domingo-regras-absurdas-03/` (39 scenes = 36 verified `768×1344` reused scenes from 6 unpublished-in-special Roblox Shorts + only 3 new widescreen scenes).
-    - Channel 2: `projects/longo-e-se-eletricidade-acabasse/` (12 widescreen dark cinematic scenes across 4 chronological chapters following `references/curiosidades-longos/spec.md`, 612 words).
-  - **Validation & Test #26 fix:** Verified all 6 projects with `render_short.py --validate-only`, `validate_editorial_rules()`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`, and `generate_images.py --dry-run`. Updated `makeJpeg` in `tests/validate.test.mjs` Test #26 to pure Node Buffer SOF0 so `26/26` tests pass even without Pillow.
-- **In progress:** Awaiting push to GitHub so `.github/workflows/generate-images.yml` can generate high-res images sequentially (`mark_ready=false`) using GitHub Actions Secrets (`CLOUDFLARE_API_TOKEN` + `NVIDIA_API_KEY`), followed by visual QA on `.contact_sheet.jpg` before marking `status: "ready"`.
-- **Blockers & awaiting approval:** Sandbox has no `git`/`gh` credentials or image provider API keys; Human Owner commits/pushes and dispatches `generate-images.yml` (1 project at a time).
-- **Decisions taken (and rationale):** Kept all 6 new projects in `status: "draft"` per PR #12 guardrails (never running local no-key AI Horde `320×576`). Excluded `roblox-moeda-que-rouba-sorte` (`756×1344`) from `especial-domingo-regras-absurdas-03` so every reused scene meets the `>= 768×512` `16:9` `--strict` resolution floor.
-- **Skills used (§2.2.1 I):** `none` (followed `AGENTS.md`, `produtor-shorts-autonomo.md`, `learned-fixes.md`, and `references/*/spec.md` directly).
-- **Files touched:** `projects/{roblox-nao-pode-apontar-o-dedo,roblox-nao-pode-pisar-na-sombra,curiosidade-pedras-andam-deserto,curiosidade-cidade-submersa-china,especial-domingo-regras-absurdas-03,longo-e-se-eletricidade-acabasse}/{project.json,decisions.md}`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`.
+  - **PR #15 Sunday `16:9` Specials (2026-12-20):** `especial-domingo-regras-absurdas-03` (44 scenes, YT `O0WveeQrXQw` / FB `2730117047419121`, `2026-12-20T13:17:00Z`) and `longo-dossie-sombrio-01` (40 scenes, YT `yEthdRi_7tc` / FB `1506607804855953`, `2026-12-20T13:37:00Z`).
+  - **Orientation-agnostic check:** `scripts/render_short.py` + `.agents/rules/learned-fixes.md` updated (`min(w,h) >= 512`, `max(w,h) >= 768`).
+  - **Conflict resolution:** Moved `main`'s unpublished 39-scene draft to `projects/especial-domingo-regras-absurdas-04/` (updated internal paths, validated `--strict`).
+- **In progress:** Merging PR #15 -> `main` (Human Owner N3 approved), then merging PR #16.
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Kept published `-03` intact and renamed unpublished draft to `-04` to avoid colliding with YouTube upload `O0WveeQrXQw`.
+- **Skills used (§2.2.1 I):** `github`.
+- **Files touched:** `STATE.md`, `HANDOFF.md`, `assets/library/catalog.json`, `projects/especial-domingo-regras-absurdas-03/*`, `projects/especial-domingo-regras-absurdas-04/*`, `projects/longo-dossie-sombrio-01/*`, `scripts/render_short.py`, `.agents/rules/learned-fixes.md`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && npm run lint && npm run build && node scripts/governance/check-all.mjs`
-  - Sequential image generation after push: `gh workflow run generate-images.yml --ref <branch> -f project_path=projects/<slug>/project.json -f provider=auto -f mark_ready=false`
-- **Open risks:** All 6 projects total 47 new images (6+6+10+10+3+12); with both `CLOUDFLARE_API_TOKEN` and `NVIDIA_API_KEY` (`flux.2-klein-4b`) configured in GitHub Secrets, generating sequentially across 1–2 days stays comfortably within free tiers.
-- **Next step:** Push changes to GitHub, run `generate-images.yml` sequentially (starting with `roblox-nao-pode-apontar-o-dedo` for the `21/12 18h17 BRT` slot, then `roblox-nao-pode-pisar-na-sombra` and `curiosidade-pedras-andam-deserto`), inspect `.contact_sheet.jpg`, mark `ready`, and schedule via `render-and-upload.yml`.
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** None.
+- **Next step:** Merge PR #15, then rebase/merge PR #16 and verify `gh pr list --state open` is empty.
