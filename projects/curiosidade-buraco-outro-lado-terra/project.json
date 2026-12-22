@@ -1,0 +1,125 @@
+{
+  "title": "E Se Você Pulasse Num Buraco Até o Outro Lado da Terra?",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "E se... / Física extrema em documentário sombrio cinematográfico (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se existisse um túnel atravessando a Terra inteira e você pulasse?",
+      "caption": "TÚNEL ATRAVESSANDO A TERRA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer silhouette standing on the misty rocky rim of an impossibly deep vertical shaft descending into pitch blackness beneath overcast twilight clouds, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow ominous push-in toward the dark abyss of a colossal vertical tunnel descending into Earth beneath drifting mist"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nos primeiros segundos, a gravidade te acelera em queda livre absoluta.",
+      "caption": "QUEDA LIVRE ABSOLUTA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic top-down perspective looking deep inside a cylindrical dark stone shaft with faint streaks of cold dust light rushing past vertical rock walls, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "No vácuo, você cruzaria o centro a quase dez quilômetros por segundo.",
+      "caption": "10 KM POR SEGUNDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, cinematic scientific cross-section of planet Earth floating in dark space showing a faint glowing vertical beam piercing straight through the molten core from pole to pole, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Em apenas trinta e oito minutos, você emergiria do outro lado do planeta.",
+      "caption": "38 MINUTOS ATÉ O OUTRO LADO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, looking upward from deep inside a dark rocky tunnel toward a small glowing circle of distant daylight sky at the far exit, atmospheric mist, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas na vida real, você não sobreviveria nem aos três primeiros minutos.",
+      "caption": "NEM TRÊS MINUTOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, claustrophobic deep subterranean cavern shaft glowing subtly with ominous amber heat haze rising from cracks in dark basalt walls, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense slow push-in through rising orange heat haze inside a deep subterranean basalt shaft"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A rotação da Terra te jogaria contra a parede do túnel.",
+      "caption": "A ROTAÇÃO TE JOGA NA PAREDE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, rugged jagged underground granite tunnel wall scraped with glowing sparks and swirling dust in tight dramatic side light, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "E a cada quilômetro para baixo, a pressão do ar esmaga tudo.",
+      "caption": "PRESSÃO QUE ESMAGA TUDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, heavy industrial steel pressure gauge and crushed dark metal sphere resting on wet subterranean stone in harsh moody spotlight, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Antes de chegar no núcleo, a temperatura já passa de cinco mil graus.",
+      "caption": "MAIS DE 5.000 GRAUS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, blinding white-orange incandescent magma swirling deep beneath fractured obsidian rock in a dark geological chamber, floating embers, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow cinematic drift over glowing incandescent magma and rising embers inside Earth's deep crust"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Nem o metal mais resistente suportaria manter esse buraco aberto.",
+      "caption": "NENHUM METAL AGUENTA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, abandoned massive deep-earth drilling borehead half-buried in dark volcanic gravel under cold stormy mountain mist, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Com um traje indestrutível: você pulava nesse túnel ou nem olhava pra borda?",
+      "caption": "PULAVA OU NEM OLHAVA?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic wide shot of a futuristic dark matte exploration suit helmet resting beside the misty edge of a deep abyss at twilight, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Você Pulasse Num Buraco Até o Outro Lado da Terra? 🌍🕳️ #shorts",
+    "description": "Na física ideal do vácuo, um túnel atravessando a Terra levaria cerca de 38 minutos de uma ponta à outra. Na realidade, a rotação do planeta, a pressão e o calor extremo mudam tudo nos primeiros minutos.\n\nCom um traje indestrutível: você pulava nesse túnel ou nem chegava perto da borda?\n\n#Shorts #Curiosidades #Ciencia #ESe",
+    "tags": [
+      "curiosidades",
+      "e se",
+      "ciencia",
+      "fisica",
+      "nucleo da terra",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

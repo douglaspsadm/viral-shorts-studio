@@ -1,6 +1,6 @@
 # STATE.md — Session State (`viral-shorts-studio`)
 
-- **Repo:** `douglaspsadm/viral-shorts-studio` · **Atualizado:** 2026-12-21
+- **Repo:** `douglaspsadm/viral-shorts-studio` · **Atualizado:** 2026-12-22
 - **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos** (modal 2×2 para os 4 formatos dos 2 canais), **Assets** (344 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (4 trilhas × 3 vídeos = 12 referências PT-BR + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
 
 ## Arquitetura de 2 Canais Independentes
@@ -19,15 +19,19 @@
 - **Regras vivas:** `.agents/rules/learned-fixes.md` (isolamento 2 canais, 10–12 cenas, QA visual, CTA, limite `0.5 GB` do Actions, resolução independente de orientação e anti-double-posting) e `.agents/rules/token-efficiency.md` (Antigravity).
 
 ## Fila & Publicação
-- **Especiais de Domingo `16:9` (27/12):**
+- **Especiais de Domingo `16:9` (27/12 — ambos `ready`):**
+  - **Canal 1 (`roblox`):** `especial-domingo-regras-absurdas-04` (39 cenas, **QA visual 3/3 novas OK**, `--validate-only --strict` OK, `status: "ready"` para o cron de Dom `27/12 10h17 BRT`).
   - **Canal 2 (`curiosidades`):** `longo-e-se-eletricidade-acabasse` (12 img `1344×768`, **QA 12/12 OK**, `status: "ready"` para o cron de Dom `27/12 10h37 BRT`).
-  - **Canal 1 (`roblox`):** `especial-domingo-regras-absurdas-04` (39 cenas, **3/3 novas OK**, renomeado de `-03` após merge da PR #15; pronto para revisão final / marcar `ready` antes de Dom `27/12 10h17 BRT`).
+- **Novos Shorts em `draft` (aguardando `generate-images.yml` sequencial no GitHub Actions — 32 imagens novas):**
+  - **Canal 1 (`roblox` — 6 img cada):** `roblox-toda-aposta-e-lei` (slot `22/12 18h17 BRT`) e `roblox-tudo-que-voce-quebra-gruda` (slot `23/12 12h17 BRT`).
+  - **Canal 2 (`curiosidades` — 10 img cada, cinematográfico sombrio):** `curiosidade-buraco-outro-lado-terra` (slot `23/12 18h37 BRT`) e `curiosidade-monte-roraima-mundo-perdido` (slot `24/12 18h37 BRT`).
 - **Fila de migração Canal 2 Curiosidades (mescla 1 antigo às `12h37 BRT` + 1 novo às `18h37 BRT`, sem duplicar Facebook):** restam **14 Shorts** `curiosidade-*` (3 antigos já migraram: `casa-em-dois-paises`, `caverna-floresta-vietna`, `longo-9-lugares-reais-impossiveis`).
 - **Cadência & limites gratuitos (`learned-fixes.md` §6):** **2 Shorts/dia por canal (4/dia total)** suportado — YouTube API `~6.400/10.000 u/dia` (máx. 5/dia somando lotes manuais), Cloudflare `32–36 img/dia` perto de `10k Neurons/dia`, Actions `retention-days: 1` + backup no Google Drive (`0` artifacts ativos após limpeza).
 - **Últimos produzidos/agendados:** `curiosidade-cidade-submersa-china` (22/12 18h37 BRT, YT `wXjFBVw6Yts` / FB `2091941341509131`, `-2Hz`, `56.9s`), `curiosidade-pedras-andam-deserto` (22/12 12h37 BRT, YT `HiIgdDM7Af4` / FB `1016461948205487`, `-2Hz`, `57.1s`), `roblox-nao-pode-pisar-na-sombra` (22/12 12h17 BRT, YT `ja5qPjHdAdk` / FB `1194140789770047`, `46.1s`), `roblox-nao-pode-apontar-o-dedo` (21/12 18h17 BRT, YT `DzC8aYj8am0` / FB `1691765905721794`, `47.4s`), `longo-dossie-sombrio-01` (20/12 10h37 BRT, YT `yEthdRi_7tc` / FB `1506607804855953`), `especial-domingo-regras-absurdas-03` (20/12 10h17 BRT, YT `O0WveeQrXQw` / FB `2730117047419121`), `curiosidade-areia-movedica-te-engole` (21/12 18h37 BRT, YT `c-XL64_5wC8` / FB `1526504492714857`), `roblox-nao-pode-olhar-pra-tras` (21/12 12h17 BRT, YT `87GMXpAlqwE` / FB `1525237242836848`), `curiosidade-e-se-insetos-sumissem` (21/12 12h37 BRT, YT `nTVEiGU6j9Y` / FB `1993895658240882`).
 - **Testes:** `node --test tests/validate.test.mjs` (26 testes) + `node scripts/governance/check-all.mjs`.
 
 ## Marcos Recentes
+- **2026-12-22 (Domingo `27/12` 100% `ready` + Lote de 4 Shorts Novos em `draft`):** aprovado QA visual (3/3 novas `16:9`) e promovido `especial-domingo-regras-absurdas-04` para `status: "ready"` (Dom `27/12 10h17 BRT`, em par com `longo-e-se-eletricidade-acabasse` às `10h37 BRT`); pesquisa ao vivo de tendências PT-BR (`research_shorts.py`) e criação de 4 novos Shorts (`roblox-toda-aposta-e-lei`, `roblox-tudo-que-voce-quebra-gruda`, `curiosidade-buraco-outro-lado-terra`, `curiosidade-monte-roraima-mundo-perdido`) em `status: "draft"` prontos para `generate-images.yml` sequencial no GitHub Actions.
 - **2026-12-21 (PRs #15 e #16 Mergeadas + 4 Shorts Agendados + Backup Drive / Actions `0`):** PR #15 mergeada preservando `especial-domingo-regras-absurdas-03` (`O0WveeQrXQw`), `longo-dossie-sombrio-01` (`yEthdRi_7tc`), validação independente de orientação em `render_short.py` e biblioteca com **344 itens**; rascunho de 27/12 renomeado para `especial-domingo-regras-absurdas-04`; na PR #16 foram agendados 4 Shorts (`DzC8aYj8am0`, `ja5qPjHdAdk`, `HiIgdDM7Af4`, `wXjFBVw6Yts`), marcado `longo-e-se-eletricidade-acabasse` como `ready`, criado `scripts/archive_actions_artifacts.py`, reduzido `retention-days` para `1`, documentado o processo no agente dos 2 canais e arquivados **57/57 artifacts (~1.016 MB)** em `YouTube /github-actions-backup/{roblox|curiosidades}` (**0** ativos no Actions).
 - **2026-12-20 (Lote Completo dos 2 Canais + Fix Teste #26 + Domingo `16:9`):** gerados os 6 projetos em `draft` (depois renomeado o especial Roblox 27/12 para `-04`), corrigido Teste #26 sem depender de Pillow (`26/26` passando) e produzidos/publicados os 2 especiais de domingo 20/12 (`O0WveeQrXQw` e `yEthdRi_7tc`).
 - **2026-12-19 (PR #14 — Shorts Diários):** agendados `roblox-nao-pode-olhar-pra-tras` (`87GMXpAlqwE`) e `curiosidade-areia-movedica-te-engole` (`c-XL64_5wC8`).

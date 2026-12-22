@@ -1,22 +1,25 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Merged PR #15 (`1499496`, preserving published `especial-domingo-regras-absurdas-03` + `longo-dossie-sombrio-01` and renaming the new 27/12 draft to `especial-domingo-regras-absurdas-04`) and completed PR #16 (`feat/batch-2026-12-21-and-actions-archive`): 4 Shorts scheduled, Sunday documentary `longo-e-se-eletricidade-acabasse` marked `ready`, asset catalog at `344` items, and `57/57` GitHub Actions artifacts archived to Google Drive (`0` active).
+- **Current state / stage:** Sunday `2026-12-27` `16:9` queue is 100% `ready` on both channels (`especial-domingo-regras-absurdas-04` promoted to `ready` alongside `longo-e-se-eletricidade-acabasse`), and 4 new Shorts (2 Roblox + 2 Curiosidades, 32 images total) were researched and created in `draft` for the `2026-12-22` to `2026-12-24` slots.
 - **Completed (with evidence):**
-  - **PR #15 merged (`1499496`):** `especial-domingo-regras-absurdas-03` (YT `O0WveeQrXQw` / FB `2730117047419121`), `longo-dossie-sombrio-01` (YT `yEthdRi_7tc` / FB `1506607804855953`), orientation-agnostic `check_assets()` in `scripts/render_short.py`, `assets/library/catalog.json` (`344` items), and `especial-domingo-regras-absurdas-04` (`draft`, 39 scenes, `--validate-only --strict` OK).
-  - **PR #16 scheduled Shorts (`render-and-upload.yml`, sequential):**
-    - `roblox-nao-pode-apontar-o-dedo`: YT `DzC8aYj8am0` / FB `1691765905721794` (`2026-12-21T21:17:00Z`, `47.4s`, run `50803453091`).
-    - `roblox-nao-pode-pisar-na-sombra`: YT `ja5qPjHdAdk` / FB `1194140789770047` (`2026-12-22T15:17:00Z`, `46.1s`, run `50804204788`).
-    - `curiosidade-pedras-andam-deserto`: YT `HiIgdDM7Af4` / FB `1016461948205487` (`2026-12-22T15:37:00Z`, `57.1s`, run `50804989897`).
-    - `curiosidade-cidade-submersa-china`: YT `wXjFBVw6Yts` / FB `2091941341509131` (`2026-12-22T21:37:00Z`, `56.9s`, run `50806014473`).
-  - **Sunday `16:9` queue (2026-12-27):** `longo-e-se-eletricidade-acabasse` (`ready`, 12/12 OK, Sun `10h37 BRT`); `especial-domingo-regras-absurdas-04` (`draft`, 3/3 new OK, Sun `10h17 BRT`).
-  - **Drive backup & Actions cleanup:** `scripts/archive_actions_artifacts.py`, `retention-days: 1`, documented in `produtor-shorts-autonomo.md`, `learned-fixes.md`, `AGENTS.md`. Archived `57/57` artifacts (~1,016 MB) to `YouTube /github-actions-backup/{roblox|curiosidades}`; `0` active in Actions.
-- **In progress:** Merging PR #16 -> `main` (Human Owner N3 approved).
-- **Blockers & awaiting approval:** None.
-- **Decisions taken (and rationale):** Merged PR #15 first after renaming `main`'s unpublished `-03` draft to `-04`, preserving all YouTube uploads and avoiding merge/slug collisions.
-- **Skills used (§2.2.1 I):** `gdrive`, `github`.
-- **Files touched:** `STATE.md`, `HANDOFF.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `AGENTS.md`, `.github/workflows/render-and-upload.yml`, `scripts/archive_actions_artifacts.py`, `scripts/render_short.py`, `assets/library/catalog.json`, `projects/*`.
+  - **Sunday `16:9` queue (`2026-12-27`) 100% `ready`:**
+    - `especial-domingo-regras-absurdas-04` (`roblox`, 39 scenes): visual QA passed on all 3 new `16:9` images (`cena_01.jpg`..`cena_03.jpg`), `render_short.py --validate-only --strict` passed, promoted `"status": "ready"` for Sun `2026-12-27 10:17 BRT`.
+    - `longo-e-se-eletricidade-acabasse` (`curiosidades`, 12 scenes): already `"status": "ready"` for Sun `2026-12-27 10:37 BRT`.
+  - **Live `2026-12-22` PT-BR trend research (`scripts/research_shorts.py --days 14 --json`):**
+    - Roblox refs: `wOx98KBf7Fg` (56k/10h), `53paM32n350` (31k/2d), `igF5KQdxILo` (29k/2d), `LD_DgdKrVsw` (19k/1d), `U8TqAgZARG0` (7.9k/11h).
+    - Curiosidades refs: `r_HoiLNeoI8` (19k/2d), `cQ4ZM6h1RFM` (1.6k/2d), `zABXwGxUq0M` (1.6k/21h), `ccayVfbnJBM` (1.3k/2d), `Vmx6efIvOa4` (1.2k/23h).
+  - **4 brand-new Shorts created in `status: "draft"` (validated with `render_short.py --validate-only`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`, `generate_images.py --dry-run`):**
+    - `projects/roblox-toda-aposta-e-lei` (6 scenes, 122 words, slot `2026-12-22 18:17 BRT`).
+    - `projects/roblox-tudo-que-voce-quebra-gruda` (6 scenes, 121 words, slot `2026-12-23 12:17 BRT`).
+    - `projects/curiosidade-buraco-outro-lado-terra` (10 scenes, 121 words, dark cinematic, slot `2026-12-23 18:37 BRT`).
+    - `projects/curiosidade-monte-roraima-mundo-perdido` (10 scenes, 121 words, dark cinematic, slot `2026-12-24 18:37 BRT`).
+- **In progress:** Waiting for push + sequential GitHub Actions `generate-images.yml` runs (sandbox has no `CLOUDFLARE_API_TOKEN`, `NVIDIA_API_KEY`, or `gh` CLI).
+- **Blockers & awaiting approval:** Sandbox cannot dispatch GitHub Actions or generate high-res images locally without Cloudflare/NVIDIA secrets; user must push changes and trigger `generate-images.yml` sequentially in GitHub Actions.
+- **Decisions taken (and rationale):** Kept all 4 new Shorts in `status: "draft"` instead of running `generate_images.py` locally without keys (avoids forbidden low-res anonymous AI Horde fallback). Kept Curiosidades scripts around ~121 words across 10 scenes at `+6%`/`-2Hz` so rendered audio stays comfortably under 58 s.
+- **Skills used (§2.2.1 I):** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `shot-plan`.
+- **Files touched:** `projects/especial-domingo-regras-absurdas-04/project.json`, `projects/roblox-toda-aposta-e-lei/{project.json,decisions.md}`, `projects/roblox-tudo-que-voce-quebra-gruda/{project.json,decisions.md}`, `projects/curiosidade-buraco-outro-lado-terra/{project.json,decisions.md}`, `projects/curiosidade-monte-roraima-mundo-perdido/{project.json,decisions.md}`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/archive_actions_artifacts.py --delete`
+  - `python3 scripts/next_slot.py --channel roblox --aspect 9:16`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on 2027-01-01 (`0` active artifacts remain).
-- **Next step:** Mark `especial-domingo-regras-absurdas-04` as `ready` before Sun `2026-12-27` after reviewing its reused scenes if desired, and optionally confirm renaming Drive folder `"YouTube "` vs `"drive"`.
+- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on `2027-01-01` (`0` active artifacts remain; `retention-days: 1`).
+- **Next step:** After pushing, run `.github/workflows/generate-images.yml` sequentially for (1) `roblox-toda-aposta-e-lei`, (2) `roblox-tudo-que-voce-quebra-gruda`, (3) `curiosidade-buraco-outro-lado-terra`, and (4) `curiosidade-monte-roraima-mundo-perdido`, inspect images, promote each to `ready`, and schedule via `render-and-upload.yml`.

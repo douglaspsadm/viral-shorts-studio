@@ -1,0 +1,125 @@
+{
+  "title": "A Montanha Isolada Onde Existem Animais Que Só Vivem Lá",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Lugar real extremo / Mistério natural em documentário sombrio cinematográfico (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma montanha tão isolada que evoluiu como uma ilha no céu.",
+      "caption": "UMA ILHA NO CÉU",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, towering flat-topped sandstone tepui mountain rising sheer through a thick sea of moody silver clouds at dawn, dramatic shafts of cold light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow awe-inspiring push-in toward the sheer flat-topped mountain rising above a drifting sea of storm clouds"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "É o Monte Roraima, na fronteira entre Brasil, Venezuela e Guiana.",
+      "caption": "MONTE RORAIMA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic aerial documentary view of Mount Roraima's massive dark sandstone plateau towering over misty green South American savanna at twilight, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Paredões verticais de quatrocentos metros separam o topo do resto da floresta.",
+      "caption": "PAREDÕES DE 400 METROS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, sheer 400-meter wet dark cliff wall plunging straight down into dense fog with a thin silver waterfall vanishing into mist, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A rocha lá em cima tem cerca de dois bilhões de anos.",
+      "caption": "2 BILHÕES DE ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, surreal alien-like black weathered ancient sandstone rock labyrinth sculpted by wind and rain on a misty highland plateau, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o choque real está no solo: quase nada consegue crescer ali.",
+      "caption": "QUASE NADA CRESCE ALI",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark barren dark wet rock summit with shallow crystal puddles reflecting heavy grey mist and almost no soil, eerie atmospheric silence, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow moody push-in across rain-soaked dark plateau rock reflections under drifting fog"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Chove quase todo dia e a água lava todos os nutrientes embora.",
+      "caption": "CHUVA LAVA O SOLO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, heavy cold rain pouring across dark glistening sandstone ledges streaming into rushing crystal rivulets through thick mountain fog, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Pra sobreviver, plantas viraram carnívoras e passaram a capturar insetos.",
+      "caption": "PLANTAS CARNÍVORAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, extreme macro wildlife shot of rare glistening dark red Heliamphora carnivorous pitcher plants covered in cold rain droplets growing from mossy black stone, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E um sapo preto único só existe lá: ele rola como pedra.",
+      "caption": "SAPO QUE ROLA COMO PEDRA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, rare wildlife macro photograph of a tiny jet-black rough-skinned pebble toad crouched on wet mossy dark sandstone in misty mountain twilight, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Subtle documentary macro drift around the tiny black pebble toad resting on rain-slicked ancient rock"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Sem predadores comuns, um terço das espécies do topo é exclusivo.",
+      "caption": "ESPÉCIES EXCLUSIVAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone hiker silhouette gazing over the vast misty primordial plateau of black stone formations and rare alpine flora at golden-blue dusk, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você encarava seis dias de trilha pra subir lá ou via de baixo?",
+      "caption": "SUBIA OU VIA DE BAIXO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, narrow muddy expedition trail winding up a misty cliff ramp toward the towering dark silhouette of Mount Roraima under brooding twilight clouds, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Montanha Isolada Onde Existem Animais Que Só Vivem Lá 🏔️🌫️ #shorts",
+    "description": "No topo do Monte Roraima, cercado por paredões de 400 metros na fronteira entre Brasil, Venezuela e Guiana, a vida evoluiu isolada por milhões de anos — de plantas carnívoras ao sapo preto que rola como pedra.\n\nVocê encarava 6 dias de trilha pra subir lá ou preferia ver só de baixo?\n\n#Shorts #Curiosidades #Natureza #FatosReais",
+    "tags": [
+      "curiosidades",
+      "monte roraima",
+      "natureza",
+      "lugares reais",
+      "fatos reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

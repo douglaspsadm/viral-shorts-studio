@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Tudo Que Você Quebra Gruda em Você",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra magnética de karma instantâneo e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, tudo o que você quebra de propósito gruda no seu corpo como ímã até você consertar cada peça.",
+      "caption": "QUEBROU, GRUDOU EM VOCÊ",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunlit school courtyard with colorful blocky buildings, a blocky girl with curly dark hair, bright green jacket and yellow backpack holding a small wooden toy wagon while tiny glowing blue magnetic sparks float in the air around a playful blocky town square, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow push-in on the green-jacket blocky girl in the bright school courtyard as glowing blue magnetic sparks swirl nearby"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "O valentão da escola achou engraçado chutar meu carrinho de madeira no recreio e riu quando as rodinhas saíram voando.",
+      "caption": "CHUTOU MEU CARRINHO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, colorful schoolyard at recess, a tall blocky prankster wearing a red varsity jacket and dark sunglasses laughing smugly after kicking a wooden blocky toy wagon whose wheels pop off in midair while the curly-haired blocky girl in bright green jacket gasps, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Antes dele dar três passos, as tábuas e rodas voaram de volta e grudaram nas costas dele com força.",
+      "caption": "AS PEÇAS GRUDARAM NELE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon courtyard, wooden planks and toy wheels glowing with electric cyan magnetic trails zooming through the air and snapping onto the back of the surprised tall blocky prankster in red varsity jacket while classmates point amazed, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in as glowing wooden wagon pieces zip across the courtyard and snap onto the prankster's red jacket"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Com raiva, ele tentou jogar a culpa em mim e chutou a estátua gigante de mármore no meio do pátio.",
+      "caption": "CHUTOU A ESTÁTUA GIGANTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic sunny courtyard, the frustrated blocky prankster in red varsity jacket with wooden toy wheels stuck to his back angrily kicking a towering white blocky marble fountain statue that cracks into glowing floating chunks, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Em dois segundos, dez blocos pesados de pedra grudaram nos braços e pernas dele. Ele não conseguia dar mais um passo.",
+      "caption": "PRESO NOS BLOCOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, lively schoolyard full of laughing blocky students, the tall blocky prankster in red varsity jacket completely covered from arms to boots in heavy white blocky marble stone chunks stuck magnetically to him so he cannot move, wide shocked cartoon eyes, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Comedic pull-back revealing heavy white marble blocks magnetized all over the stunned prankster as students watch"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Agora ele precisa colar tudo sozinho. Se fosse você, ajudava a tirar as pedras ou deixava ele carregando até consertar?",
+      "caption": "AJUDAVA OU DEIXAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm golden afternoon school courtyard, the curly-haired blocky girl in bright green jacket and yellow backpack standing calmly with hands on hips looking at the marble-covered prankster struggling to reach a glue bottle on the ground, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Tudo Que Você Quebra Gruda em Você 😳🧱 #roblox #shorts",
+    "description": "Nessa cidade, quebrar algo de propósito faz todas as peças grudarem em você como ímã — até o valentão mexer com a estátua errada!\n\nVocê ajudava a tirar as pedras dele ou deixava carregando até consertar tudo?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

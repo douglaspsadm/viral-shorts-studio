@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Toda Aposta Vira Lei na Hora",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra absurda de aposta irrevogável e virada inteligente",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, toda aposta falada em voz alta vira lei na hora. E o garoto mais rico apostou comigo.",
+      "caption": "TODA APOSTA VIRA LEI",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant afternoon town square with glowing golden balance scales floating in the sky, a blocky boy with messy black hair, bright orange hoodie and blue sneakers facing a smug rich blocky rival wearing a gleaming golden crown and purple cape, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow dramatic push-in on the orange-hoodie blocky hero facing the crowned rival as golden sparkles shimmer between them"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele colocou a coroa de ouro na mesa e duvidou que eu atravessasse a ponte de pedra sem encostar no chão.",
+      "caption": "SEM ENCOSTAR NO CHÃO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon riverside plaza, the smug rich blocky rival with purple cape placing a glowing golden crown on a wooden table while pointing dramatically toward a long stone blocky bridge over sparkling blue water, orange-hoodie blocky boy watching calmly, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que antes de eu começar, ele riu e jogou óleo em todas as pedras pra me fazer escorregar direto.",
+      "caption": "ELE SABOTOU A PONTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, playful dramatic lighting, the rich blocky rival in purple cape grinning mischievously while pouring shiny dark slippery oil from a bucket across the blocky stone bridge surface as blocky townspeople gasp behind the railings, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dynamic push-in as shiny dark oil splashes across the stone bridge blocks while the rival laughs"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Todo mundo achou que eu tinha perdido. Mas eu olhei pra cima e vi a corda da tirolesa do outro lado.",
+      "caption": "OLHEI PRA CIMA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny golden hour sky, low-angle heroic shot of the blocky boy in bright orange hoodie looking upward with a clever smile at a sturdy glowing zipline cable stretched high above the slippery bridge between two wooden towers, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Agarrando o cabo, eu cruzei a ponte inteira no ar sem encostar um pé. Na hora, a coroa voou pro meu bolso.",
+      "caption": "CRUZEI TUDO NO AR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunset sky, action shot of the blocky boy in bright orange hoodie gliding triumphantly through the air on a zipline handle high above the oily bridge while a gleaming golden crown flies through the air with golden sparkles straight toward him and the rival stares up shocked below, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Energetic pull-back tracking the orange-hoodie hero zipping across above the bridge as the golden crown zooms toward him"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A regra não perdoa trapaça. Se fosse você, ficava com a coroa de ouro ou devolvia pra ele aprender?",
+      "caption": "FICAVA OU DEVOLVIA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm evening town square with cheering blocky villagers, the blocky boy in bright orange hoodie holding the gleaming golden crown thoughtfully in both hands while the defeated rival in purple cape stands embarrassed in the background, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Toda Aposta Vira Lei na Hora 😱💰 #roblox #shorts",
+    "description": "Nessa cidade, quem faz uma aposta precisa cumprir na hora — e o valentão rico tentou trapacear jogando óleo na ponte.\n\nVocê ficava com a coroa de ouro dele ou devolvia pra ver se ele aprendia?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
