@@ -1,10 +1,23 @@
 {
-  "channel": "roblox",
-  "video_id": "pUwAHGL3UHI",
-  "url": "https://youtube.com/shorts/pUwAHGL3UHI",
-  "requested_privacy": "private",
-  "returned_privacy": "private",
-  "publish_at": "2026-12-16T15:17:00Z",
-  "uploaded_at": "2026-12-15T13:27:51Z",
-  "title": "A Cidade Real Construída Debaixo da Terra na Austrália 🏜️😱 #roblox #shorts"
+  "channel": "curiosidades",
+  "video_id": "ZM5i3icrmjI",
+  "url": "https://youtube.com/shorts/ZM5i3icrmjI",
+  "requested_privacy": "public",
+  "returned_privacy": "public",
+  "publish_at": null,
+  "returned_publish_at": null,
+  "uploaded_at": "2026-12-22T21:04:14Z",
+  "title": "A Cidade Real Construída Debaixo da Terra na Austrália 🏜️😱 #shorts",
+  "legacy_uploads": [
+    {
+      "channel": "roblox",
+      "video_id": "pUwAHGL3UHI",
+      "url": "https://youtube.com/shorts/pUwAHGL3UHI",
+      "requested_privacy": "private",
+      "returned_privacy": "private",
+      "publish_at": "2026-12-16T15:17:00Z",
+      "uploaded_at": "2026-12-15T13:27:51Z",
+      "title": "A Cidade Real Construída Debaixo da Terra na Austrália 🏜️😱 #roblox #shorts"
+    }
+  ]
 }
