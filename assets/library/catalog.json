@@ -1,5 +1,5 @@
 {
-  "total": 344,
+  "total": 376,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -290,6 +290,156 @@
         "movedica"
       ],
       "description": "CALMA OU PÂNICO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric solitary mudflat trail fading into misty d"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_01.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 221088,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "TÚNEL ATRAVESSANDO A TERRA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer silhouette standing on the mis"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_02.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 283874,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "QUEDA LIVRE ABSOLUTA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic top-down perspective looking deep inside "
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_03.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 171563,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "10 KM POR SEGUNDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, cinematic scientific cross-section of planet Earth fl"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_04.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 216447,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "38 MINUTOS ATÉ O OUTRO LADO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, looking upward from deep inside a dark rock"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_05.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 272056,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "NEM TRÊS MINUTOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, claustrophobic deep subterranean cavern shaft glowing "
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_06.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 346070,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "A ROTAÇÃO TE JOGA NA PAREDE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, rugged jagged underground granite tunnel wa"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_07.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 299115,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "PRESSÃO QUE ESMAGA TUDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, heavy industrial steel pressure gauge and crush"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_08.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 305622,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "MAIS DE 5.000 GRAUS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, blinding white-orange incandescent magma swirling d"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_09.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 287494,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "NENHUM METAL AGUENTA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, abandoned massive deep-earth drilling borehead hal"
+    },
+    {
+      "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_10.jpg",
+      "source": "projects/curiosidade-buraco-outro-lado-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 196333,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "lado",
+        "outro",
+        "terra"
+      ],
+      "description": "PULAVA OU NEM OLHAVA? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic wide shot of a futuristic dark matte exp"
     },
     {
       "path": "projects/curiosidade-casa-em-dois-paises/assets/cena_01.jpg",
@@ -1580,6 +1730,156 @@
         "sem"
       ],
       "description": "VELEJARIA SEM TERRA À VISTA? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper coll"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_01.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 262847,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "UMA ILHA NO CÉU Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, towering flat-topped sandstone tepui mountain rising sh"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_02.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 281900,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "MONTE RORAIMA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic aerial documentary view of Mount Roraima's massi"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_03.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 315491,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "PAREDÕES DE 400 METROS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, sheer 400-meter wet dark cliff wall plunging str"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_04.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 264233,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "2 BILHÕES DE ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, surreal alien-like black weathered ancient sandstone "
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_05.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 280967,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "QUASE NADA CRESCE ALI Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark barren dark wet rock summit with shallow cr"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_06.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 271841,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "CHUVA LAVA O SOLO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, heavy cold rain pouring across dark glistening sandst"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_07.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 291323,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "PLANTAS CARNÍVORAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, extreme macro wildlife shot of rare glistening dark "
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_08.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 276828,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "SAPO QUE ROLA COMO PEDRA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, rare wildlife macro photograph of a tiny jet-b"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_09.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 257284,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "ESPÉCIES EXCLUSIVAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone hiker silhouette gazing over the vast misty pr"
+    },
+    {
+      "path": "projects/curiosidade-monte-roraima-mundo-perdido/assets/cena_10.jpg",
+      "source": "projects/curiosidade-monte-roraima-mundo-perdido",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 328727,
+      "tags": [
+        "curiosidade",
+        "monte",
+        "mundo",
+        "perdido",
+        "roraima"
+      ],
+      "description": "SUBIA OU VIA DE BAIXO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, narrow muddy expedition trail winding up a misty"
     },
     {
       "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_01.jpg",
@@ -4614,6 +4914,90 @@
       "description": "ZEROU EM UM SEGUNDO Vertical 9:16, 3D blocky Roblox game aesthetic, sunny comedic justice lighting in a city park, young blocky boy avatar with dark curly hair and green jacket smiling proudly with a massive bright golde"
     },
     {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_01.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 160682,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "TODA APOSTA VIRA LEI Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant afternoon town square with glowing golden balance scales floating in the sky, a blocky boy with messy black hair, bright orange hoodie and blue"
+    },
+    {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_02.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 187134,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "SEM ENCOSTAR NO CHÃO Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon riverside plaza, the smug rich blocky rival with purple cape placing a glowing golden crown on a wooden table while pointing dramaticall"
+    },
+    {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_03.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 156916,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "ELE SABOTOU A PONTE Vertical 9:16, 3D blocky Roblox game aesthetic, playful dramatic lighting, the rich blocky rival in purple cape grinning mischievously while pouring shiny dark slippery oil from a bucket across the bl"
+    },
+    {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_04.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 138771,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "OLHEI PRA CIMA Vertical 9:16, 3D blocky Roblox game aesthetic, sunny golden hour sky, low-angle heroic shot of the blocky boy in bright orange hoodie looking upward with a clever smile at a sturdy glowing zipline cable s"
+    },
+    {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_05.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 130123,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "CRUZEI TUDO NO AR Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunset sky, action shot of the blocky boy in bright orange hoodie gliding triumphantly through the air on a zipline handle high above the oily bri"
+    },
+    {
+      "path": "projects/roblox-toda-aposta-e-lei/assets/cena_06.jpg",
+      "source": "projects/roblox-toda-aposta-e-lei",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 155330,
+      "tags": [
+        "aposta",
+        "lei",
+        "roblox",
+        "toda"
+      ],
+      "description": "FICAVA OU DEVOLVIA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm evening town square with cheering blocky villagers, the blocky boy in bright orange hoodie holding the gleaming golden crown thoughtfully in both h"
+    },
+    {
       "path": "projects/roblox-toda-promessa-vira-corrente/assets/cena_01.jpg",
       "source": "projects/roblox-toda-promessa-vira-corrente",
       "style": "roblox",
@@ -4792,6 +5176,102 @@
         "tudo"
       ],
       "description": "ACEITAVA OU DEIXAVA PRESO? Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant golden sunset lighting in the colorful Roblox town plaza, the confident smiling messy-black-hair red-and-white striped t-shirt blocky boy"
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_01.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 131081,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "QUEBROU, GRUDOU EM VOCÊ Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunlit school courtyard with colorful blocky buildings, a blocky girl with curly dark hair, bright green jacket and yellow backpack holding a"
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_02.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121807,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "CHUTOU MEU CARRINHO Vertical 9:16, 3D blocky Roblox game aesthetic, colorful schoolyard at recess, a tall blocky prankster wearing a red varsity jacket and dark sunglasses laughing smugly after kicking a wooden blocky to"
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_03.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 146030,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "AS PEÇAS GRUDARAM NELE Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon courtyard, wooden planks and toy wheels glowing with electric cyan magnetic trails zooming through the air and snapping onto the back "
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_04.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 190979,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "CHUTOU A ESTÁTUA GIGANTE Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic sunny courtyard, the frustrated blocky prankster in red varsity jacket with wooden toy wheels stuck to his back angrily kicking a towering"
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_05.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 160086,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "PRESO NOS BLOCOS Vertical 9:16, 3D blocky Roblox game aesthetic, lively schoolyard full of laughing blocky students, the tall blocky prankster in red varsity jacket completely covered from arms to boots in heavy white bl"
+    },
+    {
+      "path": "projects/roblox-tudo-que-voce-quebra-gruda/assets/cena_06.jpg",
+      "source": "projects/roblox-tudo-que-voce-quebra-gruda",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136185,
+      "tags": [
+        "gruda",
+        "que",
+        "quebra",
+        "roblox",
+        "tudo",
+        "voce"
+      ],
+      "description": "AJUDAVA OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm golden afternoon school courtyard, the curly-haired blocky girl in bright green jacket and yellow backpack standing calmly with hands on hips looki"
     }
   ]
 }

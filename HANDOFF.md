@@ -1,25 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Sunday `2026-12-27` `16:9` queue is 100% `ready` on both channels (`especial-domingo-regras-absurdas-04` promoted to `ready` alongside `longo-e-se-eletricidade-acabasse`), and 4 new Shorts (2 Roblox + 2 Curiosidades, 32 images total) were researched and created in `draft` for the `2026-12-22` to `2026-12-24` slots.
+- **Current state / stage:** Completed sequential image generation (32 images), local `--strict` render & visual QA, sequential scheduling across YouTube + Facebook for all 4 `2026-12-22` Shorts on `feat/batch-2026-12-22-shorts`, reindexed `assets/library/catalog.json` to `376` items, and archived/deleted `8` GitHub Actions artifacts (`210.56 MB`) to Google Drive (`0` active).
 - **Completed (with evidence):**
-  - **Sunday `16:9` queue (`2026-12-27`) 100% `ready`:**
-    - `especial-domingo-regras-absurdas-04` (`roblox`, 39 scenes): visual QA passed on all 3 new `16:9` images (`cena_01.jpg`..`cena_03.jpg`), `render_short.py --validate-only --strict` passed, promoted `"status": "ready"` for Sun `2026-12-27 10:17 BRT`.
-    - `longo-e-se-eletricidade-acabasse` (`curiosidades`, 12 scenes): already `"status": "ready"` for Sun `2026-12-27 10:37 BRT`.
-  - **Live `2026-12-22` PT-BR trend research (`scripts/research_shorts.py --days 14 --json`):**
-    - Roblox refs: `wOx98KBf7Fg` (56k/10h), `53paM32n350` (31k/2d), `igF5KQdxILo` (29k/2d), `LD_DgdKrVsw` (19k/1d), `U8TqAgZARG0` (7.9k/11h).
-    - Curiosidades refs: `r_HoiLNeoI8` (19k/2d), `cQ4ZM6h1RFM` (1.6k/2d), `zABXwGxUq0M` (1.6k/21h), `ccayVfbnJBM` (1.3k/2d), `Vmx6efIvOa4` (1.2k/23h).
-  - **4 brand-new Shorts created in `status: "draft"` (validated with `render_short.py --validate-only`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`, `generate_images.py --dry-run`):**
-    - `projects/roblox-toda-aposta-e-lei` (6 scenes, 122 words, slot `2026-12-22 18:17 BRT`).
-    - `projects/roblox-tudo-que-voce-quebra-gruda` (6 scenes, 121 words, slot `2026-12-23 12:17 BRT`).
-    - `projects/curiosidade-buraco-outro-lado-terra` (10 scenes, 121 words, dark cinematic, slot `2026-12-23 18:37 BRT`).
-    - `projects/curiosidade-monte-roraima-mundo-perdido` (10 scenes, 121 words, dark cinematic, slot `2026-12-24 18:37 BRT`).
-- **In progress:** Waiting for push + sequential GitHub Actions `generate-images.yml` runs (sandbox has no `CLOUDFLARE_API_TOKEN`, `NVIDIA_API_KEY`, or `gh` CLI).
-- **Blockers & awaiting approval:** Sandbox cannot dispatch GitHub Actions or generate high-res images locally without Cloudflare/NVIDIA secrets; user must push changes and trigger `generate-images.yml` sequentially in GitHub Actions.
-- **Decisions taken (and rationale):** Kept all 4 new Shorts in `status: "draft"` instead of running `generate_images.py` locally without keys (avoids forbidden low-res anonymous AI Horde fallback). Kept Curiosidades scripts around ~121 words across 10 scenes at `+6%`/`-2Hz` so rendered audio stays comfortably under 58 s.
-- **Skills used (§2.2.1 I):** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `shot-plan`.
-- **Files touched:** `projects/especial-domingo-regras-absurdas-04/project.json`, `projects/roblox-toda-aposta-e-lei/{project.json,decisions.md}`, `projects/roblox-tudo-que-voce-quebra-gruda/{project.json,decisions.md}`, `projects/curiosidade-buraco-outro-lado-terra/{project.json,decisions.md}`, `projects/curiosidade-monte-roraima-mundo-perdido/{project.json,decisions.md}`, `STATE.md`, `HANDOFF.md`.
+  - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51038126219`, `51038341789`, `51038544112`, `51038818433`.
+  - **Visual QA (`render_short.py --strict`, 0 warnings) & sequential scheduling (`render-and-upload.yml`):**
+    - `roblox-toda-aposta-e-lei` (`43.5s`): YT `lhSe5xMBYl0` / FB `1775917140837073` (`2026-12-22T21:17:00Z`, run `51094385826`).
+    - `roblox-tudo-que-voce-quebra-gruda` (`44.3s`): YT `BxZEdyAjdQw` / FB `1521804459920591` (`2026-12-23T15:17:00Z`, run `51098159691`; prior run `51095649810` hung in `apt-get` and was canceled before upload).
+    - `curiosidade-buraco-outro-lado-terra` (`46.0s`): YT `X1vSowimTZ8` / FB `1082512444854393` (`2026-12-23T15:37:00Z`, run `51099377233`).
+    - `curiosidade-monte-roraima-mundo-perdido` (`46.0s`): YT `ikcFpYFtFDc` / FB `1137117229314755` (`2026-12-23T21:37:00Z`, run `51100776459`).
+  - **Drive backup & Actions cleanup:** Archived `8` artifacts (`210.56 MB`: 3 backlog + 1 Sunday `-04` conference + 4 new Shorts) into `YouTube /github-actions-backup/{roblox|curiosidades}` via `scripts/archive_actions_artifacts.py --delete`; verified `0` active artifacts.
+  - **Asset library:** Reindexed `assets/library/catalog.json` to `376` items (+32 new images).
+- **In progress:** Opening PR #17 (`feat/batch-2026-12-22-shorts` -> `main`) for Human Owner review/merge.
+- **Blockers & awaiting approval:** Explicit Human Owner approval required to merge PR #17 into `main` (N3).
+- **Decisions taken (and rationale):** Canceled hung `apt-get` run `51095649810` after 10 min (zero upload executed) and retried cleanly in `51098159691`. Kept today's manual uploads at `4` (leaving headroom for 1 scheduled legacy Curiosidades cron = `5/5` GCP quota cap).
+- **Skills used (§2.2.1 I):** `gdrive`, `github`.
+- **Files touched:** `projects/{roblox-toda-aposta-e-lei,roblox-tudo-que-voce-quebra-gruda,curiosidade-buraco-outro-lado-terra,curiosidade-monte-roraima-mundo-perdido}/{project.json,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/next_slot.py --channel roblox --aspect 9:16`
+  - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on `2027-01-01` (`0` active artifacts remain; `retention-days: 1`).
-- **Next step:** After pushing, run `.github/workflows/generate-images.yml` sequentially for (1) `roblox-toda-aposta-e-lei`, (2) `roblox-tudo-que-voce-quebra-gruda`, (3) `curiosidade-buraco-outro-lado-terra`, and (4) `curiosidade-monte-roraima-mundo-perdido`, inspect images, promote each to `ready`, and schedule via `render-and-upload.yml`.
+- **Open risks:** Monthly GitHub Actions storage meter may lag until recalculation / `2027-01-01` reset (`0` active artifacts remain; `retention-days: 1`).
+- **Next step:** Human Owner reviews and merges PR #17 into `main`; Sunday `2026-12-27` `16:9` queue is already `ready` on both channels (`especial-domingo-regras-absurdas-04` and `longo-e-se-eletricidade-acabasse`).
