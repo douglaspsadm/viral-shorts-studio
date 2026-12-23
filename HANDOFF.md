@@ -1,22 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed sequential image generation (32 images), local `--strict` render & visual QA, sequential scheduling across YouTube + Facebook for all 4 `2026-12-22` Shorts on `feat/batch-2026-12-22-shorts`, reindexed `assets/library/catalog.json` to `376` items, and archived/deleted `8` GitHub Actions artifacts (`210.56 MB`) to Google Drive (`0` active).
+- **Current state / stage:** Merged PR #17 (`feat/batch-2026-12-22-shorts` + `origin/main` commit `a9fa260` and cron migration `82362f6`) into `main`, restoring `upload.json`/`facebook_upload.json` for all 4 `2026-12-22/23` Shorts before today's `15:17Z`/`15:37Z` crons could double-post them. Asset catalog at `376` items; `0` drafts pending; Sunday `2026-12-27` `16:9` specials are both `ready`.
 - **Completed (with evidence):**
-  - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51038126219`, `51038341789`, `51038544112`, `51038818433`.
-  - **Visual QA (`render_short.py --strict`, 0 warnings) & sequential scheduling (`render-and-upload.yml`):**
-    - `roblox-toda-aposta-e-lei` (`43.5s`): YT `lhSe5xMBYl0` / FB `1775917140837073` (`2026-12-22T21:17:00Z`, run `51094385826`).
-    - `roblox-tudo-que-voce-quebra-gruda` (`44.3s`): YT `BxZEdyAjdQw` / FB `1521804459920591` (`2026-12-23T15:17:00Z`, run `51098159691`; prior run `51095649810` hung in `apt-get` and was canceled before upload).
-    - `curiosidade-buraco-outro-lado-terra` (`46.0s`): YT `X1vSowimTZ8` / FB `1082512444854393` (`2026-12-23T15:37:00Z`, run `51099377233`).
-    - `curiosidade-monte-roraima-mundo-perdido` (`46.0s`): YT `ikcFpYFtFDc` / FB `1137117229314755` (`2026-12-23T21:37:00Z`, run `51100776459`).
-  - **Drive backup & Actions cleanup:** Archived `8` artifacts (`210.56 MB`: 3 backlog + 1 Sunday `-04` conference + 4 new Shorts) into `YouTube /github-actions-backup/{roblox|curiosidades}` via `scripts/archive_actions_artifacts.py --delete`; verified `0` active artifacts.
-  - **Asset library:** Reindexed `assets/library/catalog.json` to `376` items (+32 new images).
-- **In progress:** Opening PR #17 (`feat/batch-2026-12-22-shorts` -> `main`) for Human Owner review/merge.
-- **Blockers & awaiting approval:** Explicit Human Owner approval required to merge PR #17 into `main` (N3).
-- **Decisions taken (and rationale):** Canceled hung `apt-get` run `51095649810` after 10 min (zero upload executed) and retried cleanly in `51098159691`. Kept today's manual uploads at `4` (leaving headroom for 1 scheduled legacy Curiosidades cron = `5/5` GCP quota cap).
-- **Skills used (§2.2.1 I):** `gdrive`, `github`.
-- **Files touched:** `projects/{roblox-toda-aposta-e-lei,roblox-tudo-que-voce-quebra-gruda,curiosidade-buraco-outro-lado-terra,curiosidade-monte-roraima-mundo-perdido}/{project.json,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - **PR #17 scheduled Shorts (live on `main`):**
+    - `roblox-toda-aposta-e-lei` (`43.5s`): YT `lhSe5xMBYl0` / FB `1775917140837073` (`2026-12-22T21:17:00Z`).
+    - `roblox-tudo-que-voce-quebra-gruda` (`44.3s`): YT `BxZEdyAjdQw` / FB `1521804459920591` (`2026-12-23T15:17:00Z`).
+    - `curiosidade-buraco-outro-lado-terra` (`46.0s`): YT `X1vSowimTZ8` / FB `1082512444854393` (`2026-12-23T15:37:00Z`).
+    - `curiosidade-monte-roraima-mundo-perdido` (`46.0s`): YT `ikcFpYFtFDc` / FB `1137117229314755` (`2026-12-23T21:37:00Z`).
+  - **Legacy migration #5 completed via cron (`82362f6`):** `curiosidade-cidade-subterranea-coober-pedy` -> YT `ZM5i3icrmjI` (`13` legacy items remaining).
+  - **Sunday `2026-12-27` `16:9` queue (both `ready`):** `especial-domingo-regras-absurdas-04` (`roblox`, `10h17 BRT`) and `longo-e-se-eletricidade-acabasse` (`curiosidades`, `10h37 BRT`).
+  - **Asset library:** `assets/library/catalog.json` at `376` items.
+- **In progress:** Merging PR #17 into `main` (Human Owner N3 approved) and archiving completed Actions artifacts to Drive.
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Merged `origin/main` (`a9fa260`, `82362f6`) into PR #17 before merging to `main` so all 4 `upload.json` records land on `main` ahead of today's crons (preventing duplicate uploads).
+- **Skills used (§2.2.1 I):** `github`, `gdrive`.
+- **Files touched:** `STATE.md`, `HANDOFF.md`, `assets/library/catalog.json`, `projects/curiosidade-cidade-subterranea-coober-pedy/upload.json`, `projects/{roblox-toda-aposta-e-lei,roblox-tudo-que-voce-quebra-gruda,curiosidade-buraco-outro-lado-terra,curiosidade-monte-roraima-mundo-perdido}/{project.json,upload.json,facebook_upload.json}`.
 - **Resume commands:**
   - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** Monthly GitHub Actions storage meter may lag until recalculation / `2027-01-01` reset (`0` active artifacts remain; `retention-days: 1`).
-- **Next step:** Human Owner reviews and merges PR #17 into `main`; Sunday `2026-12-27` `16:9` queue is already `ready` on both channels (`especial-domingo-regras-absurdas-04` and `longo-e-se-eletricidade-acabasse`).
+- **Open risks:** No new `9:16` Shorts exist yet for `2026-12-23 18h17 BRT` (Roblox) or `2026-12-24` (both channels).
+- **Next step:** Produce next batch of daily Shorts (`23/12 18h17 BRT` Roblox + `24/12` both channels).
