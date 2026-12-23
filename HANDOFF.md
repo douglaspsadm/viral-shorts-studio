@@ -1,24 +1,21 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Created the next 4-Short batch (`2026-12-23/24/25` slots, 32 images total) in `status: "draft"` after live `2026-12-23` trend research; previous 4 Shorts (`lhSe5xMBYl0`, `BxZEdyAjdQw`, `X1vSowimTZ8`, `ikcFpYFtFDc`) and legacy migration #6 (`curiosidade-cratera-fogo-deserto`, YT `pfGhQENqgpc`) are live/scheduled; Sunday `2026-12-27` `16:9` specials remain `ready`.
+- **Current state / stage:** Completed sequential image generation (32 images), local `--strict` renders, visual QA on `.contact_sheet.jpg`, promoted all 4 `2026-12-23` Shorts to `status: "ready"` on `feat/batch-2026-12-23-shorts`, reindexed `assets/library/catalog.json` to `408` items, and archived the pending Actions artifact (`10.33 MB`, `0` active).
 - **Completed (with evidence):**
-  - **Live `2026-12-23` PT-BR trend research (`scripts/research_shorts.py --days 14 --max-results 8 --json`):**
-    - Roblox refs: `wOx98KBf7Fg` (219k/1d), `JFQKiT-sGGo` (142k/2d), `GBL8EZMI9xQ` (31k/1d), `mdvUQPfLQ-4` (23k/19h).
-    - Curiosidades refs: `NE48Mw96SW4` (30k/1d), `Huy5O7RP1gw` (1.2k/20h), `kyQeYbIGr_A` (1.3k/6h), `zywDRwJnNHg` (1.2k/23h).
-  - **4 new Shorts created in `status: "draft"` (validated via `render_short.py --validate-only`, `generate_images.py --dry-run`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`):**
-    - `projects/roblox-proibido-acordar-depois-das-dez` (6 scenes, 121 words, immediate / `2026-12-24 12:17 BRT`).
-    - `projects/roblox-quem-troca-de-lugar-com-o-diretor` (6 scenes, 122 words, `2026-12-24 18:17 BRT`).
-    - `projects/curiosidade-olho-do-saara-espaco` (10 scenes, 121 words, dark cinematic, `2026-12-24 18:37 BRT`).
-    - `projects/curiosidade-e-se-terra-fosse-reta` (10 scenes, 121 words, dark cinematic, `2026-12-25 18:37 BRT`).
-  - **Legacy Canal 2 migration queue:** `12` items remaining (`11` `curiosidade-*` + `papercraft-cidade-de-papel`; `curiosidade-cratera-fogo-deserto` migrated `2026-12-23`, YT `pfGhQENqgpc`).
-  - **Sunday `2026-12-27` `16:9` queue (both `ready`):** `especial-domingo-regras-absurdas-04` (`roblox`, `10:17 BRT`) and `longo-e-se-eletricidade-acabasse` (`curiosidades`, `10:37 BRT`).
-- **In progress:** Waiting for push + sequential GitHub Actions `generate-images.yml` runs on the 4 new `draft` Shorts.
-- **Blockers & awaiting approval:** Sandbox has no `CLOUDFLARE_API_TOKEN`, `NVIDIA_API_KEY`, or `gh` CLI; user must push changes and run `generate-images.yml` sequentially in GitHub Actions.
-- **Decisions taken (and rationale):** Kept all 4 new Shorts in `status: "draft"` until Cloudflare/NVIDIA images are generated and visually QA'd; kept Curiosidades scripts around ~121 words across 10 scenes at `+6%`/`-2Hz` so rendered Shorts stay around ~46 s (< 58 s).
-- **Skills used (§2.2.1 I):** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `shot-plan`.
-- **Files touched:** `projects/roblox-proibido-acordar-depois-das-dez/{project.json,decisions.md}`, `projects/roblox-quem-troca-de-lugar-com-o-diretor/{project.json,decisions.md}`, `projects/curiosidade-olho-do-saara-espaco/{project.json,decisions.md}`, `projects/curiosidade-e-se-terra-fosse-reta/{project.json,decisions.md}`, `STATE.md`, `HANDOFF.md`.
+  - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51444608450`, `51444857228`, `51445120302`, `51445420002`.
+  - **Local `--strict` renders & visual QA (0 warnings, all promoted `status: "ready"`):**
+    - `roblox-proibido-acordar-depois-das-dez` (`45.1s`, 6/6 OK, `roblox`, `+6Hz`).
+    - `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`, 6/6 OK, `roblox`, `+6Hz`).
+    - `curiosidade-olho-do-saara-espaco` (`47.7s`, 10/10 OK, `curiosidades`, `-2Hz`).
+    - `curiosidade-e-se-terra-fosse-reta` (`47.3s`, 10/10 OK, `curiosidades`, `-2Hz`).
+  - **Asset library & Actions cleanup:** Reindexed `assets/library/catalog.json` to `408` items (+32 images); archived `short-curiosidade-cratera-fogo-deserto.zip` (`10.33 MB`) to Drive (`YouTube /github-actions-backup/curiosidades/`), verified `0` active artifacts.
+- **In progress:** Opening PR #18 (`feat/batch-2026-12-23-shorts` -> `main`) for Human Owner review/merge (no uploads dispatched yet, per user instruction).
+- **Blockers & awaiting approval:** Explicit approval needed before merging PR #18 into `main` (N3) or scheduling uploads via `render-and-upload.yml`.
+- **Decisions taken (and rationale):** Kept changes on a dedicated branch (`feat/batch-2026-12-23-shorts`) and did not dispatch `render-and-upload.yml` because the user asked specifically to render and move to `ready`.
+- **Skills used (§2.2.1 I):** `gdrive`, `github`.
+- **Files touched:** `projects/{roblox-proibido-acordar-depois-das-dez,roblox-quem-troca-de-lugar-com-o-diretor,curiosidade-olho-do-saara-espaco,curiosidade-e-se-terra-fosse-reta}/project.json`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && node scripts/governance/check-handoff.mjs`
-  - `python3 scripts/next_slot.py --channel roblox --aspect 9:16`
-- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on `2027-01-01` (`retention-days: 1`).
-- **Next step:** Push changes and run `.github/workflows/generate-images.yml` sequentially for (1) `roblox-proibido-acordar-depois-das-dez`, (2) `roblox-quem-troca-de-lugar-com-o-diretor`, (3) `curiosidade-olho-do-saara-espaco`, and (4) `curiosidade-e-se-terra-fosse-reta`, then visually QA, promote to `ready`, and publish/schedule via `render-and-upload.yml`.
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+  - Next free slots: `2026-12-24T15:17:00Z` / `21:17:00Z` (Roblox), `2026-12-24T15:37:00Z` / `21:37:00Z` (Curiosidades).
+- **Open risks:** Do not push `status: "ready"` without later scheduling sequentially (`render-and-upload.yml`, `publish_now=false`) or letting crons pick them up one per slot.
+- **Next step:** Human Owner approves merging PR #18 (and/or tells us to schedule the 4 Shorts sequentially via `render-and-upload.yml`).

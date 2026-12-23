@@ -1,7 +1,7 @@
 # STATE.md — Session State (`viral-shorts-studio`)
 
 - **Repo:** `douglaspsadm/viral-shorts-studio` · **Atualizado:** 2026-12-23
-- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos** (modal 2×2 para os 4 formatos dos 2 canais), **Assets** (376 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (4 trilhas × 3 vídeos = 12 referências PT-BR + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
+- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos** (modal 2×2 para os 4 formatos dos 2 canais), **Assets** (408 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (4 trilhas × 3 vídeos = 12 referências PT-BR + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
 
 ## Arquitetura de 2 Canais Independentes
 - **Canal 1 (`channel: "roblox"`):** exclusivamente `roblox-*` (`9:16`) e `especial-*` / `longo-roblox-*` (`16:9`). Estética **3D Blocky Roblox**, `caption_preset: "roblox"`, `category_id: "20"`, `YOUTUBE_TOKEN` (+ `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`). Crons: Seg–Sáb `12h17`/`18h17 BRT`, Dom `10h17 BRT`.
@@ -19,9 +19,9 @@
 - **Regras vivas:** `.agents/rules/learned-fixes.md` (isolamento 2 canais, 10–12 cenas, QA visual, CTA, limite `0.5 GB` do Actions, resolução independente de orientação e anti-double-posting) e `.agents/rules/token-efficiency.md` (Antigravity).
 
 ## Fila & Publicação
-- **Novos Shorts `9:16` em `draft` (aguardando `generate-images.yml` sequencial no GitHub Actions — 32 imagens novas):**
-  - **Canal 1 (`roblox` — 6 img cada):** `roblox-proibido-acordar-depois-das-dez` (publicar imediato / `24/12 12h17 BRT`) e `roblox-quem-troca-de-lugar-com-o-diretor` (`24/12 18h17 BRT`).
-  - **Canal 2 (`curiosidades` — 10 img cada, cinematográfico sombrio):** `curiosidade-olho-do-saara-espaco` (`24/12 18h37 BRT`) e `curiosidade-e-se-terra-fosse-reta` (`25/12 18h37 BRT`).
+- **Novos Shorts `9:16` em `status: "ready"` (QA visual aprovado — prontos para agendar em `24–25/12`):**
+  - **Canal 1 (`roblox` — 6 cenas, `+6Hz`):** `roblox-proibido-acordar-depois-das-dez` (`45.1s`, `24/12 12h17 BRT`) e `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`, `24/12 18h17 BRT`).
+  - **Canal 2 (`curiosidades` — 10 cenas cinematográfico sombrio, `-2Hz`):** `curiosidade-olho-do-saara-espaco` (`47.7s`, `24/12 12h37`/`18h37 BRT`) e `curiosidade-e-se-terra-fosse-reta` (`47.3s`, `24/12` ou `25/12 18h37 BRT`).
 - **Especiais de Domingo `16:9` (27/12 — ambos `ready`):**
   - **Canal 1 (`roblox`):** `especial-domingo-regras-absurdas-04` (39 cenas, **QA visual 3/3 novas OK**, `--validate-only --strict` OK, `status: "ready"` para Dom `27/12 10h17 BRT`).
   - **Canal 2 (`curiosidades`):** `longo-e-se-eletricidade-acabasse` (12 img `1344×768`, **QA 12/12 OK**, `status: "ready"` para Dom `27/12 10h37 BRT`).
@@ -31,8 +31,9 @@
 - **Testes:** `node --test tests/validate.test.mjs` (26 testes) + `node scripts/governance/check-all.mjs`.
 
 ## Marcos Recentes
-- **2026-12-23 (Novo Lote de 4 Shorts em `draft` + Migração #6):** após a fila de Shorts novos zerar com os uploads da PR #17 (`lhSe5xMBYl0`, `BxZEdyAjdQw`, `X1vSowimTZ8`, `ikcFpYFtFDc`) e a migração #6 (`curiosidade-cratera-fogo-deserto`, YT `pfGhQENqgpc`, restam 12), realizada pesquisa ao vivo de tendências PT-BR (`research_shorts.py`) e criados 4 novos Shorts em `status: "draft"` (`roblox-proibido-acordar-depois-das-dez`, `roblox-quem-troca-de-lugar-com-o-diretor`, `curiosidade-olho-do-saara-espaco`, `curiosidade-e-se-terra-fosse-reta`, 32 imagens) prontos para `generate-images.yml` sequencial no GitHub Actions.
-- **2026-12-23 (Merge PR #17 + Prevenção de Duplicação + Migração #5):** PR #17 integrada à `main` trazendo `upload.json`/`facebook_upload.json` dos 4 Shorts de 22–23/12 antes dos crons de `12h17`/`12h37 BRT` (evitando duplicação após `a9fa260` ter marcado os 4 como `ready` na `main`); `curiosidade-cidade-subterranea-coober-pedy` migrado para o Canal 2 via cron (`ZM5i3icrmjI`, 5/18 migrados, restam 13); biblioteca confirmada em **376 itens**.
+- **2026-12-23 (4 Shorts Gerados, Render `--strict`, QA Visual & `ready` + Biblioteca `408`):** geradas 32 imagens `768×1344` sequencialmente via `generate-images.yml` (`51444608450`, `51444857228`, `51445120302`, `51445420002`), renderizados localmente com `render_short.py --strict` (0 avisos), aprovados os 4 `.contact_sheet.jpg` e promovidos para `status: "ready"` em `feat/batch-2026-12-23-shorts` (`roblox-proibido-acordar-depois-das-dez` `45.1s`, `roblox-quem-troca-de-lugar-com-o-diretor` `47.5s`, `curiosidade-olho-do-saara-espaco` `47.7s`, `curiosidade-e-se-terra-fosse-reta` `47.3s`); biblioteca reindexada para **408 itens**; artifact pendente (`10.33 MB`, `cratera-fogo-deserto`) arquivado no Drive e Actions em **`0`**.
+- **2026-12-23 (Novo Lote de 4 Shorts em `draft` + Migração #6):** após a fila de Shorts novos zerar com os uploads da PR #17 (`lhSe5xMBYl0`, `BxZEdyAjdQw`, `X1vSowimTZ8`, `ikcFpYFtFDc`) e a migração #6 (`curiosidade-cratera-fogo-deserto`, YT `pfGhQENqgpc`, restam 12), criados 4 novos Shorts em `status: "draft"`.
+- **2026-12-23 (Merge PR #17 + Prevenção de Duplicação + Migração #5):** PR #17 integrada à `main` trazendo `upload.json`/`facebook_upload.json` dos 4 Shorts de 22–23/12 antes dos crons de `12h17`/`12h37 BRT`; `curiosidade-cidade-subterranea-coober-pedy` migrado via cron (`ZM5i3icrmjI`).
 - **2026-12-22 (4 Shorts Gerados, QA Visual, Agendados + Drive/Actions `0` + Biblioteca `376`):** geradas 32 imagens sequencialmente via `generate-images.yml`, aprovados os 4 `.contact_sheet.jpg` e agendados sequencialmente em `feat/batch-2026-12-22-shorts` (`lhSe5xMBYl0`, `BxZEdyAjdQw`, `X1vSowimTZ8`, `ikcFpYFtFDc`); arquivados **8 artifacts (`210.56 MB`)** no Drive (`YouTube /github-actions-backup/{roblox|curiosidades}`).
 - **2026-12-21 (PRs #15 e #16 Mergeadas + Backup Drive / Actions `0`):** publicados os 2 especiais de Dom 20/12 (`O0WveeQrXQw`, `yEthdRi_7tc`), renomeado o rascunho de 27/12 para `especial-domingo-regras-absurdas-04`, agendados 4 Shorts (`DzC8aYj8am0`, `ja5qPjHdAdk`, `HiIgdDM7Af4`, `wXjFBVw6Yts`), criado `scripts/archive_actions_artifacts.py`, reduzido `retention-days` para `1` e arquivados **57/57 artifacts (~1.016 MB)**.
 - **2026-12-20 (Lote Completo dos 2 Canais + Fix Teste #26 + Domingo `16:9`):** criados 6 projetos em `draft`, corrigido Teste #26 sem Pillow e publicados os 2 especiais de domingo 20/12.

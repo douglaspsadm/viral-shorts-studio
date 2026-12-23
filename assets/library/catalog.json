@@ -1,5 +1,5 @@
 {
-  "total": 376,
+  "total": 408,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -1138,6 +1138,146 @@
       "description": "SEM PICADAS OU COM COMIDA? Vertical 9:16, dark cinematic photorealistic documentary still, moody volumetric lighting, 35mm film grain, split composition, a mosquito on skin in warm light versus an empty plate in cold lig"
     },
     {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_01.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 202077,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "E SE A TERRA FOSSE RETA? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic view of planet Earth suspended in dee"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_02.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 229582,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "23,5 GRAUS DE INCLINAÇÃO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tilted planet Earth seen from dark orbit showi"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_03.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 345601,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "O SEGREDO DAS ESTAÇÕES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic moody northern mountain forest split na"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_04.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 241814,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "FIM DAS ESTAÇÕES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie silent misty plain beneath a pale unchanging ove"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_05.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 272201,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "O CLIMA TRAVARIA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous satellite-style view of rigid parallel dark st"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_06.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 347148,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "CALOR SEM PAUSA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vast scorched cracked dark earth stretching under a bli"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_07.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254488,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "GELO ETERNO NOS POLOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, colossal jagged blue-black glacier walls towering"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_08.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 290795,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "COLAPSO NA NATUREZA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark solitary withered grain field covered in dark"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_09.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 265402,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "FAIXAS ESTREITAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic high-angle dusk view of a densely lit coastal"
+    },
+    {
+      "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_10.jpg",
+      "source": "projects/curiosidade-e-se-terra-fosse-reta",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 270561,
+      "tags": [
+        "curiosidade",
+        "fosse",
+        "reta",
+        "terra"
+      ],
+      "description": "SEM INVERNO OU COMO HOJE? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer silhouette standing on a quiet "
+    },
+    {
       "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_01.jpg",
       "source": "projects/curiosidade-estrada-some-no-mar",
       "style": "papercraft",
@@ -1880,6 +2020,146 @@
         "roraima"
       ],
       "description": "SUBIA OU VIA DE BAIXO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, narrow muddy expedition trail winding up a misty"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_01.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 268714,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "UM OLHO NO SAARA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking orbital view of the Richat Structure Eye "
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_02.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 281097,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "40 KM DE LARGURA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, high-altitude aerial shot over the immense circular sa"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_03.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 190448,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "REFERÊNCIA NO ESPAÇO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody view through a vintage dark spacecraft porth"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_04.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 266031,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "CRATERA DE METEORO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic glowing meteorite streak slicing through a"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_05.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 285143,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "NENHUM IMPACTO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody close-up of a geologist's gloved hand holding a da"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_06.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 306020,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "MAGMA SOB A CROSTA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dark geological visualization of deep glowing molten"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_07.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 315232,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "100 MILHÕES DE ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ancient tilted concentric ridges of dark quartzite "
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_08.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 217119,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "ESCULPIDO PELO VENTO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, fierce golden-brown desert wind sweeping fine sand"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_09.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 294792,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "SÓ VISÍVEL DO ALTO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone traveler silhouette standing on flat rocky Saha"
+    },
+    {
+      "path": "projects/curiosidade-olho-do-saara-espaco/assets/cena_10.jpg",
+      "source": "projects/curiosidade-olho-do-saara-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 278056,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "olho",
+        "saara"
+      ],
+      "description": "SOBREVOAR OU ACAMPAR? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, solitary small dark expedition tent lit softly by"
     },
     {
       "path": "projects/curiosidade-pedras-andam-deserto/assets/cena_01.jpg",
@@ -4338,6 +4618,102 @@
       "description": "DEVOLVEU A PÁGINA COLADA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden afternoon"
     },
     {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_01.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 106307,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "PROIBIDO FICAR ACORDADO Vertical 9:16, 3D blocky Roblox game aesthetic, moody glowing twilight town street with a giant glowing golden clock tower looming in the background, a blocky boy with short brown hair wearing bri"
+    },
+    {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_02.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 101094,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "MEU CACHORRO FUGIU Vertical 9:16, 3D blocky Roblox game aesthetic, cozy blue bedroom window at night, a cute small brown blocky puppy leaping out of an open ground-floor window chasing a bright glowing golden firefly int"
+    },
+    {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_03.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 108141,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "O VIGIA APARECEU Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic nighttime suburban street with streetlights flickering off one by one, a tall floating blocky clock-sentinel robot with a sleek navy cloak, glowin"
+    },
+    {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_04.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 116700,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "ESCONDIDO NO ARBUSTO Vertical 9:16, 3D blocky Roblox game aesthetic, moonlit blocky garden yard, the blocky boy in bright blue pajamas crouching carefully behind a green square hedge tossing a bone-shaped biscuit toward "
+    },
+    {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_05.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 109700,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "O HOLOFOTE NA JANELA Vertical 9:16, 3D blocky Roblox game aesthetic, thrilling night action shot, the blocky boy in bright blue pajamas hugging the cute brown blocky puppy tightly as he leaps back through the open bedroo"
+    },
+    {
+      "path": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_06.jpg",
+      "source": "projects/roblox-proibido-acordar-depois-das-dez",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 114662,
+      "tags": [
+        "acordar",
+        "das",
+        "depois",
+        "dez",
+        "proibido",
+        "roblox"
+      ],
+      "description": "SAÍA OU RESPEITAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm safe cozy bedroom lit by a soft bedside lamp, the relieved blocky boy in bright blue pajamas pulling the curtain shut while smiling down at the hap"
+    },
+    {
       "path": "projects/roblox-proibido-pedir-desculpa/assets/cena_01.jpg",
       "source": "projects/roblox-proibido-pedir-desculpa",
       "style": "roblox",
@@ -4420,6 +4796,102 @@
         "roblox"
       ],
       "description": "VOCÊ PASSARIA 1 DIA SEM PEDIR? 3D blocky Roblox game aesthetic, vertical 9:16 framing, triumphant victory shot in the golden sunset plaza: the blocky teen in a dark blue hoodie stands smiling surrounded by cheering block"
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_01.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121114,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "VIREI DIRETORA NA HORA Vertical 9:16, 3D blocky Roblox game aesthetic, bright colorful blocky school hallway lined with blue lockers, a blocky girl with a red ponytail, white collared shirt and navy sweater vest staring "
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_02.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 150260,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "A CADEIRA APARECEU Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon school hallway, the surprised blocky girl with red ponytail and navy sweater vest suddenly sitting in a grand spinning red leather executi"
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_03.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 153179,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "QUAL É SUA ORDEM? Vertical 9:16, 3D blocky Roblox game aesthetic, sunlit blocky principal office, a tall stern blocky vice-principal with gray hair and a dark suit holding a towering wobbly stack of blank paper sheets in"
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_04.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 147337,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "A TURMA ESPERANDO Vertical 9:16, 3D blocky Roblox game aesthetic, lively school office doorway, a crowd of eager blocky classmates peeking anxiously through the half-open office door with hopeful faces while the red-pony"
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_05.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 163173,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "RECREIO COM SORVETE Vertical 9:16, 3D blocky Roblox game aesthetic, joyful sunny school courtyard celebration, dozens of happy blocky students cheering and holding colorful blocky ice cream cones around a bright striped "
+    },
+    {
+      "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_06.jpg",
+      "source": "projects/roblox-quem-troca-de-lugar-com-o-diretor",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 147595,
+      "tags": [
+        "com",
+        "diretor",
+        "lugar",
+        "quem",
+        "roblox",
+        "troca"
+      ],
+      "description": "PROVA OU RECREIO? Vertical 9:16, 3D blocky Roblox game aesthetic, warm golden afternoon schoolyard, the red-ponytail blocky girl in navy sweater vest happily eating a colorful blocky ice cream cone while the smiling orig"
     },
     {
       "path": "projects/roblox-roubou-anel-grudou/assets/cena_01.jpg",
