@@ -1,0 +1,125 @@
+{
+  "title": "O Olho Gigante no Deserto do Saara Visível do Espaço",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Mistério geológico real em documentário sombrio cinematográfico (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe um olho gigante no deserto do Saara visível até do espaço.",
+      "caption": "UM OLHO NO SAARA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking orbital view of the Richat Structure Eye of the Sahara forming vast concentric dark blue and ochre stone rings across the shadowy desert floor at twilight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow awe-inspiring orbital push-in toward the massive concentric rings of the Eye of the Sahara"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele fica na Mauritânia e tem cerca de quarenta quilômetros de largura.",
+      "caption": "40 KM DE LARGURA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, high-altitude aerial shot over the immense circular sandstone ridges of Mauritania stretching to a hazy twilight horizon with long dramatic shadows, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Astronautas das primeiras missões espaciais usavam esses anéis como ponto de referência.",
+      "caption": "REFERÊNCIA NO ESPAÇO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody view through a vintage dark spacecraft porthole looking down at Earth's curved atmospheric glow and the faint circular bullseye formation in the desert below, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Por décadas, quase todo mundo apostou que era uma cratera de meteoro.",
+      "caption": "CRATERA DE METEORO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic glowing meteorite streak slicing through a dark stormy night sky above a vast barren rocky desert basin, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas quando cientistas analisaram as rochas, não havia nenhum vestígio de impacto.",
+      "caption": "NENHUM IMPACTO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody close-up of a geologist's gloved hand holding a dark layered desert rock sample under a focused headlamp beam at dusk with dusty field cliffs blurred behind, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow tense camera drift over a geologist inspecting ancient layered desert stone under moody dusk lighting"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O que formou esse olho foi magma subindo devagar sob a crosta.",
+      "caption": "MAGMA SOB A CROSTA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dark geological visualization of deep glowing molten magma pushing upward beneath fractured dark sedimentary rock layers inside Earth's crust, subtle orange glow, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Esse domo levantou camadas antigas de rocha há cem milhões de anos.",
+      "caption": "100 MILHÕES DE ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ancient tilted concentric ridges of dark quartzite and layered sandstone rising out of wind-swept Saharan sand under heavy overcast dusk clouds, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Depois, o vento e a água desgastaram o topo criando anéis perfeitos.",
+      "caption": "ESCULPIDO PELO VENTO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, fierce golden-brown desert wind sweeping fine sand veils across deeply eroded circular stone ridges in moody twilight lighting, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Atmospheric slow pan across wind-whipped desert sand drifting over eroded circular stone rings"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Do chão, quase ninguém percebe o desenho — só lá de cima.",
+      "caption": "SÓ VISÍVEL DO ALTO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone traveler silhouette standing on flat rocky Saharan plain surrounded by seemingly ordinary low stone hills stretching endlessly under dim twilight sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você preferia sobrevoar esse olho de helicóptero ou acampar bem no centro dele?",
+      "caption": "SOBREVOAR OU ACAMPAR?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, solitary small dark expedition tent lit softly by a warm lantern in the vast silent rocky center of the Sahara under a starry twilight sky, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Olho Gigante no Deserto do Saara Visível do Espaço 👁️🏜️ #shorts",
+    "description": "A Estrutura de Richat, na Mauritânia, tem cerca de 40 km de largura e serviu de referência para astronautas no espaço — mas não foi criada por um meteoro.\n\nVocê preferia sobrevoar o Olho do Saara de helicóptero ou acampar bem no centro dele?\n\n#Shorts #Curiosidades #Geologia #FatosReais",
+    "tags": [
+      "curiosidades",
+      "olho do saara",
+      "estrutura de richat",
+      "geologia",
+      "lugares reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

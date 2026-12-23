@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade É Proibido Ficar Acordado Depois das Dez",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com toque de recolher absurdo, resgate tenso e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, quem fica acordado depois das dez da noite perde o próprio quarto até o sol nascer de novo.",
+      "caption": "PROIBIDO FICAR ACORDADO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, moody glowing twilight town street with a giant glowing golden clock tower looming in the background, a blocky boy with short brown hair wearing bright blue pajamas and holding a small yellow flashlight looking nervously at the sky, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow tense push-in on the blue-pajama blocky boy looking up toward the glowing twilight clock tower"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Faltavam só dois minutos quando meu cachorrinho de blocos pulou a janela e saiu correndo atrás de um vaga-lume.",
+      "caption": "MEU CACHORRO FUGIU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, cozy blue bedroom window at night, a cute small brown blocky puppy leaping out of an open ground-floor window chasing a bright glowing golden firefly into a front yard while the blocky boy in blue pajamas reaches out shocked, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O sino gigante bateu dez horas e o vigia do relógio começou a patrulhar a rua apagando todas as luzes.",
+      "caption": "O VIGIA APARECEU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic nighttime suburban street with streetlights flickering off one by one, a tall floating blocky clock-sentinel robot with a sleek navy cloak, glowing cyan visor and a giant gleaming brass pocket watch patrolling down the road with a bright cone of cyan spotlight, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in on the floating clock-sentinel robot gliding down the dark street as streetlights flicker out"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Eu precisava trazer ele de volta sem fazer barulho. Joguei um biscoito perto da cerca e me escondi atrás do arbusto.",
+      "caption": "ESCONDIDO NO ARBUSTO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, moonlit blocky garden yard, the blocky boy in bright blue pajamas crouching carefully behind a green square hedge tossing a bone-shaped biscuit toward the cute brown blocky puppy near a wooden fence while cyan spotlight beams sweep past in the background, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Meu cachorro veio correndo silencioso, mas o holofote do vigia parou bem em cima da minha janela aberta segundos antes de eu entrar.",
+      "caption": "O HOLOFOTE NA JANELA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, thrilling night action shot, the blocky boy in bright blue pajamas hugging the cute brown blocky puppy tightly as he leaps back through the open bedroom window just inches ahead of a dramatic glowing cyan spotlight beam hitting the wall outside, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as the boy hugs his blocky puppy and vaults into the window just ahead of the sweeping cyan beam"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Consegui puxar a cortina a tempo. Se fosse você, saía de casa pra salvar seu pet ou respeitava o relógio?",
+      "caption": "SAÍA OU RESPEITAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm safe cozy bedroom lit by a soft bedside lamp, the relieved blocky boy in bright blue pajamas pulling the curtain shut while smiling down at the happy brown blocky puppy curled safely on his bed, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade É Proibido Ficar Acordado Depois das Dez ⏰😱 #roblox #shorts",
+    "description": "Nessa cidade, quem fica acordado depois das 22h perde o próprio quarto — mas meu cachorrinho fugiu pela janela faltando dois minutos!\n\nVocê saía de casa pra salvar seu pet ou respeitava o relógio?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

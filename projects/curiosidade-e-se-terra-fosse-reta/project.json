@@ -1,0 +1,125 @@
+{
+  "title": "E Se a Terra Não Fosse Inclinada? O Que Aconteceria",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "E se... / Ciência planetária em documentário sombrio cinematográfico (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se alguém endireitasse o eixo da Terra e tirasse sua inclinação?",
+      "caption": "E SE A TERRA FOSSE RETA?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic view of planet Earth suspended in deep starry darkness with a subtle thin glowing blue vertical axis line running straight through its poles, half bathed in stark sunlight and half in shadow, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow cinematic push-in on planet Earth suspended in deep space along a faint vertical glowing axis"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Hoje o planeta gira inclinado em vinte e três graus e meio.",
+      "caption": "23,5 GRAUS DE INCLINAÇÃO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tilted planet Earth seen from dark orbit showing its natural angled terminator line dividing sunlit oceans from deep night continents, crisp atmospheric blue rim, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "É exatamente esse ângulo torto que cria verão, inverno, outono e primavera.",
+      "caption": "O SEGREDO DAS ESTAÇÕES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic moody northern mountain forest split naturally between golden autumn foliage on sunlit ridges and crisp white snow frost in deep shadow, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Sem inclinação, todas as estações do ano desapareceriam do planeta para sempre.",
+      "caption": "FIM DAS ESTAÇÕES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie silent misty plain beneath a pale unchanging overcast twilight sky with bare motionless trees and a faded low sun fixed on the horizon, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o pior não seria perder o verão: o clima travaria inteiro.",
+      "caption": "O CLIMA TRAVARIA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous satellite-style view of rigid parallel dark storm bands locked permanently around Earth's mid-latitudes like frozen atmospheric belts, moody dramatic lighting, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow ominous push-in over rigid locked storm cloud bands stretching across Earth's horizon"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Na linha do Equador, o calor ficaria implacável todo santo dia.",
+      "caption": "CALOR SEM PAUSA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vast scorched cracked dark earth stretching under a blinding harsh white-amber sun haze with shimmering heat distortion and dry barren horizon, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Já os polos mergulhariam num gelo eterno cada vez mais espesso.",
+      "caption": "GELO ETERNO NOS POLOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, colossal jagged blue-black glacier walls towering above a frozen dark sea beneath an eternal dim polar twilight sky, drifting snow mist, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Sem ciclos de estação, safras inteiras e migrações de animais entrariam em colapso.",
+      "caption": "COLAPSO NA NATUREZA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark solitary withered grain field covered in dark gray fog with silhouettes of scattered birds circling confused above moody storm clouds, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow melancholic pan across a misty withered crop field under dark brooding clouds"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "A humanidade teria que se apertar em faixas estreitas de clima moderado.",
+      "caption": "FAIXAS ESTREITAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic high-angle dusk view of a densely lit coastal megacity squeezed tightly between towering icy dark mountains and a vast stormy sea, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você preferia viver num mundo sem inverno ou manter as quatro estações como hoje?",
+      "caption": "SEM INVERNO OU COMO HOJE?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer silhouette standing on a quiet rocky ridge overlooking a vast valley bathed in half warm golden dusk light and half cold blue winter mist, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se a Terra Não Fosse Inclinada? O Que Aconteceria 🌍❄️ #shorts",
+    "description": "A inclinação de 23,5 graus da Terra cria todas as estações do ano. Sem ela, o clima travaria entre calor constante no Equador e gelo eterno nos polos.\n\nVocê preferia viver num mundo sem inverno ou manter as quatro estações como hoje?\n\n#Shorts #Curiosidades #Ciencia #ESe",
+    "tags": [
+      "curiosidades",
+      "e se",
+      "ciencia",
+      "astronomia",
+      "planeta terra",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

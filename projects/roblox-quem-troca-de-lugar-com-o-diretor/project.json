@@ -1,0 +1,92 @@
+{
+  "title": "Troquei de Crachá e Virei Diretor da Escola por Um Dia",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime escolar com troca acidental de cargo e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa escola, quem encosta no crachá dourado vira diretor na hora, e todas as regras obedecem quem está usando ele.",
+      "caption": "VIREI DIRETORA NA HORA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright colorful blocky school hallway lined with blue lockers, a blocky girl with a red ponytail, white collared shirt and navy sweater vest staring amazed at a glowing golden star-emblem lanyard badge floating with magical golden sparkles in the air, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in on the glowing golden star badge shimmering in front of the red-ponytail blocky student in the school hallway"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "O diretor deixou o crachá cair no corredor, eu fui devolver e, assim que segurei, a cadeira dele apareceu embaixo de mim.",
+      "caption": "A CADEIRA APARECEU",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cartoon school hallway, the surprised blocky girl with red ponytail and navy sweater vest suddenly sitting in a grand spinning red leather executive chair that materialized with golden sparkles beneath her while holding the gleaming golden lanyard badge as students stare wide-eyed, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Na hora, o vice-diretor bravo chegou com uma pilha gigante de tarefas extras e perguntou qual era minha primeira ordem.",
+      "caption": "QUAL É SUA ORDEM?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunlit blocky principal office, a tall stern blocky vice-principal with gray hair and a dark suit holding a towering wobbly stack of blank paper sheets in front of the red-ponytail blocky girl sitting behind a big wooden desk wearing the glowing golden star badge, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Comedic push-in as the stern vice-principal balances a towering stack of paper in front of the student behind the principal desk"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A turma inteira olhou pela porta esperando eu cancelar a prova. Mas eu vi o relógio marcando o recreio de cinco minutos.",
+      "caption": "A TURMA ESPERANDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, lively school office doorway, a crowd of eager blocky classmates peeking anxiously through the half-open office door with hopeful faces while the red-ponytail blocky girl behind the desk glances thoughtfully up at a large round wall clock, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu assinei só uma regra nova: recreio de meia hora com sorvete grátis pra todos, e devolvi o crachá sorrindo.",
+      "caption": "RECREIO COM SORVETE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, joyful sunny school courtyard celebration, dozens of happy blocky students cheering and holding colorful blocky ice cream cones around a bright striped ice cream cart while the red-ponytail blocky girl hands the gleaming golden star badge back to the smiling original blocky principal, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Joyful pull-back over the sunlit school courtyard filled with cheering students holding colorful ice cream cones"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O diretor achou justo e manteve a regra. Se você virasse diretor por um dia: cancelava a prova ou dobrava o recreio?",
+      "caption": "PROVA OU RECREIO?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm golden afternoon schoolyard, the red-ponytail blocky girl in navy sweater vest happily eating a colorful blocky ice cream cone while the smiling original principal gives a friendly thumbs up beside the school entrance, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Troquei de Crachá e Virei Diretor da Escola por Um Dia 😳🏫 #roblox #shorts",
+    "description": "Nessa escola, quem encosta no crachá dourado vira diretor na hora — e eu só tive tempo de criar uma única regra nova!\n\nSe você virasse diretor por um dia: cancelava a prova ou dobrava o recreio?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
