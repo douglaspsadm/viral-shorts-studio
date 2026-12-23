@@ -1,24 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Created the next 4-Short batch (`2026-12-23/24/25` slots, 32 images total) in `status: "draft"` after live `2026-12-23` trend research; previous 4 Shorts (`lhSe5xMBYl0`, `BxZEdyAjdQw`, `X1vSowimTZ8`, `ikcFpYFtFDc`) and legacy migration #6 (`curiosidade-cratera-fogo-deserto`, YT `pfGhQENqgpc`) are live/scheduled; Sunday `2026-12-27` `16:9` specials remain `ready`.
+- **Current state / stage:** Completed full cycle for the 4 `2026-12-23` Shorts on `feat/batch-2026-12-23-shorts` (PR #18): 32 images generated, locally rendered `--strict` & visually QA'd, sequentially scheduled on YouTube + Facebook for `2026-12-24`, asset library reindexed to `408` items, and `5` GitHub Actions artifacts (`65.40 MB`) archived to Google Drive (`0` active). Merging PR #18 into `main` now (Human Owner N3 approved).
 - **Completed (with evidence):**
-  - **Live `2026-12-23` PT-BR trend research (`scripts/research_shorts.py --days 14 --max-results 8 --json`):**
-    - Roblox refs: `wOx98KBf7Fg` (219k/1d), `JFQKiT-sGGo` (142k/2d), `GBL8EZMI9xQ` (31k/1d), `mdvUQPfLQ-4` (23k/19h).
-    - Curiosidades refs: `NE48Mw96SW4` (30k/1d), `Huy5O7RP1gw` (1.2k/20h), `kyQeYbIGr_A` (1.3k/6h), `zywDRwJnNHg` (1.2k/23h).
-  - **4 new Shorts created in `status: "draft"` (validated via `render_short.py --validate-only`, `generate_images.py --dry-run`, `upload_youtube.py --dry-run`, `upload_facebook.py --dry-run`):**
-    - `projects/roblox-proibido-acordar-depois-das-dez` (6 scenes, 121 words, immediate / `2026-12-24 12:17 BRT`).
-    - `projects/roblox-quem-troca-de-lugar-com-o-diretor` (6 scenes, 122 words, `2026-12-24 18:17 BRT`).
-    - `projects/curiosidade-olho-do-saara-espaco` (10 scenes, 121 words, dark cinematic, `2026-12-24 18:37 BRT`).
-    - `projects/curiosidade-e-se-terra-fosse-reta` (10 scenes, 121 words, dark cinematic, `2026-12-25 18:37 BRT`).
-  - **Legacy Canal 2 migration queue:** `12` items remaining (`11` `curiosidade-*` + `papercraft-cidade-de-papel`; `curiosidade-cratera-fogo-deserto` migrated `2026-12-23`, YT `pfGhQENqgpc`).
-  - **Sunday `2026-12-27` `16:9` queue (both `ready`):** `especial-domingo-regras-absurdas-04` (`roblox`, `10:17 BRT`) and `longo-e-se-eletricidade-acabasse` (`curiosidades`, `10:37 BRT`).
-- **In progress:** Waiting for push + sequential GitHub Actions `generate-images.yml` runs on the 4 new `draft` Shorts.
-- **Blockers & awaiting approval:** Sandbox has no `CLOUDFLARE_API_TOKEN`, `NVIDIA_API_KEY`, or `gh` CLI; user must push changes and run `generate-images.yml` sequentially in GitHub Actions.
-- **Decisions taken (and rationale):** Kept all 4 new Shorts in `status: "draft"` until Cloudflare/NVIDIA images are generated and visually QA'd; kept Curiosidades scripts around ~121 words across 10 scenes at `+6%`/`-2Hz` so rendered Shorts stay around ~46 s (< 58 s).
-- **Skills used (§2.2.1 I):** `youtube-trend-hunter`, `ganchos-shorts`, `ctas-shorts`, `shot-plan`.
-- **Files touched:** `projects/roblox-proibido-acordar-depois-das-dez/{project.json,decisions.md}`, `projects/roblox-quem-troca-de-lugar-com-o-diretor/{project.json,decisions.md}`, `projects/curiosidade-olho-do-saara-espaco/{project.json,decisions.md}`, `projects/curiosidade-e-se-terra-fosse-reta/{project.json,decisions.md}`, `STATE.md`, `HANDOFF.md`.
+  - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51444608450`, `51444857228`, `51445120302`, `51445420002`.
+  - **Scheduled Shorts (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota incl. legacy `pfGhQENqgpc`):**
+    - `roblox-proibido-acordar-depois-das-dez` (`45.1s`): YT `TUSKcdhzzDA` / FB `1489144325963023` (`2026-12-24T15:17:00Z`, run `51450326685`).
+    - `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`): YT `agRJ_xhtq0Y` / FB `2288563068394171` (`2026-12-24T21:17:00Z`, run `51451196125`).
+    - `curiosidade-olho-do-saara-espaco` (`47.7s`): YT `muVmoFF-jW4` / FB `2412544769586073` (`2026-12-24T15:37:00Z`, run `51452123193`).
+    - `curiosidade-e-se-terra-fosse-reta` (`47.3s`): YT `zJgCuozEb4o` / FB `1645421077629608` (`2026-12-24T21:37:00Z`, run `51452858115`).
+  - **Drive backup & Actions cleanup:** Archived `5` artifacts (`65.40 MB`: `cratera-fogo-deserto` + 4 new Shorts) into `YouTube /github-actions-backup/{roblox|curiosidades}`; verified `0` active artifacts.
+  - **Asset library:** `assets/library/catalog.json` reindexed to `408` items (+32 images).
+- **In progress:** Validating and merging PR #18 (`feat/batch-2026-12-23-shorts` -> `main`).
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Verified PT-day upload count (`1`) before scheduling `4` more (`5/5` safe cap). Recorded all `upload.json`/`facebook_upload.json` on the feature branch before merging to `main` to prevent duplicate uploads.
+- **Skills used (§2.2.1 I):** `gdrive`, `github`.
+- **Files touched:** `projects/{roblox-proibido-acordar-depois-das-dez,roblox-quem-troca-de-lugar-com-o-diretor,curiosidade-olho-do-saara-espaco,curiosidade-e-se-terra-fosse-reta}/{project.json,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && node scripts/governance/check-handoff.mjs`
-  - `python3 scripts/next_slot.py --channel roblox --aspect 9:16`
-- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on `2027-01-01` (`retention-days: 1`).
-- **Next step:** Push changes and run `.github/workflows/generate-images.yml` sequentially for (1) `roblox-proibido-acordar-depois-das-dez`, (2) `roblox-quem-troca-de-lugar-com-o-diretor`, (3) `curiosidade-olho-do-saara-espaco`, and (4) `curiosidade-e-se-terra-fosse-reta`, then visually QA, promote to `ready`, and publish/schedule via `render-and-upload.yml`.
+  - `python3 scripts/archive_actions_artifacts.py --delete`
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** None (`2026-12-24` is full on both channels; Sunday `2026-12-27` `16:9` specials are both `ready`).
+- **Next step:** Produce next batch of `9:16` Shorts for `2026-12-25` (12 legacy Curiosidades items remain at 1/day `12h37 BRT`).
