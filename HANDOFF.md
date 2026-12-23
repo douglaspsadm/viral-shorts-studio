@@ -1,22 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** All 4 new Shorts (`2026-12-23` to `2026-12-24` slots) passed 32/32 visual QA (`768x1344`), `--strict` validation, and were promoted to `status: "ready"` alongside both `2026-12-27` Sunday `16:9` specials; `assets/library/catalog.json` reindexed to `376` items.
+- **Current state / stage:** Merged PR #17 (`feat/batch-2026-12-22-shorts` + `origin/main` commit `a9fa260` and cron migration `82362f6`) into `main`, restoring `upload.json`/`facebook_upload.json` for all 4 `2026-12-22/23` Shorts before today's `15:17Z`/`15:37Z` crons could double-post them. Asset catalog at `376` items; `0` drafts pending; Sunday `2026-12-27` `16:9` specials are both `ready`.
 - **Completed (with evidence):**
-  - **32/32 visual QA & `--strict` validation passed -> promoted to `status: "ready"`:**
-    - `projects/roblox-toda-aposta-e-lei` (6/6 `768x1344` OK -> `2026-12-23 12:17 BRT`).
-    - `projects/roblox-tudo-que-voce-quebra-gruda` (6/6 `768x1344` OK -> `2026-12-23 18:17 BRT`).
-    - `projects/curiosidade-buraco-outro-lado-terra` (10/10 `768x1344` OK -> `2026-12-23 18:37 BRT`).
-    - `projects/curiosidade-monte-roraima-mundo-perdido` (10/10 `768x1344` OK -> `2026-12-24 18:37 BRT`).
-  - **Sunday `16:9` queue (`2026-12-27`) already `ready`:** `especial-domingo-regras-absurdas-04` (`roblox`, `10:17 BRT`) and `longo-e-se-eletricidade-acabasse` (`curiosidades`, `10:37 BRT`).
-  - **Asset library synced:** `python3 scripts/asset_library.py index` -> `376` items in `assets/library/catalog.json`.
-  - **Legacy Canal 2 migration queue:** `12` pending Shorts (next: `curiosidade-cratera-fogo-deserto`; `curiosidade-cidade-subterranea-coober-pedy` migrated `2026-12-22`, YT `ZM5i3icrmjI`).
-- **In progress:** Ready to push to `main` so GitHub Actions crons (`12:17`/`18:17` Roblox, `12:37`/`18:37` Curiosidades) or manual `render-and-upload.yml` dispatches publish/schedule all 4 Shorts.
-- **Blockers & awaiting approval:** Sandbox has no `gh` CLI or `.git` repo; user must push changes to GitHub before the `12:17 BRT` cron or trigger `render-and-upload.yml` manually.
-- **Decisions taken (and rationale):** Visually verified every single one of the 32 newly generated images (`view_file`) before promoting from `draft` to `ready`, and reindexed `assets/library/catalog.json` so all 32 high-res scenes are immediately searchable in the Web Studio.
-- **Skills used (§2.2.1 I):** None (standard QA, validation, and status promotion).
-- **Files touched:** `projects/roblox-toda-aposta-e-lei/project.json`, `projects/roblox-tudo-que-voce-quebra-gruda/project.json`, `projects/curiosidade-buraco-outro-lado-terra/project.json`, `projects/curiosidade-monte-roraima-mundo-perdido/project.json`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - **PR #17 scheduled Shorts (live on `main`):**
+    - `roblox-toda-aposta-e-lei` (`43.5s`): YT `lhSe5xMBYl0` / FB `1775917140837073` (`2026-12-22T21:17:00Z`).
+    - `roblox-tudo-que-voce-quebra-gruda` (`44.3s`): YT `BxZEdyAjdQw` / FB `1521804459920591` (`2026-12-23T15:17:00Z`).
+    - `curiosidade-buraco-outro-lado-terra` (`46.0s`): YT `X1vSowimTZ8` / FB `1082512444854393` (`2026-12-23T15:37:00Z`).
+    - `curiosidade-monte-roraima-mundo-perdido` (`46.0s`): YT `ikcFpYFtFDc` / FB `1137117229314755` (`2026-12-23T21:37:00Z`).
+  - **Legacy migration #5 completed via cron (`82362f6`):** `curiosidade-cidade-subterranea-coober-pedy` -> YT `ZM5i3icrmjI` (`13` legacy items remaining).
+  - **Sunday `2026-12-27` `16:9` queue (both `ready`):** `especial-domingo-regras-absurdas-04` (`roblox`, `10h17 BRT`) and `longo-e-se-eletricidade-acabasse` (`curiosidades`, `10h37 BRT`).
+  - **Asset library:** `assets/library/catalog.json` at `376` items.
+- **In progress:** Merging PR #17 into `main` (Human Owner N3 approved) and archiving completed Actions artifacts to Drive.
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Merged `origin/main` (`a9fa260`, `82362f6`) into PR #17 before merging to `main` so all 4 `upload.json` records land on `main` ahead of today's crons (preventing duplicate uploads).
+- **Skills used (§2.2.1 I):** `github`, `gdrive`.
+- **Files touched:** `STATE.md`, `HANDOFF.md`, `assets/library/catalog.json`, `projects/curiosidade-cidade-subterranea-coober-pedy/upload.json`, `projects/{roblox-toda-aposta-e-lei,roblox-tudo-que-voce-quebra-gruda,curiosidade-buraco-outro-lado-terra,curiosidade-monte-roraima-mundo-perdido}/{project.json,upload.json,facebook_upload.json}`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && node scripts/governance/check-handoff.mjs`
-  - `python3 scripts/next_slot.py --channel roblox --aspect 9:16`
-- **Open risks:** Monthly GitHub Actions storage meter (`0.45 GB / 0.5 GB`) may lag until GitHub recalculates billing usage / resets on `2027-01-01` (`retention-days: 1`).
-- **Next step:** Push to GitHub before `12:17 BRT` today so the `12:17`/`12:37`/`18:17`/`18:37 BRT` crons (or manual `render-and-upload.yml` runs) render and publish/schedule today's 4 slots (`roblox-toda-aposta-e-lei`, `roblox-tudo-que-voce-quebra-gruda`, legacy `curiosidade-cratera-fogo-deserto` + `curiosidade-buraco-outro-lado-terra`, and tomorrow `curiosidade-monte-roraima-mundo-perdido`).
+  - `python3 scripts/archive_actions_artifacts.py --delete`
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** No new `9:16` Shorts exist yet for `2026-12-23 18h17 BRT` (Roblox) or `2026-12-24` (both channels).
+- **Next step:** Produce next batch of daily Shorts (`23/12 18h17 BRT` Roblox + `24/12` both channels).
