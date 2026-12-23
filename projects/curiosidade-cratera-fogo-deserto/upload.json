@@ -1,10 +1,23 @@
 {
-  "channel": "roblox",
-  "video_id": "Ukv_fWD6200",
-  "url": "https://youtube.com/shorts/Ukv_fWD6200",
-  "requested_privacy": "private",
-  "returned_privacy": "private",
-  "publish_at": "2026-12-10T15:17:00Z",
-  "uploaded_at": "2026-12-09T20:36:43Z",
-  "title": "A Cratera no Deserto Que Queima Sem Parar Há 50 Anos 🔥 #roblox #shorts"
+  "channel": "curiosidades",
+  "video_id": "pfGhQENqgpc",
+  "url": "https://youtube.com/shorts/pfGhQENqgpc",
+  "requested_privacy": "public",
+  "returned_privacy": "public",
+  "publish_at": null,
+  "returned_publish_at": null,
+  "uploaded_at": "2026-12-23T20:56:32Z",
+  "title": "A Cratera no Deserto Que Queima Sem Parar Há 50 Anos 🔥 #shorts",
+  "legacy_uploads": [
+    {
+      "channel": "roblox",
+      "video_id": "Ukv_fWD6200",
+      "url": "https://youtube.com/shorts/Ukv_fWD6200",
+      "requested_privacy": "private",
+      "returned_privacy": "private",
+      "publish_at": "2026-12-10T15:17:00Z",
+      "uploaded_at": "2026-12-09T20:36:43Z",
+      "title": "A Cratera no Deserto Que Queima Sem Parar Há 50 Anos 🔥 #roblox #shorts"
+    }
+  ]
 }
