@@ -1,21 +1,22 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed sequential image generation (32 images), local `--strict` renders, visual QA on `.contact_sheet.jpg`, promoted all 4 `2026-12-23` Shorts to `status: "ready"` on `feat/batch-2026-12-23-shorts`, reindexed `assets/library/catalog.json` to `408` items, and archived the pending Actions artifact (`10.33 MB`, `0` active).
+- **Current state / stage:** Completed full cycle for the 4 `2026-12-23` Shorts on `feat/batch-2026-12-23-shorts` (PR #18): 32 images generated, locally rendered `--strict` & visually QA'd, sequentially scheduled on YouTube + Facebook for `2026-12-24`, asset library reindexed to `408` items, and `5` GitHub Actions artifacts (`65.40 MB`) archived to Google Drive (`0` active). Merging PR #18 into `main` now (Human Owner N3 approved).
 - **Completed (with evidence):**
   - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51444608450`, `51444857228`, `51445120302`, `51445420002`.
-  - **Local `--strict` renders & visual QA (0 warnings, all promoted `status: "ready"`):**
-    - `roblox-proibido-acordar-depois-das-dez` (`45.1s`, 6/6 OK, `roblox`, `+6Hz`).
-    - `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`, 6/6 OK, `roblox`, `+6Hz`).
-    - `curiosidade-olho-do-saara-espaco` (`47.7s`, 10/10 OK, `curiosidades`, `-2Hz`).
-    - `curiosidade-e-se-terra-fosse-reta` (`47.3s`, 10/10 OK, `curiosidades`, `-2Hz`).
-  - **Asset library & Actions cleanup:** Reindexed `assets/library/catalog.json` to `408` items (+32 images); archived `short-curiosidade-cratera-fogo-deserto.zip` (`10.33 MB`) to Drive (`YouTube /github-actions-backup/curiosidades/`), verified `0` active artifacts.
-- **In progress:** Opening PR #18 (`feat/batch-2026-12-23-shorts` -> `main`) for Human Owner review/merge (no uploads dispatched yet, per user instruction).
-- **Blockers & awaiting approval:** Explicit approval needed before merging PR #18 into `main` (N3) or scheduling uploads via `render-and-upload.yml`.
-- **Decisions taken (and rationale):** Kept changes on a dedicated branch (`feat/batch-2026-12-23-shorts`) and did not dispatch `render-and-upload.yml` because the user asked specifically to render and move to `ready`.
+  - **Scheduled Shorts (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota incl. legacy `pfGhQENqgpc`):**
+    - `roblox-proibido-acordar-depois-das-dez` (`45.1s`): YT `TUSKcdhzzDA` / FB `1489144325963023` (`2026-12-24T15:17:00Z`, run `51450326685`).
+    - `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`): YT `agRJ_xhtq0Y` / FB `2288563068394171` (`2026-12-24T21:17:00Z`, run `51451196125`).
+    - `curiosidade-olho-do-saara-espaco` (`47.7s`): YT `muVmoFF-jW4` / FB `2412544769586073` (`2026-12-24T15:37:00Z`, run `51452123193`).
+    - `curiosidade-e-se-terra-fosse-reta` (`47.3s`): YT `zJgCuozEb4o` / FB `1645421077629608` (`2026-12-24T21:37:00Z`, run `51452858115`).
+  - **Drive backup & Actions cleanup:** Archived `5` artifacts (`65.40 MB`: `cratera-fogo-deserto` + 4 new Shorts) into `YouTube /github-actions-backup/{roblox|curiosidades}`; verified `0` active artifacts.
+  - **Asset library:** `assets/library/catalog.json` reindexed to `408` items (+32 images).
+- **In progress:** Validating and merging PR #18 (`feat/batch-2026-12-23-shorts` -> `main`).
+- **Blockers & awaiting approval:** None.
+- **Decisions taken (and rationale):** Verified PT-day upload count (`1`) before scheduling `4` more (`5/5` safe cap). Recorded all `upload.json`/`facebook_upload.json` on the feature branch before merging to `main` to prevent duplicate uploads.
 - **Skills used (§2.2.1 I):** `gdrive`, `github`.
-- **Files touched:** `projects/{roblox-proibido-acordar-depois-das-dez,roblox-quem-troca-de-lugar-com-o-diretor,curiosidade-olho-do-saara-espaco,curiosidade-e-se-terra-fosse-reta}/project.json`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-proibido-acordar-depois-das-dez,roblox-quem-troca-de-lugar-com-o-diretor,curiosidade-olho-do-saara-espaco,curiosidade-e-se-terra-fosse-reta}/{project.json,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
+  - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-  - Next free slots: `2026-12-24T15:17:00Z` / `21:17:00Z` (Roblox), `2026-12-24T15:37:00Z` / `21:37:00Z` (Curiosidades).
-- **Open risks:** Do not push `status: "ready"` without later scheduling sequentially (`render-and-upload.yml`, `publish_now=false`) or letting crons pick them up one per slot.
-- **Next step:** Human Owner approves merging PR #18 (and/or tells us to schedule the 4 Shorts sequentially via `render-and-upload.yml`).
+- **Open risks:** None (`2026-12-24` is full on both channels; Sunday `2026-12-27` `16:9` specials are both `ready`).
+- **Next step:** Produce next batch of `9:16` Shorts for `2026-12-25` (12 legacy Curiosidades items remain at 1/day `12h37 BRT`).
