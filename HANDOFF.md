@@ -1,22 +1,24 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed full cycle for the 4 `2026-12-23` Shorts on `feat/batch-2026-12-23-shorts` (PR #18): 32 images generated, locally rendered `--strict` & visually QA'd, sequentially scheduled on YouTube + Facebook for `2026-12-24`, asset library reindexed to `408` items, and `5` GitHub Actions artifacts (`65.40 MB`) archived to Google Drive (`0` active). Merging PR #18 into `main` now (Human Owner N3 approved).
+- **Current state / stage:** Completed full 5/5 daily-quota cycle on `feat/batch-2026-12-24-shorts`: 4 new `9:16` Shorts created/generated/QA'd (32 images + 1 regenerated frame), 5 videos sequentially scheduled on YouTube + Facebook (`25/12` full on both channels + Sunday `27/12` Roblox `16:9` special), asset library reindexed to `440` items, and `6` GitHub Actions artifacts (`129.23 MB`) archived to Google Drive (`0` active). Opening PR to `main` (awaiting Human Owner N3 merge approval).
 - **Completed (with evidence):**
-  - **Images generated sequentially on `main` (`generate-images.yml`, `768×1344`, `missing=0`):** runs `51444608450`, `51444857228`, `51445120302`, `51445420002`.
-  - **Scheduled Shorts (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota incl. legacy `pfGhQENqgpc`):**
-    - `roblox-proibido-acordar-depois-das-dez` (`45.1s`): YT `TUSKcdhzzDA` / FB `1489144325963023` (`2026-12-24T15:17:00Z`, run `51450326685`).
-    - `roblox-quem-troca-de-lugar-com-o-diretor` (`47.5s`): YT `agRJ_xhtq0Y` / FB `2288563068394171` (`2026-12-24T21:17:00Z`, run `51451196125`).
-    - `curiosidade-olho-do-saara-espaco` (`47.7s`): YT `muVmoFF-jW4` / FB `2412544769586073` (`2026-12-24T15:37:00Z`, run `51452123193`).
-    - `curiosidade-e-se-terra-fosse-reta` (`47.3s`): YT `zJgCuozEb4o` / FB `1645421077629608` (`2026-12-24T21:37:00Z`, run `51452858115`).
-  - **Drive backup & Actions cleanup:** Archived `5` artifacts (`65.40 MB`: `cratera-fogo-deserto` + 4 new Shorts) into `YouTube /github-actions-backup/{roblox|curiosidades}`; verified `0` active artifacts.
-  - **Asset library:** `assets/library/catalog.json` reindexed to `408` items (+32 images).
-- **In progress:** Validating and merging PR #18 (`feat/batch-2026-12-23-shorts` -> `main`).
-- **Blockers & awaiting approval:** None.
-- **Decisions taken (and rationale):** Verified PT-day upload count (`1`) before scheduling `4` more (`5/5` safe cap). Recorded all `upload.json`/`facebook_upload.json` on the feature branch before merging to `main` to prevent duplicate uploads.
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):** runs `51615135260`, `51615365818`, `51615628037`, `51615890523`; regenerated defective `roblox-se-alguem-falar-duvido/assets/cena_04.jpg` in run `51616260627` after contact-sheet QA caught duplicated protagonist.
+  - **Local `--strict` renders & Visual QA:** `duvido` (`41.5s`), `5-segundos` (`44.2s`), `sol-apagasse` (`48.3s`), `centralia` (`54.8s`) — all contact sheets inspected and approved (`32/32`).
+  - **Scheduled uploads (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota, `0` cron uploads ran today PT-day):**
+    - `roblox-se-alguem-falar-duvido` (`9:16`): YT `_ZGCoAxKipk` / FB `1652303376000200` (`2026-12-25T15:17:00Z`, run `51617102236`).
+    - `roblox-regra-dos-cinco-segundos` (`9:16`): YT `v7v4DI8SMCI` / FB `1485967906384151` (`2026-12-25T21:17:00Z`, run `51617575372`).
+    - `curiosidade-e-se-o-sol-apagasse` (`9:16`): YT `i-i7upZ9XsU` / FB `3737822999709867` (`2026-12-25T15:37:00Z`, run `51618183265`).
+    - `curiosidade-cidade-fantasma-centralia` (`9:16`): YT `k_UrlbnNGdE` / FB `1702094028214372` (`2026-12-25T21:37:00Z`, run `51618831234`).
+    - `especial-domingo-regras-absurdas-04` (`16:9`): YT `143Nxx3Fnig` / FB `1688391062725944` (`2026-12-27T13:17:00Z`, run `51619468544`).
+  - **Drive backup & Actions cleanup:** Archived & deleted `6/6` artifacts (`129.23 MB`, `failed: 0`, manifest `manifest-20261224T160952Z.json` in Drive folder `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `440` items (+32 images).
+- **In progress:** Running tests/governance checks and opening PR (`feat/batch-2026-12-24-shorts` -> `main`).
+- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main` (merge before `2026-12-25` cron so `upload.json` records are present on `main`).
+- **Decisions taken (and rationale):** Verified `0` PT-day cron uploads before dispatching all `5/5` daily quota slots (using already-ready `especial-domingo-regras-absurdas-04` as video #5 to save Cloudflare Neurons). Regenerated only `duvido/assets/cena_04.jpg` instead of the whole project.
 - **Skills used (§2.2.1 I):** `gdrive`, `github`.
-- **Files touched:** `projects/{roblox-proibido-acordar-depois-das-dez,roblox-quem-troca-de-lugar-com-o-diretor,curiosidade-olho-do-saara-espaco,curiosidade-e-se-terra-fosse-reta}/{project.json,upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-se-alguem-falar-duvido,roblox-regra-dos-cinco-segundos,curiosidade-e-se-o-sol-apagasse,curiosidade-cidade-fantasma-centralia}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-04/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`2026-12-24` is full on both channels; Sunday `2026-12-27` `16:9` specials are both `ready`).
-- **Next step:** Produce next batch of `9:16` Shorts for `2026-12-25` (12 legacy Curiosidades items remain at 1/day `12h37 BRT`).
+  - `python3 scripts/archive_actions_artifacts.py --delete`
+- **Open risks:** Merge PR into `main` before `2026-12-27` Sunday cron so `especial-domingo-regras-absurdas-04` is not re-uploaded. `longo-e-se-eletricidade-acabasse` (`16:9`, Canal 2) remains `ready` for Dom `27/12 10h37 BRT`.
+- **Next step:** Merge PR (N3 approval), then produce next batch of `9:16` Shorts for `2026-12-26` (12 legacy Curiosidades items remain at 1/day `12h37 BRT`).
