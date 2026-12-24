@@ -1,0 +1,125 @@
+{
+  "title": "A Cidade Real Que Queima debaixo da Terra Há 60 Anos",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "reference_notes": {
+    "format": "Micro-documentário sombrio de lugar real extremo (Centralia, EUA — 10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe uma cidade real nos Estados Unidos que está pegando fogo debaixo do chão há mais de sessenta anos.",
+      "caption": "QUEIMA HÁ 60 ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting empty asphalt street in a foggy Appalachian town with thick eerie white sulfur smoke rising silently through deep glowing cracks in the dark pavement, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow eerie push-in over the cracked misty street as white steam drifts upward from warm glowing fissures"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela se chama Centralia e já foi um lugar comum com mais de mil moradores.",
+      "caption": "CENTRALIA, PENSILVÂNIA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, wide moody dusk shot of a quiet small American hillside valley town surrounded by dark dense pine forests under heavy overcast slate-gray clouds, nostalgic cinematic atmosphere, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Em mil novecentos e sessenta e dois, um incêndio num lixão atingiu um veio de carvão subterrâneo.",
+      "caption": "O INCÊNDIO DE 1962",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic subterranean view of a dark coal mine tunnel seam glowing softly with deep orange-red smoldering embers and swirling ash dust drifting along jagged black rock walls, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Tentaram apagar com água e escavadeiras, mas o fogo desceu ainda mais fundo.",
+      "caption": "IMPOSSÍVEL DE APAGAR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, moody twilight shot of thick steaming clouds billowing up from a wet dark excavated hillside trench while distant silhouettes of heavy digging machinery stand in heavy shadow, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O pior veio em oitenta e um: o quintal de um garoto simplesmente se abriu debaixo dos pés dele.",
+      "caption": "O CHÃO SE ABRIU",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic documentary shot of a gaping collapsed dark muddy backyard sinkhole surrounded by wet grass and yellow caution tape venting thick pale warm steam into overcast dusk air, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense slow push-in toward the steaming collapsed sinkhole rim surrounded by wet dark grass"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Era um buraco quente com quarenta e cinco metros de profundidade soltando gás tóxico.",
+      "caption": "45 METROS DE FUNDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vertigo-inducing downward cinematic view looking into a deep steaming jagged subterranean cavern fissure glowing dimly with warm volcanic-amber haze deep below cold gray mist, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "O governo demoliu quase todas as casas e apagou o CEP da cidade do mapa.",
+      "caption": "APAGADA DO MAPA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting desolate grid of empty overgrown concrete driveways and bare grassy lots stretching across a misty hillside where an entire neighborhood once stood, somber twilight light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Os geólogos calculam que o carvão lá embaixo ainda tem lenha pra queimar por duzentos e cinquenta anos.",
+      "caption": "MAIS 250 ANOS DE FOGO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie warped abandoned dark highway buckling across misty forest hills with curling wisps of warm gray smoke escaping silently from hairline fractures in the asphalt, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow brooding pan along the abandoned steaming forest highway disappearing into thick autumn fog"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Mesmo assim, menos de dez moradores se recusam a sair e vivem lá até hoje.",
+      "caption": "OS ÚLTIMOS MORADORES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, solitary modest weathered wooden house standing alone on an empty foggy hillside street with one warm golden porch lamp glowing softly through drifting twilight mist, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você ficaria na casa onde nasceu ou largaria tudo sem olhar pra trás?",
+      "caption": "FICARIA OU LARGARIA TUDO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic silhouette of a lone person standing on a quiet foggy hillside road between a warm glowing porch light behind them and dark misty woods ahead, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Cidade Real Que Queima debaixo da Terra Há 60 Anos 🔥🌫️ #shorts",
+    "description": "Em Centralia, na Pensilvânia, um incêndio subterrâneo de carvão queima sem parar desde 1962 — e ainda tem combustível pra mais 250 anos.\n\nVocê ficaria na casa onde nasceu ou largaria tudo sem olhar pra trás?\n\n#Shorts #Curiosidades #FatosReais #LugaresReais",
+    "tags": [
+      "curiosidades",
+      "fatos reais",
+      "centralia",
+      "cidade fantasma",
+      "lugares misteriosos",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

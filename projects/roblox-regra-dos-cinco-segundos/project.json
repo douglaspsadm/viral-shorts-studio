@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade a Regra dos 5 Segundos Te Congela",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com proibição de ficar parado 5 segundos, corrida escolar tensa e justiça poética",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, se você ficar parado por cinco segundos no mesmo lugar, o chão vira gelo e te prende até o amanhecer.",
+      "caption": "5 SEGUNDOS PARADO = GELO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, brightly lit futuristic school hallway with glossy checkered tiles, a blocky boy in a yellow hoodie and teal backpack stepping urgently forward as glowing cyan frost crystals spread across the floor right behind his heels, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in on glowing cyan frost spreading across the checkered school floor right behind the running blocky boy"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Até na hora da aula, ninguém para de mexer os pés nem pra copiar a matéria ou amarrar o tênis.",
+      "caption": "NINGUÉM PARA UM SEGUNDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant blocky classroom with colorful desks and windows, blocky students marching happily in place beside their chairs while holding pencils and notebooks, faint blue timer rings glowing softly beneath their feet, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Quando eu carregava uma pilha gigante de livros no corredor, um garoto derrubou meu caderno de propósito pra me fazer parar.",
+      "caption": "ARMADILHA NO CORREDOR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, busy colorful blocky school corridor, a smug blocky bully in a black bomber jacket tapping a bright red notebook tumbling across the polished floor while the surprised blocky boy in a yellow hoodie balances a tall stack of colorful blocky books, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in as the red notebook tumbles across the corridor floor while the yellow-hoodie boy balances his books"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "O cronômetro no meu pé chegou em quatro segundos enquanto eu me esticava todo pra pegar as folhas soltas.",
+      "caption": "QUATRO SEGUNDOS NO RELÓGIO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, tense close medium action shot in the school corridor, bright orange warning frost glowing around the sneakers of the blocky boy in a yellow hoodie leaning low with focused eyes while white paper sheets flutter across the floor, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu me joguei deslizando de joelhos pelo corredor inteiro pra zerar o gelo e pegar tudo sem parar de me mover.",
+      "caption": "DESLIZE PRA SALVAR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, thrilling action shot down the glossy school hallway, the blocky boy in a yellow hoodie sliding smoothly forward on his knees along the shiny tiles catching the bright red notebook mid-slide with sparkling white motion trails behind him, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back tracking the yellow-hoodie boy sliding smoothly on his knees to scoop up the red notebook"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mas o garoto que ficou rindo parado por cinco segundos congelou igual estátua. Você deslizava no corredor ou deixava o caderno pra trás?",
+      "caption": "DESLIZAVA OU DEIXAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, comedic sunny afternoon school hallway, the smug blocky bully in a black bomber jacket completely frozen stiff up to his knees inside a sparkling translucent cyan ice block with a shocked expression, while the smiling blocky boy in a yellow hoodie walks casually past holding his red notebook safely, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade a Regra dos 5 Segundos Te Congela ❄️😱 #roblox #shorts",
+    "description": "Nessa cidade, se você ficar parado por 5 segundos no mesmo lugar, o chão vira gelo e te prende até o amanhecer! Mas o valentão esqueceu de contar o próprio tempo.\n\nVocê deslizava no corredor ou deixava o caderno pra trás?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
