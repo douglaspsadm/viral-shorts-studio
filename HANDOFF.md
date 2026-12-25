@@ -1,28 +1,25 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** PR #19 merged into `main`. On `feat/batch-2026-12-25-shorts`, all 4 new `9:16` Shorts were created, generated (`32/32` images via Actions), rendered locally `--strict`, visually QA'd & approved, marked `status: "ready"`, and reindexed (`472` assets). Combined with ready `longo-e-se-eletricidade-acabasse` (`16:9`), **5/5 videos are ready to schedule**, but **upload is BLOCKED** because both YouTube OAuth secrets expired (`invalid_grant: Token has been expired or revoked.`, 7-day OAuth Testing cap).
+- **Current state / stage:** Completed full 5/5 daily-quota cycle on `feat/batch-2026-12-25-shorts` (PR #20) after Human Owner refreshed both permanent YouTube OAuth tokens: 4 new `9:16` Shorts created/generated/QA'd (`32/32` images, `472` library items) + Sunday `16:9` Channel 2 special all sequentially scheduled on YouTube + Facebook (`26/12` full on both channels + both Sunday `27/12` `16:9` specials scheduled). Merging PR #20 into `main` next.
 - **Completed (with evidence):**
   - **PR #19 merged into `main`:** all 5 scheduled videos from `2026-12-24` landed on `main` (plus cron migration of `curiosidade-estrada-some-no-mar`, YT `qIdVQDIIx2Y`).
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):**
-    - `roblox-nota-de-prova-e-dinheiro`: run `51799835343` (6 imgs, 38s).
-    - `roblox-quem-manda-sao-as-criancas`: run `51799965264` hit Cloudflare `3030` filter on `small blocky girl`/`adult`; sanitized prompts (`805b839`) and succeeded in run `51800675887` (6 imgs, 45s).
-    - `curiosidade-espaco-sem-traje`: run `51800834574` (10 imgs, 59s).
-    - `curiosidade-porta-do-inferno-kola`: run `51801023181` (10 imgs, 51s).
-  - **Local `--strict` renders & Visual QA (`32/32` approved):** `nota-de-prova` (`39.3s`), `criancas` (`38.9s`), `espaco-sem-traje` (`50.8s`), `kola` (`54.0s`) — all contact sheets inspected with zero defects.
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):** runs `51799835343`, `51800675887` (after sanitizing Cloudflare `3030` phrasing), `51800834574`, `51801023181`.
+  - **Local `--strict` renders & Visual QA (`32/32` approved):** `nota-de-prova` (`39.3s`), `criancas` (`38.9s`), `espaco-sem-traje` (`50.8s`), `kola` (`54.0s`).
+  - **Scheduled uploads (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota, `0` successful cron uploads today PT-day):**
+    - `roblox-nota-de-prova-e-dinheiro` (`9:16`): YT `QsrTXfRwdmM` / FB `1487751976798810` (`2026-12-26T15:17:00Z`, run `51851959171`).
+    - `roblox-quem-manda-sao-as-criancas` (`9:16`): YT `Tiqk2dc13TA` / FB `2066318323902287` (`2026-12-26T21:17:00Z`, run `51852347876`).
+    - `curiosidade-espaco-sem-traje` (`9:16`): YT `U4WkZL8Homs` / FB `1399139618840210` (`2026-12-26T15:37:00Z`, run `51852685768`).
+    - `curiosidade-porta-do-inferno-kola` (`9:16`): YT `mHXXrEWtybo` / FB `1590402696231598` (`2026-12-26T21:37:00Z`, run `51853140367`).
+    - `longo-e-se-eletricidade-acabasse` (`16:9`): YT `bUSWzqSmE5U` / FB `2039024050550384` (`2026-12-27T13:37:00Z`, run `51853752438`).
   - **Asset library:** `assets/library/catalog.json` reindexed to `472` items (+32).
-  - **Drive backup (partial):** `1/4` archived & deleted (`curiosidade-estrada-some-no-mar.zip`, `8.50 MB`); `3/4` (`47.55 MB`) hit transient `gdrive` 403 `RATE_LIMIT_EXCEEDED` on shared GCP project.
-- **In progress:** Running tests/governance checks and opening PR #20 (`feat/batch-2026-12-25-shorts` -> `main`).
-- **Blockers & awaiting approval:**
-  1. **`YOUTUBE_TOKEN` (Channel 1 — `roblox`) expired** (`run 51801720105`: `invalid_grant: Token has been expired or revoked.`).
-  2. **`YOUTUBE_TOKEN_CURIOSIDADES` (Channel 2 — `curiosidades`) expired** (`run 51802267985`: `invalid_grant: Token has been expired or revoked.`).
-  - Human Owner must re-run `--auth-only` for both channels locally, update both GitHub Secrets, and switch OAuth Consent Screen from **Testing** to **In production** to stop 7-day expiry.
-- **Decisions taken (and rationale):** Stopped dispatching remaining 3 uploads immediately after both channel tokens returned `invalid_grant` to avoid wasting Actions minutes. Left all 4 Shorts in `status: "ready"` without `upload.json` so they schedule cleanly once tokens are updated.
+  - **Drive backup:** `10/10` artifacts (`215.05 MB` total) archived & deleted across Drive backup runs (`0` active in GitHub Actions; latest manifest `manifest-20261225T220933Z.json` in `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`).
+- **In progress:** Updating PR #20 (`feat/batch-2026-12-25-shorts` -> `main`), awaiting Human Owner N3 approval to merge into `main`.
+- **Blockers & awaiting approval:** Awaiting N3 merge approval for PR #20 (both OAuth tokens verified working!).
+- **Decisions taken (and rationale):** Verified `0` successful PT-day cron uploads before dispatching all `5/5` daily quota slots. Recorded all `upload.json`/`facebook_upload.json` on the PR branch before merging into `main` to prevent duplicate uploads.
 - **Skills used (§2.2.1 I):** `github`, `gdrive`.
-- **Files touched:** `projects/{roblox-nota-de-prova-e-dinheiro,roblox-quem-manda-sao-as-criancas,curiosidade-espaco-sem-traje,curiosidade-porta-do-inferno-kola}/{project.json,decisions.md,assets/*}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-nota-de-prova-e-dinheiro,roblox-quem-manda-sao-as-criancas,curiosidade-espaco-sem-traje,curiosidade-porta-do-inferno-kola}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/longo-e-se-eletricidade-acabasse/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `.agents/rules/learned-fixes.md`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/upload_youtube.py --auth-only` (update secret `YOUTUBE_TOKEN`)
-  - `python3 scripts/upload_youtube.py --auth-only --channel curiosidades` (update secret `YOUTUBE_TOKEN_CURIOSIDADES`)
   - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** Both daily cron pipelines will fail uploads until both YouTube OAuth secrets are refreshed.
-- **Next step:** Refresh both YouTube OAuth tokens (+ switch OAuth app to `In production`), merge PR #20, then dispatch sequential uploads for the 5 ready videos (`nota-de-prova`, `criancas`, `espaco-sem-traje`, `kola`, `longo-e-se-eletricidade-acabasse`).
+- **Open risks:** None (`26/12` and both Sunday `27/12` `16:9` specials are scheduled; next open `9:16` slot is Monday `28/12`).
+- **Next step:** Finish Drive cleanup (retry after 1 min) and produce next batch of `9:16` Shorts for Monday `2026-12-28` (11 legacy Curiosidades items remain at 1/day `12h37 BRT`).
