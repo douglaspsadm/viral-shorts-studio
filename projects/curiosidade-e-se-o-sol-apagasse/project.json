@@ -1,0 +1,125 @@
+{
+  "title": "E Se o Sol Apagasse Agora? Os Primeiros 8 Minutos",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Simulação científica 'E se...' em documentário cinematográfico sombrio (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se o Sol simplesmente apagasse agora mesmo no meio do dia?",
+      "caption": "E SE O SOL APAGASSE?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking view from deep space of the blazing golden Sun suddenly dimming and collapsing into a faint smoky amber ember surrounded by infinite black starry void, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow ominous push-in as the glowing Sun dims into darkness against deep starry space"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Por oito minutos e vinte segundos, ninguém na Terra perceberia nada.",
+      "caption": "8 MINUTOS DE ILUSÃO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, calm late-afternoon city avenue bathed in warm golden sunlight with long dramatic shadows while distant dark storm-like twilight quietly waits far on the horizon, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "A última luz já estaria viajando pelo espaço até atingir nossos olhos.",
+      "caption": "A ÚLTIMA LUZ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ethereal beams of golden sunlight piercing through vast deep cosmic blackness toward the tiny blue crescent silhouette of Earth in the far distance, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Depois disso, o céu inteiro ficaria preto em menos de um segundo.",
+      "caption": "ESCURIDÃO INSTANTÂNEA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic wide shot of a sprawling coastal metropolis plunged abruptly into pitch-black star-filled midday darkness with glowing orange streetlights flickering on below, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o choque real não seria o escuro: a gravidade sumiria junto.",
+      "caption": "SEM LUZ E SEM GRAVIDADE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic orbital photograph of dark blue planet Earth drifting straight off a faint curved glowing orbital arc into uncharted interstellar blackness, moody chiaroscuro rim light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow suspenseful push-in on Earth breaking straight away into dark interstellar space"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Sem a puxada do Sol, a Terra sairia disparada em linha reta pelo vazio.",
+      "caption": "À DERIVA NO ESPAÇO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting lone planet Earth illuminated only by dim city lights racing across an immense cold nebula and endless field of distant icy stars, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Em uma semana, a temperatura despencaria abaixo de zero em todo o planeta.",
+      "caption": "UMA SEMANA: CONGELOU",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie silent modern city street buried beneath heavy frost and swirling blue-white blizzard snow under a pitch-black starry sky, dim amber window glows, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Em um ano, uma grossa crosta de gelo selaria todos os oceanos.",
+      "caption": "OCEANOS CONGELADOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, colossal jagged frozen ocean wave ridges sealed under thick translucent dark blue ice extending to an endless twilight-black horizon, subtle blowing snow mist, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric pan across immense frozen ocean ridges beneath an endless star-filled black sky"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Mesmo assim, a vida sobreviveria perto de fontes vulcânicas no fundo do mar.",
+      "caption": "VIDA NO ABISMO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody underwater lighting, shallow depth of field, 35mm film grain, deep abyssal ocean floor glowing with dramatic orange-amber hydrothermal volcanic vents billowing dark mineral plumes surrounded by ghostly translucent deep-sea creatures, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Para tentar sobreviver, você iria pro fundo do oceano ou pra bunkers debaixo da terra?",
+      "caption": "OCEANO OU SUBTERRÂNEO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted human figure standing at an icy rocky overlook staring down toward both a dimly glowing deep subterranean bunker hatch and a vast frozen midnight sea, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se o Sol Apagasse Agora? Os Primeiros 8 Minutos 🌑☀️ #shorts",
+    "description": "Se o Sol apagasse neste instante, a Terra continuaria iluminada e em órbita por 8 minutos e 20 segundos. Depois disso, a escuridão e a falta de gravidade chegariam juntas.\n\nPara tentar sobreviver, você iria pro fundo do oceano ou pra bunkers debaixo da terra?\n\n#Shorts #Curiosidades #Ciencia #Astronomia #ESe",
+    "tags": [
+      "curiosidades",
+      "e se",
+      "sol",
+      "astronomia",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

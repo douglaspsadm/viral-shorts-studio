@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Se Alguém Falar Duvido Você Obedece",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra verbal irresistível ('duvido'), reviravolta inteligente e dilema 50/50",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, se alguém olha nos seus olhos e diz duvido, seu corpo obedece sozinho sem você conseguir parar.",
+      "caption": "SE FALAR DUVIDO, OBEDECE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright winter town square with glowing frosty lanterns, a blocky boy in a red hoodie looking shocked with wide eyes as golden energy rings shimmer around his feet forcing him forward, while a grinning blocky rival in a dark purple jacket points straight at him, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in on the shocked blocky boy in a red hoodie glowing with golden rings as his rival points"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo mundo anda de cabeça baixa na rua pra não cruzar olhar com nenhum brincalhão da escola.",
+      "caption": "NINGUÉM OLHA NOS OLHOS",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, snowy blocky town sidewalk near a colorful school gate, several blocky students wearing bright scarves and hoodies walking cautiously with heads tilted down avoiding eye contact, crisp winter daylight, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Na praça congelada, o valentão parou na minha frente e gritou duvido você pular na fonte gelada agora!",
+      "caption": "DESAFIO NA FONTE GELADA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic winter town square beside a large glowing blue ice-covered circular stone fountain, the arrogant blocky rival in a dark purple jacket shouting triumphantly with a pointing hand while the blocky boy in a red hoodie is frozen in alarm right at the edge of the icy fountain, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in on the rival pointing at the glowing icy fountain as the red-hoodie boy tenses at the rim"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Minhas pernas saltaram sozinhas pro alto. Mas bem no meio do pulo eu encarei ele de volta.",
+      "caption": "NO MEIO DO SALTO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dynamic side-angle action shot above a sparkling icy blue stone fountain in a snowy town square, exactly two distinct characters: a single blocky boy wearing a bright red hoodie leaping high in mid-air above the frozen fountain looking back with a clever smirk, and a separate surprised blocky rival wearing a dark purple jacket standing firmly on the dry snowy pavement outside the fountain rim looking up in shock, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Antes de tocar na água, eu gritei duvido você me puxar daqui antes de eu contar três!",
+      "caption": "VIREI O JOGO NO AR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, explosive comedic action moment at the icy fountain, the grinning blocky boy in a red hoodie grabbing safely onto the stone rim while a glowing golden ring launches the panicked blocky rival in a dark purple jacket forward, slipping headfirst with splashing blocky ice droplets, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as the red-hoodie boy catches the rim while the rival slips forward splashing into the icy fountain"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ele escorregou e caiu inteiro no gelo no meu lugar. E você, ia fugir de olhar pros outros ou usar essa regra pra dar o troco?",
+      "caption": "FUGIR OU DAR O TROCO?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright crisp winter afternoon at the town square, the soaked shivering blocky rival in a purple jacket sitting grumpy inside the shallow cracked icy blue fountain surrounded by snowy blocks, while the victorious blocky boy in a red hoodie stands calmly outside smiling and dusting off his sleeves, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Se Alguém Falar Duvido Você Obedece 😱🔥 #roblox #shorts",
+    "description": "Nessa cidade, se alguém olha nos seus olhos e diz 'duvido', seu corpo obedece sozinho! Mas o valentão escolheu a hora errada pra me desafiar na fonte congelada.\n\nVocê ia fugir de olhar pros outros ou usar essa regra pra dar o troco?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
