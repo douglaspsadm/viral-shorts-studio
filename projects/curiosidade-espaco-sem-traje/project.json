@@ -1,0 +1,125 @@
+{
+  "title": "E Se Você Saísse no Espaço Sem Traje Agora?",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Simulação científica 'E se...' em documentário cinematográfico sombrio (10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se você abrisse a escotilha de uma nave e saísse no espaço sem traje?",
+      "caption": "NO ESPAÇO SEM TRAJE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic silhouette of a lone space traveler standing inside an open dark metallic orbital airlock gazing out into the infinite black star-filled void above the curved glowing blue limb of Earth, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow suspenseful push-in through the dark airlock toward the vast starry void and glowing curve of Earth"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nos filmes, o corpo explode ou congela em menos de um segundo.",
+      "caption": "O MITO DOS FILMES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting close orbital view of a cracked reflective astronaut visor drifting alone through deep space illuminated by harsh cold rim sunlight against pitch darkness, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas a física real é muito mais estranha: você não explode coisa nenhuma.",
+      "caption": "VOCÊ NÃO EXPLODE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie serene shot of a solitary astronaut floating motionless in complete silent vacuum above Earth's dark night hemisphere with shimmering city lights below, moody chiaroscuro lighting, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A sua pele e seus vasos são elásticos o bastante pra segurar a pressão interna.",
+      "caption": "A PELE SEGURA TUDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric scientific macro shot of delicate glowing human vascular fibers and translucent blue tension lines suspended against a deep dark cosmic background, calm documentary aesthetic, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O perigo imediato é outro: se segurar o ar, seus pulmões rasgam na hora.",
+      "caption": "NUNCA SEGURE O AR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic zero-gravity scene inside a depressurizing dark steel space capsule as mist and tiny glistening vapor droplets burst outward from an open hatch into deep starry blackness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in as swirling silver vapor rushes silently out of the depressurizing hatch into space"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Sem pressão, a saliva na sua língua começa a ferver em temperatura ambiente.",
+      "caption": "A SALIVA FERVE FRIA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, striking macro photograph of tiny iridescent water droplets spontaneously boiling and turning into crystalline mist spheres floating in zero gravity inside dark blue backlighting, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Você ainda fica consciente por cerca de quinze segundos vendo tudo ao redor.",
+      "caption": "15 SEGUNDOS ACORDADO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dizzying point-of-view shot drifting slowly away from a dimly lit orbital space station truss surrounded by spinning pinpoints of cold distant stars and blinding sliver of white sunlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E você nem congelaria rápido, porque no vácuo não existe ar pra roubar calor.",
+      "caption": "NÃO CONGELA RÁPIDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting contrast of a lone dark metallic satellite half-bathed in searing bright golden solar glare and half shrouded in icy deep-blue cosmic shadow, silent void, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow atmospheric pan across the stark sunlit-and-shadowed surface of a silent orbital satellite"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Resgatado em até noventa segundos, um humano sobreviveria quase sem sequelas.",
+      "caption": "RESGATE EM 90 SEGUNDOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense dramatic space rescue framing showing a bright warm rescue beacon shining from an approaching spacecraft airlock door cutting through pitch-black orbit above Earth, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Pela vista da Terra, você aceitaria ficar cinco segundos fora ou nunca sairia da nave?",
+      "caption": "SAIRIA OU FICARIA?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking awe-inspiring view from a shadowy spacecraft window framing the luminous sapphire crescent of Earth rising silently over pitch-black horizon stars, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Você Saísse no Espaço Sem Traje Agora? 🚀🌑 #shorts",
+    "description": "Você não explode e nem congela na hora no vácuo espacial! Entenda segundo a segundo o que a física real faz com o corpo humano fora da nave.\n\nPela vista da Terra, você aceitaria ficar 5 segundos fora ou nunca sairia da nave?\n\n#Shorts #Curiosidades #Ciencia #Espaco #ESe",
+    "tags": [
+      "curiosidades",
+      "espaco",
+      "e se",
+      "astronomia",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

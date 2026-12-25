@@ -1,24 +1,25 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed full 5/5 daily-quota cycle on `feat/batch-2026-12-24-shorts`: 4 new `9:16` Shorts created/generated/QA'd (32 images + 1 regenerated frame), 5 videos sequentially scheduled on YouTube + Facebook (`25/12` full on both channels + Sunday `27/12` Roblox `16:9` special), asset library reindexed to `440` items, and `6` GitHub Actions artifacts (`129.23 MB`) archived to Google Drive (`0` active). Opening PR to `main` (awaiting Human Owner N3 merge approval).
+- **Current state / stage:** Completed full 5/5 daily-quota cycle on `feat/batch-2026-12-25-shorts` (PR #20) after Human Owner refreshed both permanent YouTube OAuth tokens: 4 new `9:16` Shorts created/generated/QA'd (`32/32` images, `472` library items) + Sunday `16:9` Channel 2 special all sequentially scheduled on YouTube + Facebook (`26/12` full on both channels + both Sunday `27/12` `16:9` specials scheduled). Merging PR #20 into `main` next.
 - **Completed (with evidence):**
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):** runs `51615135260`, `51615365818`, `51615628037`, `51615890523`; regenerated defective `roblox-se-alguem-falar-duvido/assets/cena_04.jpg` in run `51616260627` after contact-sheet QA caught duplicated protagonist.
-  - **Local `--strict` renders & Visual QA:** `duvido` (`41.5s`), `5-segundos` (`44.2s`), `sol-apagasse` (`48.3s`), `centralia` (`54.8s`) — all contact sheets inspected and approved (`32/32`).
-  - **Scheduled uploads (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota, `0` cron uploads ran today PT-day):**
-    - `roblox-se-alguem-falar-duvido` (`9:16`): YT `_ZGCoAxKipk` / FB `1652303376000200` (`2026-12-25T15:17:00Z`, run `51617102236`).
-    - `roblox-regra-dos-cinco-segundos` (`9:16`): YT `v7v4DI8SMCI` / FB `1485967906384151` (`2026-12-25T21:17:00Z`, run `51617575372`).
-    - `curiosidade-e-se-o-sol-apagasse` (`9:16`): YT `i-i7upZ9XsU` / FB `3737822999709867` (`2026-12-25T15:37:00Z`, run `51618183265`).
-    - `curiosidade-cidade-fantasma-centralia` (`9:16`): YT `k_UrlbnNGdE` / FB `1702094028214372` (`2026-12-25T21:37:00Z`, run `51618831234`).
-    - `especial-domingo-regras-absurdas-04` (`16:9`): YT `143Nxx3Fnig` / FB `1688391062725944` (`2026-12-27T13:17:00Z`, run `51619468544`).
-  - **Drive backup & Actions cleanup:** Archived & deleted `6/6` artifacts (`129.23 MB`, `failed: 0`, manifest `manifest-20261224T160952Z.json` in Drive folder `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `440` items (+32 images).
-- **In progress:** Running tests/governance checks and opening PR (`feat/batch-2026-12-24-shorts` -> `main`).
-- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main` (merge before `2026-12-25` cron so `upload.json` records are present on `main`).
-- **Decisions taken (and rationale):** Verified `0` PT-day cron uploads before dispatching all `5/5` daily quota slots (using already-ready `especial-domingo-regras-absurdas-04` as video #5 to save Cloudflare Neurons). Regenerated only `duvido/assets/cena_04.jpg` instead of the whole project.
-- **Skills used (§2.2.1 I):** `gdrive`, `github`.
-- **Files touched:** `projects/{roblox-se-alguem-falar-duvido,roblox-regra-dos-cinco-segundos,curiosidade-e-se-o-sol-apagasse,curiosidade-cidade-fantasma-centralia}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-04/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+  - **PR #19 merged into `main`:** all 5 scheduled videos from `2026-12-24` landed on `main` (plus cron migration of `curiosidade-estrada-some-no-mar`, YT `qIdVQDIIx2Y`).
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):** runs `51799835343`, `51800675887` (after sanitizing Cloudflare `3030` phrasing), `51800834574`, `51801023181`.
+  - **Local `--strict` renders & Visual QA (`32/32` approved):** `nota-de-prova` (`39.3s`), `criancas` (`38.9s`), `espaco-sem-traje` (`50.8s`), `kola` (`54.0s`).
+  - **Scheduled uploads (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota, `0` successful cron uploads today PT-day):**
+    - `roblox-nota-de-prova-e-dinheiro` (`9:16`): YT `QsrTXfRwdmM` / FB `1487751976798810` (`2026-12-26T15:17:00Z`, run `51851959171`).
+    - `roblox-quem-manda-sao-as-criancas` (`9:16`): YT `Tiqk2dc13TA` / FB `2066318323902287` (`2026-12-26T21:17:00Z`, run `51852347876`).
+    - `curiosidade-espaco-sem-traje` (`9:16`): YT `U4WkZL8Homs` / FB `1399139618840210` (`2026-12-26T15:37:00Z`, run `51852685768`).
+    - `curiosidade-porta-do-inferno-kola` (`9:16`): YT `mHXXrEWtybo` / FB `1590402696231598` (`2026-12-26T21:37:00Z`, run `51853140367`).
+    - `longo-e-se-eletricidade-acabasse` (`16:9`): YT `bUSWzqSmE5U` / FB `2039024050550384` (`2026-12-27T13:37:00Z`, run `51853752438`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `472` items (+32).
+  - **Drive backup:** `10/10` artifacts (`215.05 MB` total) archived & deleted across Drive backup runs (`0` active in GitHub Actions; latest manifest `manifest-20261225T220933Z.json` in `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`).
+- **In progress:** Updating PR #20 (`feat/batch-2026-12-25-shorts` -> `main`), awaiting Human Owner N3 approval to merge into `main`.
+- **Blockers & awaiting approval:** Awaiting N3 merge approval for PR #20 (both OAuth tokens verified working!).
+- **Decisions taken (and rationale):** Verified `0` successful PT-day cron uploads before dispatching all `5/5` daily quota slots. Recorded all `upload.json`/`facebook_upload.json` on the PR branch before merging into `main` to prevent duplicate uploads.
+- **Skills used (§2.2.1 I):** `github`, `gdrive`.
+- **Files touched:** `projects/{roblox-nota-de-prova-e-dinheiro,roblox-quem-manda-sao-as-criancas,curiosidade-espaco-sem-traje,curiosidade-porta-do-inferno-kola}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/longo-e-se-eletricidade-acabasse/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `.agents/rules/learned-fixes.md`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
   - `python3 scripts/archive_actions_artifacts.py --delete`
-- **Open risks:** Merge PR into `main` before `2026-12-27` Sunday cron so `especial-domingo-regras-absurdas-04` is not re-uploaded. `longo-e-se-eletricidade-acabasse` (`16:9`, Canal 2) remains `ready` for Dom `27/12 10h37 BRT`.
-- **Next step:** Merge PR (N3 approval), then produce next batch of `9:16` Shorts for `2026-12-26` (12 legacy Curiosidades items remain at 1/day `12h37 BRT`).
+  - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
+- **Open risks:** None (`26/12` and both Sunday `27/12` `16:9` specials are scheduled; next open `9:16` slot is Monday `28/12`).
+- **Next step:** Finish Drive cleanup (retry after 1 min) and produce next batch of `9:16` Shorts for Monday `2026-12-28` (11 legacy Curiosidades items remain at 1/day `12h37 BRT`).

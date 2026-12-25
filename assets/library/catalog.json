@@ -1,5 +1,5 @@
 {
-  "total": 440,
+  "total": 472,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -1548,6 +1548,146 @@
       "description": "SEM INVERNO OU COMO HOJE? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone explorer silhouette standing on a quiet "
     },
     {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_01.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 228942,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "NO ESPAÇO SEM TRAJE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic silhouette of a lone space traveler standi"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_02.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 158249,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "O MITO DOS FILMES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting close orbital view of a cracked reflective a"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_03.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 207496,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "VOCÊ NÃO EXPLODE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie serene shot of a solitary astronaut floating mot"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_04.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 244407,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "A PELE SEGURA TUDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric scientific macro shot of delicate glowin"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_05.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 304018,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "NUNCA SEGURE O AR Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic zero-gravity scene inside a depressurizing d"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_06.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 274557,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "A SALIVA FERVE FRIA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, striking macro photograph of tiny iridescent water "
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_07.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 288790,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "15 SEGUNDOS ACORDADO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dizzying point-of-view shot drifting slowly away f"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_08.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 206377,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "NÃO CONGELA RÁPIDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting contrast of a lone dark metallic satellite "
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_09.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 224710,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "RESGATE EM 90 SEGUNDOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense dramatic space rescue framing showing a br"
+    },
+    {
+      "path": "projects/curiosidade-espaco-sem-traje/assets/cena_10.jpg",
+      "source": "projects/curiosidade-espaco-sem-traje",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 229941,
+      "tags": [
+        "curiosidade",
+        "espaco",
+        "sem",
+        "traje"
+      ],
+      "description": "SAIRIA OU FICARIA? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking awe-inspiring view from a shadowy space"
+    },
+    {
       "path": "projects/curiosidade-estrada-some-no-mar/assets/cena_01.jpg",
       "source": "projects/curiosidade-estrada-some-no-mar",
       "style": "papercraft",
@@ -2654,6 +2794,146 @@
         "tres"
       ],
       "description": "BRAÇOS COM MENTE PRÓPRIA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and soft colored shadows,"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_01.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 284688,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "23 CM DE LARGURA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark eerie close-up of a heavy bolted rusty circular "
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_02.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 262090,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "12 KM DE PROFUNDIDADE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, desolate wide dusk photograph of a decaying tall "
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_03.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 285481,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "A CORRIDA PRO FUNDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric gritty interior of a massive steel indu"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_04.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 248183,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "MAIS FUNDO QUE O MAR Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vertigo-inducing straight-down perspective inside "
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_05.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 214880,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "FÓSSEIS A 7 KM DE FUNDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic moody laboratory macro view of a dark "
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_06.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 293330,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "ÁGUA ONDE NÃO DEVERIA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting ultra-detailed subterranean view of glis"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_07.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 263280,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "CALOR INESPERADO: 180°C Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous subterranean view of dark rugged rock w"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_08.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 332773,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "ROCHA IGUAL PLÁSTICO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic close-up of a warped glowing dark steel i"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_09.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 266522,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "SELADO PRA SEMPRE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, desolate quiet moody photograph of an abandoned crack"
+    },
+    {
+      "path": "projects/curiosidade-porta-do-inferno-kola/assets/cena_10.jpg",
+      "source": "projects/curiosidade-porta-do-inferno-kola",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 273817,
+      "tags": [
+        "curiosidade",
+        "inferno",
+        "kola",
+        "porta"
+      ],
+      "description": "CAVAR OU DEIXAR FECHADO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted explorer holding a faint cold"
     },
     {
       "path": "projects/curiosidade-praia-areia-preta-islandia/assets/cena_01.jpg",
@@ -4648,6 +4928,90 @@
       "description": "A COROA CAIU NO MEU PÉ Vertical 9:16, 3D blocky Roblox game aesthetic, bright triumphant sunset lighting in the Roblox battle arena, the blocky Roblox boy avatar with messy dark-brown hair, cyan hoodie and white sneakers"
     },
     {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_01.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118383,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "NOTA DE PROVA = DINHEIRO Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant futuristic school plaza with glowing golden hologram coins floating above a desk, a single cheerful blocky boy wearing a green varsi"
+    },
+    {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_02.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 173555,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "QUEM TIRA DEZ OSTENTA Vertical 9:16, 3D blocky Roblox game aesthetic, sunny colorful blocky school courtyard, exactly two distinct characters: a smug blocky rich kid wearing a white blazer and dark sunglasses riding a gl"
+    },
+    {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_03.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139945,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "TRAPAÇA NA PROVA Vertical 9:16, 3D blocky Roblox game aesthetic, brightly lit school classroom interior with wooden desks, exactly two distinct characters: a sneaky blocky kid in a white blazer hiding a bright red ink st"
+    },
+    {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_04.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 140820,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "PROVA SURPRESA COM SCANNER Vertical 9:16, 3D blocky Roblox game aesthetic, grand glowing school auditorium filled with rows of neat desks, dramatic sweeping cyan laser scanner beams crossing smoothly from the ceiling acr"
+    },
+    {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_05.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 137016,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "O ALARME PEGOU ELE Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic classroom moment, a bright red warning spotlight beaming down directly onto a panicked blocky kid in a white blazer dropping his red sta"
+    },
+    {
+      "path": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_06.jpg",
+      "source": "projects/roblox-nota-de-prova-e-dinheiro",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 177477,
+      "tags": [
+        "dinheiro",
+        "nota",
+        "prova",
+        "roblox"
+      ],
+      "description": "ESTUDAVA OU COLAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, joyful sunny school cafeteria counter decorated with golden balloons, a single proud smiling blocky boy in a green varsity jacket standing behind the co"
+    },
+    {
       "path": "projects/roblox-passos-contados/assets/cena_01.jpg",
       "source": "projects/roblox-passos-contados",
       "style": "roblox",
@@ -5066,6 +5430,96 @@
         "roblox"
       ],
       "description": "VOCÊ PASSARIA 1 DIA SEM PEDIR? 3D blocky Roblox game aesthetic, vertical 9:16 framing, triumphant victory shot in the golden sunset plaza: the blocky teen in a dark blue hoodie stands smiling surrounded by cheering block"
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_01.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 129934,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "CRIANÇAS NO COMANDO Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny whimsical blocky city hall building facade adorned with colorful balloons and floating confetti, a cheerful blocky toy mayor character wear"
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_02.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 141025,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "SORVETE E PULA-PULA Vertical 9:16, 3D blocky Roblox game aesthetic, colorful cheerful daytime blocky town street, happy blocky townsfolk wearing colorful business suits neatly bouncing on giant glowing blue trampolines l"
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_03.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 170875,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "O DIRETOR TENTOU PROIBIR Vertical 9:16, 3D blocky Roblox game aesthetic, grand bright city hall chamber, a grumpy blocky cartoon principal wearing a dark gray suit, glasses and thick black mustache slamming a giant gray "
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_04.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119626,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "DISFARCE MUITO SUSPEITO Vertical 9:16, 3D blocky Roblox game aesthetic, comedic sunny city hall hallway, a grumpy blocky cartoon character with a huge obvious black mustache wearing an oversized bright orange hoodie, sid"
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_05.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 151692,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "PEGO NO DISFARCE Vertical 9:16, 3D blocky Roblox game aesthetic, bright energetic city hall plaza with glowing cameras and colorful confetti bursting in the air, a surprised blocky character wearing an oversized orange h"
+    },
+    {
+      "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_06.jpg",
+      "source": "projects/roblox-quem-manda-sao-as-criancas",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 182455,
+      "tags": [
+        "criancas",
+        "manda",
+        "quem",
+        "roblox",
+        "sao"
+      ],
+      "description": "QUAL LEI VOCÊ IA CRIAR? Vertical 9:16, 3D blocky Roblox game aesthetic, funny sunny afternoon town park street, a grumpy blocky cartoon principal in a gray suit and black mustache bouncing awkwardly high in the air on a "
     },
     {
       "path": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_01.jpg",
