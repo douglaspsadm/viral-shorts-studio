@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Quem Manda São as Crianças",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com inversão de autoridade (crianças governam a cidade), vilão tentando burlar regra e punição cômica",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, só quem tem menos de dez anos pode mandar e os adultos obedecem todas as leis.",
+      "caption": "CRIANÇAS NO COMANDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny whimsical blocky city hall steps adorned with colorful balloons and confetti, a single confident small blocky girl wearing a blue overalls outfit and a shiny golden mayor crown waving happily beside a tall smiling blocky policeman standing politely at attention behind her, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Cheerful cinematic push-in on the crowned kid mayor waving from the sunny city hall steps"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Na rua principal, o semáforo vira pista de pula-pula e toda sexta tem sorvete obrigatório no café.",
+      "caption": "SORVETE E PULA-PULA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, colorful cheerful daytime blocky town street, happy blocky adults wearing business suits neatly bouncing on giant glowing blue trampolines lined along a bright crosswalk while carrying colorful blocky ice cream cones, vibrant lighting, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas o diretor ranzinza odiava brincar e apareceu na prefeitura tentando proibir o recreio da cidade.",
+      "caption": "O DIRETOR TENTOU PROIBIR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, grand bright city hall chamber, exactly two distinct characters: a grumpy tall blocky adult principal wearing a dark gray suit and thick black mustache slamming a giant gray rulebook onto a wooden podium, while a calm small blocky girl mayor in blue overalls and golden crown sits comfortably in a tall red chair across from him, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in as the grumpy gray-suited principal slams a giant book on the podium before the kid mayor"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele até vestiu moletom colorido e boné virado pra fingir ser criança e assinar o decreto sozinho.",
+      "caption": "DISFARCE MUITO SUSPEITO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, comedic sunny city hall hallway, a tall awkward blocky adult with a huge obvious black mustache trying to disguise himself in an oversized bright orange hoodie, sideways cap and tiny blue backpack while nervously holding a wooden gavel next to a glowing marble desk, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que eu puxei o boné dele bem na frente das câmeras e aprovei a lei do castigo do trampolim.",
+      "caption": "PEGO NO DISFARCE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright energetic city hall plaza with flashing cheerful cameras, exactly two distinct characters: the clever small blocky girl mayor in blue overalls and golden crown triumphantly lifting an oversized sideways cap off the shocked tall blocky adult in an orange hoodie with a big black mustache, colorful confetti bursting in the air, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Comedic pull-back as the kid mayor reveals the disguised principal's mustache amid bursting confetti"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Agora ele tem que ir pulando pro trabalho todo dia. Qual seria a primeira lei que você ia criar?",
+      "caption": "QUAL LEI VOCÊ IA CRIAR?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, funny sunny afternoon town park street, the grumpy blocky adult in a gray suit and black mustache bouncing awkwardly high in the air on a giant rainbow spring trampoline toward a colorful school building while happy blocky kids laugh and wave from the sidewalk, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Quem Manda São as Crianças 👑😂 #roblox #shorts",
+    "description": "Nessa cidade, só quem tem menos de dez anos vira prefeito e os adultos obedecem todas as leis! O diretor ranzinza tentou até se disfarçar pra proibir o recreio.\n\nQual seria a primeira lei que você ia criar?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

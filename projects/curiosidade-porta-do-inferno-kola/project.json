@@ -1,0 +1,125 @@
+{
+  "title": "O Buraco Mais Fundo do Mundo Tem Só 23 Centímetros",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+6%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "reference_notes": {
+    "format": "Micro-documentário sombrio de lugar real extremo (Poço Superprofundo de Kola, Rússia — 10 cenas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O buraco mais fundo já cavado pela humanidade tem só vinte e três centímetros de largura.",
+      "caption": "23 CM DE LARGURA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, stark eerie close-up of a heavy bolted rusty circular steel manhole cap welded shut onto cracked dark concrete inside a dim abandoned Siberian industrial ruin, cold mist drifting across the floor, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow ominous push-in toward the heavily bolted rusted steel cap resting on cold cracked concrete"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele fica congelado no norte da Rússia e desce mais de doze quilômetros terra adentro.",
+      "caption": "12 KM DE PROFUNDIDADE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, desolate wide dusk photograph of a decaying tall Soviet-era industrial drilling tower standing alone in the vast frozen gray Arctic tundra of Kola Peninsula under heavy brooding clouds, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O projeto começou em mil novecentos e setenta para tentar perfurar até o manto da Terra.",
+      "caption": "A CORRIDA PRO FUNDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric gritty interior of a massive steel industrial borehole drilling rig with thick coiled oil-stained cables descending vertically into a dark shadowy pit illuminated by dim amber work lamps, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "É mais fundo do que o ponto mais profundo do oceano inteiro.",
+      "caption": "MAIS FUNDO QUE O MAR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vertigo-inducing straight-down perspective inside a narrow dark glistening metal-lined cylindrical shaft plunging endlessly into pitch-black subterranean abyss lit by faint descending ring lights, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas a sete quilômetros de fundo, os geólogos acharam algo impossível: fósseis vivos de mar antigo.",
+      "caption": "FÓSSEIS A 7 KM DE FUNDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic moody laboratory macro view of a dark ancient wet cylindrical granite rock core resting under a focused beam of white microscope light revealing delicate golden microscopic mineral striations, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Suspenseful push-in on the gleaming dark rock core specimen illuminated inside a shadowy geology lab"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Tinham microfósseis microscópicos presos na rocha e água líquida onde nada deveria existir.",
+      "caption": "ÁGUA ONDE NÃO DEVERIA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting ultra-detailed subterranean view of glistening dark pressurized mineral water seeping slowly out of hairline fractures inside deep black ancient metamorphic rock walls, cold blue chiaroscuro shadows, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Depois dos doze quilômetros, a temperatura bateu cento e oitenta graus, o dobro do esperado.",
+      "caption": "CALOR INESPERADO: 180°C",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ominous subterranean view of dark rugged rock walls radiating intense shimmering crimson-amber geothermal heat haze and thick wisps of rising steam around a worn metal drill bit, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "A rocha dura começou a derreter igual plástico quente e engolir as brocas de aço.",
+      "caption": "ROCHA IGUAL PLÁSTICO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic close-up of a warped glowing dark steel industrial drill bit encrusted with smoking molten dark mineral sludge against dim fiery orange underground shadows, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Slow brooding pan over the smoking warped steel drill bit glowing softly against subterranean embers"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Em mil novecentos e noventa e dois eles desistiram e soldaram uma tampa grossa em cima.",
+      "caption": "SELADO PRA SEMPRE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, desolate quiet moody photograph of an abandoned cracked Soviet concrete floor covered in snow patches with a lone heavy welded steel circular cap sealed shut under cold gray arctic light filtering through broken windows, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Se tivessem tecnologia hoje, você cavaria mais fundo ou deixaria essa tampa fechada?",
+      "caption": "CAVAR OU DEIXAR FECHADO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted explorer holding a faint cold flashlight beam staring down at a heavy rusty bolted steel cap inside a dark abandoned concrete chamber with swirling snow mist behind them, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Buraco Mais Fundo do Mundo Tem Só 23 Centímetros 🇷🇺🕳️ #shorts",
+    "description": "O Poço Superprofundo de Kola, na Rússia, levou mais de 20 anos para alcançar 12.262 metros — até a rocha começar a derreter igual plástico a 180°C.\n\nSe tivessem tecnologia hoje, você cavaria mais fundo ou deixaria essa tampa fechada?\n\n#Shorts #Curiosidades #FatosReais #Misterios",
+    "tags": [
+      "curiosidades",
+      "fatos reais",
+      "poco de kola",
+      "buraco mais fundo do mundo",
+      "russia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade a Sua Nota de Prova Vira Dinheiro",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com economia escolar absurda (nota de prova = saldo), rival trapaceiro e justiça poética",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, a sua nota de prova vira o saldo exato da sua carteira toda sexta-feira.",
+      "caption": "NOTA DE PROVA = DINHEIRO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright vibrant futuristic school plaza with glowing golden hologram coins floating above a desk, a single cheerful blocky boy wearing a green varsity jacket holding a shining white exam sheet surrounded by sparkling gold particles, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Bright tense push-in on the green-jacket blocky boy holding a glowing exam sheet as golden coins shimmer upward"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Quem tira dez sai de bicicleta dourada da escola, mas quem zera não compra nem um lanche.",
+      "caption": "QUEM TIRA DEZ OSTENTA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny colorful blocky school courtyard, exactly two distinct characters: a smug blocky rich kid wearing a white blazer and dark sunglasses riding a gleaming golden bicycle in the foreground, while a separate worried blocky boy in a green varsity jacket watches empty-handed beside a colorful snack stand behind him, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O aluno mais rico da sala sempre imprimia notas falsas pra zombar de quem estudava o dia todo.",
+      "caption": "TRAPAÇA NA PROVA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, brightly lit school classroom interior with wooden desks, exactly two distinct characters: a sneaky blocky kid in a white blazer hiding a bright red ink stamp behind his desk while a focused blocky boy in a green varsity jacket studies a glowing thick blue notebook on the left, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Suspenseful push-in on the sneaky kid hiding a red stamp behind his desk while the green-jacket boy studies"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na sexta, o diretor aplicou uma prova surpresa no auditório com scanner automático no teto.",
+      "caption": "PROVA SURPRESA COM SCANNER",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, grand glowing school auditorium filled with rows of neat desks, dramatic sweeping cyan laser scanner beams crossing smoothly from the ceiling across the exam desks as a tall blocky principal in a navy suit stands watch at the front stage, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O alarme tocou em cima da carteira do trapaceiro. Ele zerou tudo e perdeu até a bicicleta.",
+      "caption": "O ALARME PEGOU ELE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic classroom moment, a bright red warning spotlight beaming down directly onto a panicked blocky kid in a white blazer dropping his red stamp as golden coin icons fly away from him in sparkles, while the calm blocky boy in a green varsity jacket holds up a sparkling glowing gold exam paper beside him, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dynamic pull-back as red spotlight hits the panicked rich kid while shimmering coins burst away into the air"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Com o meu prêmio, comprei a cantina inteira e dei lanche grátis. Você estudava o dobro ou arriscava colar?",
+      "caption": "ESTUDAVA OU COLAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, joyful sunny school cafeteria counter decorated with golden balloons, a single proud smiling blocky boy in a green varsity jacket standing behind the counter handing out colorful blocky milkshakes and sandwiches to cheering happy students, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade a Sua Nota de Prova Vira Dinheiro 💰📝 #roblox #shorts",
+    "description": "Nessa cidade, a sua nota de prova vira o saldo exato da sua carteira toda sexta-feira! O aluno mais rico achou que podia trapacear até chegar o scanner do diretor.\n\nVocê estudava o dobro ou arriscava colar?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
