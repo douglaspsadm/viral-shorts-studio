@@ -7,6 +7,7 @@
 - **Never contaminate prompts on Cloudflare `3030` safety retries:** `scripts/generate_images.py` routes `roblox-*` retries to `3D blocky plastic toy game scene`, legacy `papercraft-*` retries to `paper craft toy diorama`, and `curiosidade-*` retries to `Atmospheric cinematic documentary still frame`.
 - **No papercraft in `roblox-*` or new `curiosidade-*` projects:** Every `roblox-*` visual prompt MUST use `3D blocky Roblox game aesthetic`; every new `curiosidade-*` visual prompt MUST use dark cinematic documentary photography (`contains_synthetic_media: true`).
 - **No hands/anatomy close-ups without framing guardrails:** Keep medium/wide framing (`centered main subject`, clear blocky hands for Roblox or natural documentary framing for Curiosidades) and inspect the rendered `.contact_sheet.jpg` before marking `status: "ready"`.
+- **Prevent Cloudflare `3030` false positives & duplicate characters:** Avoid pairing `"small blocky girl"`/`"kid"` directly with `"adult"`/`"policeman"` in `visual_prompt` (use neutral cartoon toy terms like `"blocky mayor character"` and `"blocky townsfolk"`). When two Roblox characters share a frame, write `"exactly two distinct characters: ... no duplicate characters"`.
 
 ## 2. Narration, Pacing & Captions
 - **Use 10–12 short scenes (`3.5–4.5 s` each) for Curiosity Shorts:** Avoid 6 long scenes (~8 s each) that force Wan 2.2 `3.5 s` animated clips to loop visibly and stall mid-video retention. Tell 1 deep micro-story or *"E se..."* scenario (no generic lists) with a pattern interrupt around 15–20 s.
