@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade Sorrir É Proibido",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com proibição emocional cotidiana (sorrir congela), fiscal trapaceiro e justiça poética",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, quem der um único sorriso congela na hora virando estátua de gelo.",
+      "caption": "SORRIR É PROIBIDO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunlit pastel city square with blue crystal ice statues standing along the sidewalk, a single tense blocky boy in an orange hoodie covering his mouth with both blocky hands while staring forward with wide eyes, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in on the orange-hoodie blocky boy covering his mouth as frost sparkles around crystal statues behind him"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo mundo anda de cara fechada pela rua, porque até uma risadinha aciona o alarme da praça.",
+      "caption": "CARAS FECHADAS NA RUA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, busy colorful blocky town street with glowing blue sensor poles along the crosswalk, several blocky townsfolk walking stiffly with serious frowning faces while carrying school backpacks and grocery bags under bright daylight, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O fiscal da praça adorava fazer caretas ridículas pra tentar congelar quem passava perto dele.",
+      "caption": "O FISCAL PROVOCADOR",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny blocky park plaza, exactly two distinct characters: a pompous blocky inspector character in a purple coat and tall top hat pulling silly exaggerated goofy faces with a toy horn on the left, while a separate calm blocky boy in an orange hoodie stands stone-faced on the right refusing to laugh, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Playful pull-back as the purple-coat blocky inspector honks a toy horn while the orange-hoodie boy keeps a deadpan poker face"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele jogou uma torta de espuma no meu sapato e gritou que eu ia perder a aposta ali mesmo.",
+      "caption": "A ARMADILHA DA TORTA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright blocky town plaza floor, a single focused blocky boy in an orange hoodie looking down calmly at a big splat of white whipped cream foam on his sneakers while biting his lip to stay completely serious, colorful park benches in background, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas eu não ri: só apontei pro espelho atrás dele, ele viu o próprio chapéu torto, deu risada e congelou sozinho.",
+      "caption": "CONGELOU SOZINHO!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic city square moment, exactly two distinct characters: the purple-coat blocky inspector frozen mid-laugh inside a sparkling translucent blue ice block with a crooked top hat beside a shiny shop mirror on the left, while the calm blocky boy in an orange hoodie walks past with a straight face on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Comedic push-in on the purple-coat blocky inspector frozen solid in sparkling blue ice mid-laugh next to a shop mirror"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A cidade inteira se segurou pra não rir da estátua dele. Você durava um dia sério ou congelava em dez segundos?",
+      "caption": "DURAVA OU CONGELAVA?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny colorful town square with a frozen blue ice statue wearing a crooked top hat on a pedestal in the background, a single blocky boy in an orange hoodie standing in the foreground puffing his cheeks to hold back a laugh while townsfolk peek curiously behind him, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Sorrir É Proibido 🥶😐 #roblox #shorts",
+    "description": "Nessa cidade, quem der um único sorriso congela na hora virando estátua de gelo! O fiscal da praça tentou fazer todo mundo rir, mas caiu no próprio feitiço.\n\nVocê durava um dia sério ou congelava em dez segundos?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
