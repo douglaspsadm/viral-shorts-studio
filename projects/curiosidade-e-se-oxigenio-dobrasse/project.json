@@ -1,10 +1,10 @@
 {
   "title": "E Se o Oxigênio da Terra Dobrasse Hoje?",
   "channel": "curiosidades",
-  "status": "draft",
+  "status": "ready",
   "aspect": "9:16",
   "voice": "pt-BR-AntonioNeural",
-  "voice_rate": "+6%",
+  "voice_rate": "+10%",
   "voice_pitch": "-2Hz",
   "caption_style": "word_highlight",
   "caption_preset": "cinematic",
@@ -24,7 +24,7 @@
   "scenes": [
     {
       "image": "assets/cena_01.jpg",
-      "narration": "E se o oxigênio da atmosfera dobrasse de vinte e um para quarenta e dois por cento hoje?",
+      "narration": "E se o oxigênio da Terra dobrasse de vinte e um para quarenta e dois por cento hoje?",
       "caption": "OXIGÊNIO EM DOBRO",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking orbital view of Earth glowing with an unusually bright electric-blue shimmering atmosphere over dark stormy continents, centered main subject, no text, no watermark",
       "motion": "zoom_in",
@@ -33,7 +33,7 @@
     },
     {
       "image": "assets/cena_02.jpg",
-      "narration": "Nos primeiros minutos, você sentiria um choque de energia, foco absurdo e fôlego de atleta olímpico.",
+      "narration": "Nos primeiros minutos, você sentiria energia absurda e fôlego de atleta olímpico.",
       "caption": "FÔLEGO DE ATLETA",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, silhouette of a lone runner pausing at dawn on a misty dark city overlook taking a deep breath as golden rim light pierces crisp cold air, centered main subject, no text, no watermark",
       "motion": "pan_right",
@@ -41,7 +41,7 @@
     },
     {
       "image": "assets/cena_03.jpg",
-      "narration": "Os motores a gasolina ficariam muito mais potentes e até um carro comum arrancaria feito foguete.",
+      "narration": "Os motores ficariam muito mais potentes e até um carro comum arrancaria feito foguete.",
       "caption": "MOTORES TURBINADOS",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, intense close-up of a dark metallic vehicle exhaust pipe glowing with bright blue-orange combustion sparks on a wet night asphalt road, centered main subject, no text, no watermark",
       "motion": "zoom_out",
@@ -49,7 +49,7 @@
     },
     {
       "image": "assets/cena_04.jpg",
-      "narration": "Mas esse paraíso duraria poucas horas, porque o ar inteiro viraria um barril de pólvora invisível.",
+      "narration": "Mas esse paraíso duraria poucas horas, porque o ar viraria um barril de pólvora.",
       "caption": "AR INFLAMÁVEL",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, single tiny orange spark drifting through a misty dark pine forest at twilight surrounded by glowing floating embers, centered main subject, no text, no watermark",
       "motion": "zoom_in",
@@ -58,7 +58,7 @@
     },
     {
       "image": "assets/cena_05.jpg",
-      "narration": "Qualquer faísca ou raio transformaria até florestas úmidas de chuva em incêndios impossíveis de apagar.",
+      "narration": "Qualquer faísca transformaria até florestas úmidas em incêndios impossíveis de apagar.",
       "caption": "FOGO NA FLORESTA ÚMIDA",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, towering wall of bright orange wildfire erupting through a rain-soaked dark rainforest canopy under heavy black smoke at night, centered main subject, no text, no watermark",
       "motion": "pan_left",
@@ -66,7 +66,7 @@
     },
     {
       "image": "assets/cena_06.jpg",
-      "narration": "E vem o choque mais bizarro: como insetos respiram por tubos no corpo, eles voltariam a crescer em escala gigante.",
+      "narration": "E vem o choque: como insetos respiram por tubos, eles voltariam a ficar gigantes.",
       "caption": "INSETOS GIGANTES",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic macro wildlife photograph of a massive prehistoric dragonfly with iridescent dark wings perched on a mossy tree branch in a foggy primordial swamp, centered main subject, no text, no watermark",
       "motion": "zoom_in",
@@ -74,7 +74,7 @@
     },
     {
       "image": "assets/cena_07.jpg",
-      "narration": "Há trezentos milhões de anos, com mais oxigênio, libélulas tinham o tamanho de um falcão e centopeias passavam de dois metros.",
+      "narration": "Na pré-história, com mais oxigênio, libélulas tinham tamanho de falcão e centopeias dois metros.",
       "caption": "LIBÉLULAS DO TAMANHO DE FALCÃO",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ancient misty Carboniferous jungle floor with giant ferns and a huge armored dark millipede crawling across a wet fallen log in eerie green-blue twilight, centered main subject, no text, no watermark",
       "motion": "pan_right",
@@ -83,7 +83,7 @@
     },
     {
       "image": "assets/cena_08.jpg",
-      "narration": "Pontes de aço, navios e estruturas de ferro enferrujariam numa velocidade assustadora sob esse ar hiperativo.",
+      "narration": "Pontes de aço e navios enferrujariam numa velocidade assustadora sob esse ar.",
       "caption": "TUDO ENFERRUJA RÁPIDO",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, monumental weathered steel suspension bridge tower flaking with deep crimson rust under dark overcast storm clouds and coastal fog, centered main subject, no text, no watermark",
       "motion": "zoom_out",
@@ -91,7 +91,7 @@
     },
     {
       "image": "assets/cena_09.jpg",
-      "narration": "E o corpo humano também pagaria caro: respirar oxigênio em excesso danifica os pulmões e acelera o envelhecimento celular.",
+      "narration": "E respirar oxigênio em excesso danifica os pulmões e acelera o envelhecimento.",
       "caption": "TOXICIDADE NOS PULMÕES",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, moody dark scientific laboratory table with glowing blue-amber holographic glass cylinder containing dense swirling oxygen vapor and pressure gauges in dramatic shadow, centered main subject, no text, no watermark",
       "motion": "pan_left",
@@ -99,7 +99,7 @@
     },
     {
       "image": "assets/cena_10.jpg",
-      "narration": "Se pudesse escolher só por um dia, você encarava super-fôlego ou preferia ficar longe dos insetos gigantes?",
+      "narration": "Só por um dia: você encarava super-fôlego ou fugia dos insetos gigantes?",
       "caption": "SUPER-FÔLEGO OU SEM INSETOS?",
       "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring wide twilight view of Earth horizon half illuminated by golden firelight and half serene deep sapphire blue atmosphere under stars, centered main subject, no text, no watermark",
       "motion": "static",

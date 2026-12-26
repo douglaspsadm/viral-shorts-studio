@@ -1,5 +1,5 @@
 {
-  "total": 472,
+  "total": 504,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -1408,6 +1408,136 @@
       "description": "OCEANO OU SUBTERRÂNEO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted human figure standing at an icy"
     },
     {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_01.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 266020,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "OXIGÊNIO EM DOBRO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, breathtaking orbital view of Earth glowing with an un"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_02.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254781,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "FÔLEGO DE ATLETA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, silhouette of a lone runner pausing at dawn on a"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_03.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 299975,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "MOTORES TURBINADOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, intense close-up of a dark metallic vehicle exhaust "
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_04.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 240294,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "AR INFLAMÁVEL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, single tiny orange spark drifting through a misty dark pi"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_05.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 332421,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "FOGO NA FLORESTA ÚMIDA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, towering wall of bright orange wildfire erupting"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_06.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 269736,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "INSETOS GIGANTES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic macro wildlife photograph of a massive "
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_07.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 270249,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "LIBÉLULAS DO TAMANHO DE FALCÃO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, ancient misty Carboniferous jungle floor"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_08.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 324045,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "TUDO ENFERRUJA RÁPIDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, monumental weathered steel suspension bridge towe"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_09.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 287668,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "TOXICIDADE NOS PULMÕES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, moody dark scientific laboratory table wit"
+    },
+    {
+      "path": "projects/curiosidade-e-se-oxigenio-dobrasse/assets/cena_10.jpg",
+      "source": "projects/curiosidade-e-se-oxigenio-dobrasse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 224640,
+      "tags": [
+        "curiosidade",
+        "dobrasse",
+        "oxigenio"
+      ],
+      "description": "SUPER-FÔLEGO OU SEM INSETOS? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring wide twilight view of Earth "
+    },
+    {
       "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_01.jpg",
       "source": "projects/curiosidade-e-se-terra-fosse-reta",
       "style": "cinematic",
@@ -2710,6 +2840,146 @@
         "pedras"
       ],
       "description": "ACAMPAVA LÁ OU PASSAVA LONGE? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone silhouetted boulder and its endless "
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_01.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 221436,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "EXTINTO HÁ 66 MILHÕES DE ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, ancient fossilized stone slab of a "
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_02.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 331318,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "DEZEMBRO DE 1938 Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vintage weathered wooden trawler fishing boat cutting "
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_03.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 297669,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "CRIATURA AZUL NO CONVÉS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, wet dark wooden ship deck tangled with heavy fi"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_04.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 223341,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "NADADEIRAS QUE PARECEM PATAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic close-up of a 1930s natural"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_05.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 244333,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "UM FÓSSIL VIVO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vintage 1930s brass telegraph desk and dark wooden stud"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_06.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 202872,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "COMO ELE SE ESCONDEU? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting abyssal underwater view descending down "
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_07.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 264473,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "CAVERNAS A 200 METROS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, deep-sea documentary still of a giant armored blu"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_08.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 274610,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "VIVE ATÉ 100 ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, striking macro underwater close-up of prehistor"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_09.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 235107,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "O OCEANO ESCONDE SEGREDOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone deep-sea exploration submersible shining"
+    },
+    {
+      "path": "projects/curiosidade-peixe-extinto-pescado/assets/cena_10.jpg",
+      "source": "projects/curiosidade-peixe-extinto-pescado",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 168237,
+      "tags": [
+        "curiosidade",
+        "extinto",
+        "peixe",
+        "pescado"
+      ],
+      "description": "EXPLORARIA OU DEIXARIA INTOCADO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring silhouette of a shadowy "
     },
     {
       "path": "projects/curiosidade-polvo-tres-coracoes/assets/cena_01.jpg",
@@ -4400,6 +4670,90 @@
       "description": "VOLTOU PRO FIM DA FILA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colore"
     },
     {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_01.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 134745,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "GRAVIDADE DESLIGA ÀS 8 Vertical 9:16, 3D blocky Roblox game aesthetic, twilight neon blocky city street with a tall glowing clock tower in the background, parked blocky bicycles and street benches gently floating upward "
+    },
+    {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_02.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 128414,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "TODO MUNDO SE AMARRA Vertical 9:16, 3D blocky Roblox game aesthetic, lively blocky neighborhood avenue at dusk with warm glowing streetlamps, cheerful blocky townsfolk snapping glowing blue magnetic safety clamps onto me"
+    },
+    {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_03.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 125160,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "ELE SOLTOU MINHA CORDA! Vertical 9:16, 3D blocky Roblox game aesthetic, dusk blocky street corner under glowing amber lamps, exactly two distinct characters: a smug blocky rival in a black vest clicking open a glowing ye"
+    },
+    {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_04.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127354,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "A SIRENE TOCOU! Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic twilight street filled with glowing blue antigravity rings rising from the pavement, floating blocky trash cans and backpacks drifting upward, a si"
+    },
+    {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_05.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121870,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "BOTAS MAGNÉTICAS! Vertical 9:16, 3D blocky Roblox game aesthetic, comedic high-angle twilight city scene, exactly two distinct characters: the panicked blocky rival in a black vest floating helplessly upside-down near th"
+    },
+    {
+      "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_06.jpg",
+      "source": "projects/roblox-gravidade-desliga-as-oito",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139204,
+      "tags": [
+        "desliga",
+        "gravidade",
+        "oito",
+        "roblox"
+      ],
+      "description": "CORDA OU BOTAS MAGNÉTICAS? Vertical 9:16, 3D blocky Roblox game aesthetic, bright cheerful night plaza lit by warm lanterns, a splashy blue inflatable pool in the background with water droplets flying up, a single smilin"
+    },
+    {
       "path": "projects/roblox-gravidade-mentira/assets/cena_01.jpg",
       "source": "projects/roblox-gravidade-mentira",
       "style": "roblox",
@@ -5430,6 +5784,84 @@
         "roblox"
       ],
       "description": "VOCÊ PASSARIA 1 DIA SEM PEDIR? 3D blocky Roblox game aesthetic, vertical 9:16 framing, triumphant victory shot in the golden sunset plaza: the blocky teen in a dark blue hoodie stands smiling surrounded by cheering block"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_01.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122784,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "SORRIR É PROIBIDO Vertical 9:16, 3D blocky Roblox game aesthetic, vibrant sunlit pastel city square with blue crystal ice statues standing along the sidewalk, a single tense blocky boy in an orange hoodie covering his mo"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_02.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 172383,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "CARAS FECHADAS NA RUA Vertical 9:16, 3D blocky Roblox game aesthetic, busy colorful blocky town street with glowing blue sensor poles along the crosswalk, several blocky townsfolk walking stiffly with serious frowning fa"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_03.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 128320,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "O FISCAL PROVOCADOR Vertical 9:16, 3D blocky Roblox game aesthetic, sunny blocky park plaza, exactly two distinct characters: a pompous blocky inspector character in a purple coat and tall top hat pulling silly exaggerat"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_04.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 113788,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "A ARMADILHA DA TORTA Vertical 9:16, 3D blocky Roblox game aesthetic, bright blocky town plaza floor, a single focused blocky boy in an orange hoodie looking down calmly at a big splat of white whipped cream foam on his s"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_05.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 177508,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "CONGELOU SOZINHO! Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic city square moment, exactly two distinct characters: the purple-coat blocky inspector frozen mid-laugh inside a sparkling translucent blu"
+    },
+    {
+      "path": "projects/roblox-proibido-sorrir/assets/cena_06.jpg",
+      "source": "projects/roblox-proibido-sorrir",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 151815,
+      "tags": [
+        "proibido",
+        "roblox",
+        "sorrir"
+      ],
+      "description": "DURAVA OU CONGELAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, sunny colorful town square with a frozen blue ice statue wearing a crooked top hat on a pedestal in the background, a single blocky boy in an orange ho"
     },
     {
       "path": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_01.jpg",
