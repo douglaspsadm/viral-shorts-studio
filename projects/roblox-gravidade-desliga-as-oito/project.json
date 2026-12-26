@@ -26,16 +26,16 @@
       "image": "assets/cena_01.jpg",
       "narration": "Nessa cidade, toda noite às oito em ponto a gravidade desliga por sessenta segundos.",
       "caption": "GRAVIDADE DESLIGA ÀS 8",
-      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, twilight neon blocky city street with a tall glowing clock tower in the background, parked blocky bicycles and street benches gently floating upward into the purple evening sky, a single alert blocky boy in a yellow jacket clipping a safety rope to a metal lamppost, centered main subject, family friendly, no text, no watermark",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, twilight neon blocky city street with a tall glowing clock tower in the background, parked blocky bicycles and street benches gently floating upward into the purple evening sky, a single alert blocky boy in a yellow jacket clipping a glowing cyan energy belt buckle onto a metal lamppost, centered main subject, family friendly, no text, no watermark",
       "motion": "zoom_in",
       "animate": true,
-      "motion_prompt": "Dramatic push-in as blocky bicycles and benches lift off the street while the yellow-jacket boy clips his safety tether"
+      "motion_prompt": "Dramatic push-in as blocky bicycles and benches lift off the street while the yellow-jacket boy clips his glowing energy belt"
     },
     {
       "image": "assets/cena_02.jpg",
       "narration": "Cinco minutos antes, todo mundo corre pra amarrar o cinto nos postes ou trancar o teto de casa.",
       "caption": "TODO MUNDO SE AMARRA",
-      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, lively blocky neighborhood avenue at dusk with warm glowing streetlamps, blocky townsfolk hurrying to tie bright neon tether ropes onto iron railings and heavy park anchors before the siren sounds, centered main subject, family friendly, no text, no watermark",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, lively blocky neighborhood avenue at dusk with warm glowing streetlamps, cheerful blocky townsfolk snapping glowing blue magnetic safety clamps onto metal park railings and heavy anchor posts before the evening chime, centered main subject, family friendly, no text, no watermark",
       "motion": "pan_right",
       "animate": false
     },
@@ -43,7 +43,7 @@
       "image": "assets/cena_03.jpg",
       "narration": "Faltando dez segundos, o rival da minha rua soltou o nó da minha corda só pra roubar meu lugar no poste.",
       "caption": "ELE SOLTOU MINHA CORDA!",
-      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dusk blocky street corner under glowing amber lamps, exactly two distinct characters: a smug blocky rival in a black vest untying a yellow safety rope from a steel lamppost on the left, while a separate surprised blocky boy in a yellow jacket stands beside the post holding the loose rope end on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dusk blocky street corner under glowing amber lamps, exactly two distinct characters: a smug blocky rival in a black vest clicking open a glowing yellow safety latch on a steel lamppost on the left, while a separate surprised blocky boy in a yellow jacket stands beside the post holding the unclipped glowing belt handle on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
       "motion": "zoom_out",
       "animate": true,
       "motion_prompt": "Tense pull-back as the black-vest rival smirks while unhooking the yellow-jacket boy's safety rope from the lamppost"
