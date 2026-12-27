@@ -1,25 +1,24 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed full 5/5 daily-quota cycle on `feat/batch-2026-12-25-shorts` (PR #20) after Human Owner refreshed both permanent YouTube OAuth tokens: 4 new `9:16` Shorts created/generated/QA'd (`32/32` images, `472` library items) + Sunday `16:9` Channel 2 special all sequentially scheduled on YouTube + Facebook (`26/12` full on both channels + both Sunday `27/12` `16:9` specials scheduled). Merging PR #20 into `main` next.
+- **Current state / stage:** Completed full `5/5` PT-day GCP YouTube API quota cycle on `feat/batch-2026-12-26-shorts` (`1` cron migration today + `4` new `9:16` Shorts scheduled for Monday `2026-12-28`), plus prepared Video #5 (`especial-domingo-regras-absurdas-05`, `16:9` compiled Sunday special for `2027-01-03`) validated `--strict` and marked `"status": "ready"`. Opening PR to `main` next.
 - **Completed (with evidence):**
-  - **PR #19 merged into `main`:** all 5 scheduled videos from `2026-12-24` landed on `main` (plus cron migration of `curiosidade-estrada-some-no-mar`, YT `qIdVQDIIx2Y`).
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`):** runs `51799835343`, `51800675887` (after sanitizing Cloudflare `3030` phrasing), `51800834574`, `51801023181`.
-  - **Local `--strict` renders & Visual QA (`32/32` approved):** `nota-de-prova` (`39.3s`), `criancas` (`38.9s`), `espaco-sem-traje` (`50.8s`), `kola` (`54.0s`).
-  - **Scheduled uploads (`render-and-upload.yml`, sequential, 5/5 PT-day GCP quota, `0` successful cron uploads today PT-day):**
-    - `roblox-nota-de-prova-e-dinheiro` (`9:16`): YT `QsrTXfRwdmM` / FB `1487751976798810` (`2026-12-26T15:17:00Z`, run `51851959171`).
-    - `roblox-quem-manda-sao-as-criancas` (`9:16`): YT `Tiqk2dc13TA` / FB `2066318323902287` (`2026-12-26T21:17:00Z`, run `51852347876`).
-    - `curiosidade-espaco-sem-traje` (`9:16`): YT `U4WkZL8Homs` / FB `1399139618840210` (`2026-12-26T15:37:00Z`, run `51852685768`).
-    - `curiosidade-porta-do-inferno-kola` (`9:16`): YT `mHXXrEWtybo` / FB `1590402696231598` (`2026-12-26T21:37:00Z`, run `51853140367`).
-    - `longo-e-se-eletricidade-acabasse` (`16:9`): YT `bUSWzqSmE5U` / FB `2039024050550384` (`2026-12-27T13:37:00Z`, run `51853752438`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `472` items (+32).
-  - **Drive backup:** `10/10` artifacts (`215.05 MB` total) archived & deleted across Drive backup runs (`0` active in GitHub Actions; latest manifest `manifest-20261225T220933Z.json` in `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`).
-- **In progress:** Updating PR #20 (`feat/batch-2026-12-25-shorts` -> `main`), awaiting Human Owner N3 approval to merge into `main`.
-- **Blockers & awaiting approval:** Awaiting N3 merge approval for PR #20 (both OAuth tokens verified working!).
-- **Decisions taken (and rationale):** Verified `0` successful PT-day cron uploads before dispatching all `5/5` daily quota slots. Recorded all `upload.json`/`facebook_upload.json` on the PR branch before merging into `main` to prevent duplicate uploads.
+  - **Earlier PT-day cron migration (`1/5` quota):** `curiosidade-floresta-torta-polonia` uploaded to Channel 2 at `2026-12-26T19:45:57Z` (YT `1YP5ORAMis8`, `10` legacy items remaining).
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `32/32` images):** `roblox-proibido-sorrir` (`52025519533`), `roblox-gravidade-desliga-as-oito` (after sanitizing Cloudflare `3030` `"tie ... ropes"` phrasing), `curiosidade-e-se-oxigenio-dobrasse`, and `curiosidade-peixe-extinto-pescado` (`52026525515`).
+  - **Local `--strict` renders & Visual QA (`32/32` approved):** `roblox-proibido-sorrir` (`38.8s`), `roblox-gravidade-desliga-as-oito` (`42.1s`), `curiosidade-e-se-oxigenio-dobrasse` (tightened to `~51.4s`), `curiosidade-peixe-extinto-pescado` (tightened to `~51.4s`); `especial-domingo-regras-absurdas-05` (`38` reused scenes, `16:9`) validated via `--strict --validate-only`.
+  - **Scheduled uploads (`render-and-upload.yml`, sequential, reaching `5/5` PT-day GCP quota):**
+    - `roblox-proibido-sorrir` (`9:16`): YT `9NTI_kVggo0` / FB `1488869620057234` (`2026-12-28T15:17:00Z`, run `52028304894`).
+    - `roblox-gravidade-desliga-as-oito` (`9:16`): YT `vvHr-UwJE38` / FB `1711573050544379` (`2026-12-28T21:17:00Z`, run `52028810915`).
+    - `curiosidade-e-se-oxigenio-dobrasse` (`9:16`): YT `cf-ZkpsPiCg` / FB `2247840979440805` (`2026-12-28T15:37:00Z`, run `52029224134`).
+    - `curiosidade-peixe-extinto-pescado` (`9:16`): YT `UABxxA7-snc` / FB `1834221411121381` (`2026-12-28T21:37:00Z`, run `52030599800`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `504` items (+32).
+  - **Drive backup:** `5/5` active artifacts (`73.08 MB`) archived to Google Drive (`manifest-20261227T002400Z.json` in `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`) and deleted from GitHub Actions (`0` active remaining).
+- **In progress:** Running final tests/governance checks and opening PR `feat/batch-2026-12-26-shorts` -> `main`.
+- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main` (and scheduling `especial-domingo-regras-absurdas-05` after PT-day quota reset at `08:00Z`).
+- **Decisions taken (and rationale):** Stopped scheduled uploads at `4` new Shorts because today's cron migration already consumed `1` PT-day YouTube API upload (`1 + 4 = 5/5` daily ceiling per `learned-fixes.md` §6), while preparing `especial-domingo-regras-absurdas-05` (`16:9`, 0 new images) as `status: "ready"` for tomorrow's quota window.
 - **Skills used (§2.2.1 I):** `github`, `gdrive`.
-- **Files touched:** `projects/{roblox-nota-de-prova-e-dinheiro,roblox-quem-manda-sao-as-criancas,curiosidade-espaco-sem-traje,curiosidade-porta-do-inferno-kola}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/longo-e-se-eletricidade-acabasse/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `.agents/rules/learned-fixes.md`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-proibido-sorrir,roblox-gravidade-desliga-as-oito,curiosidade-e-se-oxigenio-dobrasse,curiosidade-peixe-extinto-pescado}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-05/{project.json,decisions.md}`, `assets/library/catalog.json`, `.agents/rules/learned-fixes.md`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
-  - `python3 scripts/archive_actions_artifacts.py --delete`
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`26/12` and both Sunday `27/12` `16:9` specials are scheduled; next open `9:16` slot is Monday `28/12`).
-- **Next step:** Finish Drive cleanup (retry after 1 min) and produce next batch of `9:16` Shorts for Monday `2026-12-28` (11 legacy Curiosidades items remain at 1/day `12h37 BRT`).
+  - `gh workflow run render-and-upload.yml --ref main -f project_path=projects/especial-domingo-regras-absurdas-05/project.json -f upload=true -f privacy=public -f animate=true -f publish_now=false -f channel=roblox`
+- **Open risks:** None (`28/12` full on both channels; next open `9:16` slot is Tuesday `29/12`, next `16:9` Sunday is `03/01`).
+- **Next step:** Merge PR into `main` (after N3 approval), schedule `especial-domingo-regras-absurdas-05` after PT-day quota reset (`08:00Z`), and produce next batch of `9:16` Shorts for Tuesday `2026-12-29`.

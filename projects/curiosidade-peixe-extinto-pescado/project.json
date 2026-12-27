@@ -1,0 +1,125 @@
+{
+  "title": "O Peixe Extinto Há 66 Milhões de Anos Que Foi Pescado Vivo",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+10%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Micro-documentário de descoberta real impossível (Celacanto 1938) em 10 cenas cinematográficas sombrias",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "A ciência jurava que esse animal tinha sumido com os dinossauros há sessenta e seis milhões de anos.",
+      "caption": "EXTINTO HÁ 66 MILHÕES DE ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, ancient fossilized stone slab of a prehistoric armored lobe-finned fish illuminated by a single warm museum spotlight inside a dark shadowy archive room, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow suspenseful push-in on an ancient prehistoric fish fossil illuminated by a warm beam in a dark museum archive"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Até dezembro de trinta e oito, quando um barco puxou uma rede na costa da África do Sul.",
+      "caption": "DEZEMBRO DE 1938",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vintage weathered wooden trawler fishing boat cutting through dark stormy ocean waves off the South African coast under moody fog at dawn, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "No convés, brilhava uma criatura azul-metálica de um metro e meio que ninguém reconhecia.",
+      "caption": "CRIATURA AZUL NO CONVÉS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, wet dark wooden ship deck tangled with heavy fishing nets and a mysterious iridescent metallic-blue armored deep-sea fish glistening under a dim warm deck lantern, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A curadora Marjorie viu nadadeiras grossas parecendo patas e soube que era impossível.",
+      "caption": "NADADEIRAS QUE PARECEM PATAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic close-up of a 1930s naturalist woman in a dark coat sketching an ancient armored fish specimen by candlelight on a vintage wooden harbor desk, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Atmospheric slow push-in as a 1930s museum curator examines an extraordinary prehistoric fish specimen under warm lamplight"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O especialista confirmou em choque: era um celacanto vivo, um fóssil respirando.",
+      "caption": "UM FÓSSIL VIVO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, vintage 1930s brass telegraph desk and dark wooden study illuminated by a green banker lamp next to an open antique paleontology book with shadowy drawings, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mas como uma espécie inteira se escondeu por sessenta e seis milhões de anos?",
+      "caption": "COMO ELE SE ESCONDEU?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting abyssal underwater view descending down a sheer black volcanic cliff face deep beneath the Indian Ocean with faint shafts of cold blue light fading into pitch darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ele vive em cavernas vulcânicas a duzentos metros de fundo, onde quase nenhuma rede chega.",
+      "caption": "CAVERNAS A 200 METROS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, deep-sea documentary still of a giant armored blue-spotted coelacanth fish gliding silently inside a dark submerged basalt cave illuminated by a faint submarine beam, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Silent deep-sea camera glide following a large metallic-blue coelacanth drifting inside a shadowy underwater volcanic cavern"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Ele quase não mudou em quatrocentos milhões de anos e pode viver até um século.",
+      "caption": "VIVE ATÉ 100 ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, striking macro underwater close-up of prehistoric iridescent dark-blue armored scales and glowing reflective deep-sea eye emerging from cold abyssal shadows, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Isso provou que o fundo do oceano ainda guarda sobreviventes de eras perdidas.",
+      "caption": "O OCEANO ESCONDE SEGREDOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, lone deep-sea exploration submersible shining two narrow golden headlights into an endless dark blue oceanic trench filled with drifting marine snow, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Você exploraria essas cavernas no fundo do mar ou deixaria esse mistério intocado?",
+      "caption": "EXPLORARIA OU DEIXARIA INTOCADO?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring silhouette of a shadowy ancient coelacanth vanishing back into the vast pitch-black entrance of a deep volcanic ocean cavern, centered main subject, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Peixe Extinto Há 66 Milhões de Anos Que Foi Pescado Vivo 🐟🌊 #shorts",
+    "description": "Em 1938, um barco pescou na África do Sul um celacanto vivo — um animal que a ciência jurava estar extinto desde a época dos dinossauros.\n\nVocê exploraria essas cavernas no fundo do mar ou deixaria esse mistério intocado?\n\n#Shorts #Curiosidades #Oceano #FatosReais #Misterios",
+    "tags": [
+      "curiosidades",
+      "celacanto",
+      "oceano",
+      "animais pre historicos",
+      "fatos reais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

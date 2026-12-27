@@ -1,0 +1,308 @@
+{
+  "title": "6 Cidades Com Regras Absurdas (Na Última, Você Vira o Diretor)",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "fade",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/especial_longo_ambiente.mp3",
+  "transition_sfx": "assets/sfx/impacto_seco.mp3",
+  "reference_notes": {
+    "format": "Vídeo Longo 16:9 — Especial de Domingo Canal 1 (6 Histórias Sem Pausa Morta)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "projects/especial-domingo-regras-absurdas-04/assets/cena_01.jpg",
+      "narration": "Seis cidades com regras absurdas — e na última, basta um sorteio na escola pra você virar o diretor e mandar em tudo.",
+      "caption": "6 CIDADES COM REGRAS ABSURDAS",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth cinematic push-in toward the blocky hero standing before six glowing neon portal arches above sunset clouds"
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_01.jpg",
+      "narration": "História 1: A Cidade Onde Sua Nota de Prova Vira Dinheiro. Nessa cidade, a sua nota de prova vira o saldo exato da sua carteira toda sexta-feira.",
+      "caption": "NOTA DE PROVA = DINHEIRO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_02.jpg",
+      "narration": "Quem tira dez sai de bicicleta dourada da escola, mas quem zera não compra nem um lanche.",
+      "caption": "QUEM TIRA DEZ OSTENTA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_03.jpg",
+      "narration": "O aluno mais rico da sala sempre imprimia notas falsas pra zombar de quem estudava o dia todo.",
+      "caption": "TRAPAÇA NA PROVA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_04.jpg",
+      "narration": "Na sexta, o diretor aplicou uma prova surpresa no auditório com scanner automático no teto.",
+      "caption": "PROVA SURPRESA COM SCANNER",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_05.jpg",
+      "narration": "O alarme tocou em cima da carteira do trapaceiro. Ele zerou tudo e perdeu até a bicicleta.",
+      "caption": "O ALARME PEGOU ELE",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-nota-de-prova-e-dinheiro/assets/cena_06.jpg",
+      "narration": "Com o meu prêmio, comprei a cantina inteira e dei lanche grátis.",
+      "caption": "ESTUDAVA OU COLAVA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_01.jpg",
+      "narration": "Agora a história 2: A Cidade Onde Só as Crianças Mandam em Tudo. Nessa cidade, só quem tem menos de dez anos pode mandar e os adultos obedecem todas as leis.",
+      "caption": "CRIANÇAS NO COMANDO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_02.jpg",
+      "narration": "Na rua principal, o semáforo vira pista de pula-pula e toda sexta tem sorvete obrigatório no café.",
+      "caption": "SORVETE E PULA-PULA",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_03.jpg",
+      "narration": "Mas o diretor ranzinza odiava brincar e apareceu na prefeitura tentando proibir o recreio da cidade.",
+      "caption": "O DIRETOR TENTOU PROIBIR",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_04.jpg",
+      "narration": "Ele até vestiu moletom colorido e boné virado pra fingir ser criança e assinar o decreto sozinho.",
+      "caption": "DISFARCE MUITO SUSPEITO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_05.jpg",
+      "narration": "Só que eu puxei o boné dele bem na frente das câmeras e aprovei a lei do castigo do trampolim.",
+      "caption": "PEGO NO DISFARCE",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-manda-sao-as-criancas/assets/cena_06.jpg",
+      "narration": "Agora ele tem que ir pulando pro trabalho todo dia.",
+      "caption": "QUAL LEI VOCÊ IA CRIAR?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_01.jpg",
+      "narration": "História 3: A Cidade Onde Se Alguém Falar Duvido, Você É Obrigado a Fazer. Nessa cidade, se alguém olha nos seus olhos e diz duvido, seu corpo obedece sozinho sem você conseguir parar.",
+      "caption": "SE FALAR DUVIDO, OBEDECE",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_02.jpg",
+      "narration": "Todo mundo anda de cabeça baixa na rua pra não cruzar olhar com nenhum brincalhão da escola.",
+      "caption": "NINGUÉM OLHA NOS OLHOS",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_03.jpg",
+      "narration": "Na praça congelada, o valentão parou na minha frente e gritou duvido você pular na fonte gelada agora!",
+      "caption": "DESAFIO NA FONTE GELADA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_04.jpg",
+      "narration": "Minhas pernas saltaram sozinhas pro alto. Mas bem no meio do pulo eu encarei ele de volta.",
+      "caption": "NO MEIO DO SALTO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_05.jpg",
+      "narration": "Antes de tocar na água, eu gritei duvido você me puxar daqui antes de eu contar três!",
+      "caption": "VIREI O JOGO NO AR",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-se-alguem-falar-duvido/assets/cena_06.jpg",
+      "narration": "Ele escorregou e caiu inteiro no gelo no meu lugar.",
+      "caption": "FUGIR OU DAR O TROCO?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_01.jpg",
+      "narration": "História 4: A Cidade Onde a Regra dos Cinco Segundos Vale pra Tudo. Nessa cidade, se você ficar parado por cinco segundos no mesmo lugar, o chão vira gelo e te prende até o amanhecer.",
+      "caption": "5 SEGUNDOS PARADO = GELO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_02.jpg",
+      "narration": "Até na hora da aula, ninguém para de mexer os pés nem pra copiar a matéria ou amarrar o tênis.",
+      "caption": "NINGUÉM PARA UM SEGUNDO",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_03.jpg",
+      "narration": "Quando eu carregava uma pilha gigante de livros no corredor, um garoto derrubou meu caderno de propósito pra me fazer parar.",
+      "caption": "ARMADILHA NO CORREDOR",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_04.jpg",
+      "narration": "O cronômetro no meu pé chegou em quatro segundos enquanto eu me esticava todo pra pegar as folhas soltas.",
+      "caption": "QUATRO SEGUNDOS NO RELÓGIO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_05.jpg",
+      "narration": "Eu me joguei deslizando de joelhos pelo corredor inteiro pra zerar o gelo e pegar tudo sem parar de me mover.",
+      "caption": "DESLIZE PRA SALVAR",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-regra-dos-cinco-segundos/assets/cena_06.jpg",
+      "narration": "Mas o garoto que ficou rindo parado por cinco segundos congelou igual estátua.",
+      "caption": "DESLIZAVA OU DEIXAVA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_01.jpg",
+      "narration": "História 5: A Cidade Onde É Proibido Acordar Depois das Dez. Nessa cidade, quem fica acordado depois das dez da noite perde o próprio quarto até o sol nascer de novo.",
+      "caption": "PROIBIDO FICAR ACORDADO",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_02.jpg",
+      "narration": "Faltavam só dois minutos quando meu cachorrinho de blocos pulou a janela e saiu correndo atrás de um vaga-lume.",
+      "caption": "MEU CACHORRO FUGIU",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_03.jpg",
+      "narration": "O sino gigante bateu dez horas e o vigia do relógio começou a patrulhar a rua apagando todas as luzes.",
+      "caption": "O VIGIA APARECEU",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_04.jpg",
+      "narration": "Eu precisava trazer ele de volta sem fazer barulho. Joguei um biscoito perto da cerca e me escondi atrás do arbusto.",
+      "caption": "ESCONDIDO NO ARBUSTO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_05.jpg",
+      "narration": "Meu cachorro veio correndo silencioso, mas o holofote do vigia parou bem em cima da minha janela aberta segundos antes de eu entrar.",
+      "caption": "O HOLOFOTE NA JANELA",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-proibido-acordar-depois-das-dez/assets/cena_06.jpg",
+      "narration": "Consegui puxar a cortina a tempo.",
+      "caption": "SAÍA OU RESPEITAVA?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_01.jpg",
+      "narration": "E na última história: A Cidade Onde Um Aluno Troca de Lugar Com o Diretor Toda Sexta. Nessa escola, quem encosta no crachá dourado vira diretor na hora, e todas as regras obedecem quem está usando ele.",
+      "caption": "VIREI DIRETORA NA HORA",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_02.jpg",
+      "narration": "O diretor deixou o crachá cair no corredor, eu fui devolver e, assim que segurei, a cadeira dele apareceu embaixo de mim.",
+      "caption": "A CADEIRA APARECEU",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_03.jpg",
+      "narration": "Na hora, o vice-diretor bravo chegou com uma pilha gigante de tarefas extras e perguntou qual era minha primeira ordem.",
+      "caption": "QUAL É SUA ORDEM?",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_04.jpg",
+      "narration": "A turma inteira olhou pela porta esperando eu cancelar a prova. Mas eu vi o relógio marcando o recreio de cinco minutos.",
+      "caption": "A TURMA ESPERANDO",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_05.jpg",
+      "narration": "Eu assinei só uma regra nova: recreio de meia hora com sorvete grátis pra todos, e devolvi o crachá sorrindo.",
+      "caption": "RECREIO COM SORVETE",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "projects/roblox-quem-troca-de-lugar-com-o-diretor/assets/cena_06.jpg",
+      "narration": "O diretor achou justo e manteve a regra. Se você virasse diretor por um dia: cancelava a prova ou dobrava o recreio?",
+      "caption": "PROVA OU RECREIO?",
+      "motion": "static",
+      "animate": false
+    },
+    {
+      "image": "projects/especial-domingo-regras-absurdas-04/assets/cena_03.jpg",
+      "narration": "Seis cidades malucas onde um único detalhe vira o jogo inteiro. Em qual dessas seis você sobrevivia melhor: nota de prova virando dinheiro ou trocar de lugar com o diretor?",
+      "caption": "QUAL CIDADE VOCÊ ENCARAVA?",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "6 Cidades Com Regras Absurdas (Na Última, Você Vira o Diretor) 🏫👑 #roblox",
+    "description": "Maratona especial de domingo com 6 cidades de regras impossíveis! Nota de prova virando dinheiro, crianças no comando, regra do duvido, regra dos 5 segundos, proibido acordar depois das dez e trocar de lugar com o diretor.\n\nEm qual dessas 6 cidades você sobrevivia melhor?\n\n#Roblox #RobloxBrasil #HistoriasRoblox #EspecialDeDomingo",
+    "tags": [
+      "roblox",
+      "roblox brasil",
+      "historia roblox",
+      "compilacao roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

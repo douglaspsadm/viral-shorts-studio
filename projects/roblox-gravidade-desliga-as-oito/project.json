@@ -1,0 +1,92 @@
+{
+  "title": "Nessa Cidade a Gravidade Desliga às 8 da Noite",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Roblox Storytime com regra de horário e sobrevivência física (gravidade desliga às 20h), sabotagem e virada inteligente",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, toda noite às oito em ponto a gravidade desliga por sessenta segundos.",
+      "caption": "GRAVIDADE DESLIGA ÀS 8",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, twilight neon blocky city street with a tall glowing clock tower in the background, parked blocky bicycles and street benches gently floating upward into the purple evening sky, a single alert blocky boy in a yellow jacket clipping a glowing cyan energy belt buckle onto a metal lamppost, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in as blocky bicycles and benches lift off the street while the yellow-jacket boy clips his glowing energy belt"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Cinco minutos antes, todo mundo corre pra amarrar o cinto nos postes ou trancar o teto de casa.",
+      "caption": "TODO MUNDO SE AMARRA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, lively blocky neighborhood avenue at dusk with warm glowing streetlamps, cheerful blocky townsfolk snapping glowing blue magnetic safety clamps onto metal park railings and heavy anchor posts before the evening chime, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Faltando dez segundos, o rival da minha rua soltou o nó da minha corda só pra roubar meu lugar no poste.",
+      "caption": "ELE SOLTOU MINHA CORDA!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dusk blocky street corner under glowing amber lamps, exactly two distinct characters: a smug blocky rival in a black vest clicking open a glowing yellow safety latch on a steel lamppost on the left, while a separate surprised blocky boy in a yellow jacket stands beside the post holding the unclipped glowing belt handle on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Tense pull-back as the black-vest rival smirks while unhooking the yellow-jacket boy's safety rope from the lamppost"
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A sirene tocou, tudo começou a flutuar e ele riu achando que eu ia subir direto pras nuvens.",
+      "caption": "A SIRENE TOCOU!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic twilight street filled with glowing blue antigravity rings rising from the pavement, floating blocky trash cans and backpacks drifting upward, a single calm blocky boy in a yellow jacket standing firmly planted on the metal manhole cover with glowing blue magnetic boots locked to the steel plate, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que eu usava botas magnéticas na tampa de ferro, enquanto a corda dele escorregou e ele subiu girando pro alto.",
+      "caption": "BOTAS MAGNÉTICAS!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, comedic high-angle twilight city scene, exactly two distinct characters: the panicked blocky rival in a black vest floating helplessly upside-down near the top of the streetlamp with arms flailing in midair, while the calm blocky boy in a yellow jacket stands anchored on the ground below with glowing blue magnetic boots looking up, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Comedic upward tilt from the anchored yellow-jacket boy to the black-vest rival spinning helplessly in zero gravity"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Quando o relógio marcou oito e um, ele caiu direto na piscina inflável da praça. Você confiava na corda ou nas botas magnéticas?",
+      "caption": "CORDA OU BOTAS MAGNÉTICAS?",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cheerful night plaza lit by warm lanterns, a splashy blue inflatable pool in the background with water droplets flying up, a single smiling blocky boy in a yellow jacket tapping his glowing blue magnetic boots proudly in the foreground, centered main subject, family friendly, no text, no watermark",
+      "motion": "static",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade a Gravidade Desliga às 8 da Noite 🌌🧲 #roblox #shorts",
+    "description": "Nessa cidade, toda noite às oito em ponto a gravidade desliga por 60 segundos! O rival soltou minha corda faltando 10 segundos, mas não sabia do meu truque.\n\nVocê confiava na corda ou nas botas magnéticas?\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "roblox storytime"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
