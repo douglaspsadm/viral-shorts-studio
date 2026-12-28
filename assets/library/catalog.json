@@ -1,5 +1,5 @@
 {
-  "total": 504,
+  "total": 540,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -150,6 +150,146 @@
         "whoosh"
       ],
       "description": "whoosh suave"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_01.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 251879,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "10 DIAS SOLTO NO ESPAÇO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, breathtaking hyper-detailed dark macro sh"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_02.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 210826,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "EXPERIMENTO EM 2007 Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, metallic orbital satellite capsule floating in pitc"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_03.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 281175,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "FRIO E RADIAÇÃO MORTAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, intense blinding flare of solar radiation sweepi"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_04.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 208822,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "MORTE EM SEGUNDOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark shadowy scientific laboratory microscope b"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_05.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 250956,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "ELES ACORDARAM NORMALMENTE! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic glowing glass laboratory petri dis"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_06.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 222688,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "O SEGREDO: CRIPTOBIOSE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, striking dark electron-microscope-inspired"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_07.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 311501,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "ESCUDO DE VIDRO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, translucent amber-blue glass-like microscopic capsule g"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_08.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 258654,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "PAUSA POR DÉCADAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie deep Antarctic blue ice cavern containing tiny "
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_09.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 293193,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "QUASE INDESTRUTÍVEL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic deep ocean hydrothermal volcanic vent glow"
+    },
+    {
+      "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_10.jpg",
+      "source": "projects/curiosidade-animal-sobreviveu-no-espaco",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 210889,
+      "tags": [
+        "animal",
+        "curiosidade",
+        "espaco",
+        "sobreviveu"
+      ],
+      "description": "QUASE INDESTRUTÍVEL... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, awe-inspiring dark macro silhouette of a t"
     },
     {
       "path": "projects/curiosidade-areia-movedica-te-engole/assets/cena_01.jpg",
@@ -1062,6 +1202,146 @@
         "subterranea"
       ],
       "description": "VOCÊ MORARIA LÁ EMBAIXO? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper collage "
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_01.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 183184,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "1 BILHÃO DE TONELADAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic macro shot of a single metallic la"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_02.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 277341,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "ESTRELA DE NÊUTRONS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring deep space view of a furiously spinni"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_03.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 306865,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "EXPLOSÃO DE SUPERNOVA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, colossal supernova star explosion ripping apart d"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_04.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 224951,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "ÁTOMOS ESMAGADOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, hyper-detailed dark scientific visualization of "
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_05.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 245266,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "UM SOL DO TAMANHO DE UMA CIDADE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, surreal epic scale shot of a glowing bl"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_06.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 246227,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "E SE CAÍSSE NA TERRA? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense cinematic shot of a tiny blinding white-hot"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_07.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 307231,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "RASGARIA O CHÃO FEITO MANTEIGA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic underground cross-section of da"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_08.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 209070,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "EXPLOSÃO COLOSSAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, blinding shockwave of blue-white energy eruptin"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_09.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 187272,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "200 BILHÕES DE VEZES MAIS GRAVIDADE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic gravitational lensing warp"
+    },
+    {
+      "path": "projects/curiosidade-colher-um-bilhao-toneladas/assets/cena_10.jpg",
+      "source": "projects/curiosidade-colher-um-bilhao-toneladas",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 137203,
+      "tags": [
+        "bilhao",
+        "colher",
+        "curiosidade",
+        "toneladas"
+      ],
+      "description": "UM LUGAR NO UNIVERSO ONDE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting close-up of a glowing blue-white "
     },
     {
       "path": "projects/curiosidade-cratera-fogo-deserto/assets/cena_01.jpg",
@@ -4832,6 +5112,126 @@
       "description": "PAROU NAS NUVENS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny blue cardstock sky above a"
     },
     {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_01.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 97316,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "NOME COMPLETO = ENCOLHE! Vertical 9:16, 3D blocky Roblox game aesthetic, bright cozy pastel living room table, a tiny miniature blocky boy character in a red hoodie standing wide-eyed right next to a giant ceramic teacup"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_02.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 94702,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "DO TAMANHO DE UM COPO Vertical 9:16, 3D blocky Roblox game aesthetic, sunny cheerful blocky suburban kitchen with colorful cabinets, a miniature blocky boy character in a red hoodie peering nervously around a huge glass "
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_03.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 145405,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "ELE ME CULPOU! Vertical 9:16, 3D blocky Roblox game aesthetic, colorful blocky living room with shattered blue ceramic flower vase pieces on the rug, exactly two distinct characters: a smug blocky rival character in a pu"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_04.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 174577,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "CHAMOU OS TRÊS NOMES! Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic living room floor perspective, glowing magical golden shrink waves swirling around a suddenly tiny blocky boy character in a red hood"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_05.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 112239,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "EMBAIXO DO SOFÁ GIGANTE Vertical 9:16, 3D blocky Roblox game aesthetic, adventurous miniature world view underneath a towering blocky sofa lit by warm sunbeams, a tiny determined blocky boy character in a red hoodie disc"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_06.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 105059,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "ACHEI A PROVA! Vertical 9:16, 3D blocky Roblox game aesthetic, bright cozy living room floor, a tiny proud blocky boy character in a red hoodie pushing a bright green toy slingshot out from under the sofa toward a cozy p"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_07.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 132579,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "A VEZ DO PRIMO! Vertical 9:16, 3D blocky Roblox game aesthetic, funny sunny kitchen table scene, a tiny panicked blocky rival character in a purple striped shirt sitting shrunk inside a giant white cereal bowl surrounded"
+    },
+    {
+      "path": "projects/roblox-mae-grita-nome-completo/assets/cena_08.jpg",
+      "source": "projects/roblox-mae-grita-nome-completo",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 108636,
+      "tags": [
+        "completo",
+        "grita",
+        "mae",
+        "nome",
+        "roblox"
+      ],
+      "description": "NUNCA APRONTE EM CASA... Vertical 9:16, 3D blocky Roblox game aesthetic, bright playful living room doorway, a smiling blocky boy character in a red hoodie winking toward the camera while holding a gleaming blue flower v"
+    },
+    {
       "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_01.jpg",
       "source": "projects/roblox-moeda-que-rouba-sorte",
       "style": "roblox",
@@ -5520,6 +5920,126 @@
         "visiveis"
       ],
       "description": "O PÁTIO INTEIRO APLAUDIU Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny victorious comedy lighting in the school courtyard, blocky student boy with glasses and red varsity jacket holding up the shiny golden"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_01.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 123912,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "SÓ PRA QUEM É DA FAMÍLIA Vertical 9:16, 3D blocky Roblox game aesthetic, snowy twilight fairytale village porch with warm golden lanterns, a towering wooden front door with a glowing golden heart-shaped lock in the cente"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_02.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 124028,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "A FECHADURA NUNCA ERRA Vertical 9:16, 3D blocky Roblox game aesthetic, warm glowing close-up of an ornate enchanted golden lock on a cozy snow-dusted cottage door radiating soft golden light sparks against a deep twiligh"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_03.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 129893,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "ELE DISSE QUE EU NÃO ENTRARIA Vertical 9:16, 3D blocky Roblox game aesthetic, snowy cottage front porch lit by warm string lights, exactly two distinct characters: an arrogant blocky rival character in a flashy gold-trim"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_04.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 189465,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "ELE ENCOSTOU PRIMEIRO Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic snowy porch angle, a single smug blocky rival character in a gold-trimmed black winter jacket confidently pressing his palm onto the enchante"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_05.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 175934,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "PISCOU VERMELHO! Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic winter porch moment, the enchanted wooden door lock flashing bright crimson red sparks and pushing back a shocked startled blocky rival ch"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_06.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 159153,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "EXPLODIU EM DOURADO! Vertical 9:16, 3D blocky Roblox game aesthetic, magical heartwarming winter porch scene, warm dazzling golden light beams bursting from the unlocked cottage door swinging wide open as a joyful surpri"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_07.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 185636,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "MEDE AMOR, NÃO SANGUE ❤️ Vertical 9:16, 3D blocky Roblox game aesthetic, cozy glowing cottage interior with a crackling fireplace and Christmas lights, exactly two distinct characters: a kind smiling blocky elder charact"
+    },
+    {
+      "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_08.jpg",
+      "source": "projects/roblox-porta-so-abre-pra-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 107146,
+      "tags": [
+        "abre",
+        "familia",
+        "porta",
+        "pra",
+        "roblox"
+      ],
+      "description": "O CORAÇÃO NUNCA MENTE... Vertical 9:16, 3D blocky Roblox game aesthetic, serene snowy cottage doorway seen from outside glowing with warm golden hearth light and twinkling winter snow, the golden heart lock gleaming soft"
     },
     {
       "path": "projects/roblox-preso-dentro-livro/assets/cena_01.jpg",
