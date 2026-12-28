@@ -60,9 +60,14 @@ Antes de renderizar o lote:
    ```bash
    python3 scripts/asset_library.py search-archive --query "<termo em ingles>" --media image --limit 8
    ```
-3. Gere em lote apenas as cenas ausentes via `scripts/generate_images.py` (teto de 12 imagens novas/dia).
+3. Gere em lote apenas as cenas ausentes via GitHub Actions (`.github/workflows/generate-images.yml`, 1 projeto por vez, com cascata gratuita **Cloudflare Workers AI → NVIDIA NIM → HF Spaces → AI Horde**):
+   ```bash
+   gh workflow run generate-images.yml --ref <branch> \
+     -f project_path=projects/<slug>/project.json -f provider=auto -f mark_ready=false
+   ```
+   *(Veja os templates de `visual_prompt` e guardrails anti-`3030` em [`docs/PROMPTS-E-AGENTES.md`](../docs/PROMPTS-E-AGENTES.md).)*
 
 ### Etapa 6 — QA Visual e Registro de Lições Aprendidas
 1. Revise cada cena em `renders/<slug>.contact_sheet.jpg` (enquadramento, ausência de texto indesejado, estética fiel ao nicho).
-2. Se detectar qualquer erro, regenere apenas a cena afetada e registre a regra preventiva em `.agents/rules/learned-fixes.md`.
-3. Só então mude `"status": "ready"`, commite apenas `projects/<slug>/` e dispare o workflow de publicação.
+2. Se detectar qualquer erro, regenere apenas a cena afetada via `generate-images.yml` (`-f force=true` ou removendo o arquivo defeituoso) e registre a regra preventiva em `.agents/rules/learned-fixes.md`.
+3. Só então mude `"status": "ready"`, commite apenas `projects/<slug>/` e dispare o workflow de publicação (`render-and-upload.yml`).

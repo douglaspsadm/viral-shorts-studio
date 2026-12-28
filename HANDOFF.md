@@ -1,24 +1,24 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed full `5/5` PT-day GCP YouTube API quota cycle on `feat/batch-2026-12-26-shorts` (`1` cron migration today + `4` new `9:16` Shorts scheduled for Monday `2026-12-28`), plus prepared Video #5 (`especial-domingo-regras-absurdas-05`, `16:9` compiled Sunday special for `2027-01-03`) validated `--strict` and marked `"status": "ready"`. Opening PR to `main` next.
+- **Current state / stage:** Completed full open-source polish on branch `docs/open-source-polish` after merging PR #21 into `main` (`e6bcfba`), auditing all `162` commits for secrets (`0` hits), and switching `douglaspsadm/viral-shorts-studio` to **PUBLIC** (unlocking unlimited free GitHub Actions minutes). Opening PR to `main` next.
 - **Completed (with evidence):**
-  - **Earlier PT-day cron migration (`1/5` quota):** `curiosidade-floresta-torta-polonia` uploaded to Channel 2 at `2026-12-26T19:45:57Z` (YT `1YP5ORAMis8`, `10` legacy items remaining).
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `32/32` images):** `roblox-proibido-sorrir` (`52025519533`), `roblox-gravidade-desliga-as-oito` (after sanitizing Cloudflare `3030` `"tie ... ropes"` phrasing), `curiosidade-e-se-oxigenio-dobrasse`, and `curiosidade-peixe-extinto-pescado` (`52026525515`).
-  - **Local `--strict` renders & Visual QA (`32/32` approved):** `roblox-proibido-sorrir` (`38.8s`), `roblox-gravidade-desliga-as-oito` (`42.1s`), `curiosidade-e-se-oxigenio-dobrasse` (tightened to `~51.4s`), `curiosidade-peixe-extinto-pescado` (tightened to `~51.4s`); `especial-domingo-regras-absurdas-05` (`38` reused scenes, `16:9`) validated via `--strict --validate-only`.
-  - **Scheduled uploads (`render-and-upload.yml`, sequential, reaching `5/5` PT-day GCP quota):**
-    - `roblox-proibido-sorrir` (`9:16`): YT `9NTI_kVggo0` / FB `1488869620057234` (`2026-12-28T15:17:00Z`, run `52028304894`).
-    - `roblox-gravidade-desliga-as-oito` (`9:16`): YT `vvHr-UwJE38` / FB `1711573050544379` (`2026-12-28T21:17:00Z`, run `52028810915`).
-    - `curiosidade-e-se-oxigenio-dobrasse` (`9:16`): YT `cf-ZkpsPiCg` / FB `2247840979440805` (`2026-12-28T15:37:00Z`, run `52029224134`).
-    - `curiosidade-peixe-extinto-pescado` (`9:16`): YT `UABxxA7-snc` / FB `1834221411121381` (`2026-12-28T21:37:00Z`, run `52030599800`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `504` items (+32).
-  - **Drive backup:** `5/5` active artifacts (`73.08 MB`) archived to Google Drive (`manifest-20261227T002400Z.json` in `1VojPzuGtaRq6lhzWUoxFzAqYh6bf1mYq`) and deleted from GitHub Actions (`0` active remaining).
-- **In progress:** Running final tests/governance checks and opening PR `feat/batch-2026-12-26-shorts` -> `main`.
-- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main` (and scheduling `especial-domingo-regras-absurdas-05` after PT-day quota reset at `08:00Z`).
-- **Decisions taken (and rationale):** Stopped scheduled uploads at `4` new Shorts because today's cron migration already consumed `1` PT-day YouTube API upload (`1 + 4 = 5/5` daily ceiling per `learned-fixes.md` §6), while preparing `especial-domingo-regras-absurdas-05` (`16:9`, 0 new images) as `status: "ready"` for tomorrow's quota window.
+  - **PR #21 merged into `main` (`e6bcfba`):** all 4 Shorts for Monday `2026-12-28` (`9NTI_kVggo0`, `vvHr-UwJE38`, `cf-ZkpsPiCg`, `UABxxA7-snc`) + `especial-domingo-regras-absurdas-05` (`ready`) landed on `main`.
+  - **Security audit & visibility change:** scanned all `162` Git commits for sensitive filenames and secret patterns (`0` hits); switched repo to `PUBLIC` (`gh repo edit --visibility public`).
+  - **License & OSS community files:** replaced proprietary `LICENSE` with **MIT License**, updated `package.json` metadata (`license: "MIT"`, `description`, `repository`), and added `CONTRIBUTING.md` and `SECURITY.md`.
+  - **Documentation & prompt architecture organized file by file:**
+    - Rewrote `README.md` (badges, mermaid pipeline, 2 channels, Web Studio, CLI quickstart, repo map, docs index, MIT & `THIRD_PARTY_LICENSES/` credits).
+    - Created `docs/PROMPTS-E-AGENTES.md` (prompt authority hierarchy, 3 agents, 14 skills grouped by stage, 4 reference specs, `visual_prompt`/`motion_prompt` templates + Cloudflare `3030` guardrails, annotated `project.json` schema).
+    - Updated `docs/ARQUITETURA-SHORTS-VIRAIS.md` (2-channel table, Web Studio, all 12 scripts, 3 workflows, mermaid architecture).
+    - Updated `docs/GUIA-PASSO-A-PASSO.md` (public repo recommendation, complete Secrets table in Passo 4, updated Passo 5 workflow, accurate Passo 7 Actions limits).
+    - Updated `references/README.md` (Step 5 `generate-images.yml` + link to `docs/PROMPTS-E-AGENTES.md`).
+    - Standardized `.agents/agents/pesquisador-tendencias-shorts.md` and `.agents/agents/analisador-videos-virais.md` with YAML frontmatter and 2-channel protocols.
+- **In progress:** Running `node --test tests/validate.test.mjs`, `node scripts/governance/check-all.mjs`, and `npm run lint` before opening PR `docs/open-source-polish` -> `main`.
+- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge `docs/open-source-polish` PR into `main`.
+- **Decisions taken (and rationale):** Kept `projects/*/assets/*.jpg` (`150 MB` across `493` files, `141.32 MiB` git pack) in Git for fast Actions checkouts and cross-project `16:9` compilations, while keeping heavy `.mp4` backups in Google Drive (`YouTube /github-actions-backup/`).
 - **Skills used (§2.2.1 I):** `github`, `gdrive`.
-- **Files touched:** `projects/{roblox-proibido-sorrir,roblox-gravidade-desliga-as-oito,curiosidade-e-se-oxigenio-dobrasse,curiosidade-peixe-extinto-pescado}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-05/{project.json,decisions.md}`, `assets/library/catalog.json`, `.agents/rules/learned-fixes.md`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `LICENSE`, `package.json`, `CONTRIBUTING.md`, `SECURITY.md`, `README.md`, `docs/PROMPTS-E-AGENTES.md`, `docs/ARQUITETURA-SHORTS-VIRAIS.md`, `docs/GUIA-PASSO-A-PASSO.md`, `references/README.md`, `.agents/agents/pesquisador-tendencias-shorts.md`, `.agents/agents/analisador-videos-virais.md`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
   - `gh workflow run render-and-upload.yml --ref main -f project_path=projects/especial-domingo-regras-absurdas-05/project.json -f upload=true -f privacy=public -f animate=true -f publish_now=false -f channel=roblox`
-- **Open risks:** None (`28/12` full on both channels; next open `9:16` slot is Tuesday `29/12`, next `16:9` Sunday is `03/01`).
-- **Next step:** Merge PR into `main` (after N3 approval), schedule `especial-domingo-regras-absurdas-05` after PT-day quota reset (`08:00Z`), and produce next batch of `9:16` Shorts for Tuesday `2026-12-29`.
+- **Open risks:** None.
+- **Next step:** Merge `docs/open-source-polish` PR into `main` (after N3 approval), then schedule `especial-domingo-regras-absurdas-05` (`Sun 03/01`) and produce next batch for Tuesday `2026-12-29`.

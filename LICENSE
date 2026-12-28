@@ -1,30 +1,27 @@
-PROPRIETARY LICENSE — ALL RIGHTS RESERVED (REPOSITÓRIO-MATRIZ PRIVADO)
+MIT License
 
-Copyright (c) 2026 Douglas Pereira da Silva (douglaspsadm). Todos os direitos reservados.
+Copyright (c) 2026 Douglas Pereira da Silva (douglaspsadm)
 
-Este repositório é privado, confidencial e de propriedade exclusiva de Douglas Pereira da Silva.
-Nenhuma licença de código aberto (MIT, Apache, BSD, GPL, Creative Commons, PolyForm ou equivalente)
-é concedida por este documento.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1. PROIBIÇÕES
-   Sem autorização prévia e expressa por escrito do titular, é estritamente proibido:
-   - copiar, clonar para redistribuição, reproduzir, publicar ou espelhar qualquer parte
-     deste repositório (código, documentação, prompts, skills, agentes ou ativos);
-   - modificar, sublicenciar, distribuir, revender, alugar ou emprestar o acesso;
-   - utilizar o conteúdo para treinar modelos de IA ou compor produtos concorrentes;
-   - autorizar terceiros (ou o assistente Muse de terceiros) a importar ou adaptar este código.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. DISTRIBUIÇÃO COMERCIAL E MIGRAÇÃO PARA O MUSE
-   A venda ou cessão de acesso a este projeto (ou a uma suíte que o contenha) ocorre
-   exclusivamente mediante cópia privada individual acompanhada de:
-   (a) Licença Proprietária de Usuário Único (incluindo a Cláusula 3(b) autorizando
-       apenas o assistente Muse do licenciado); e
-   (b) Arquivo `LICENSEE.txt` individualizado com `LICENCA-ID` e marca d'água da cópia.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-3. COMPONENTES DE TERCEIROS
-   Eventuais arquivos de terceiros expressamente documentados em `THIRD_PARTY_LICENSES/`
-   permanecem regidos por suas respectivas licenças e avisos originais, que devem ser
-   preservados em qualquer redistribuição aplicável.
+---
 
-Protegido pela Lei nº 9.609/1998 (Lei de Software), Lei nº 9.610/1998 (Lei de Direitos
-Autorais) e tratados internacionais aplicáveis.
+Third-Party Notices:
+Adapted skills and third-party MIT-licensed notices are preserved in
+`THIRD_PARTY_LICENSES/` and remain subject to their respective copyrights.
