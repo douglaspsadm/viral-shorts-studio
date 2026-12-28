@@ -1,0 +1,113 @@
+{
+  "title": "A Porta Só Abre Pra Quem É da Família",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Retenção v2 — Roblox Storytime emocional familiar (8 cenas rápidas, apelo duplo Mães 25–44 + Crianças, justiça poética + loop sem costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "A porta só abre pra quem é da família.",
+      "caption": "SÓ PRA QUEM É DA FAMÍLIA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, snowy twilight fairytale village porch with warm golden lanterns, a towering wooden front door with a glowing golden heart-shaped lock in the center, a single hopeful blocky boy character in a blue winter coat reaching one blocky hand toward the glowing door lock, centered main subject, family friendly, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast emotional snap-in on the glowing golden heart-shaped lock as the blue-coat blocky boy reaches out in gently falling snow"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "A fechadura dourada da casa da minha avó nunca erra.",
+      "caption": "A FECHADURA NUNCA ERRA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, warm glowing close-up of an ornate enchanted golden lock on a cozy snow-dusted cottage door radiating soft golden light sparks against a deep twilight blue snowy yard, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "No Natal, meu primo rico riu dizendo que eu sou adotado e não entraria.",
+      "caption": "ELE DISSE QUE EU NÃO ENTRARIA",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, snowy cottage front porch lit by warm string lights, exactly two distinct characters: an arrogant blocky rival character in a flashy gold-trimmed black winter jacket smirking proudly on the left, while a separate sad blocky boy character in a blue winter coat holds a small wrapped gift box on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ele empurrou minha mão e encostou primeiro na maçaneta brilhante.",
+      "caption": "ELE ENCOSTOU PRIMEIRO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic snowy porch angle, a single smug blocky rival character in a gold-trimmed black winter jacket confidently pressing his palm onto the enchanted cottage door handle under twinkling winter lights, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Tense push-in as the black-jacket rival presses his hand onto the enchanted golden cottage lock"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "A fechadura piscou vermelho e trancou a porta bem na cara dele.",
+      "caption": "PISCOU VERMELHO!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic winter porch moment, the enchanted wooden door lock flashing bright crimson red sparks and pushing back a shocked startled blocky rival character in a gold-trimmed black jacket stepping backward into the snow, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Quando eu toquei tremendo, a luz explodiu em dourado e a porta abriu sozinha.",
+      "caption": "EXPLODIU EM DOURADO!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, magical heartwarming winter porch scene, warm dazzling golden light beams bursting from the unlocked cottage door swinging wide open as a joyful surprised blocky boy character in a blue winter coat smiles brightly, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Minha avó me abraçou com chocolate quente: a porta mede amor, não sangue.",
+      "caption": "MEDE AMOR, NÃO SANGUE ❤️",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, cozy glowing cottage interior with a crackling fireplace and Christmas lights, exactly two distinct characters: a kind smiling blocky elder character in a warm red knitted sweater holding mugs of hot cocoa greeting a happy blocky boy character in a blue winter coat inside the doorway, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Warm cinematic pull-back inside the glowing cottage as the elder character welcomes the blue-coat boy with hot cocoa"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Porque o coração nunca mente, e nessa casa...",
+      "caption": "O CORAÇÃO NUNCA MENTE...",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, serene snowy cottage doorway seen from outside glowing with warm golden hearth light and twinkling winter snow, the golden heart lock gleaming softly on the open wooden door, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Porta Só Abre Pra Quem É da Família 🚪❤️ #roblox #shorts",
+    "description": "Na casa da minha avó, a fechadura mágica só abre pra quem é família de verdade! Meu primo rico achou que ia me barrar, mas a porta provou o que realmente importa.\n\nFamília é sangue ou é quem te ama de verdade? Comenta!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox #Familia #Emocionante",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "familia",
+      "emocionante"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

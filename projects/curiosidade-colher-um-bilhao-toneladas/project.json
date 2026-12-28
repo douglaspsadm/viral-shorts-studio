@@ -1,0 +1,129 @@
+{
+  "title": "Uma Colher Dessa Estrela Pesa 1 Bilhão de Toneladas",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Retenção v2 — Micro-documentário espacial em 10 cenas rápidas (32–42s, choque concreto <= 8 palavras, quebra de padrão aos 14s + loop sem costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Uma colher disso pesa um bilhão de toneladas.",
+      "caption": "1 BILHÃO DE TONELADAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic macro shot of a single metallic laboratory teaspoon holding a blindingly bright pulsing blue-white orb of glowing stellar matter bending light and cracking the dark steel table beneath it, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast intense snap-in on a metallic spoon holding a blazing blue-white orb of ultra-dense stellar matter cracking the table"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Não é ficção: é o núcleo real de uma estrela de nêutrons.",
+      "caption": "ESTRELA DE NÊUTRONS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring deep space view of a furiously spinning glowing sapphire neutron star shooting twin luminous magnetic jets across pitch-black cosmic dust, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Quando uma estrela gigante explode, a gravidade esmaga seus átomos.",
+      "caption": "EXPLOSÃO DE SUPERNOVA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, colossal supernova star explosion ripping apart deep darkness in shockwaves of fiery amber gold and electric cyan plasma, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Todo o espaço vazio dentro da matéria desaparece num instante.",
+      "caption": "ÁTOMOS ESMAGADOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, hyper-detailed dark scientific visualization of glowing metallic blue atomic spheres violently compressing into an impenetrable solid crystalline core, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Um sol inteiro acaba espremido numa esfera do tamanho de uma cidade.",
+      "caption": "UM SOL DO TAMANHO DE UMA CIDADE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, surreal epic scale shot of a glowing blue-white twenty-kilometer metallic sphere hovering silently in dark storm clouds above a shadowed metropolitan skyline at night, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow ominous horizontal drift past a blazing city-sized neutron star hovering silently above dark night skyscrapers"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mas o pior aconteceria se uma gota caísse na Terra.",
+      "caption": "E SE CAÍSSE NA TERRA?",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, tense cinematic shot of a tiny blinding white-hot glowing speck falling vertically through dark storm clouds over a silent deserted concrete highway at night, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ela rasgaria o chão feito manteiga, sem nada conseguir segurar.",
+      "caption": "RASGARIA O CHÃO FEITO MANTEIGA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic underground cross-section of dark rocky crust splitting apart with glowing molten shockwaves around a blazing white point sinking straight downward, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Sem a pressão extrema da estrela, expandiria com força de bilhões de bombas.",
+      "caption": "EXPLOSÃO COLOSSAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, blinding shockwave of blue-white energy erupting across a dark planetary horizon seen from low orbit under starry blackness, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Dramatic pull-back from orbit as a colossal blue-white shockwave expands rapidly across a dark planetary horizon"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "A gravidade lá é duzentos bilhões de vezes mais forte que aqui.",
+      "caption": "200 BILHÕES DE VEZES MAIS GRAVIDADE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic gravitational lensing warping distant golden starlight into luminous curved rings around a pitch-black and electric-blue stellar sphere, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E é por isso que existe um lugar no universo onde...",
+      "caption": "UM LUGAR NO UNIVERSO ONDE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, haunting close-up of a glowing blue-white pinch of stellar matter hovering millimeter-close above a dark metallic spoon against pitch-black starlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Uma Colher Dessa Estrela Pesa 1 Bilhão de Toneladas 🌌⚡ #shorts",
+    "description": "Não é ficção científica: uma única colher de chá de uma estrela de nêutrons pesa cerca de 1 bilhão de toneladas! Entenda por que a gravidade esmaga os átomos e o que aconteceria se isso caísse na Terra.\n\nO espaço te fascina ou te dá calafrios? Comenta!\n\n#Shorts #Curiosidades #Astronomia #Ciencia #Espaco",
+    "tags": [
+      "curiosidades",
+      "estrela de neutrons",
+      "espaco",
+      "astronomia",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Se Sua Mãe Gritar Seu Nome Completo, Você Encolhe",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Retenção v2 — Roblox Storytime (8 cenas rápidas, apelo duplo Mães 25–44 + Crianças, humor familiar + loop sem costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Se sua mãe gritar seu nome completo, você encolhe.",
+      "caption": "NOME COMPLETO = ENCOLHE!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cozy pastel living room table, a tiny miniature blocky boy character in a red hoodie standing wide-eyed right next to a giant ceramic teacup and glowing sparkle rings on a wooden tabletop, centered main subject, family friendly, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast comedic snap-in on the tiny red-hoodie blocky character standing beside a giant teacup with sparkling shrink rings"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Basta ouvir o sobrenome inteiro que você fica do tamanho de um copo.",
+      "caption": "DO TAMANHO DE UM COPO",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, sunny cheerful blocky suburban kitchen with colorful cabinets, a miniature blocky boy character in a red hoodie peering nervously around a huge glass of orange juice and a plate of cookies on the counter, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Meu primo quebrou o vaso da sala e gritou dizendo que tinha sido eu.",
+      "caption": "ELE ME CULPOU!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, colorful blocky living room with shattered blue ceramic flower vase pieces on the rug, exactly two distinct characters: a smug blocky rival character in a purple striped shirt pointing playfully at the mess on the left, while a separate shocked blocky boy character in a red hoodie raises both blocky hands in innocence on the right, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na hora minha mãe chamou meus três nomes e eu sumi dentro do tapete.",
+      "caption": "CHAMOU OS TRÊS NOMES!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, dramatic comedic living room floor perspective, glowing magical golden shrink waves swirling around a suddenly tiny blocky boy character in a red hoodie standing amid giant colorful carpet fibers, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Playful downward zoom into swirling golden sparkles as the red-hoodie blocky character shrinks onto the giant colorful rug"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que, minúsculo daquele jeito, eu entrei embaixo do sofá gigante.",
+      "caption": "EMBAIXO DO SOFÁ GIGANTE",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, adventurous miniature world view underneath a towering blocky sofa lit by warm sunbeams, a tiny determined blocky boy character in a red hoodie discovering a bright green toy slingshot hidden beside giant wooden sofa legs, centered main subject, family friendly, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Achei o estilingue escondido do meu primo e arrastei até o pé da minha mãe.",
+      "caption": "ACHEI A PROVA!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright cozy living room floor, a tiny proud blocky boy character in a red hoodie pushing a bright green toy slingshot out from under the sofa toward a cozy pair of pink house slippers on the wooden floor, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ela me abraçou, eu voltei ao normal, e ela gritou o nome completo dele.",
+      "caption": "A VEZ DO PRIMO!",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, funny sunny kitchen table scene, a tiny panicked blocky rival character in a purple striped shirt sitting shrunk inside a giant white cereal bowl surrounded by floating golden sparkles while a cheerful blocky boy character in a red hoodie laughs at normal size beside the table, no duplicate characters, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Comedic pull-back revealing the tiny purple-shirt rival stuck inside a giant cereal bowl while the red-hoodie hero laughs"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E é por isso que, toda vez que alguém apronta em casa...",
+      "caption": "NUNCA APRONTE EM CASA...",
+      "visual_prompt": "Vertical 9:16, 3D blocky Roblox game aesthetic, bright playful living room doorway, a smiling blocky boy character in a red hoodie winking toward the camera while holding a gleaming blue flower vase carefully with both hands, warm daylight, centered main subject, family friendly, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Se Sua Mãe Gritar Seu Nome Completo, Você Encolhe 😱🏠 #roblox #shorts",
+    "description": "Nessa casa, basta sua mãe chamar seu nome e sobrenome inteiro que você fica do tamanho de um copo! Meu primo tentou me culpar pelo vaso quebrado, mas não contava com a minha vantagem.\n\nQuando sua mãe chama seu nome completo, você já sabe que deu ruim? Comenta!\n\n#Shorts #Roblox #RobloxBrasil #HistoriasRoblox #Familia",
+    "tags": [
+      "roblox",
+      "shorts",
+      "roblox brasil",
+      "historia roblox",
+      "familia",
+      "humor"
+    ],
+    "category_id": "20",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

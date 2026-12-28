@@ -1,0 +1,129 @@
+{
+  "title": "O Animal Que Sobreviveu 10 Dias no Vácuo do Espaço",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Retenção v2 — Micro-documentário biológico espacial (Tardígrado FOTON-M3 2007) em 10 cenas rápidas (32–42s, choque <= 8 palavras, quebra de padrão aos 14s + loop sem costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Esse animal sobreviveu dez dias solto no espaço.",
+      "caption": "10 DIAS SOLTO NO ESPAÇO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, breathtaking hyper-detailed dark macro shot of a tiny translucent eight-legged tardigrade water bear floating against deep cosmic darkness illuminated by cold sapphire rim light above Earth, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast intense snap-in on a microscopic translucent tardigrade suspended in cold cosmic light above dark Earth"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Em dois mil e sete, cientistas colocaram tardígrados fora de uma nave.",
+      "caption": "EXPERIMENTO EM 2007",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, metallic orbital satellite capsule floating in pitch-black space with an exposed open experiment tray catching harsh golden solar rays above the blue curvature of Earth, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Sem oxigênio, sob frio extremo e radiação solar mortal.",
+      "caption": "FRIO E RADIAÇÃO MORTAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, intense blinding flare of solar radiation sweeping across frosted metal spacecraft hull plates in the freezing void of space, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Qualquer outro ser vivo morreria em poucos segundos lá fora.",
+      "caption": "MORTE EM SEGUNDOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dark shadowy scientific laboratory microscope bench glowing with cold blue monitor light showing frozen orbital vacuum telemetry in dramatic shadow, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas quando a cápsula voltou à Terra, eles acordaram normalmente.",
+      "caption": "ELES ACORDARAM NORMALMENTE!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic glowing glass laboratory petri dish under warm spotlight droplets as microscopic water bears awaken and move across glistening water film, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": true,
+      "motion_prompt": "Slow suspenseful macro glide across a backlit glass dish as tiny tardigrades stir back to life in a drop of water"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O segredo deles parece poder de super-herói: a criptobiose.",
+      "caption": "O SEGREDO: CRIPTOBIOSE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, striking dark electron-microscope-inspired cinematic portrait of a tiny armored tardigrade curling tightly into a glowing crystalline protective sphere, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Eles expulsam quase toda a água do corpo e viram um escudo de vidro.",
+      "caption": "ESCUDO DE VIDRO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, translucent amber-blue glass-like microscopic capsule gleaming with delicate frost crystals on dark wet mossy stone, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Nesse estado, pausam o próprio corpo por décadas sem comer nem respirar.",
+      "caption": "PAUSA POR DÉCADAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, eerie deep Antarctic blue ice cavern containing tiny suspended frozen moss specks illuminated by a narrow shaft of pale cold light, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Slow eerie pull-back inside a dark blue Antarctic ice cavern where microscopic life waits frozen in stillness"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Aguentam água fervendo, pressão do fundo do mar e até o vácuo.",
+      "caption": "QUASE INDESTRUTÍVEL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, dramatic deep ocean hydrothermal volcanic vent glowing fiery orange amidst pitch-black abyssal water and rising shimmering bubbles, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Uma armadura natural quase indestrutível que explica como...",
+      "caption": "QUASE INDESTRUTÍVEL...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, awe-inspiring dark macro silhouette of a tiny tardigrade gleaming in sapphire rim light against the infinite starry blackness of orbit, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Animal Que Sobreviveu 10 Dias no Vácuo do Espaço 🔬🌌 #shorts",
+    "description": "Em 2007, cientistas expuseram tardígrados diretamente ao vácuo e à radiação solar do espaço — e eles voltaram vivos! Conheça o segredo da criptobiose.\n\nVocê acha que já existe vida parecida escondida em outros planetas? Comenta!\n\n#Shorts #Curiosidades #Ciencia #Biologia #Espaco",
+    "tags": [
+      "curiosidades",
+      "tardigrado",
+      "ciencia",
+      "espaco",
+      "animais",
+      "shorts"
+    ],
+    "category_id": "27",
+    "language": "pt-BR",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

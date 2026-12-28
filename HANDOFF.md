@@ -1,18 +1,23 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Implemented full **Retention v2** upgrade across both channels (`feat/retention-v2-hooks-and-skills`) based on real YouTube Studio telemetry (`52.6%`–`57.8%` Stayed to Watch, `0:04` cliff, Female 25–44 moms + kids audience). Verified with `27/27` tests + governance checks and merging into `main` (pre-approved by Human Owner).
+- **Current state / stage:** Completed first full **5/5 Retention v2** daily batch on `feat/batch-2026-12-28-retention-v2`: 4 brand-new Retention v2 Shorts (`29/12` full on both channels) + Sunday `03/01` `16:9` Channel 1 special (`especial-domingo-regras-absurdas-05`) sequentially scheduled on YouTube + Facebook (`5/5` PT-day GCP quota), `540` library items, Drive backup completed. Opening PR to `main` next.
 - **Completed (with evidence):**
-  - **New Skill (`15` total):** created `.agents/skills/viral-hooks-engine/SKILL.md` + `THIRD_PARTY_LICENSES/VIRAL-HOOKS-ENGINE-MIT.txt` (MIT patterns from `rediumvex/ai-video-generator-claude` + `kumard3/viral-hooks-skill`), synced `.agents/skills-catalog.json` (`15` skills).
-  - **Upgraded Skills:** rewrote `ganchos-shorts` (`≤ 8–9 words` `0–2.5s`, `snap_zoom`, dual-audience moms+kids archetypes), `shot-plan` (removed outdated `papercraft` rule for curiosidades; `28–36s` 8 scenes Channel 1 / `32–42s` 10–12 scenes Channel 2), and `ctas-shorts` (Seamless Loop + Pinned Comment CTA mode).
-  - **Retention v2 Render Engine (`scripts/render_short.py`):** added `"snap_zoom"` (`0.35s` punch-in), `"auto_punch_in"` (mid-scene framing shift on static scenes `≥ 3.5s`), `"trim_silence"` (`silenceremove` + proportional word-timing realignment), and automatic `0.0s` `"hook_sfx"` (`impacto_seco.mp3` Roblox / `sub_drop_revelacao.mp3` Curiosidades). Smoke-tested cleanly on example project.
-  - **Specs, Rules & Docs synced:** updated `references/roblox-shorts/spec.md`, `references/curiosidades-shorts/spec.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `AGENTS.md`, `docs/PROMPTS-E-AGENTES.md`, `README.md`, `STATE.md`, and added Test #27 in `tests/validate.test.mjs`.
-- **In progress:** Running full `27/27` validation suite + `check-all.mjs`, opening PR, and merging into `main` per user approval.
-- **Blockers & awaiting approval:** None (Human Owner pre-approved PR + merge to `main`).
-- **Decisions taken (and rationale):** Targeted `28–36s` (Channel 1) and `32–42s` (Channel 2) with `≤ 9`-word `snap_zoom` + `hook_sfx` hooks and seamless loops to break past the `0:04` drop-off cliff and raise Stayed to Watch (`75%+`) and APV (`85–105%+`).
-- **Skills used (§2.2.1 I):** `github`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
-- **Files touched:** `.agents/skills/viral-hooks-engine/SKILL.md`, `THIRD_PARTY_LICENSES/VIRAL-HOOKS-ENGINE-MIT.txt`, `.agents/skills/{ganchos-shorts,shot-plan,ctas-shorts}/SKILL.md`, `.agents/skills-catalog.json`, `scripts/render_short.py`, `references/{roblox-shorts,curiosidades-shorts}/spec.md`, `.agents/rules/learned-fixes.md`, `.agents/agents/produtor-shorts-autonomo.md`, `AGENTS.md`, `docs/PROMPTS-E-AGENTES.md`, `README.md`, `tests/validate.test.mjs`, `STATE.md`, `HANDOFF.md`.
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `36/36` on first try, `0` Cloudflare `3030` errors):** `roblox-mae-grita-nome-completo`, `roblox-porta-so-abre-pra-familia`, `curiosidade-colher-um-bilhao-toneladas`, `curiosidade-animal-sobreviveu-no-espaco`.
+  - **Local `--strict` renders & Visual QA (`36/36` approved, Retention v2 engine):** `mae-grita-nome` (`27.2s`), `porta-familia` (`25.2s`), `colher-toneladas` (`31.9s`), `animal-espaco` (`33.3s`).
+  - **Scheduled uploads (`render-and-upload.yml`, sequential, `5/5` PT-day GCP quota):**
+    - `roblox-mae-grita-nome-completo` (`9:16`): YT `AUEPBzwLSyk` / FB `2380818439434493` (`2026-12-29T15:17:00Z`).
+    - `roblox-porta-so-abre-pra-familia` (`9:16`): YT `3gJyZ771qkA` / FB `1161179396674564` (`2026-12-29T21:17:00Z`, run `52275413513`).
+    - `curiosidade-colher-um-bilhao-toneladas` (`9:16`): YT `Mr4SAdOTseA` / FB `1201334549044498` (`2026-12-29T15:37:00Z`, run `52275991280`).
+    - `curiosidade-animal-sobreviveu-no-espaco` (`9:16`): YT `XoaN51JvXAU` / FB `1450601713510682` (`2026-12-29T21:37:00Z`, run `52276510362`).
+    - `especial-domingo-regras-absurdas-05` (`16:9`): YT `Teb7W0IdBw8` / FB `1777531057311720` (`2027-01-03T13:17:00Z`, run `52276892021`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `540` items (+36).
+  - **Drive backup:** `5/5` active artifacts (`83.98 MB`) archived to Google Drive and deleted from GitHub Actions (`0` active remaining).
+- **In progress:** Running final tests/governance checks and opening PR `feat/batch-2026-12-28-retention-v2` -> `main`.
+- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main`.
+- **Decisions taken (and rationale):** Applied full Retention v2 parameters (`snap_zoom`, `hook_sfx` `0.0s`, `trim_silence`, `auto_punch_in`, `voice_rate: "+12%"`, Seamless Loop, dual-audience Mom+Kids hooks on Channel 1, tight `31–33s` on Channel 2) across all 4 Shorts, and paired with `especial-domingo-regras-absurdas-05` (`0` new images) to fill `5/5` daily quota cleanly.
+- **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
+- **Files touched:** `projects/{roblox-mae-grita-nome-completo,roblox-porta-so-abre-pra-familia,curiosidade-colher-um-bilhao-toneladas,curiosidade-animal-sobreviveu-no-espaco}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-05/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-  - `gh workflow run render-and-upload.yml --ref main -f project_path=projects/especial-domingo-regras-absurdas-05/project.json -f upload=true -f privacy=public -f animate=true -f publish_now=false -f channel=roblox`
-- **Open risks:** None.
-- **Next step:** Produce the first **Retention v2** test batch for Tuesday `2026-12-29` (`2` Roblox dual-audience `28–36s` Shorts + `2` Curiosidades `32–42s` Shorts) and schedule `especial-domingo-regras-absurdas-05` (`Sun 03/01`).
+- **Open risks:** None (`29/12` full on both channels + Canal 1 Dom `03/01` scheduled; next open `9:16` slot is Wed `30/12`, plus Canal 2 Dom `03/01` `16:9`).
+- **Next step:** Merge PR into `main` (after N3 approval), monitor YouTube Studio metrics on the Tuesday `29/12` Retention v2 Shorts (`Stayed to Watch` & `APV`), and produce next batch for Wednesday `2026-12-30` + Canal 2 Sunday `03/01` `16:9`.
