@@ -37,6 +37,7 @@ const EXPECTED_SKILLS = [
   'shorts-from-screenshot',
   'shot-plan',
   'video-resize',
+  'viral-hooks-engine',
   'vox-explainer',
   'youtube-shorts-uploader',
   'youtube-trend-hunter',
@@ -852,5 +853,25 @@ test('fluxo generate-images.yml e guardrails contra AI Horde anônimo 320x576 e 
     assert.match(readText(path.join(ROOT, docRel)), /generate-images\.yml/, `${docRel} deve citar generate-images.yml`);
   }
 });
+
+test('Retenção v2: render_short.py suporta snap_zoom, auto_punch_in, trim_silence e hook_sfx automático por canal', () => {
+  const pyCheck = [
+    '-c',
+    [
+      'import sys; sys.path.insert(0, "scripts"); import render_short as rs',
+      'assert "snap_zoom" in rs.VALID_MOTIONS',
+      'zp_snap = rs._build_zoompan("snap_zoom", 90, 1080, 1920, 30)',
+      'assert "if(lte(on," in zp_snap',
+      'zp_punch = rs._build_zoompan("zoom_in", 150, 1080, 1920, 30, auto_punch_in=True)',
+      'assert "gte(on," in zp_punch',
+      'err = rs.validate_project({"title": "T", "voice": "pt-BR-AntonioNeural", "scenes": [{"narration": "A porta só abre pra família.", "motion": "snap_zoom"}]})',
+      'assert err == [], err',
+      'print("RETENTION_V2_OK")',
+    ].join('; '),
+  ];
+  const out = run(pyCheck, { cwd: ROOT });
+  assert.match(out, /RETENTION_V2_OK/);
+});
+
 
 

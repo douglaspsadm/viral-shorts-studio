@@ -1,7 +1,7 @@
 ---
 name: produtor-shorts-autonomo
 description: Produz um YouTube Short ou Vídeo Longo de ponta a ponta SEM interação humana - pesquisa tendências/referências, gera roteiro e project.json com áudio/motion, reaproveita/gera imagens, valida com Contact Sheet e publica/agenda via GitHub Actions.
-skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, ctas-shorts, local-shorts-render, vox-explainer, papercraft, one-take, ai-clipping]
+skills: [youtube-trend-hunter, analyze-viral-video, shorts-from-screenshot, shot-plan, ganchos-shorts, viral-hooks-engine, ctas-shorts, local-shorts-render, vox-explainer, papercraft, one-take, ai-clipping]
 ---
 
 # Produtor de Shorts Autônomo
@@ -24,12 +24,12 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    - Rode `python3 scripts/research_shorts.py --query "<NICHO>" --days 14 --json` (fallback web se bloqueado).
    - Com URL/`.mp4` de referência: `python3 scripts/analyze_video.py --url "<URL>" --extract-frames tmp/ref_frames --write-spec projects/<slug>/reference_spec.md`.
    - Registre `## Pesquisa de tendências` (mín. 3 vídeos recentes + padrão viral escolhido) em `projects/<slug>/decisions.md`. Evite temas já existentes em `projects/`.
-2. **Gancho & CTA:** `ganchos-shorts` (3 opções pontuadas → 1 escolhida) + `ctas-shorts` (1 CTA dilema 50/50 ou escolha A vs B na cena final, sem `"Comenta aí!"`).
+2. **Gancho Retenção v2 & Loop/CTA:** `viral-hooks-engine` + `ganchos-shorts` (Cena 1 em **≤ 8–9 palavras / `0–2.5s`**, `"motion": "snap_zoom"`, `"hook_sfx"` em `0.0s`; no Canal 1 priorizar apelo duplo **Mães 25–44 + Crianças**: família, proteção, injustiça, confissão em 1ª pessoa ou humor concreto) + `ctas-shorts` (**Loop Sem Costura** ou corte seco + comentário fixado).
 3. **Roteiro & `project.json` (`shot-plan`):** crie `projects/<slug>/project.json` (`status: "draft"`, `channel`: `"roblox"` ou `"curiosidades"`, caminhos com `/`, `aspect`: `"9:16"` ou `"16:9"`):
-   - **Teto de 12 imagens novas/dia por vídeo:**
-     - **Canal 1 (`channel: "roblox"` — Shorts `9:16`):** 6 cenas por Short (100–140 palavras), `animate: true` em 3 cenas intercaladas (1, 3, 5) e Ken Burns variado nas demais.
+   - **Ritmo Retenção v2 & Teto de imagens:**
+     - **Canal 1 (`channel: "roblox"` — Shorts `9:16`):** **8 cenas rápidas (`28–36 s` total, `voice_rate: "+12%"`, `trim_silence: true`, `auto_punch_in: true`)**, `"motion": "snap_zoom"` na Cena 1, `animate: true` em 3 cenas intercaladas (`1, 4, 7`).
      - **Canal 1 (`channel: "roblox"` — Domingo Longo `16:9`, 8–10 min):** reaproveite assets de Shorts Roblox publicados + até 12 imagens novas (`animate: true` em no máx. 6 cenas).
-     - **Canal 2 (`channel: "curiosidades"` — Shorts `9:16`):** **10–12 cenas curtas (`3.5–4.5 s` cada, `45–55 s` total)** em micro-história ou cenário *"E se..."* (nunca lista genérica), quebra de padrão no meio e `animate: true` em até 3 cenas-chave (ex.: 1, 5, 8).
+     - **Canal 2 (`channel: "curiosidades"` — Shorts `9:16`):** **10–12 cenas ultra-curtas (`2.8–3.5 s` cada, `32–42 s` total, `voice_rate: "+12%"`, `trim_silence: true`, `auto_punch_in: true`)** em 1 única micro-história ou cenário *"E se..."* (nunca lista genérica), `"motion": "snap_zoom"` na Cena 1, quebra de padrão aos `12–15s`, `animate: true` em até 3 cenas-chave (`1, 5, 8`) e loop sem costura no final.
      - **Canal 2 (`channel: "curiosidades"` — Domingo Doc Longo `16:9`, 8–12 min):** siga `references/curiosidades-longos/spec.md` (18–24 cenas em 4–6 capítulos com progressão de escala, reaproveitando assets cinematográficos compatíveis + até 12 imagens novas).
    - **Separação visual e editorial obrigatória dos 2 canais:**
      - **Canal 1 (`roblox-*` / `especial-*` / `longo-roblox-*`):** sempre `3D blocky Roblox game aesthetic` — **PROIBIDO** `papercraft`; `voice_pitch: "+6Hz"`, `category_id: "20"`, `#roblox #shorts` nos metadados, `contains_synthetic_media: false`, `YOUTUBE_TOKEN`.
@@ -37,6 +37,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
    - **Motion & Áudio compartilhado (pacote gratuito já no repo):**
      - `caption_style: "word_highlight"`, `caption_preset` (`roblox` | `cinematic` | `vox`).
      - `transition`: `"smoothleft"` (Roblox) ou `"fadeblack"` (Curiosidade `9:16`/`16:9`) ou `"fade"` (Longo Roblox), `transition_duration: 0.22`.
+     - `hook_sfx`: `"assets/sfx/impacto_seco.mp3"` (Canal 1 Roblox `9:16`) ou `"assets/sfx/sub_drop_revelacao.mp3"` (Canal 2 Curiosidades `9:16`).
      - `bgm`: `"assets/bgm/roblox_tensao_loop.mp3"` (Roblox Short), `"assets/bgm/especial_longo_ambiente.mp3"` (Roblox Longo), `"assets/bgm/curiosidade_cinematic_loop.mp3"` (Curiosidade Short) ou `"assets/bgm/curiosidade_longo_doc_loop.mp3"` (Curiosidade Longo `16:9`).
      - `transition_sfx`: `"assets/sfx/whoosh_suave.mp3"` (Roblox Short), `"assets/sfx/impacto_seco.mp3"` (Roblox Longo) ou `"assets/sfx/swoosh_cinematico.mp3"` / `"assets/sfx/sub_drop_revelacao.mp3"` (Curiosidades).
    - **Regra fixa de narração e COPPA:** `made_for_kids: false`, **nunca** falando `"Roblox"` em `narration`. Comece **sempre** com `"status": "draft"`.

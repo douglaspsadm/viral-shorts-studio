@@ -21,7 +21,7 @@ from typing import Any
 
 
 REQUIRED_TOP_KEYS = ("title", "voice", "scenes")
-VALID_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "static"}
+VALID_MOTIONS = {"zoom_in", "zoom_out", "pan_left", "pan_right", "static", "snap_zoom"}
 VALID_TRANSITIONS = {"none", "fade", "dissolve", "smoothleft", "smoothright", "wipeleft", "wiperight", "circleopen", "fadeblack"}
 VALID_CAPTION_STYLES = {"word_highlight", "static"}
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -469,17 +469,38 @@ def synthesize_audio(
     pitch: str,
     fallback_sec: float,
     strict: bool = False,
+    trim_silence: bool = False,
 ) -> tuple[float, list[tuple[float, float, str]]]:
+    af_args = (
+        ["-af", "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-42dB:stop_periods=-1:stop_duration=0.18:stop_threshold=-42dB"]
+        if trim_silence
+        else []
+    )
     if engine == "edge":
         last_exc: Exception | None = None
         for attempt in range(1, 4):  # edge-tts às vezes falha por rede; tenta 3x
             try:
                 mp3_tmp = out_audio.with_suffix(".mp3")
                 timings = asyncio.run(synthesize_edge_tts(text, voice, mp3_tmp, rate=rate, pitch=pitch))
-                run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), *PCM_ARGS, str(out_audio)])
+                raw_dur = probe_duration(mp3_tmp)
+                run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), *af_args, *PCM_ARGS, str(out_audio)])
                 dur = probe_duration(out_audio)
+                if dur < 0.35 and trim_silence:
+                    # Fallback seguro caso o filtro de silêncio tenha cortado demais um trecho muito curto
+                    run_cmd(["ffmpeg", "-y", "-i", str(mp3_tmp), *PCM_ARGS, str(out_audio)])
+                    dur = probe_duration(out_audio)
                 if not timings:
                     timings = fallback_word_timings(text, dur)
+                elif trim_silence and raw_dur > 0.1 and abs(raw_dur - dur) > 0.03:
+                    # Re-alinha word_timings proporcionalmente à duração pós-silenceremove
+                    first_start = timings[0][0]
+                    last_end = max(timings[-1][1], first_start + 0.1)
+                    span = last_end - first_start
+                    scale = dur / span if span > 0.05 else 1.0
+                    timings = [
+                        (max(0.0, (ws - first_start) * scale), min(dur, (we - first_start) * scale), w)
+                        for ws, we, w in timings
+                    ]
                 return dur, timings
             except Exception as exc:
                 last_exc = exc
@@ -491,7 +512,7 @@ def synthesize_audio(
     if shutil.which("espeak-ng"):
         wav_tmp = out_audio.with_name(out_audio.stem + "_espeak.wav")
         run_cmd(["espeak-ng", "-v", "pt-br", "-w", str(wav_tmp), text])
-        run_cmd(["ffmpeg", "-y", "-i", str(wav_tmp), *PCM_ARGS, str(out_audio)])
+        run_cmd(["ffmpeg", "-y", "-i", str(wav_tmp), *af_args, *PCM_ARGS, str(out_audio)])
         dur = probe_duration(out_audio)
         return dur, fallback_word_timings(text, dur)
 
@@ -521,16 +542,32 @@ def probe_dimensions(media_path: Path) -> tuple[int, int] | None:
     return None
 
 
-def _build_zoompan(motion: str, frames: int, out_w: int, out_h: int, fps: int) -> str:
+def _build_zoompan(
+    motion: str,
+    frames: int,
+    out_w: int,
+    out_h: int,
+    fps: int,
+    auto_punch_in: bool = False,
+) -> str:
+    if motion == "snap_zoom":
+        # Impacto rápido nos primeiros 0.35s (~10 frames a 30fps) seguido de drift suave
+        snap_f = max(4, int(round(fps * 0.35)))
+        rem_f = max(1, frames - snap_f)
+        z_expr = f"if(lte(on,{snap_f}),1.0+0.14*on/{snap_f},min(1.22,1.14+0.08*(on-{snap_f})/{rem_f}))"
+        return f"zoompan=z='{z_expr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    punch_expr = f"+0.08*gte(on,{max(1, frames // 2)})" if (auto_punch_in and frames >= int(fps * 3.5)) else ""
     if motion == "zoom_out":
-        return f"zoompan=z='max(1.0,1.18-0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+        return f"zoompan=z='max(1.0,1.18-0.18*on/{frames}{punch_expr})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
     if motion == "pan_left":
-        return f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+        z_val = f"1.12{punch_expr}"
+        return f"zoompan=z='{z_val}':x='(iw-iw/zoom)*(1-on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
     if motion == "pan_right":
-        return f"zoompan=z='1.12':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+        z_val = f"1.12{punch_expr}"
+        return f"zoompan=z='{z_val}':x='(iw-iw/zoom)*(on/{frames})':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
     if motion == "static":
         return f"zoompan=z='1.0':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
-    return f"zoompan=z='min(1.18,1.0+0.18*on/{frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
+    return f"zoompan=z='min(1.26,1.0+0.16*on/{frames}{punch_expr})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={out_w}x{out_h}:fps={fps}"
 
 
 def render_scene_clip(
@@ -542,6 +579,7 @@ def render_scene_clip(
     out_mp4: Path,
     fps: int = 30,
     aspect: str = "9:16",
+    auto_punch_in: bool = False,
 ) -> None:
     spec = ASPECT_SPECS[aspect]
     w, h = spec["w"], spec["h"]
@@ -576,7 +614,7 @@ def render_scene_clip(
         if is_vertical_in_landscape:
             # Quadro 9:16 centralizado (608x1080) com Ken Burns suave sobre fundo 16:9 desfocado e escurecido.
             fg_w, fg_h = 608, h
-            zp = _build_zoompan(motion, frames, fg_w, fg_h, fps)
+            zp = _build_zoompan(motion, frames, fg_w, fg_h, fps, auto_punch_in=False)
             fc = (
                 f"[0:v]split=2[bg_in][fg_in];"
                 f"[bg_in]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
@@ -591,7 +629,7 @@ def render_scene_clip(
                 "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(out_mp4),
             ])
         else:
-            zp = _build_zoompan(motion, frames, w, h, fps)
+            zp = _build_zoompan(motion, frames, w, h, fps, auto_punch_in=auto_punch_in)
             # Escala 2x antes do zoompan: elimina o "tremido" (jitter) do Ken Burns,
             # que acontece porque o zoompan arredonda x/y para pixels inteiros.
             vf = f"scale={sw}:{sh}:force_original_aspect_ratio=increase,crop={sw}:{sh},{zp},format=yuv420p"
@@ -760,6 +798,8 @@ def render_project(
     caption_preset = detect_caption_preset(data, project_dir)
     transition = str(data.get("transition", "none")).lower()
     transition_dur = float(data.get("transition_duration", 0.22))
+    trim_silence = bool(data.get("trim_silence", aspect == "9:16"))
+    auto_punch_in = bool(data.get("auto_punch_in", aspect == "9:16"))
     palette = ["#0F172A", "#1E1B4B", "#172554", "#1F2937", "#31102F", "#111827"]
     spec = ASPECT_SPECS[aspect]
 
@@ -783,7 +823,9 @@ def render_project(
             est_sec = float(scene.get("duration_sec") or max(2.5, len(narration.split()) / 2.6))
 
             audio_path = tmp_dir / f"scene_{idx:02d}.wav"
-            dur, word_timings = synthesize_audio(narration, voice, audio_path, tts_engine, rate, pitch, est_sec, strict)
+            dur, word_timings = synthesize_audio(
+                narration, voice, audio_path, tts_engine, rate, pitch, est_sec, strict, trim_silence=trim_silence
+            )
 
             img_path = resolve_asset(project_dir, scene.get("image"))
             vid_path = resolve_asset(project_dir, scene.get("video"))
@@ -791,7 +833,10 @@ def render_project(
             bg = scene.get("bg_color", palette[(idx - 1) % len(palette)])
             # Quando xfade está ativo, estende os clipes pelo tempo de sobreposição para que a cena final não seja cortada por -shortest
             clip_dur = dur + (transition_dur if (transition != "none" and total_scenes > 1) else 0.0)
-            render_scene_clip(img_path, vid_path, clip_dur, motion, bg, clip_path, aspect=aspect)
+            render_scene_clip(
+                img_path, vid_path, clip_dur, motion, bg, clip_path,
+                aspect=aspect, auto_punch_in=auto_punch_in,
+            )
 
             video_clips.append(clip_path)
             audio_clips.append(audio_path)
@@ -837,8 +882,22 @@ def render_project(
 
         bgm_path = resolve_bgm(project_dir, data.get("bgm"))
         sfx_path = resolve_bgm(project_dir, data.get("transition_sfx"))
+        raw_hook_sfx = data.get("hook_sfx")
+        if raw_hook_sfx is None and aspect == "9:16":
+            # Retenção v2: impacto sonoro automático em 0.0s nos Shorts 9:16 (pode ser desativado com "hook_sfx": "")
+            default_hook = (
+                "assets/sfx/sub_drop_revelacao.mp3"
+                if str(data.get("channel", "")).lower() == "curiosidades" or caption_preset == "cinematic"
+                else "assets/sfx/impacto_seco.mp3"
+            )
+            hook_sfx_path = resolve_bgm(project_dir, default_hook)
+        elif raw_hook_sfx:
+            hook_sfx_path = resolve_bgm(project_dir, str(raw_hook_sfx))
+        else:
+            hook_sfx_path = None
         has_bgm = bool(bgm_path and bgm_path.exists())
         has_sfx = bool(sfx_path and sfx_path.exists() and scene_boundaries)
+        has_hook_sfx = bool(hook_sfx_path and hook_sfx_path.exists())
 
         cmd = ["ffmpeg", "-y", "-i", str(merged_v), "-i", str(merged_a)]
         next_idx = 2
@@ -849,6 +908,12 @@ def render_project(
             cmd += ["-stream_loop", "-1", "-i", str(bgm_path)]
             fc_parts.append(f"[{next_idx}:a]volume=0.14[bg]")
             audio_mix_labels.append("[bg]")
+            next_idx += 1
+
+        if has_hook_sfx and hook_sfx_path is not None:
+            cmd += ["-i", str(hook_sfx_path)]
+            fc_parts.append(f"[{next_idx}:a]volume=0.28[hsfx]")
+            audio_mix_labels.append("[hsfx]")
             next_idx += 1
 
         if has_sfx and sfx_path is not None:
@@ -890,6 +955,9 @@ def render_project(
         "caption_style": caption_style,
         "caption_preset": caption_preset,
         "transition": transition,
+        "hook_sfx": str(hook_sfx_path) if has_hook_sfx and hook_sfx_path else None,
+        "trim_silence": trim_silence,
+        "auto_punch_in": auto_punch_in,
         "contact_sheet": str(contact_sheet_path) if contact_sheet_path else None,
         "duration_sec": round(final_dur, 2),
         "scenes": len(data["scenes"]),

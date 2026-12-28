@@ -1,30 +1,33 @@
-# Reference Spec — Shorts de Histórias Roblox (`9:16`)
+# Reference Spec — Shorts de Histórias Roblox (`9:16` · Canal 1 · Retenção v2)
 
-## 1. Referências Validadas (Pesquisa de 2026-12-14)
+## 1. Referências Validadas (Atualizado 2026-12-27 com triagem de hooks virais)
 
-| # | Vídeo | Canal | Views | Janela | Link |
-| :-: | :--- | :--- | :---: | :---: | :--- |
-| 1 | **SE MENTIR SUA IDADE, FICA COM ELA** | Nesse Mundo \| Histórias no Roblox | 177 mil | há 2 semanas | https://www.youtube.com/shorts/7EuxvefoxKI |
-| 2 | **SÓ EU NÃO SOU NPC 😱 \| História de Roblox** | Cidade do Xexeu | 39 mil | há 11 dias | https://www.youtube.com/shorts/8jZoE9AvJDI |
-| 3 | **NÃO TENHA ROTINA NESTA CIDADE 👁️ \| HISTÓRIA ANIMADA ROBLOX** | Mashinho | 24 mil | há 2 semanas | https://www.youtube.com/shorts/BTb74cv2xw4 |
+| # | Vídeo | Padrão de Hook Vencedor | Views / Janela | Link |
+| :-: | :--- | :--- | :---: | :--- |
+| 1 | **SE MENTIR SUA IDADE, FICA COM ELA** | Regra de causa-efeito imediata em 1 frase curta | 177 mil (2 sem) | https://www.youtube.com/shorts/7EuxvefoxKI |
+| 2 | **Nesse mundo, duas crianças têm que dançar até o sol nascer** | Ameaça imediata + relógio correndo (prende criança + mãe) | 33 mil (2 dias) | https://www.youtube.com/shorts/zmz9k0VPh0A |
+| 3 | **Neste mundo, a porta só abre pra quem é da FAMÍLIA 🚪** | **Gatilho emocional/familiar** — ideal para o público duplo **Mães 25–44 + Crianças** | 31 mil (1 dia) | https://www.youtube.com/shorts/z5cNZhPao7Q |
+| 4 | **NESTA CIDADE, QUEM MENTE ENCOLHE 😳** | Frase de **5 palavras (`~1,8s`)** + choque visual no frame 1 | 26 mil (1 dia) | https://www.youtube.com/shorts/cOkKWf2HWJ8 |
+| 5 | **Roubaram a TERÇA-FEIRA... e fui EU 🕵️** | **Confissão em 1ª pessoa** (quebra o clichê *"Nesse servidor..."*) | 9,1 mil (22h) | https://www.youtube.com/shorts/z8wA4vRoFXM |
 
-## 2. Engenharia Narrativa & Mapa de Batidas (40–52 s · 6 cenas)
-- **Cena 1 (`0–6s` — Consequência ou Regra-Choque):** abre direto com a regra absurda ou a consequência visual no primeiro segundo (<= 12 palavras). Ex.: *"Nesse servidor, quem mente a idade trava naquela idade para sempre."*
-- **Cena 2 (`6–14s` — Regra do Mundo):** mostra como todos os outros moradores/jogadores lidam com a regra no cotidiano.
-- **Cena 3 (`14–23s` — Vilão / Conflito):** entra o antagonista arrogante (ou ameaça da cidade) testando ou humilhando o protagonista.
-- **Cena 4 (`23–33s` — Escalada / Armadilha):** o momento em que parece que o protagonista perdeu ou violou a regra.
-- **Cena 5 (`33–43s` — Virada de Justiça Poética):** revelação inteligente que inverte o jogo contra o vilão.
-- **Cena 6 (`43–50s` — Punchline + CTA concreto):** consequência seca + pergunta de escolha concreta (*"Qual regra você quebraria primeiro?"*), sem *engagement bait*.
+### Direcionamento de Público Duplo (`Mães 25–44 F + Crianças 6–12`)
+- Dados reais do YouTube Studio mostram audiência majoritária **Feminino 25–44 anos** (crianças assistindo no celular/TV da mãe).
+- Quando a mãe está com o celular na mão, aberturas genéricas de jogo (*"Nesse servidor, todo mundo tem um nível..."*) derrubam `Continuaram assistindo` para ~52%.
+- **Solução obrigatória:** priorize premissas de **família, proteção, injustiça, humor visual concreto ou confissão em 1ª pessoa** que seguram **mãe e criança juntas** nos primeiros `2.5s`.
 
-## 3. Especificação Visual & Motion Graphics (Obrigatória)
-- **Estética:** `3D blocky Roblox game aesthetic`, iluminação vibrante cinematográfica, avatares blocky consistentes em todas as 6 cenas. **PROIBIDO** usar `papercraft` ou papel cartão.
-- **Narração:** `pt-BR-AntonioNeural`, `voice_pitch: "+6Hz"`. **PROIBIDO** pronunciar a palavra `"Roblox"` na narração (`narration`) — use `"nesse servidor"`, `"nessa cidade"` ou `"nesse mundo"`.
-- **Legendas:** `"caption_style": "word_highlight"`, `"caption_preset": "roblox"` (palavra ativa em ciano/dourado com pop `\fscx108`).
-- **Movimento e Cortes:** `"animate": true` intercalado nas cenas `1, 3, 5`; Ken Burns variado (`zoom_in`, `pan_right`, `zoom_out`, `pan_left`, `static`) nas demais; `"transition": "smoothleft"`, `"transition_duration": 0.22`.
-- **Metadados YouTube:** `category_id: "20"`, `made_for_kids: false`, `#roblox #shorts` no título/descrição.
+## 2. Engenharia Narrativa & Mapa de Batidas (**28–36 s** · **8 cenas rápidas**)
+- **Cena 1 (`0–2.5s` — Choque Ultra-Curto, `≤ 8–9 palavras`):** `"motion": "snap_zoom"`, `"hook_sfx": "assets/sfx/impacto_seco.mp3"`. Ex.: *"A porta só abre pra quem é da família."* / *"Quem mente encolhe. Meu avô cabe num copo."* (corte visual obrigatório antes de `2.5s`!).
+- **Cena 2 (`2.5–6.5s` — Prova Visual da Regra):** mostra a consequência absurda acontecendo na hora.
+- **Cena 3 (`6.5–11s` — Conflito / Injustiça):** entra o antagonista arrogante humilhando ou ameaçando o protagonista.
+- **Cena 4 (`11–16s` — Escalada):** parece que o protagonista perdeu ou caiu na armadilha.
+- **Cena 5 (`16–21s` — Quebra de Padrão / Detalhe Secreto):** o protagonista revela a brecha lógica ou ato de coragem.
+- **Cena 6 (`21–26s` — Virada de Justiça Poética):** o jogo vira contra o vilão em cena visualmente cômica/satisfatória.
+- **Cena 7 (`26–31s` — Reação da Cidade / Consequência):** payoff emocional ou engraçado imediato.
+- **Cena 8 (`31–35s` — Loop Sem Costura ou Corte Seco):** última frase emenda na Cena 1 (`"...e foi por isso que..."` → loop) **ou** dilema 50/50 seco em ≤ 7 palavras, jogando o debate completo para o **comentário fixado**.
 
-## 4. Matriz de Multiplicação (`1 Referência → 3 Ângulos Originais`)
-Ao escolher 1 referência acima (ex.: *regra de idade / NPC / rotina*):
-1. **Ângulo 1 (Consequência primeiro):** comece pela cena do vilão sofrendo o efeito da regra e volte 10 segundos para explicar.
-2. **Ângulo 2 (Exceção secreta):** todos na cidade têm o mesmo limite, exceto o protagonista que descobriu uma brecha física/lógica.
-3. **Ângulo 3 (Dilema de sobrevivência):** uma proibição cotidiana simples (*não repetir caminho, não olhar no relógio, não agradecer*) onde um detalhe pequeno decide quem vence.
+## 3. Especificação Visual & Motor Retenção v2 (Obrigatória)
+- **Estética:** `3D blocky Roblox game aesthetic`, iluminação vibrante cinematográfica, avatares blocky consistentes. **PROIBIDO** usar `papercraft`.
+- **Narração:** `pt-BR-AntonioNeural`, `voice_rate: "+12%"`, `voice_pitch: "+6Hz"`, `trim_silence: true`. **PROIBIDO** pronunciar `"Roblox"` em `narration`.
+- **Legendas & Áudio:** `"caption_style": "word_highlight"`, `"caption_preset": "roblox"`, `"hook_sfx": "assets/sfx/impacto_seco.mp3"`, `"transition": "smoothleft"`, `"transition_duration": 0.22`, `"bgm": "assets/bgm/roblox_tensao_loop.mp3"`, `"transition_sfx": "assets/sfx/whoosh_suave.mp3"`.
+- **Movimento e Cortes:** `"motion": "snap_zoom"` na Cena 1; `"animate": true` em 3 cenas intercaladas (`1, 4, 7`); `"auto_punch_in": true` nas demais (garante mudança visual a cada `≤ 3.5s`).
+- **Metadados YouTube:** `category_id: "20"`, `made_for_kids: false`, `contains_synthetic_media: false`, `#roblox #shorts`.

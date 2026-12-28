@@ -43,9 +43,9 @@ Quando um agente de IA trabalha neste repositório, ele segue esta ordem estrita
 
 ---
 
-## 3. Catálogo das 14 Skills Modulares (`.agents/skills/`)
+## 3. Catálogo das 15 Skills Modulares (`.agents/skills/`)
 
-As 14 skills são catalogadas em [`.agents/skills-catalog.json`](../.agents/skills-catalog.json) e carregadas **sob demanda**:
+As 15 skills são catalogadas em [`.agents/skills-catalog.json`](../.agents/skills-catalog.json) e carregadas **sob demanda**:
 
 ### A. Pesquisa & Engenharia Reversa
 | Skill | Função |
@@ -54,12 +54,13 @@ As 14 skills são catalogadas em [`.agents/skills-catalog.json`](../.agents/skil
 | [`analyze-viral-video`](../.agents/skills/analyze-viral-video/SKILL.md) | Disseca vídeo completo (URL ou `.mp4`) com `scripts/analyze_video.py`, extraindo estrutura narrativa, cortes e virada final. |
 | [`shorts-from-screenshot`](../.agents/skills/shorts-from-screenshot/SKILL.md) | Recebe um print (screenshot) de Short/Reel/TikTok e faz engenharia reversa de gancho, legenda e ritmo. |
 
-### B. Roteiro, Gancho & Retenção
+### B. Roteiro, Gancho Retenção v2 & Loop/CTA
 | Skill | Função |
 | :--- | :--- |
-| [`shot-plan`](../.agents/skills/shot-plan/SKILL.md) | Planeja o roteiro cena a cena e gera `projects/<slug>/project.json` com narração, `visual_prompt` e câmera. |
-| [`ganchos-shorts`](../.agents/skills/ganchos-shorts/SKILL.md) | Gera 3 ganchos distintos para os primeiros `0–3s`, pontua objetivamente e escolhe o mais forte para a Cena 1. |
-| [`ctas-shorts`](../.agents/skills/ctas-shorts/SKILL.md) | Cria CTAs falados (dilema 50/50 ou escolha A vs B), descrição e comentário fixado sem *engagement bait*. |
+| [`viral-hooks-engine`](../.agents/skills/viral-hooks-engine/SKILL.md) | **Motor 0–3s & Loop Sem Costura (MIT):** `snap_zoom`, `hook_sfx` em `0.0s`, público duplo (Mães 25–44 + Crianças no Canal 1) e retenção rápida `32–42s` no Canal 2. |
+| [`ganchos-shorts`](../.agents/skills/ganchos-shorts/SKILL.md) | Gera e pontua 3 ganchos distintos em **≤ 8–9 palavras (`0–2.5s`)** para a Cena 1. |
+| [`shot-plan`](../.agents/skills/shot-plan/SKILL.md) | Planeja o roteiro cena a cena (`28–36s` Canal 1 · `32–42s` Canal 2) e gera `projects/<slug>/project.json`. |
+| [`ctas-shorts`](../.agents/skills/ctas-shorts/SKILL.md) | Cria fechamentos em **Loop Sem Costura**, dilemas 50/50 secos e comentários fixados sem *engagement bait*. |
 
 ### C. Direção Visual & Continuidade
 | Skill | Função |
@@ -71,7 +72,7 @@ As 14 skills são catalogadas em [`.agents/skills-catalog.json`](../.agents/skil
 ### D. Render, Recorte, Upload & Economia
 | Skill | Função |
 | :--- | :--- |
-| [`local-shorts-render`](../.agents/skills/local-shorts-render/SKILL.md) | Render local com `scripts/render_short.py --strict` (`edge-tts` + FFmpeg + legendas `.ass` + `.contact_sheet.jpg`). |
+| [`local-shorts-render`](../.agents/skills/local-shorts-render/SKILL.md) | Render local com `scripts/render_short.py --strict` (`edge-tts` + FFmpeg + `snap_zoom` + `hook_sfx` + `silenceremove` + `.contact_sheet.jpg`). |
 | [`ai-clipping`](../.agents/skills/ai-clipping/SKILL.md) | Recorta vídeos longos `16:9` em clipes verticais `9:16` com área segura e pontuação de gancho/payoff. |
 | [`video-resize`](../.agents/skills/video-resize/SKILL.md) | Converte proporção de vídeos prontos (`16:9 ↔ 9:16`) com FFmpeg local. |
 | [`youtube-shorts-uploader`](../.agents/skills/youtube-shorts-uploader/SKILL.md) | Prepara o bloco `youtube` do `project.json` (`#Shorts`, `made_for_kids`, `contains_synthetic_media`) e o fluxo de upload via Actions. |
@@ -81,11 +82,11 @@ As 14 skills são catalogadas em [`.agents/skills-catalog.json`](../.agents/skil
 
 ## 4. As 4 Trilhas de Referência (`references/*/spec.md`)
 
-| Trilha | Canal | Formato | Cenas / Duração | Estética & Preset | Spec |
+| Trilha | Canal | Formato | Cenas / Duração (Retenção v2) | Estética & Preset | Spec |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| **`roblox-shorts`** | Canal 1 (`roblox`) | `9:16` | 6 cenas (`38–52 s`) | `3D blocky Roblox`, `roblox`, `+6Hz`, `smoothleft` | [`references/roblox-shorts/spec.md`](../references/roblox-shorts/spec.md) |
+| **`roblox-shorts`** | Canal 1 (`roblox`) | `9:16` | **8 cenas rápidas (`28–36 s`)** | `3D blocky Roblox`, `roblox`, `+12%` / `+6Hz`, `snap_zoom`, `smoothleft` | [`references/roblox-shorts/spec.md`](../references/roblox-shorts/spec.md) |
 | **`roblox-longos`** | Canal 1 (`roblox`) | `16:9` | Compilado / capítulos (`8–20 min`) | `3D blocky Roblox`, `roblox`, `+6Hz`, `fade` | [`references/roblox-longos/spec.md`](../references/roblox-longos/spec.md) |
-| **`curiosidades-shorts`** | Canal 2 (`curiosidades`) | `9:16` | 10–12 cenas (`45–55 s`) | **Cinematográfico Sombrio**, `cinematic`, `-2Hz`, `fadeblack` | [`references/curiosidades-shorts/spec.md`](../references/curiosidades-shorts/spec.md) |
+| **`curiosidades-shorts`** | Canal 2 (`curiosidades`) | `9:16` | **10–12 cenas ultra-curtas (`32–42 s`)** | **Cinematográfico Sombrio**, `cinematic`, `+12%` / `-2Hz`, `snap_zoom`, `fadeblack` | [`references/curiosidades-shorts/spec.md`](../references/curiosidades-shorts/spec.md) |
 | **`curiosidades-longos`** | Canal 2 (`curiosidades`) | `16:9` | 18–24 cenas / 4–6 capítulos (`8–12 min`) | **Cinematográfico Documental**, `cinematic`, `-2Hz`/`+0Hz`, `fadeblack` | [`references/curiosidades-longos/spec.md`](../references/curiosidades-longos/spec.md) |
 
 ---
@@ -112,13 +113,13 @@ centered main subject, no text, no watermark
 2. **Evite personagens duplicados:** sempre que houver 2 avatares na mesma cena Roblox, use `"exactly two distinct characters: ... no duplicate characters"`.
 3. **Sem texto na arte:** finalize sempre com `centered main subject, no text, no watermark` — as legendas são geradas pelo FFmpeg (`.ass`), nunca pela IA de imagem.
 4. **Separação rígida de canais:**
-   - Canal 1 (`roblox`): **nunca** fale a palavra `"Roblox"` em `narration` (use *"nessa cidade"*, *"nesse servidor"*); **proibido** `papercraft`.
+   - Canal 1 (`roblox`): **nunca** fale a palavra `"Roblox"` em `narration` (use *"nessa cidade"*, *"nesse mundo"*, *"naquela escola"*); **proibido** `papercraft`.
    - Canal 2 (`curiosidades`): **proibido** `papercraft` e **proibido** `#roblox`/`roblox` em qualquer campo (`title`, `description`, `tags`, `visual_prompt`).
 5. **`motion_prompt` (para cenas com `"animate": true`):** 1 frase curta em inglês descrevendo movimento suave de câmera + ação principal (ex.: *"Slow dramatic push-in toward the glowing blue atmosphere encircling dark Earth from orbit"*).
 
 ---
 
-## 6. Estrutura Anotada do `project.json`
+## 6. Estrutura Anotada do `project.json` (Retenção v2)
 
 ```json
 {
@@ -127,32 +128,35 @@ centered main subject, no text, no watermark
   "status": "draft | ready",
   "aspect": "9:16 | 16:9",
   "voice": "pt-BR-AntonioNeural",
-  "voice_rate": "+0% (Roblox) | +6% a +10% (Curiosidades 10 cenas)",
+  "voice_rate": "+12%",
   "voice_pitch": "+6Hz (Roblox) | -2Hz (Curiosidades)",
+  "trim_silence": true,
+  "auto_punch_in": true,
   "caption_style": "word_highlight",
   "caption_preset": "roblox | cinematic | vox",
   "transition": "smoothleft | fadeblack | fade",
   "transition_duration": 0.22,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3 (Roblox) | assets/sfx/sub_drop_revelacao.mp3 (Curiosidades)",
   "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
   "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
   "reference_notes": {
     "format": "Descrição breve do formato e referência usada",
-    "skills_used": ["youtube-trend-hunter", "ganchos-shorts", "ctas-shorts", "shot-plan"]
+    "skills_used": ["youtube-trend-hunter", "viral-hooks-engine", "ganchos-shorts", "ctas-shorts", "shot-plan"]
   },
   "scenes": [
     {
       "image": "assets/cena_01.jpg",
-      "narration": "Texto falado pelo edge-tts nesta cena (sem falar 'Roblox').",
+      "narration": "Gancho ultra-curto (<= 8-9 palavras, ~2.2s, sem falar 'Roblox').",
       "caption": "LEGENDA CURTA DE APOIO",
       "visual_prompt": "Prompt em inglês seguindo o template do canal.",
-      "motion": "zoom_in | zoom_out | pan_left | pan_right | static",
+      "motion": "snap_zoom (Cena 1) | zoom_in | zoom_out | pan_left | pan_right | static",
       "animate": true,
       "motion_prompt": "Movimento de câmera para o HF ZeroGPU (usado quando animate=true)."
     }
   ],
   "youtube": {
     "title": "Título final com hashtags (#Shorts)",
-    "description": "Descrição curta + pergunta de engajamento + hashtags do canal.",
+    "description": "Descrição curta + dilema 50/50 + hashtags do canal.",
     "tags": ["curiosidades", "fatos reais", "shorts"],
     "category_id": "20 (Roblox) | 27 ou 24 (Curiosidades)",
     "language": "pt-BR",
