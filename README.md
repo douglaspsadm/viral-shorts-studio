@@ -6,7 +6,7 @@
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-Local%20Render-orange.svg)](scripts/render_short.py)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Auto%20Publish-2088FF.svg)](.github/workflows/render-and-upload.yml)
 
-Fábrica **100% local, open-source e gratuita** de **YouTube Shorts (`9:16`)**, **Facebook Reels** e **Vídeos Longos (`16:9`)** narrados em PT-BR — com **Estúdio Web local**, **3 agentes autônomos**, **14 skills modulares**, geração de imagens em cascata gratuita, narração neural (`edge-tts`), legendas dinâmicas palavra-a-palavra, QA visual por Contact Sheet e agendamento automático via GitHub Actions.
+Fábrica **100% local, open-source e gratuita** de **YouTube Shorts (`9:16`)**, **Facebook Reels** e **Vídeos Longos (`16:9`)** narrados em PT-BR — com **Estúdio Web local**, **3 agentes autônomos**, **15 skills modulares**, geração de imagens em cascata gratuita, narração neural (`edge-tts`), legendas dinâmicas palavra-a-palavra, QA visual por Contact Sheet e agendamento automático via GitHub Actions.
 
 ---
 
@@ -127,7 +127,7 @@ Para configurar suas contas do **YouTube**, **Facebook**, **Cloudflare**, **NVID
 | [`docs/ARQUITETURA-SHORTS-VIRAIS.md`](docs/ARQUITETURA-SHORTS-VIRAIS.md) | Arquitetura técnica completa (2 canais, Estúdio Web, scripts, áudio, motion e publicação) |
 | [`docs/PROMPTS-E-AGENTES.md`](docs/PROMPTS-E-AGENTES.md) | **Mapa completo de Prompts, Agentes, Skills, Specs, `visual_prompt` e schema do `project.json`** |
 | [`AGENTS.md`](AGENTS.md) | Regras operacionais fixas e roteamento rápido para agentes de IA |
-| [`.agents/`](.agents/) | `agents/` (3 agentes), `skills/` (14 skills), `rules/` (regras vivas e `learned-fixes.md`) e `skills-catalog.json` |
+| [`.agents/`](.agents/) | `agents/` (3 agentes), `skills/` (15 skills), `rules/` (regras vivas e `learned-fixes.md`) e `skills-catalog.json` |
 | [`references/`](references/) | Processo oficial de referência (`4` trilhas × `3` vídeos reais PT-BR + `spec.md` + `catalog.json`) |
 | [`scripts/`](scripts/) | Pipeline CLI em Python (`render_short.py`, `generate_images.py`, `animate_scenes.py`, `next_slot.py`, `upload_*.py`, `asset_library.py`, `research_shorts.py`, `analyze_video.py`, `archive_actions_artifacts.py`) e checagens de governança |
 | [`assets/`](assets/) | Pacote gratuito de áudio compartilhado (`bgm/` e `sfx/`) e catálogo da biblioteca (`library/catalog.json`) |
@@ -159,3 +159,4 @@ Para configurar suas contas do **YouTube**, **Facebook**, **Cloudflare**, **NVID
   - [`CTAS-SHORTS-MIT.txt`](THIRD_PARTY_LICENSES/CTAS-SHORTS-MIT.txt) — `vyralcontent/content-skills` (`ctas-shorts`)
   - [`PAPERCRAFT-MIT.txt`](THIRD_PARTY_LICENSES/PAPERCRAFT-MIT.txt) — `xikhar/papercraft` (`papercraft`, legado)
   - [`VOX-EXPLAINER-MIT.txt`](THIRD_PARTY_LICENSES/VOX-EXPLAINER-MIT.txt) — `Anil-matcha/vox-ai-motion-graphics-generator` (`vox-explainer`)
+  - [`VIRAL-HOOKS-ENGINE-MIT.txt`](THIRD_PARTY_LICENSES/VIRAL-HOOKS-ENGINE-MIT.txt) — `rediumvex/ai-video-generator-claude` (`01-viral-hook`) + `kumard3/viral-hooks-skill` (`viral-hooks-engine`)

@@ -1,51 +1,49 @@
 ---
 name: ganchos-shorts
-description: Cria e escolhe o gancho (primeira frase e primeira imagem) de um YouTube Short. Gera 3 ganchos com ângulos realmente diferentes, pontua cada um por critérios objetivos e escolhe um sem precisar perguntar. Use ao escrever a cena 1 de qualquer project.json.
+description: Cria e escolhe o gancho (primeira frase e primeira imagem) de um YouTube Short em até 8–9 palavras (0–2.5s) para maximizar Stayed to Watch (75%+). Gera 3 ganchos com ângulos realmente diferentes, pontua cada um por critérios objetivos e escolhe um sem precisar perguntar. Use ao escrever a cena 1 de qualquer project.json em conjunto com viral-hooks-engine.
 ---
 
-# Ganchos para Shorts
+# Ganchos para Shorts (`ganchos-shorts` — Retenção v2)
 
-O gancho é a cena 1: a primeira frase narrada e a primeira imagem. Ele decide se a pessoa fica.
-Ele não precisa resumir o vídeo. Precisa abrir uma pergunta que só o resto do vídeo fecha.
+O gancho é a **Cena 1**: a primeira frase falada (`0–2.5s`), a primeira imagem e o movimento inicial (`motion: "snap_zoom"` + `hook_sfx` em `0.0s`). Ele decide se o espectador fica ou desliza antes do segundo `0:04`.
 
-## 1. Gere 3 ganchos com ângulos diferentes
+> **Combo obrigatório:** consulte também [`viral-hooks-engine`](../viral-hooks-engine/SKILL.md) para os gatilhos sonoros/visuais de `0–2s` e loop sem costura.
 
-Escolha 3 ângulos distintos desta lista. Sinônimo da mesma frase não conta como gancho novo.
+## 1. Gere 3 ganchos com ângulos realmente diferentes
 
-| Ângulo | Exemplo de forma |
-| --- | --- |
-| Afirmação surpreendente | "Existe uma cidade onde é proibido morrer." |
-| Pergunta concreta | "Por que o avião nunca é pintado de preto?" |
-| Situação em andamento | "Ele tinha só três palavras para salvar o amigo." |
-| Contradição | "O lugar mais seco do mundo fica ao lado do mar." |
-| Número específico | "Em 1904, uma maratona foi vencida de carro." |
-| Consequência primeiro | "Esse erro custou 125 milhões de dólares." |
+Escolha 3 ângulos distintos desta lista (sinônimo da mesma frase não conta):
 
-## 2. Regras de cada gancho
+| Ângulo | Canal ideal | Exemplo de forma (`≤ 9 palavras`) |
+| :--- | :--- | :--- |
+| **Família / Injustiça / Emoção** *(segura Mães 25–44 + Crianças)* | Canal 1 (`roblox`) | *"A porta só abre pra quem é da família."* |
+| **Confissão em 1ª Pessoa** *(quebra o clichê "Nessa cidade")* | Canal 1 (`roblox`) | *"Roubaram a terça-feira… e fui eu."* |
+| **Regra + Absurdo Concreto** | Canal 1 (`roblox`) | *"Quem mente encolhe. Meu avô cabe num copo."* |
+| **Relógio Correndo / Ameaça** | Canal 1 & 2 | *"Faltam dez segundos pra gravidade desligar."* |
+| **Contradição Verificável** | Canal 2 (`curiosidades`) | *"Esse peixe sumiu com os dinossauros. Foi pescado."* |
+| **Choque *"E se..."* Imediato** | Canal 2 (`curiosidades`) | *"Se o oxigênio dobrasse, a chuva pegaria fogo."* |
+| **Segredo / Lugar Real Proibido** | Canal 2 (`curiosidades`) | *"Ninguém pode pisar nessa ilha no Brasil."* |
 
-- Até **12 palavras**, falável em uma respiração.
-- Concreto: tem um sujeito, um número, um lugar ou uma ação. Nada de "Você não vai acreditar...".
-- Sem saudação, sem nome de canal, sem "neste vídeo".
-- Verdadeiro. O gancho não promete o que o vídeo não entrega.
-- Tem `visual_prompt` próprio que mostra a mesma ideia sem precisar do áudio.
+## 2. Regras inegociáveis da Cena 1 (anti-queda em `0:04`)
 
-## 3. Pontue e escolha
+- **Máximo de 8 a 9 palavras** (`~2.0–2.5 segundos` falados em `voice_rate: "+10%"` a `"+14%"`) — nunca escreva aberturas longas de 15–18 palavras que deixam a imagem parada até o segundo 5.
+- **Corte visual obrigatório até `2.5s`:** a Cena 1 entrega apenas o choque/premissa e já corta para a Cena 2.
+- **Use `"motion": "snap_zoom"`** na Cena 1 para criar impacto visual imediato nos primeiros `0.35s`.
+- **Proibido clichê frio:** evite abrir sempre com *"Nesse servidor, todo mundo..."*, *"Você não vai acreditar..."*, saudação ou nome do canal.
+- **Verdadeiro e visual:** o `visual_prompt` da Cena 1 já conta o choque mesmo no mudo.
 
-Dê 0 a 2 pontos em cada critério:
+## 3. Pontue e escolha (0 a 2 pontos por critério)
 
 | Critério | 0 | 1 | 2 |
-| --- | --- | --- | --- |
-| Concretude | abstrato | algum detalhe | número/nome/ação clara |
-| Lacuna aberta | nenhuma | fraca | pergunta clara que o vídeo responde |
-| Entrega | o vídeo não responde | responde em parte | responde por completo |
-| Imagem | não se desenha | genérica | imagem forte e única |
-| Ineditismo | igual a gancho já usado no canal | parecido | diferente |
+| :--- | :--- | :--- | :--- |
+| **Velocidade (`≤ 9 palavras`)** | > 12 palavras | 10–12 palavras | ≤ 9 palavras (`~2.2s`) |
+| **Concretude / Emoção** | abstrato | algum detalhe | imagem mental forte / família / número claro |
+| **Lacuna aberta** | nenhuma | fraca | pergunta implícita impossível de ignorar |
+| **Apelo duplo (Mães + Crianças ou Geral)** | muito nichado/jargão | médio | prende público amplo imediatamente |
+| **Ineditismo** | igual a gancho recente do canal | parecido | diferente |
 
-Fique com a maior soma. Empate: o mais curto. Para "Ineditismo", compare com a cena 1 de
-`projects/*/project.json`.
+Fique com a maior soma. Empate: o mais curto.
 
 ## 4. Registre
 
 - Modo autônomo: grave os 3 ganchos, as notas e o escolhido em `projects/<slug>/decisions.md`.
-- Modo interativo: mostre o escolhido e os outros dois em uma linha cada, e siga com o escolhido salvo se a
-  pessoa preferir outro.
+- Modo interativo: mostre o escolhido e os outros dois em uma linha cada, seguindo com o escolhido salvo se o usuário preferir outro.
