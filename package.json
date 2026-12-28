@@ -1,6 +1,12 @@
 {
   "name": "viral-shorts-studio",
   "version": "1.0.0",
+  "description": "Fábrica 100% local e gratuita de YouTube Shorts (9:16), Facebook Reels e Vídeos Longos (16:9) com Estúdio Web, agentes de IA, render FFmpeg/edge-tts e publicação automatizada via GitHub Actions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/douglaspsadm/viral-shorts-studio.git"
+  },
   "private": true,
   "type": "module",
   "scripts": {
