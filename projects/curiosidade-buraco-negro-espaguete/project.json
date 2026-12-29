@@ -1,0 +1,130 @@
+{
+  "title": "Um Buraco Negro Te Estica Como Espaguete! 🕳️ #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Um buraco negro te estica como espaguete!",
+      "caption": "ESTICADO COMO ESPAGUETE!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, colossal glowing golden accretion disk swirling around a pitch-black event horizon in deep space with a lone tiny astronaut silhouette drifting toward the curved ring of light, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in toward a massive glowing black hole accretion disk pulling light across deep space"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "E isso tem até nome oficial na física: espaguetificação.",
+      "caption": "ESPAGUETIFICAÇÃO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warped gravitational lensing bending distant starry galaxies into glowing concentric arcs around a dark cosmic void, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Se você cair de pé em direção a um buraco negro estelar...",
+      "caption": "CAINDO NO HORIZONTE",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide moody space shot of a lone white spacesuit floating feet-first above an immense burning orange vortex of cosmic dust and bent starlight, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A gravidade nos seus pés fica milhões de vezes mais forte do que na cabeça.",
+      "caption": "GRAVIDADE EXTREMA NOS PÉS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent scientific visualization of a luminous blue-white spacetime grid stretching downward into a deep steep funnel beneath a distant glowing star, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que, pra quem te observa de longe, o mais bizarro acontece primeiro.",
+      "caption": "PARA QUEM OLHA DE LONGE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark dimly lit observatory spacecraft cockpit window looking out at a glowing golden black hole halo in silent deep space, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Você parece congelar no tempo bem na borda, ficando cada vez mais vermelho.",
+      "caption": "CONGELADO NO TEMPO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie crimson redshifted silhouette of a distant explorer frozen at the luminous edge of a black hole horizon against deep velvet space, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Enquanto isso, pra você, tudo acontece em menos de um segundo.",
+      "caption": "MENOS DE 1 SEGUNDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dazzling hyperspeed tunnel of bent golden and blue starlight converging tightly around a shrinking bright circle of the universe behind, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "A força de maré estica estrelas inteiras em fios finíssimos de plasma brilhante.",
+      "caption": "ESTRELAS VIRAM FIOS DE LUZ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking NASA-style tidal disruption event showing a blazing golden star stretched into a long spiral ribbon of luminous plasma orbiting a dark core, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Slow awe-inspiring pull-back as a blazing star stretches into a luminous spiral ribbon of golden plasma around a black hole"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "E em 2019, telescópios da Terra realmente filmaram uma estrela sendo devorada assim.",
+      "caption": "FILMADO EM 2019!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone high-altitude desert radio telescope dish pointing upward under a sharp dark starry night sky with a faint distant galaxy glow, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "É por isso que cientistas dizem que...",
+      "caption": "POR ISSO CIENTISTAS DIZEM QUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, hypnotic deep-space close-up of a glowing amber photon ring encircling pure cosmic darkness with delicate starlight specks, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Um Buraco Negro Te Estica Como Espaguete! 🕳️ #curiosidades #shorts",
+    "description": "Você já ouviu falar em espaguetificação? Entenda em 35 segundos o fenômeno real da física em que a gravidade de um buraco negro distorce o tempo e estica até estrelas inteiras.\n\nVocê teria coragem de olhar um buraco negro de perto dentro de uma nave? Comenta aqui! 👇\n\n#curiosidades #ciencia #espaco #buraconegro #universo #shorts",
+    "tags": [
+      "curiosidades",
+      "ciencia",
+      "espaco",
+      "buraco negro",
+      "espaguetificacao",
+      "universo",
+      "astronomia",
+      "fisica",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

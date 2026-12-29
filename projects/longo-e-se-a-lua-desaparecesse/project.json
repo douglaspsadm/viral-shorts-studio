@@ -1,0 +1,143 @@
+{
+  "title": "O Que Aconteceria Se a Lua Desaparecesse Hoje?",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "16:9",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+0%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "transition": "fadeblack",
+  "transition_duration": 0.25,
+  "bgm": "assets/bgm/curiosidade_longo_doc_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Documentário Longo 16:9 Canal 2 — Ensaio Científico 'E se...' em 4 capítulos cronológicos (12 cenas widescreen inéditas)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "ganchos-shorts",
+      "ctas-shorts",
+      "shot-plan"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Imagine sair para olhar o céu hoje à noite e perceber que a Lua simplesmente não está mais lá. Nenhum brilho prateado sobre o mar, nenhum eclipse, apenas um vazio escuro entre as estrelas. Muita gente pensa que ela só ilumina a noite, mas a Lua é a âncora invisível que mantém o nosso planeta habitável. O que realmente aconteceria com a Terra se a Lua desaparecesse neste exato segundo?",
+      "caption": "E SE A LUA DESAPARECESSE HOJE?",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sweeping eerie wide view of a calm pitch-black ocean horizon under a deep starry night sky where the moon has vanished leaving only a faint pale mist, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow solemn cinematic push-in over a dark silent ocean horizon under an empty moonless starry sky"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Capítulo um: os primeiros dois segundos. A notícia não chegaria na hora. Como a luz leva cerca de um vírgula três segundos para viajar da Lua até a Terra, durante esse pequeno intervalo nós ainda veríamos a imagem fantasma dela brilhando no céu. Só depois desse piscar de olhos o céu noturno mergulharia em uma escuridão quase absoluta.",
+      "caption": "CAPÍTULO 1: OS PRIMEIROS 2 SEGUNDOS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic silhouette of a lone hilltop astronomical observatory dome beneath a deep velvet night sky with a fading pale silver halo vanishing into pure darkness, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "A mudança imediata seria para a vida noturna. A noite sem Lua fica milhares de vezes mais escura do que uma noite de Lua cheia. Animais que dependem do luar para caçar, migrar ou navegar — como corujas, insetos noturnos e tartarugas marinhas recém-nascidas — perderiam sua principal bússola natural na primeira madrugada.",
+      "caption": "NOITES MILHARES DE VEZES MAIS ESCURAS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet moody close-up of a solitary owl perched on a gnarled dark forest branch illuminated by faint cold starlight against dense misty pine trees, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Capítulo dois: as primeiras horas nos oceanos. Sem a gravidade da Lua puxando bilhões de toneladas de água ao redor do planeta, as marés oceânicas entrariam em colapso quase imediato. A massa de água acumulada pela atração lunar desabaria de volta em direção aos continentes, gerando ondas costeiras anormais antes de tudo se acalmar de forma assustadora.",
+      "caption": "CAPÍTULO 2: O COLAPSO DAS MARÉS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic wide documentary shot of colossal dark turbulent ocean waves surging against rocky coastal cliffs under moody storm twilight clouds, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic slow push-in toward massive dark ocean swells crashing against moody basalt sea cliffs at twilight"
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Com o fim da influência lunar, as marés não sumiriam por completo porque o Sol ainda exerceria uma pequena atração, mas elas perderiam cerca de setenta e cinco por cento da sua força. Estuários, manguezais e zonas costeiras que dependem da subida e descida diária das águas para renovar nutrientes começariam a entrar em crise biológica em poucos dias.",
+      "caption": "75% DAS MARÉS DESAPARECEM",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting aerial shot of a vast receding coastal tidal flat at dusk exposing wet dark sandbanks, stranded wooden boats, and misty mangrove channels, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "E o impacto iria muito além das praias. As marés ajudam a misturar as águas quentes da superfície com as águas frias das profundezas oceânicas. Sem esse motor constante de circulação, correntes marinhas inteiras enfraqueceriam, alterando a distribuição de calor do planeta e afetando a pesca que alimenta centenas de milhões de pessoas.",
+      "caption": "O MOTOR DOS OCEANOS DESACELERA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, deep underwater wide cinematic view of vast dark blue abyssal ocean currents swirling softly with subtle shafts of cold sunlight filtering from above, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Capítulo três: o clima começa a sair do controle. A Lua funciona como um freio gravitacional que desacelera a rotação da Terra há bilhões de anos. Sem ela, o planeta não aceleraria do dia para a noite, mas deixaria de ter seu estabilizador de eixo. Hoje a Terra gira inclinada em cerca de vinte e três vírgula cinco graus, o que garante estações do ano previsíveis.",
+      "caption": "CAPÍTULO 3: O EIXO DA TERRA INSTÁVEL",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring orbital space view of planet Earth floating alone in deep dark space with swirling white cloud systems and a faint golden atmospheric limb against distant stars, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Sem a Lua para segurar esse ângulo, a gravidade de Júpiter e dos outros planetas começaria a balançar o eixo da Terra ao longo dos milênios. Em certos períodos, o eixo poderia ficar quase reto, eliminando as estações do ano por completo. Em outros, a Terra tombaria tanto de lado que os polos receberiam sol direto enquanto o equador congelaria.",
+      "caption": "OS POLOS DERRETEM, O EQUADOR CONGELA",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic split-mood landscape of vast cracked frozen glacier plains stretching beneath a harsh low orange sun and swirling atmospheric ice mist, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "O resultado dessas oscilações extremas seria um clima selvagem. Regiões tropicais passariam por secas prolongadas e nevascas fora de época, enquanto ventos muito mais intensos varreriam os continentes. A agricultura moderna, que depende de calendários estáveis de chuva e temperatura, precisaria se reinventar em estufas fechadas e cidades protegidas.",
+      "caption": "CLIMA SELVAGEM E VENTOS EXTREMOS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, cinematic wide shot of colossal amber dust storms and dark thunderheads sweeping across a vast silent plain under dramatic shafting rays of sunlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow dramatic push-in toward towering dark storm clouds and golden wind-swept mist rolling across an open plain"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Capítulo quatro: um planeta irreconhecível. Curiosamente, existe uma pergunta ainda mais profunda: e se a Lua nunca tivesse existido desde o começo? Cientistas estimam que, sem o freio lunar durante quatro bilhões de anos, um dia na Terra teria apenas seis a oito horas de duração, com ventos permanentes de mais de quatrocentos quilômetros por hora.",
+      "caption": "CAPÍTULO 4: DIAS DE APENAS 6 HORAS",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking time-lapse style wide shot of a fast-streaking twilight horizon over ancient dark volcanic mountains as fierce storm clouds race rapidly across the sky, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_11.jpg",
+      "narration": "Mesmo que a Lua desaparecesse apenas hoje, a humanidade provavelmente sobreviveria com tecnologia, mas em um mundo muito mais hostil, escuro e instável. O nosso satélite natural, que na verdade já se afasta cerca de três vírgula oito centímetros por ano, é um dos maiores golpes de sorte da história do universo para a existência da vida complexa.",
+      "caption": "A LUA SE AFASTA 3,8 CM POR ANO",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene poetic wide shot of a luminous full silver moon hanging low over a misty dark mountain lake reflecting crisp starlight across still water, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_12.jpg",
+      "narration": "Da próxima vez que você olhar para a Lua brilhando no céu, lembre que ela não é apenas um enfeite distante — ela é a guardiã silenciosa do nosso equilíbrio. E se você pudesse escolher o próximo cenário extremo para investigarmos aqui no canal, qual seria? Escreve nos comentários e se inscreve para o próximo documentário de domingo.",
+      "caption": "QUAL PRÓXIMO 'E SE...' VOCÊ QUER VER?",
+      "visual_prompt": "Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary silhouette of a person standing on a quiet dark mountain ridge gazing up at a luminous detailed moon glowing softly against a vast starry cosmos, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Que Aconteceria Se a Lua Desaparecesse Hoje?",
+    "description": "Já imaginou olhar para o céu hoje à noite e ver que a Lua simplesmente sumiu? Neste documentário científico, exploramos minuto por minuto — dos primeiros 2 segundos até milhares de anos no futuro — o que realmente aconteceria com os oceanos, as marés, o clima e o eixo da Terra se perdêssemos nosso satélite natural.\n\nCapítulos:\n00:00 Introdução — E se a Lua desaparecesse hoje?\n00:25 Capítulo 1: Os primeiros 2 segundos e noites sem luar\n01:15 Capítulo 2: O colapso das marés e dos oceanos\n02:20 Capítulo 3: O eixo da Terra perde o equilíbrio\n03:30 Capítulo 4: Um planeta irreconhecível\n\nQual próximo cenário 'E se...' você quer ver no domingo que vem? Comenta aqui embaixo! 👇\n\n#curiosidades #ciencia #espaco #lua #astronomia #documentario",
+    "tags": [
+      "e se a lua desaparecesse",
+      "o que aconteceria se a lua sumisse",
+      "curiosidades",
+      "ciencia",
+      "astronomia",
+      "espaco",
+      "lua",
+      "documentario",
+      "universo"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

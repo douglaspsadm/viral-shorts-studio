@@ -1,0 +1,130 @@
+{
+  "title": "A NASA Enviou Nosso Endereço Para Alienígenas! 🛸 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "A NASA enviou nosso endereço para alienígenas!",
+      "caption": "NOSSO ENDEREÇO NO ESPAÇO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, gleaming metallic golden phonograph record disc floating in dark deep space reflecting subtle warm starlight and intricate geometric pulsar lines, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a gleaming golden metallic record disc floating silently in dark interstellar space"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Em 1977, duas sondas Voyager saíram da Terra levando um disco de ouro.",
+      "caption": "DISCO DE OURO DE 1977",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, vintage 1970s cleanroom laboratory with technicians in white suits carefully mounting a shining gold circular disc onto a metallic deep-space probe under moody overhead spotlights, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Lá dentro existem saudações em cinquenta e cinco idiomas, incluindo o português.",
+      "caption": "55 IDIOMAS GRAVADOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro close-up of microscopic spiral grooves on a shimmering gold copper vinyl surface catching a sharp beam of warm amber light, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Tem canto de baleias, som de chuva, música clássica e batidas do coração humano.",
+      "caption": "SONS DA TERRA INTEIRA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark ocean underwater shaft of light revealing the majestic silhouette of a humpback whale gliding peacefully in deep blue-black water, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o detalhe mais secreto quase ninguém conhece...",
+      "caption": "O DETALHE SECRETO...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, mysterious close-up of glowing golden oscillating audio waveform lines projected on a dark vintage analog CRT oscilloscope screen in a dim shadowy room, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Eles gravaram as ondas cerebrais de uma mulher pensando no amor da vida dela!",
+      "caption": "ONDAS CEREBRAIS DO AMOR!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, ethereal luminous golden neural filaments glowing softly inside a dark translucent silhouette of a human mind floating against a deep cosmos backdrop, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "E na tampa metálica, gravaram um mapa de pulsares apontando direto pro nosso Sol.",
+      "caption": "MAPA DIRETO PRO SOL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, intricate glowing starburst map of fourteen cosmic radial lines etched in brushed gold pointing toward a tiny radiant blue dot in deep space, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Hoje, a Voyager 1 já está a vinte e quatro bilhões de quilômetros daqui.",
+      "caption": "24 BILHÕES DE KM DAQUI",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary metallic spacecraft with a large white dish antenna drifting endlessly through vast silent interstellar darkness far beyond the tiny distant pinprick of the Sun, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Slow solemn pull-back from a solitary space probe drifting into the endless pitch-black interstellar void"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Esse disco pode sobreviver por bilhões de anos, mesmo depois que a Terra não existir.",
+      "caption": "VAI DURAR BILHÕES DE ANOS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting wide cosmic view of a distant luminous spiral galaxy shining across a pitch-black velvet universe with a tiny gleaming gold glint in the foreground, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E pensar que, no escuro do universo...",
+      "caption": "NO ESCURO DO UNIVERSO...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark atmospheric close-up of a faint pale blue dot suspended in a delicate sunbeam across deep pitch-black space, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A NASA Enviou Nosso Endereço Para Alienígenas! 🛸 #curiosidades #shorts",
+    "description": "Em 1977, a NASA lançou o Disco de Ouro nas sondas Voyager — com sons da Terra, saudações em 55 idiomas, ondas cerebrais humanas e um mapa apontando para o nosso sistema solar.\n\nVocê acha que enviar o endereço da Terra pro espaço foi genial ou arriscado? Comenta aí! 👇\n\n#curiosidades #espaco #nasa #voyager #ciencia #universo #shorts",
+    "tags": [
+      "curiosidades",
+      "nasa",
+      "voyager",
+      "disco de ouro",
+      "espaco",
+      "ciencia",
+      "universo",
+      "astronomia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
