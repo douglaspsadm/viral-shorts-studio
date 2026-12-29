@@ -1,5 +1,5 @@
 {
-  "total": 540,
+  "total": 588,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -430,6 +430,146 @@
         "movedica"
       ],
       "description": "CALMA OU PÂNICO? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, atmospheric solitary mudflat trail fading into misty d"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_01.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 245854,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "ESTICADO COMO ESPAGUETE! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, colossal glowing golden accretion disk swirling around a pitch-b"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_02.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 223139,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "ESPAGUETIFICAÇÃO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warped gravitational lensing bending distant starry galaxies into glowin"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_03.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 260255,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "CAINDO NO HORIZONTE Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide moody space shot of a lone white spacesuit floating feet-first a"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_04.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 246167,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "GRAVIDADE EXTREMA NOS PÉS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent scientific visualization of a luminous blue"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_05.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 271130,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "PARA QUEM OLHA DE LONGE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark dimly lit observatory spacecraft cockpit window looking o"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_06.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 185756,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "CONGELADO NO TEMPO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie crimson redshifted silhouette of a distant explorer frozen at t"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_07.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 325319,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "MENOS DE 1 SEGUNDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dazzling hyperspeed tunnel of bent golden and blue starlight convergin"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_08.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 177769,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "ESTRELAS VIRAM FIOS DE LUZ Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking NASA-style tidal disruption event showing a blazi"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_09.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 317241,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "FILMADO EM 2019! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone high-altitude desert radio telescope dish pointing upward under a s"
+    },
+    {
+      "path": "projects/curiosidade-buraco-negro-espaguete/assets/cena_10.jpg",
+      "source": "projects/curiosidade-buraco-negro-espaguete",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 202694,
+      "tags": [
+        "buraco",
+        "curiosidade",
+        "espaguete",
+        "negro"
+      ],
+      "description": "POR ISSO CIENTISTAS DIZEM QUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, hypnotic deep-space close-up of a glowing amber photon r"
     },
     {
       "path": "projects/curiosidade-buraco-outro-lado-terra/assets/cena_01.jpg",
@@ -1426,6 +1566,156 @@
         "fogo"
       ],
       "description": "O FOGO ESTÁ DIMINUINDO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and calm dawn rose-and-indi"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_01.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 206259,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "NOSSO ENDEREÇO NO ESPAÇO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, gleaming metallic golden phonograph record disc floating in dar"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_02.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 298369,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "DISCO DE OURO DE 1977 Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, vintage 1970s cleanroom laboratory with technicians in white suits "
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_03.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 255734,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "55 IDIOMAS GRAVADOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro close-up of microscopic spiral grooves on a shimmering"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_04.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 242581,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "SONS DA TERRA INTEIRA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark ocean underwater shaft of light revealing the majestic s"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_05.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 182272,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "O DETALHE SECRETO... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, mysterious close-up of glowing golden oscillating audio waveform lin"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_06.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 278655,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "ONDAS CEREBRAIS DO AMOR! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, ethereal luminous golden neural filaments glowing softly inside "
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_07.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 209370,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "MAPA DIRETO PRO SOL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, intricate glowing starburst map of fourteen cosmic radial lines etche"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_08.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 187836,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "24 BILHÕES DE KM DAQUI Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary metallic spacecraft with a large white dish antenna drift"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_09.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 231389,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "VAI DURAR BILHÕES DE ANOS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting wide cosmic view of a distant luminous spiral galaxy s"
+    },
+    {
+      "path": "projects/curiosidade-disco-ouro-nasa-voyager/assets/cena_10.jpg",
+      "source": "projects/curiosidade-disco-ouro-nasa-voyager",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 113430,
+      "tags": [
+        "curiosidade",
+        "disco",
+        "nasa",
+        "ouro",
+        "voyager"
+      ],
+      "description": "NO ESCURO DO UNIVERSO... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dark atmospheric close-up of a faint pale blue dot suspended in "
     },
     {
       "path": "projects/curiosidade-e-se-insetos-sumissem/assets/cena_01.jpg",
@@ -4398,6 +4688,162 @@
       "description": "SILÊNCIO OU SEM DORMIR? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, 35mm film grain, dramatic split-lighting documentary com"
     },
     {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_01.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 257714,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "E SE A LUA DESAPARECESSE HOJE? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sweeping eerie wide view of a calm pitch-black ocean hor"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_02.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 221205,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "CAPÍTULO 1: OS PRIMEIROS 2 SEGUNDOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic silhouette of a lone hilltop astronomical "
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_03.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 244763,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "NOITES MILHARES DE VEZES MAIS ESCURAS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet moody close-up of a solitary owl perched on"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_04.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 288393,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "CAPÍTULO 2: O COLAPSO DAS MARÉS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic wide documentary shot of colossal dark turbule"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_05.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 254986,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "75% DAS MARÉS DESAPARECEM Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting aerial shot of a vast receding coastal tidal flat at"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_06.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 251200,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "O MOTOR DOS OCEANOS DESACELERA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, deep underwater wide cinematic view of vast dark blue ab"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_07.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 206805,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "CAPÍTULO 3: O EIXO DA TERRA INSTÁVEL Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring orbital space view of planet Earth f"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_08.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 340566,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "OS POLOS DERRETEM, O EQUADOR CONGELA Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic split-mood landscape of vast cracked froz"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_09.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 337021,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "CLIMA SELVAGEM E VENTOS EXTREMOS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, cinematic wide shot of colossal amber dust storms and "
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_10.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 280398,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "CAPÍTULO 4: DIAS DE APENAS 6 HORAS Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking time-lapse style wide shot of a fast-st"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_11.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 232993,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "A LUA SE AFASTA 3,8 CM POR ANO Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene poetic wide shot of a luminous full silver moon h"
+    },
+    {
+      "path": "projects/longo-e-se-a-lua-desaparecesse/assets/cena_12.jpg",
+      "source": "projects/longo-e-se-a-lua-desaparecesse",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 313763,
+      "tags": [
+        "desaparecesse",
+        "longo",
+        "lua"
+      ],
+      "description": "QUAL PRÓXIMO 'E SE...' VOCÊ QUER VER? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary silhouette of a person standing on a qui"
+    },
+    {
       "path": "projects/longo-e-se-eletricidade-acabasse/assets/cena_01.jpg",
       "source": "projects/longo-e-se-eletricidade-acabasse",
       "style": "cinematic",
@@ -5110,6 +5556,126 @@
         "roblox"
       ],
       "description": "PAROU NAS NUVENS Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges, sunny blue cardstock sky above a"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_01.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 143634,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "SUA MÃE SUMIU NA FILA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a wide-eyed blocky kid avatar holding a giant grocery cart in a bright supermarket checkout la"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_02.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 158751,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "SÓ VOU PEGAR UM LEITE... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, blocky mom avatar waving cheerfully while jogging into a towering colorful supermarket aisle full of gia"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_03.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 238235,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "A FILA ANDOU TODA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, high-angle shot of a bright supermarket checkout queue suddenly moving fast while a sweating blocky kid stands"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_04.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 128540,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "O CAIXA OLHOU PRA VOCÊ! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic low-angle shot of a serious blocky supermarket cashier scanning items rapidly under a glowing re"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_05.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 150291,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "ELA SUMIU DO MAPA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, nervous blocky kid avatar standing on tiptoes stretching his neck to scan an endless empty glowing supermarket"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_06.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 177991,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "VAI PAGAR NO DÉBITO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic crowd of impatient blocky shoppers tapping their feet behind a frozen sweating blocky kid holding a"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_07.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 150313,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "BROTOU COM 3 COISAS EXTRAS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful blocky mom avatar arriving at the last second carrying extra colorful snacks and a giant disco"
+    },
+    {
+      "path": "projects/roblox-mae-deixou-na-fila-do-caixa/assets/cena_08.jpg",
+      "source": "projects/roblox-mae-deixou-na-fila-do-caixa",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136208,
+      "tags": [
+        "caixa",
+        "deixou",
+        "fila",
+        "mae",
+        "roblox"
+      ],
+      "description": "VOCÊ NUNCA MAIS CONFIA... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky kid avatar walking out of the bright supermarket holding grocery bags with"
     },
     {
       "path": "projects/roblox-mae-grita-nome-completo/assets/cena_01.jpg",
@@ -7594,6 +8160,126 @@
         "voce"
       ],
       "description": "AJUDAVA OU DEIXAVA? Vertical 9:16, 3D blocky Roblox game aesthetic, warm golden afternoon school courtyard, the curly-haired blocky girl in bright green jacket and yellow backpack standing calmly with hands on hips looki"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_01.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 130626,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "5 MINUTOS PRA VISITA CHEGAR! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic close-up of a blocky mom avatar holding a glowing phone with wide shocked eyes standing ins"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_02.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 156893,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "MÃE NO MODO TURBO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, energetic blocky mom avatar holding a bright broom and feather duster with glowing speed aura lines around her"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_03.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 114507,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "TUDO PRO QUARTO FECHADO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny action shot of two blocky kids carrying huge stacks of colorful blocky toys, backpacks, and pillow"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_04.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 138024,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "TRAVOU POR MILAGRE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic scene of a sweating blocky kid leaning his entire back against a closed wooden bedroom door while a c"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_05.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119743,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "SALA DE REVISTA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sparkling clean sunlit living room with shiny floor, neatly arranged cushions, and a smiling blocky mom opening "
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_06.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 106073,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "POSSO VER O QUARTO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, smiling blocky aunt guest walking curiously toward the trembling bedroom hallway while the blocky mom and bl"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_07.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136111,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "AVALANCHE DE BRINQUEDOS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide shot of an open bedroom door releasing a giant colorful wave of blocky plushies, soccer b"
+    },
+    {
+      "path": "projects/roblox-visita-chegou-e-casa-baguncada/assets/cena_08.jpg",
+      "source": "projects/roblox-visita-chegou-e-casa-baguncada",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 125551,
+      "tags": [
+        "baguncada",
+        "casa",
+        "chegou",
+        "roblox",
+        "visita"
+      ],
+      "description": "NUNCA DÁ CERTO TER SÓ... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky mom and blocky kid sitting neck-deep in a colorful pile of soft blocky pill"
     }
   ]
 }
