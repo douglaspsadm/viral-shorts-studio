@@ -1,23 +1,23 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed first full **5/5 Retention v2** daily batch on `feat/batch-2026-12-28-retention-v2`: 4 brand-new Retention v2 Shorts (`29/12` full on both channels) + Sunday `03/01` `16:9` Channel 1 special (`especial-domingo-regras-absurdas-05`) sequentially scheduled on YouTube + Facebook (`5/5` PT-day GCP quota), `540` library items, Drive backup completed. Opening PR to `main` next.
+- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2026-12-29-retention-v2` (4 brand-new Shorts for Wed `30/12` on both channels + Canal 2 Sunday `03/01` `16:9` documentary `longo-e-se-a-lua-desaparecesse`), enabled standing Human Owner authorization for automatic PR creation and merge to `main`, reindexed library to `588` items, archived Actions artifacts to Google Drive, and auto-merging PR into `main`.
 - **Completed (with evidence):**
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `36/36` on first try, `0` Cloudflare `3030` errors):** `roblox-mae-grita-nome-completo`, `roblox-porta-so-abre-pra-familia`, `curiosidade-colher-um-bilhao-toneladas`, `curiosidade-animal-sobreviveu-no-espaco`.
-  - **Local `--strict` renders & Visual QA (`36/36` approved, Retention v2 engine):** `mae-grita-nome` (`27.2s`), `porta-familia` (`25.2s`), `colher-toneladas` (`31.9s`), `animal-espaco` (`33.3s`).
+  - **Governance update:** Updated `AGENTS.md`, `.agents/rules/git-and-security.md`, and `.agents/rules/risk-and-gates.md` with standing Human Owner authorization (2026-12-29) for automatic PR creation & merge to `main` after deterministic checks pass and `upload.json` is committed.
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `48/48` on first try, `0` Cloudflare `3030` errors):** `roblox-mae-deixou-na-fila-do-caixa` (8), `roblox-visita-chegou-e-casa-baguncada` (8), `curiosidade-buraco-negro-espaguete` (10), `curiosidade-disco-ouro-nasa-voyager` (10), `longo-e-se-a-lua-desaparecesse` (12).
+  - **Visual QA & `--strict` validation (`48/48` approved):** `mae-deixou-na-fila` (`24.5s`), `visita-chegou` (`25.0s`), `buraco-negro-espaguete` (`34.5s`), `disco-ouro-voyager` (`37.6s`), `longo-e-se-a-lua-desaparecesse` (`16:9`, 12 widescreen frames).
   - **Scheduled uploads (`render-and-upload.yml`, sequential, `5/5` PT-day GCP quota):**
-    - `roblox-mae-grita-nome-completo` (`9:16`): YT `AUEPBzwLSyk` / FB `2380818439434493` (`2026-12-29T15:17:00Z`).
-    - `roblox-porta-so-abre-pra-familia` (`9:16`): YT `3gJyZ771qkA` / FB `1161179396674564` (`2026-12-29T21:17:00Z`, run `52275413513`).
-    - `curiosidade-colher-um-bilhao-toneladas` (`9:16`): YT `Mr4SAdOTseA` / FB `1201334549044498` (`2026-12-29T15:37:00Z`, run `52275991280`).
-    - `curiosidade-animal-sobreviveu-no-espaco` (`9:16`): YT `XoaN51JvXAU` / FB `1450601713510682` (`2026-12-29T21:37:00Z`, run `52276510362`).
-    - `especial-domingo-regras-absurdas-05` (`16:9`): YT `Teb7W0IdBw8` / FB `1777531057311720` (`2027-01-03T13:17:00Z`, run `52276892021`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `540` items (+36).
-  - **Drive backup:** `5/5` active artifacts (`83.98 MB`) archived to Google Drive and deleted from GitHub Actions (`0` active remaining).
-- **In progress:** Running final tests/governance checks and opening PR `feat/batch-2026-12-28-retention-v2` -> `main`.
-- **Blockers & awaiting approval:** Awaiting Human Owner N3 approval to merge PR into `main`.
-- **Decisions taken (and rationale):** Applied full Retention v2 parameters (`snap_zoom`, `hook_sfx` `0.0s`, `trim_silence`, `auto_punch_in`, `voice_rate: "+12%"`, Seamless Loop, dual-audience Mom+Kids hooks on Channel 1, tight `31–33s` on Channel 2) across all 4 Shorts, and paired with `especial-domingo-regras-absurdas-05` (`0` new images) to fill `5/5` daily quota cleanly.
+    - `roblox-mae-deixou-na-fila-do-caixa` (`9:16`): YT `V5Z4VRC-iLc` / FB `1735590301425752` (`2026-12-30T15:17:00Z`).
+    - `roblox-visita-chegou-e-casa-baguncada` (`9:16`): YT `phLwKtbzFfs` / FB `1511752057727894` (`2026-12-30T21:17:00Z`).
+    - `curiosidade-buraco-negro-espaguete` (`9:16`): YT `rBTpVYlACmg` / FB `1232324522453922` (`2026-12-30T15:37:00Z`).
+    - `curiosidade-disco-ouro-nasa-voyager` (`9:16`): YT `cpzWgJMxT-A` / FB `1708119144341431` (`2026-12-30T21:37:00Z`).
+    - `longo-e-se-a-lua-desaparecesse` (`16:9`): YT `_NfRxv2xXXw` / FB `1907856187063838` (`2027-01-03T13:37:00Z`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `588` items (+48).
+- **In progress:** Finishing Drive artifact archive, running `validate.test.mjs` + `check-all.mjs`, and auto-merging PR into `main`.
+- **Blockers & awaiting approval:** None (PR auto-merge authorized by Human Owner on 2026-12-29).
+- **Decisions taken (and rationale):** Paired 4 Retention v2 Shorts (`30/12` full on both channels) with Canal 2 `16:9` documentary `longo-e-se-a-lua-desaparecesse` (`03/01 10h37 BRT`) to complete both channels' Sunday `03/01` specials while hitting `5/5` daily quota cleanly.
 - **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
-- **Files touched:** `projects/{roblox-mae-grita-nome-completo,roblox-porta-so-abre-pra-familia,curiosidade-colher-um-bilhao-toneladas,curiosidade-animal-sobreviveu-no-espaco}/{project.json,decisions.md,assets/*,upload.json,facebook_upload.json}`, `projects/especial-domingo-regras-absurdas-05/{upload.json,facebook_upload.json}`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `AGENTS.md`, `.agents/rules/git-and-security.md`, `.agents/rules/risk-and-gates.md`, `projects/{roblox-mae-deixou-na-fila-do-caixa,roblox-visita-chegou-e-casa-baguncada,curiosidade-buraco-negro-espaguete,curiosidade-disco-ouro-nasa-voyager,longo-e-se-a-lua-desaparecesse}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`29/12` full on both channels + Canal 1 Dom `03/01` scheduled; next open `9:16` slot is Wed `30/12`, plus Canal 2 Dom `03/01` `16:9`).
-- **Next step:** Merge PR into `main` (after N3 approval), monitor YouTube Studio metrics on the Tuesday `29/12` Retention v2 Shorts (`Stayed to Watch` & `APV`), and produce next batch for Wednesday `2026-12-30` + Canal 2 Sunday `03/01` `16:9`.
+- **Open risks:** None (`30/12` full on both channels + both channels' Dom `03/01` `16:9` specials scheduled; next open `9:16` slot is Thu `31/12`, next `16:9` is Dom `10/01`).
+- **Next step:** Produce next `5/5` batch starting Thu `2026-12-31` `9:16` on both channels + monitor YouTube Studio metrics (`Stayed to Watch` & `APV`) for the `29/12`–`30/12` Retention v2 Shorts.

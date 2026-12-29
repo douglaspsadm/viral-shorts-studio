@@ -9,7 +9,7 @@ Before creating any working branch:
 - **Branches:** always work on a dedicated branch (`feat/<slug>`, `fix/<slug>`, `docs/<slug>`, `chore/<slug>`). Never commit directly to `main`.
 - **Commits:** small, atomic Conventional Commits in English explaining *why*.
 - **PRs:** written in English with objective, scope, N1/N2/N3 classification, proof commands and results, risk, reversion method, and `verifier` verdict (when N2+).
-- **Merging to `main`:** N3 operation under Human Owner execution or explicit approval.
+- **Merging to `main`:** **Standing Human Owner authorization (2026-12-29):** agents MAY open and merge PRs into `main` automatically (`gh pr merge --merge --delete-branch`) without per-PR confirmation once all deterministic proofs (`node --test tests/validate.test.mjs`, `node scripts/governance/check-all.mjs`) pass and anti-duplication (`upload.json` committed on branch) is verified. Force-push, history rewrite, and direct pushes to `main` remain strictly forbidden / N3.
 
 ## 3. Secrets & Sanitization (R11, B.9)
 - Never print, copy into reports, or store in memory values of tokens, passwords, API keys, URLs with credentials, or sensitive environment variables.

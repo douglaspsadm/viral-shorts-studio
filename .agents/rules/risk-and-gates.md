@@ -6,7 +6,7 @@
 |---|---|---|---|
 | **N1** | Simple local reversion (`git revert`) | Docs, isolated tests, single new local function | Passing deterministic proofs within approved scope |
 | **N2** | Coordinated reversion or structural impact | Shared helpers, CI, hooks, harness rules, `.agents/`, ownership, multi-module changes | Passing deterministic proofs + independent verification (`verifier` -> `ACCEPT`) + documented reversion method |
-| **N3** | No simple undo or external impact | Permanent deletions, force push, rewriting shared history, merging to protected/`main` branch, credentials/permissions, branch protection, deploy | **Explicit prior Human Owner approval per action**, specifying: repo, target, exact action, expected effect, risks, alternatives, and recovery |
+| **N3** | No simple undo or external impact | Permanent deletions, deleting Skills, force push, rewriting shared history, direct push to `main`, credentials/permissions, branch protection, deploy *(note: validated PR merges to `main` have standing Human Owner authorization per `git-and-security.md`)* | **Explicit prior Human Owner approval per action**, specifying: repo, target, exact action, expected effect, risks, alternatives, and recovery |
 
 - When in doubt, escalate one level.
 - Modifying barriers (rules, hooks, prohibitions, ownership) is at least **N2** and requires Human Owner approval.

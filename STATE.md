@@ -1,7 +1,7 @@
 # STATE.md — Session State (`viral-shorts-studio`)
 
-- **Repo:** `douglaspsadm/viral-shorts-studio` (**Público · MIT**) · **Atualizado:** 2026-12-28
-- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos** (modal 2×2 para os 4 formatos dos 2 canais), **Assets** (540 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (4 trilhas × 3 vídeos = 12 referências PT-BR + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
+- **Repo:** `douglaspsadm/viral-shorts-studio` (**Público · MIT**) · **Atualizado:** 2026-12-29
+- **Estúdio Web local:** Express + Vite + React na porta `3000` (`server.ts`, `server-lib.ts`, `src/*`) com abas **Projetos** (modal 2×2 para os 4 formatos dos 2 canais), **Assets** (588 itens + Archive.org, incluindo filtro `Cinematográfico`), **Referências** (4 trilhas × 3 vídeos = 12 referências PT-BR + **1→3 Ângulos**), **Agenda**, **Validador** e **Skills e Agentes**.
 
 ## Arquitetura de 2 Canais Independentes
 - **Canal 1 (`channel: "roblox"`):** exclusivamente `roblox-*` (`9:16`) e `especial-*` / `longo-roblox-*` (`16:9`). Estética **3D Blocky Roblox**, `caption_preset: "roblox"`, `category_id: "20"`, `YOUTUBE_TOKEN` (+ `FB_PAGE_ID`/`FB_PAGE_ACCESS_TOKEN`). Crons: Seg–Sáb `12h17`/`18h17 BRT`, Dom `10h17 BRT`.

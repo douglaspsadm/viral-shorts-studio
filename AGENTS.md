@@ -52,5 +52,5 @@ Fábrica **100% local e gratuita** de Shorts (`9:16`) e Longos (`16:9`):
 
 - **Handoff & checks:** maintain `HANDOFF.md` (`node scripts/governance/check-handoff.mjs`) and run `node scripts/governance/check-all.mjs` before commit.
 - **Skills (§2.2.1):** use `.agents/skills-catalog.json` + `.agents/rules/skills-governance.md` before reading any `SKILL.md`; never delete Skills without Human Owner approval (N3).
-- **Risk & Git:** `.agents/rules/risk-and-gates.md` (N1/N2/N3, stop after 2 identical failures / 2 stalled rounds / 5 iterations) and `.agents/rules/git-and-security.md` (dedicated branch, no secrets, N3 approval for merging to `main`/force-push/history rewrite).
+- **Risk & Git:** `.agents/rules/risk-and-gates.md` (N1/N2/N3, stop after 2 identical failures / 2 stalled rounds / 5 iterations) and `.agents/rules/git-and-security.md` (dedicated branch, no secrets; **standing Human Owner authorization** to open and auto-merge PRs into `main` once all deterministic checks pass and `upload.json` is committed on the branch; N3 approval still required for force-push, history rewrite, and permanent deletions).
 <!-- orbita-governance:end -->

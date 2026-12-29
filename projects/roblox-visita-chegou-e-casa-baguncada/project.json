@@ -1,0 +1,114 @@
+{
+  "title": "5 Minutos Pra Visita Chegar e a Casa Tá Bagunçada! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Cinco minutos pra visita chegar em casa!",
+      "caption": "5 MINUTOS PRA VISITA CHEGAR!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic close-up of a blocky mom avatar holding a glowing phone with wide shocked eyes standing inside a super messy living room covered in colorful toys, pillows, and sneakers, crisp bright 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the shocked blocky mom looking at her phone in a messy living room"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Na mesma hora, sua mãe ativa o modo turbo que ninguém supera.",
+      "caption": "MÃE NO MODO TURBO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, energetic blocky mom avatar holding a bright broom and feather duster with glowing speed aura lines around her while two startled blocky kids salute in a colorful living room, vivid lighting, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Regra número um: tudo que tá no chão vai direto pro quarto fechado!",
+      "caption": "TUDO PRO QUARTO FECHADO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny action shot of two blocky kids carrying huge stacks of colorful blocky toys, backpacks, and pillows running toward a bedroom door bulging slightly at the hinges, bright 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Você empurra a porta com os dois pés até ela travar por milagre.",
+      "caption": "TRAVOU POR MILAGRE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic scene of a sweating blocky kid leaning his entire back against a closed wooden bedroom door while a colorful toy dinosaur tail peeks out under the bottom gap, vivid lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "A campainha toca e a sala parece capa de revista em segundos!",
+      "caption": "SALA DE REVISTA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sparkling clean sunlit living room with shiny floor, neatly arranged cushions, and a smiling blocky mom opening the front door to welcome cheerful blocky guests, warm bright colors, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Só que a visita elogia a organização e pede pra conhecer o quarto...",
+      "caption": "POSSO VER O QUARTO?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, smiling blocky aunt guest walking curiously toward the trembling bedroom hallway while the blocky mom and blocky kid freeze with wide panicked eyes, bright comedic 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Quando ela gira a maçaneta, uma avalanche de brinquedos cobre a sala inteira!",
+      "caption": "AVALANCHE DE BRINQUEDOS!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide shot of an open bedroom door releasing a giant colorful wave of blocky plushies, soccer balls, and pillows tumbling gently across the shiny living room floor while everyone jumps in surprise, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Playful dynamic pull-back as a colorful avalanche of blocky toys spills out of the bedroom into the living room"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "É por isso que nunca dá certo ter só...",
+      "caption": "NUNCA DÁ CERTO TER SÓ...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky mom and blocky kid sitting neck-deep in a colorful pile of soft blocky pillows and plushies looking awkwardly at the camera, bright playful 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "5 Minutos Pra Visita Chegar e a Casa Tá Bagunçada! 😱 #roblox #shorts",
+    "description": "Quando a visita avisa que já tá na esquina e a casa inteira vira operação de emergência em 5 minutos! 😂\n\nComenta aqui embaixo: na sua casa também tem o 'quarto proibido' da bagunça? 👇\n\n#roblox #historiasderoblox #mae #familia #comedia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "visita em casa",
+      "mae",
+      "familia",
+      "casa baguncada",
+      "comedia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
