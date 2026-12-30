@@ -1,23 +1,23 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2026-12-29-retention-v2` (4 brand-new Shorts for Wed `30/12` on both channels + Canal 2 Sunday `03/01` `16:9` documentary `longo-e-se-a-lua-desaparecesse`), enabled standing Human Owner authorization for automatic PR creation and merge to `main`, reindexed library to `588` items, archived Actions artifacts to Google Drive, and auto-merging PR into `main`.
+- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2026-12-30-retention-v2` (4 brand-new Shorts covering Thu `31/12` on both channels + 1 Canal 1 Short for Fri `01/01 12h17 BRT`), reindexed library to `632` items, archived `7/7` Actions artifacts (`71.72 MB`) to Google Drive (`0` active remaining), and auto-merging PR into `main`.
 - **Completed (with evidence):**
-  - **Governance update:** Updated `AGENTS.md`, `.agents/rules/git-and-security.md`, and `.agents/rules/risk-and-gates.md` with standing Human Owner authorization (2026-12-29) for automatic PR creation & merge to `main` after deterministic checks pass and `upload.json` is committed.
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `48/48` on first try, `0` Cloudflare `3030` errors):** `roblox-mae-deixou-na-fila-do-caixa` (8), `roblox-visita-chegou-e-casa-baguncada` (8), `curiosidade-buraco-negro-espaguete` (10), `curiosidade-disco-ouro-nasa-voyager` (10), `longo-e-se-a-lua-desaparecesse` (12).
-  - **Visual QA & `--strict` validation (`48/48` approved):** `mae-deixou-na-fila` (`24.5s`), `visita-chegou` (`25.0s`), `buraco-negro-espaguete` (`34.5s`), `disco-ouro-voyager` (`37.6s`), `longo-e-se-a-lua-desaparecesse` (`16:9`, 12 widescreen frames).
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `44/44` on first try, `0` Cloudflare `3030` errors):** `roblox-gemea-sorte-zero` (8), `roblox-mae-descobriu-nota-escondida` (8), `curiosidade-fundo-do-mar-11km` (10), `curiosidade-som-do-mar-na-concha` (10), `roblox-poder-secreto-da-familia` (8).
+  - **Visual QA & `--strict` validation (`44/44` approved):** all 5 projects passed `render_short.py --validate-only --strict` and full visual inspection of all 44 generated images.
   - **Scheduled uploads (`render-and-upload.yml`, sequential, `5/5` PT-day GCP quota):**
-    - `roblox-mae-deixou-na-fila-do-caixa` (`9:16`): YT `V5Z4VRC-iLc` / FB `1735590301425752` (`2026-12-30T15:17:00Z`).
-    - `roblox-visita-chegou-e-casa-baguncada` (`9:16`): YT `phLwKtbzFfs` / FB `1511752057727894` (`2026-12-30T21:17:00Z`).
-    - `curiosidade-buraco-negro-espaguete` (`9:16`): YT `rBTpVYlACmg` / FB `1232324522453922` (`2026-12-30T15:37:00Z`).
-    - `curiosidade-disco-ouro-nasa-voyager` (`9:16`): YT `cpzWgJMxT-A` / FB `1708119144341431` (`2026-12-30T21:37:00Z`).
-    - `longo-e-se-a-lua-desaparecesse` (`16:9`): YT `_NfRxv2xXXw` / FB `1907856187063838` (`2027-01-03T13:37:00Z`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `588` items (+48).
-- **In progress:** Finishing Drive artifact archive, running `validate.test.mjs` + `check-all.mjs`, and auto-merging PR into `main`.
-- **Blockers & awaiting approval:** None (PR auto-merge authorized by Human Owner on 2026-12-29).
-- **Decisions taken (and rationale):** Paired 4 Retention v2 Shorts (`30/12` full on both channels) with Canal 2 `16:9` documentary `longo-e-se-a-lua-desaparecesse` (`03/01 10h37 BRT`) to complete both channels' Sunday `03/01` specials while hitting `5/5` daily quota cleanly.
+    - `roblox-gemea-sorte-zero` (`9:16`): YT `c_jKxC3e5vE` / FB `30349802561376497` (`2026-12-31T15:17:00Z`).
+    - `roblox-mae-descobriu-nota-escondida` (`9:16`): YT `Lk0Z6KymVZs` / FB `1542919944419229` (`2026-12-31T21:17:00Z`).
+    - `curiosidade-fundo-do-mar-11km` (`9:16`): YT `aAFJIdiDGXE` / FB `1904025077496644` (`2026-12-31T15:37:00Z`).
+    - `curiosidade-som-do-mar-na-concha` (`9:16`): YT `HS1tiTUyBZU` / FB `3788596317958191` (`2026-12-31T21:37:00Z`).
+    - `roblox-poder-secreto-da-familia` (`9:16`): YT `dSo5_UWqgg4` / FB `1726653058894380` (`2027-01-01T15:17:00Z`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `632` items (+44).
+  - **Drive backup:** `7/7` active artifacts (`71.72 MB`) archived to Google Drive (`manifest-20261230T101933Z.json`) and deleted from Actions (`0` active remaining).
+- **In progress:** Running `validate.test.mjs` + `check-all.mjs` and auto-merging PR into `main`.
+- **Blockers & awaiting approval:** None (standing Human Owner authorization for validated PR auto-merge).
+- **Decisions taken (and rationale):** Produced 5 fast Retention v2 Shorts (3 Canal 1 dual-audience Mom+Kids + 2 Canal 2 dark-documentary science) covering all of Thu `31/12` plus opening Fri `01/01` during high New Year traffic.
 - **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
-- **Files touched:** `AGENTS.md`, `.agents/rules/git-and-security.md`, `.agents/rules/risk-and-gates.md`, `projects/{roblox-mae-deixou-na-fila-do-caixa,roblox-visita-chegou-e-casa-baguncada,curiosidade-buraco-negro-espaguete,curiosidade-disco-ouro-nasa-voyager,longo-e-se-a-lua-desaparecesse}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-gemea-sorte-zero,roblox-mae-descobriu-nota-escondida,curiosidade-fundo-do-mar-11km,curiosidade-som-do-mar-na-concha,roblox-poder-secreto-da-familia}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (`30/12` full on both channels + both channels' Dom `03/01` `16:9` specials scheduled; next open `9:16` slot is Thu `31/12`, next `16:9` is Dom `10/01`).
-- **Next step:** Produce next `5/5` batch starting Thu `2026-12-31` `9:16` on both channels + monitor YouTube Studio metrics (`Stayed to Watch` & `APV`) for the `29/12`–`30/12` Retention v2 Shorts.
+- **Open risks:** None (Thu `31/12` full on both channels + Fri `01/01 12h17` Canal 1 + Dom `03/01` full `16:9` on both channels; next open `9:16` slots: Fri `01/01 18h17` Canal 1 & Fri `01/01 12h37`/`18h37` Canal 2).
+- **Next step:** Produce next `5/5` batch filling Fri `01/01` remaining slots + Sat `02/01` and review YouTube Studio Retention v2 analytics (`Stayed to Watch` & `APV`).

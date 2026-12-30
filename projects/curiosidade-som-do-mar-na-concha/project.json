@@ -1,0 +1,129 @@
+{
+  "title": "O Som do Mar na Concha É Mentira! 🐚 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão dupla e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O som do mar na concha é mentira!",
+      "caption": "O SOM NA CONCHA É MENTIRA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro dramatic close-up of an intricate spiral pearlescent seashell resting on dark wet volcanic beach sand catching a sharp beam of golden twilight light, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a glistening spiral seashell resting on dark wet coastal sand under golden twilight"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo mundo já colocou uma concha no ouvido e jurou ouvir as ondas batendo.",
+      "caption": "AS ONDAS NO OUVIDO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody twilight close-up silhouette of a person holding a large white spiral conch shell gently against their ear beside a misty dark ocean shoreline, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Aí alguém mais esperto te contou: na verdade, é o som do seu sangue circulando!",
+      "caption": "É O SOM DO SANGUE?!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, artistic glowing crimson microscopic visualization of luminous arteries pulsing softly inside a dark atmospheric background, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Só que essa explicação também está errada!",
+      "caption": "TAMBÉM ESTÁ ERRADA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro cross-section of a spiral nautilus seashell sliced cleanly in half showing its hollow curved chambers illuminated by a warm spotlight on black slate, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Cientistas testaram em uma sala à prova de som... e o barulho sumiu completamente!",
+      "caption": "NA SALA SILENCIOSA, SUMIU!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie moody acoustic anechoic chamber lined with dark geometric foam wedges with a single white seashell sitting on a pedestal under one cold overhead spotlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Se fosse o seu sangue, o som continuaria lá, mas o silêncio era absoluto.",
+      "caption": "SILÊNCIO ABSOLUTO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, flat silent golden audio line frozen across a dark vintage studio oscilloscope monitor in a quiet shadowed acoustics laboratory, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "O que você ouve é a ressonância de Helmholtz: a concha captura o ruído do ambiente.",
+      "caption": "RESSONÂNCIA DE HELMHOLTZ",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden acoustic sound waves swirling softly inside a translucent glowing spiral seashell chamber floating against deep charcoal darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow hypnotic push-in as delicate golden acoustic waves resonate inside a glowing spiral seashell"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Ela amplifica frequências graves do ar ao redor — que por coincidência lembram o mar.",
+      "caption": "AMPLIFICA O AR AO REDOR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark studio close-up of a heavy glass cup and a ceramic bowl sitting beside a seashell on a dark oak table under dramatic chiaroscuro lighting, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Você consegue o mesmo efeito encostando um copo vazio ou a mão em concha na orelha!",
+      "caption": "FUNCIONA ATÉ COM UM COPO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warm dramatic close-up of a hand cupped gently beside an ear in soft golden rim light against a dark moody room, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Da próxima vez na praia, você já sabe que...",
+      "caption": "VOCÊ JÁ SABE QUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric twilight view of gentle foaming ocean waves washing around a solitary glossy seashell on dark shoreline sand, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Som do Mar na Concha É Mentira! 🐚 #curiosidades #shorts",
+    "description": "Não é o som do oceano — e também NÃO é o som do seu sangue circulando! Entenda em 35 segundos o experimento da sala silenciosa que revelou a verdadeira física por trás da concha.\n\nVocê também acreditava que era o som do sangue? Comenta aqui! 👇\n\n#curiosidades #ciencia #fisica #oceano #mitos #shorts",
+    "tags": [
+      "curiosidades",
+      "som do mar na concha",
+      "ciencia",
+      "fisica",
+      "ressonancia",
+      "mitos",
+      "oceano",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

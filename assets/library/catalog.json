@@ -1,5 +1,5 @@
 {
-  "total": 588,
+  "total": 632,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -2556,6 +2556,146 @@
       "description": "CAMINHARIA LÁ AO ENTARDECER? Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with thin cut edges and layered paper coll"
     },
     {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_01.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 168107,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "11 KM NO FUNDO DO OCEANO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone deep-sea titanium submersible shining twin pale blue spotl"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_02.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 272849,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "ENGOLIRIA O EVEREST! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking underwater dark canyon cliffs plunging straight down in"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_03.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 221338,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "ESCURIDÃO TOTAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, mysterious midnight-black deep ocean waters filled with subtle drifting s"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_04.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 247960,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "1.000 VEZES MAIS PRESSÃO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody close-up of a thick spherical acrylic viewport inside a d"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_05.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 154082,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "VIDA NO ESCURO TOTAL! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, surreal bioluminescent translucent deep-sea jellyfish glowing delic"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_06.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 199228,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "CRIATURAS TRANSPARENTES Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting close-up of a pale translucent deep-sea snailfish glidin"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_07.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 195187,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "NÃO ERA UM MONSTRO... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie dramatic underwater spotlight beam sweeping across a barren g"
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_08.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 186917,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "UMA SACOLA PLÁSTICA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sobering haunting close-up of a single crumpled translucent plastic "
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_09.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 207168,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "CHEGOU ANTES DE NÓS... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide atmospheric view of the deep-sea research submersible rising "
+    },
+    {
+      "path": "projects/curiosidade-fundo-do-mar-11km/assets/cena_10.jpg",
+      "source": "projects/curiosidade-fundo-do-mar-11km",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 183951,
+      "tags": [
+        "11km",
+        "curiosidade",
+        "fundo",
+        "mar"
+      ],
+      "description": "ISSO MUDA TUDO... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark ocean surface at twilight seen from underwater looking up at"
+    },
+    {
       "path": "projects/curiosidade-ilha-proibida-cobras/assets/cena_01.jpg",
       "source": "projects/curiosidade-ilha-proibida-cobras",
       "style": "roblox",
@@ -4090,6 +4230,146 @@
       "description": "ENTRAVA OU RECUSAVA? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, shallow depth of field, rich film grain, moody deep shadows with warm amber rim light"
     },
     {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_01.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 266194,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "O SOM NA CONCHA É MENTIRA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro dramatic close-up of an intricate spiral pearlescent sea"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_02.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 212509,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "AS ONDAS NO OUVIDO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody twilight close-up silhouette of a person holding a large white s"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_03.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 174500,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "É O SOM DO SANGUE?! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, artistic glowing crimson microscopic visualization of luminous arteri"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_04.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 203698,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "TAMBÉM ESTÁ ERRADA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro cross-section of a spiral nautilus seashell sliced cle"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_05.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 150917,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "NA SALA SILENCIOSA, SUMIU! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie moody acoustic anechoic chamber lined with dark geometri"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_06.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 174598,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "SILÊNCIO ABSOLUTO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, flat silent golden audio line frozen across a dark vintage studio oscil"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_07.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 179148,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "RESSONÂNCIA DE HELMHOLTZ Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden acoustic sound waves swirling softly inside a tr"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_08.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 199217,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "AMPLIFICA O AR AO REDOR Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark studio close-up of a heavy glass cup and a ceramic bow"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_09.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 206768,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "FUNCIONA ATÉ COM UM COPO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, warm dramatic close-up of a hand cupped gently beside an ear in"
+    },
+    {
+      "path": "projects/curiosidade-som-do-mar-na-concha/assets/cena_10.jpg",
+      "source": "projects/curiosidade-som-do-mar-na-concha",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 218068,
+      "tags": [
+        "concha",
+        "curiosidade",
+        "mar",
+        "som"
+      ],
+      "description": "VOCÊ JÁ SABE QUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric twilight view of gentle foaming ocean waves washing aroun"
+    },
+    {
       "path": "projects/curiosidade-vox-cofre-artico/assets/cena_01.jpg",
       "source": "projects/curiosidade-vox-cofre-artico",
       "style": "cinematic",
@@ -5396,6 +5676,118 @@
       "description": "VOLTOU PRO FIM DA FILA Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm golden-hour colore"
     },
     {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_01.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 115370,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "EU NASCI SEM SORTE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a blocky girl avatar standing under a tiny cartoonish gray rain cloud with a glowing zero symbol "
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_02.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 184623,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "NÚMERO DE SORTE NA CABEÇA Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful city park full of happy blocky kids playing with glowing golden lucky clovers and shini"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_03.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 133301,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "IRMÃ COM SORTE MÁXIMA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful blocky twin sister walking down a colorful blocky sidewalk as shiny golden coins and wrapped gift"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_04.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 112273,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "ATÉ O DADO CAÍA EM PÉ! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny scene of the blocky girl at a bright kitchen table staring in disbelief at a giant white blocky dice"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_05.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122361,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "SÓ A MÃE PERCEBEU! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, warm caring blocky mom avatar kneeling beside her blocky daughter in a sunlit bedroom pointing gently at a fai"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_06.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 158194,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "A SORTE DELA FALHOU! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic bright blocky school bridge under swirling purple storm clouds where the golden twin sister looks w"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_07.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 132920,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "EU PROTEGIA A FAMÍLIA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heroic glowing blocky girl raising her hands as her tiny cloud transforms into a radiant iridescent rainbo"
+    },
+    {
+      "path": "projects/roblox-gemea-sorte-zero/assets/cena_08.jpg",
+      "source": "projects/roblox-gemea-sorte-zero",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 140679,
+      "tags": [
+        "gemea",
+        "roblox",
+        "sorte",
+        "zero"
+      ],
+      "description": "HOJE EU TENHO ORGULHO... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming close-up of the smiling blocky girl being hugged tightly by her proud blocky mom and twin s"
+    },
+    {
       "path": "projects/roblox-gravidade-desliga-as-oito/assets/cena_01.jpg",
       "source": "projects/roblox-gravidade-desliga-as-oito",
       "style": "roblox",
@@ -5676,6 +6068,126 @@
         "roblox"
       ],
       "description": "VOCÊ NUNCA MAIS CONFIA... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky kid avatar walking out of the bright supermarket holding grocery bags with"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_01.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 107851,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "ELA ACHOU A PROVA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a blocky mom avatar standing in a bright bedroom holding up a glowing red paper test sheet with a "
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_02.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 124956,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "ESCONDIDO NO COLCHÃO Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sneaky blocky kid avatar tiptoeing and sliding a folded paper sheet carefully under a bright blue blocky mat"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_03.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 111883,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "A MENTIRA BRILHA NO ESCURO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny twilight bedroom where a bright neon red glow beams dramatically out from underneath the blocky"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_04.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 97018,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "O COLCHÃO PISCAVA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic shot of a blocky mom walking down a bright hallway looking curiously at bright pulsing red light beams"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_05.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 98546,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "É LUZ GAMER NOVA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, nervous smiling blocky kid giving awkward thumbs-up while sitting on a violently glowing red bed as his skeptic"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_06.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121082,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "ELA NÃO GRITOU! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, gentle heartfelt scene of the blocky mom sitting calmly on the edge of the bed reading the paper with a soft unde"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_07.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121560,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "HOJE A GENTE ESTUDA JUNTO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming cozy scene of the smiling blocky mom and happy blocky kid studying together at a sunlit d"
+    },
+    {
+      "path": "projects/roblox-mae-descobriu-nota-escondida/assets/cena_08.jpg",
+      "source": "projects/roblox-mae-descobriu-nota-escondida",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 104124,
+      "tags": [
+        "descobriu",
+        "escondida",
+        "mae",
+        "nota",
+        "roblox"
+      ],
+      "description": "A MELHOR COISA QUANDO... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the proud blocky kid holding a sparkling golden star paper next to his beaming bloc"
     },
     {
       "path": "projects/roblox-mae-grita-nome-completo/assets/cena_01.jpg",
@@ -6486,6 +6998,118 @@
         "visiveis"
       ],
       "description": "O PÁTIO INTEIRO APLAUDIU Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny victorious comedy lighting in the school courtyard, blocky student boy with glasses and red varsity jacket holding up the shiny golden"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_01.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 175326,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "ACHAVAM MEU PODER INÚTIL! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic close-up of a small blocky girl avatar holding a tiny glowing golden pocket watch while her ta"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_02.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 132669,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "FAMÍLIA DE SUPER-HERÓIS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, colorful bright suburban street where a heroic blocky dad lifts a bright red toy car effortlessly and a "
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_03.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 113825,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "SÓ VOLTAR 5 SEGUNDOS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright kitchen scene where the blocky girl snaps her fingers creating soft glowing cyan clock rings that ca"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_04.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127399,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "NUNCA SALVA NINGUÉM! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, proud superhero blocky siblings crossing their arms smirking in a colorful training yard while the quiet blo"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_05.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 161081,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "CONGELOU TODOS OS PODERES! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic sunny city plaza where a towering sleek silver blocky robot emits a purple energy dome trappi"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_06.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 186934,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "APERTEI 100 VEZES SEGUIDAS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, intense heroic close-up of the determined blocky girl pressing her blazing golden pocket watch as swi"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_07.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 160220,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "SALVEI A FAMÍLIA INTEIRA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, triumphant colorful scene of the blocky girl flipping a giant glowing red power switch on the deactivat"
+    },
+    {
+      "path": "projects/roblox-poder-secreto-da-familia/assets/cena_08.jpg",
+      "source": "projects/roblox-poder-secreto-da-familia",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 145568,
+      "tags": [
+        "familia",
+        "poder",
+        "roblox",
+        "secreto"
+      ],
+      "description": "NINGUÉM MAIS ACREDITA QUE... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming close-up of the proud blocky girl wearing a shiny golden superhero cape being lifted on"
     },
     {
       "path": "projects/roblox-porta-so-abre-pra-familia/assets/cena_01.jpg",

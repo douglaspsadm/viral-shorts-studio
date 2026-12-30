@@ -1,0 +1,113 @@
+{
+  "title": "Minha Mãe Achou a Prova Escondida! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Minha mãe achou a prova escondida!",
+      "caption": "ELA ACHOU A PROVA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a blocky mom avatar standing in a bright bedroom holding up a glowing red paper test sheet with a raised eyebrow while her sweating blocky kid freezes beside the bed with wide comical shocked eyes, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast comic zoom-in on the blocky mom holding up the glowing test paper while the kid freezes in shock"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Eu tinha escondido o boletim embaixo do colchão pra ninguém ver.",
+      "caption": "ESCONDIDO NO COLCHÃO",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sneaky blocky kid avatar tiptoeing and sliding a folded paper sheet carefully under a bright blue blocky mattress in a sunny colorful bedroom, playful lighting, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que nessa cidade, toda mentira que você esconde começa a brilhar no escuro!",
+      "caption": "A MENTIRA BRILHA NO ESCURO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny twilight bedroom where a bright neon red glow beams dramatically out from underneath the blocky bed mattress lighting up the entire room while the blocky kid tries to cover it with pillows, vivid 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Quanto mais perto a minha mãe chegava do quarto, mais forte o colchão piscava!",
+      "caption": "O COLCHÃO PISCAVA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic shot of a blocky mom walking down a bright hallway looking curiously at bright pulsing red light beams leaking under the closed bedroom door while the panicked kid sits on top of the glowing bed, crisp 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu tentei disfarçar dizendo que era luz gamer nova...",
+      "caption": "É LUZ GAMER NOVA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, nervous smiling blocky kid giving awkward thumbs-up while sitting on a violently glowing red bed as his skeptical blocky mom stands in the doorway with hands on her hips, bright playful 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Mas ela levantou o colchão, olhou a nota e não gritou comigo.",
+      "caption": "ELA NÃO GRITOU!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, gentle heartfelt scene of the blocky mom sitting calmly on the edge of the bed reading the paper with a soft understanding expression while the surprised blocky kid looks up anxiously, warm sunlight, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ela sentou do meu lado, abriu o caderno e disse: hoje a gente estuda junto!",
+      "caption": "HOJE A GENTE ESTUDA JUNTO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming cozy scene of the smiling blocky mom and happy blocky kid studying together at a sunlit desk with open colorful notebooks and a mug of cocoa, golden warm lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Warm uplifting pull-back showing the blocky mom and kid smiling and studying together at the sunlit desk"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E foi a melhor coisa que aconteceu quando...",
+      "caption": "A MELHOR COISA QUANDO...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the proud blocky kid holding a sparkling golden star paper next to his beaming blocky mom giving a high-five, vibrant 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Minha Mãe Achou a Prova Escondida! 😱 #roblox #shorts",
+    "description": "Você já tentou esconder uma nota ruim da sua mãe? 😂 Mas o final dessa história vai aquecer o coração de toda mãe e filho! 💖\n\nComenta aqui embaixo: qual foi a desculpa mais engraçada que você já deu sobre uma prova? 👇\n\n#roblox #historiasderoblox #mae #escola #familia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "prova escondida",
+      "mae",
+      "escola",
+      "familia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
