@@ -1,0 +1,129 @@
+{
+  "title": "O Que Acharam a 11 km no Fundo do Oceano! 🌊 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O que acharam a onze quilômetros no oceano!",
+      "caption": "11 KM NO FUNDO DO OCEANO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone deep-sea titanium submersible shining twin pale blue spotlights into an immense pitch-black abyssal ocean trench with floating marine snow particles, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a deep-sea submersible shining pale beams into the pitch-black abyssal trench"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "A Fossa das Marianas é tão funda que engoliria o Monte Everest inteiro com folga.",
+      "caption": "ENGOLIRIA O EVEREST!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking underwater dark canyon cliffs plunging straight down into a silent midnight-blue ocean abyss illuminated by faint distant surface light far above, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Lá embaixo não chega um único raio de sol há milhões de anos.",
+      "caption": "ESCURIDÃO TOTAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, mysterious midnight-black deep ocean waters filled with subtle drifting silvery silt and eerie silence around jagged dark basalt walls, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A pressão é mil vezes maior que na superfície — igual a cinquenta aviões em cima de você.",
+      "caption": "1.000 VEZES MAIS PRESSÃO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody close-up of a thick spherical acrylic viewport inside a dimly lit deep-sea research capsule glowing with amber instrument dials looking out into crushing black water, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mesmo assim, quando o submarino ligou os faróis, a vida apareceu no escuro!",
+      "caption": "VIDA NO ESCURO TOTAL!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, surreal bioluminescent translucent deep-sea jellyfish glowing delicate electric blue and amber drifting through pitch-black abyssal water, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Peixes transparentes sem olhos e crustáceos gigantes adaptados ao frio extremo.",
+      "caption": "CRIATURAS TRANSPARENTES",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting close-up of a pale translucent deep-sea snailfish gliding gently over dark volcanic seabed sediment under a focused cold white spotlight, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Mas a descoberta mais chocante da expedição de 2019 não era nenhum monstro marinho...",
+      "caption": "NÃO ERA UM MONSTRO...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie dramatic underwater spotlight beam sweeping across a barren gray moon-like ocean floor trench at eleven thousand meters depth, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "No ponto mais profundo e isolado da Terra, eles encontraram uma sacola plástica!",
+      "caption": "UMA SACOLA PLÁSTICA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, sobering haunting close-up of a single crumpled translucent plastic bag resting silently on the dark muddy abyssal seabed illuminated by a lonely submersible spotlight, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Slow sobering pull-back from a lonely plastic bag resting on the dark abyssal ocean floor under a submersible spotlight"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Nosso lixo chegou ao lugar mais fundo do planeta antes mesmo da maioria dos humanos.",
+      "caption": "CHEGOU ANTES DE NÓS...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, wide atmospheric view of the deep-sea research submersible rising slowly upward through dark cold ocean currents leaving a quiet cloud of sediment behind, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E isso muda tudo quando você descobre...",
+      "caption": "ISSO MUDA TUDO...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark ocean surface at twilight seen from underwater looking up at rippling silver waves above deep mysterious darkness below, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Que Acharam a 11 km no Fundo do Oceano! 🌊 #curiosidades #shorts",
+    "description": "A 11 quilômetros de profundidade, na Fossa das Marianas, a pressão é mil vezes maior que na superfície — e mesmo assim a expedição de 2019 encontrou algo que ninguém esperava ver lá embaixo.\n\nVocê teria coragem de descer em um submarino até o ponto mais profundo do oceano? Comenta aí! 👇\n\n#curiosidades #oceano #fossadasmarianas #ciencia #natureza #shorts",
+    "tags": [
+      "curiosidades",
+      "fundo do mar",
+      "fossa das marianas",
+      "oceano",
+      "ciencia",
+      "natureza",
+      "submarino",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

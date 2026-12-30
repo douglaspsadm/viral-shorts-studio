@@ -1,0 +1,113 @@
+{
+  "title": "Eu Nasci Sem Sorte Nessa Família! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Eu nasci sem sorte nessa família!",
+      "caption": "EU NASCI SEM SORTE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a blocky girl avatar standing under a tiny cartoonish gray rain cloud with a glowing zero symbol floating above her head while her smiling twin sister next to her sparkles with golden stars and a crown inside a bright cozy living room, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the surprised blocky girl under the tiny rain cloud beside her sparkling twin sister"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nesse mundo, cada criança nasce com um número de sorte brilhando na cabeça.",
+      "caption": "NÚMERO DE SORTE NA CABEÇA",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful city park full of happy blocky kids playing with glowing golden lucky clovers and shining star halos hovering above their heads under a sunny blue sky, vivid 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Minha irmã gêmea ganhou sorte máxima e achava moedas de ouro só andando na calçada.",
+      "caption": "IRMÃ COM SORTE MÁXIMA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful blocky twin sister walking down a colorful blocky sidewalk as shiny golden coins and wrapped gift boxes pop up around her sneakers, bright playful lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Já eu... se eu jogasse um dado, ele caía em pé na quina da mesa!",
+      "caption": "ATÉ O DADO CAÍA EM PÉ!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny scene of the blocky girl at a bright kitchen table staring in disbelief at a giant white blocky dice balanced impossibly on its sharp corner while her cup of juice tips into a tiny splash, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas a nossa mãe percebeu uma coisa que ninguém da escola tinha notado.",
+      "caption": "SÓ A MÃE PERCEBEU!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, warm caring blocky mom avatar kneeling beside her blocky daughter in a sunlit bedroom pointing gently at a faint mysterious violet glow pulsing inside the tiny rain cloud above her head, heartfelt lighting, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Quando uma tempestade bloqueou a ponte da escola, a sorte da minha irmã falhou!",
+      "caption": "A SORTE DELA FALHOU!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic bright blocky school bridge under swirling purple storm clouds where the golden twin sister looks worried as her golden sparkle fades beside fallen colorful blocky branches, vivid 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Porque eu não tinha sorte zero: eu absorvia todo o azar da família pra proteger eles!",
+      "caption": "EU PROTEGIA A FAMÍLIA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heroic glowing blocky girl raising her hands as her tiny cloud transforms into a radiant iridescent rainbow shield clearing the storm and protecting her amazed blocky mom and twin sister, epic colorful 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Epic uplifting pull-back as the blocky girl's iridescent rainbow shield clears the storm around her amazed family"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E hoje eu tenho orgulho de dizer que...",
+      "caption": "HOJE EU TENHO ORGULHO...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming close-up of the smiling blocky girl being hugged tightly by her proud blocky mom and twin sister under a bright rainbow sky, warm golden lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Eu Nasci Sem Sorte Nessa Família! 😱 #roblox #shorts",
+    "description": "Todo mundo achava que ela tinha nascido com sorte zero... até a mãe perceber o verdadeiro motivo! 💖\n\nComenta aqui embaixo: você gostaria de ter sorte infinita ou o poder de proteger sua família? 👇\n\n#roblox #historiasderoblox #familia #mae #emocionante #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "sorte zero",
+      "gemeas",
+      "familia",
+      "mae",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

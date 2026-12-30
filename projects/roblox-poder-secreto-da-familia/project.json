@@ -1,0 +1,113 @@
+{
+  "title": "Minha Família Achava Meu Poder Inútil! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Minha família achava meu poder inútil!",
+      "caption": "ACHAVAM MEU PODER INÚTIL!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic close-up of a small blocky girl avatar holding a tiny glowing golden pocket watch while her taller blocky superhero siblings fly around her shooting bright blue lightning and fiery orange sparkles in a bright colorful backyard, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the blocky girl holding a glowing golden pocket watch while super-powered siblings sparkle around her"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Na minha casa, todo mundo voava, levantava carros ou controlava raios.",
+      "caption": "FAMÍLIA DE SUPER-HERÓIS!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, colorful bright suburban street where a heroic blocky dad lifts a bright red toy car effortlessly and a blocky brother hovers in midair with glowing cape and cyan energy sparks, vivid 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Já o meu poder só fazia uma coisa boba: voltar cinco segundos no tempo!",
+      "caption": "SÓ VOLTAR 5 SEGUNDOS!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright kitchen scene where the blocky girl snaps her fingers creating soft glowing cyan clock rings that catch a falling blocky cookie jar midair while her siblings laugh playfully in the background, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Meus irmãos riam dizendo que cinco segundos nunca salvavam ninguém.",
+      "caption": "NUNCA SALVA NINGUÉM!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, proud superhero blocky siblings crossing their arms smirking in a colorful training yard while the quiet blocky girl looks down at her small glowing watch, vivid lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Até o dia em que um robô gigante congelou os poderes da família inteira!",
+      "caption": "CONGELOU TODOS OS PODERES!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic sunny city plaza where a towering sleek silver blocky robot emits a purple energy dome trapping the surprised superhero blocky family inside glowing translucent purple bubbles, bright action 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Só a minha mãe gritou meu nome e eu apertei o botão cem vezes seguidas!",
+      "caption": "APERTEI 100 VEZES SEGUIDAS!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, intense heroic close-up of the determined blocky girl pressing her blazing golden pocket watch as swirling golden clock gears and brilliant light rings explode around her across the plaza, epic vivid 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Eu voltei o tempo antes do robô ligar, desliguei a chave e salvei todos eles!",
+      "caption": "SALVEI A FAMÍLIA INTEIRA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, triumphant colorful scene of the blocky girl flipping a giant glowing red power switch on the deactivated robot while her amazed blocky mom and cheering superhero family run over smiling, warm sunny 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Heroic celebratory pull-back as the blocky girl shuts off the giant robot and her amazed family cheers"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E hoje ninguém mais acredita que...",
+      "caption": "NINGUÉM MAIS ACREDITA QUE...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming close-up of the proud blocky girl wearing a shiny golden superhero cape being lifted onto the shoulders of her beaming blocky mom and siblings under confetti, bright joyful 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Minha Família Achava Meu Poder Inútil! 😱 #roblox #shorts",
+    "description": "Todos os irmãos tinham superpoderes gigantes e achavam que voltar 5 segundos no tempo não servia pra nada... até ela salvar a família inteira! ⚡💖\n\nComenta aqui embaixo: qual superpoder 'pequeno' você escolheria ter? 👇\n\n#roblox #historiasderoblox #superpoderes #familia #mae #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "superpoderes",
+      "familia",
+      "mae",
+      "voltar no tempo",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
