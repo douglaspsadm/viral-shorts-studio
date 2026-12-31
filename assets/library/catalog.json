@@ -1,5 +1,5 @@
 {
-  "total": 632,
+  "total": 678,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -150,6 +150,286 @@
         "whoosh"
       ],
       "description": "whoosh suave"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_01.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 90888,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "24 OLHOS E ZERO CÉREBRO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent box jellyfish floating silently in pitch-bla"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_02.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 148729,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "PARECE SÓ GELATINA... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody underwater view of a delicate cube-shaped translucent jellyfi"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_03.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 292640,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "ELA CAÇA ATIVAMENTE! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dynamic dark underwater documentary shot of a shimmering translucent"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_04.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 237462,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "DESVIA DE OBSTÁCULOS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, close-up underwater shot of tiny silvery fish darting through shado"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_05.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 321424,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "DESCOBERTA DE 2023! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dimly lit marine biology laboratory with a glowing glass observ"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_06.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 236751,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "APRENDEU EM 8 MINUTOS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, artistic close-up of a translucent jellyfish navigating gracefully"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_07.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 139961,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "COMO ELA LEMBRA?! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro luminous bioluminescent close-up of glowing golden nerve-net ring"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_08.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 134414,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "MEMÓRIA NOS PRÓPRIOS OLHOS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, hyper-detailed macro view of tiny dark spherical visual clust"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_09.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 204193,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "MEMÓRIA SEM CÉREBRO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting majestic wide view of several faintly glowing translucent j"
+    },
+    {
+      "path": "projects/curiosidade-animais-sem-cerebro/assets/cena_10.jpg",
+      "source": "projects/curiosidade-animais-sem-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 91921,
+      "tags": [
+        "animais",
+        "cerebro",
+        "curiosidade",
+        "sem"
+      ],
+      "description": "A CIÊNCIA FICOU EM CHOQUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic silhouette of a single radiant turquoise box jellyf"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_01.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 218921,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "REGENERA O PRÓPRIO CÉREBRO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro portrait of a delicate pale pink Mexican axolotl salama"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_02.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 300567,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "O AXOLOTE DO MÉXICO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric misty dawn over ancient dark tranquil Mexican Xochimilco "
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_03.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 269802,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "SUPERPODER BIOLÓGICO REAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro close-up of a translucent glowing pink axolotl r"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_04.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 185925,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "RECONSTRÓI OSSOS E NERVOS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden-teal scientific light visualization of glowing"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_05.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 277621,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "MUITO ALÉM DE UMA PATA... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody shadowy genetics research laboratory with glowing cyan mi"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_06.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 204444,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "SEM NENHUMA CICATRIZ! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, stunning macro artistic bioluminescent view of a glowing translucen"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_07.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 263690,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "DNA 10X MAIOR QUE O NOSSO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental glowing golden DNA helix spiraling upward through v"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_08.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 264533,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "CÉLULAS RECÉM-NASCIDAS Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, poetic microscopic documentary view of radiant translucent emerald"
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_09.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 257711,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "QUASE EXTINTO NA NATUREZA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary fragile pale pink axolotl swimming alone in a narrow "
+    },
+    {
+      "path": "projects/curiosidade-animal-regenera-cerebro/assets/cena_10.jpg",
+      "source": "projects/curiosidade-animal-regenera-cerebro",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 235450,
+      "tags": [
+        "animal",
+        "cerebro",
+        "curiosidade",
+        "regenera"
+      ],
+      "description": "BEM AQUI NA TERRA... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, close-up dark cinematic portrait of the axolotl's tiny bright dark e"
     },
     {
       "path": "projects/curiosidade-animal-sobreviveu-no-espaco/assets/cena_01.jpg",
@@ -888,6 +1168,156 @@
         "vietna"
       ],
       "description": "SÓ 1.000 VISITANTES POR ANO Vertical 9:16, handcrafted pop-up papercraft diorama photographed with macro tilt-shift lens from 45-degree angle, dead-matte cardstock paper pieces with crisp cut edges and warm lantern-glow "
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_01.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 199828,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "SEU CÉREBRO NÃO SENTE DOR! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent amber and ice-blue holographic human brain"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_02.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 297940,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "ELE PROCESSA TODA A DOR Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden-white electrical impulses racing rapidly along da"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_03.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 144311,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "ZERO RECEPTORES DE DOR! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, ethereal dark scientific visualization of millions of tiny glowin"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_04.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 210815,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "ENTÃO O QUE DÓI NA CABEÇA?! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody twilight close-up silhouette of a thoughtful person gen"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_05.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 181666,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "SÃO AS MEMBRANAS EM VOLTA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic glowing layered anatomical light-projection showing d"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_06.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 218651,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "PARECE CENA DE FILME! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric wide shot of a modern high-tech hospital neuro-monitor "
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_07.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 181007,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "ACORDADO TOCANDO VIOLINO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, poignant dramatic close-up of a wooden classical violin bow gli"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_08.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 198942,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "TESTAM A FALA EM TEMPO REAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody close-up of glowing green and gold brainwave telemetry "
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_09.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 201532,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "SILÊNCIO ABSOLUTO Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene luminous constellation of delicate neural stars glowing softly i"
+    },
+    {
+      "path": "projects/curiosidade-cerebro-nao-sente-dor/assets/cena_10.jpg",
+      "source": "projects/curiosidade-cerebro-nao-sente-dor",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 149934,
+      "tags": [
+        "cerebro",
+        "curiosidade",
+        "dor",
+        "nao",
+        "sente"
+      ],
+      "description": "POUCA GENTE ACREDITA QUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, striking dark minimalist close-up of a single glowing golden "
     },
     {
       "path": "projects/curiosidade-cidade-fantasma-centralia/assets/cena_01.jpg",
@@ -5592,6 +6022,126 @@
       "description": "VIROU UMA CAIXA DE SAPATO Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny comedic justice lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing proudly smiling hold"
     },
     {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_01.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127104,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "QUEM FICA POR ÚLTIMO ENCOLHE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of a tiny miniature blocky kid avatar standing next to his own giant oversized schoo"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_02.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 166520,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "TODO MUNDO FOI EMBORA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful blocky elementary school entrance at afternoon dismissal with cheerful blocky parents gree"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_03.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 135912,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "SOZINHO NO PORTÃO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, quiet golden-hour schoolyard gate with a nervous blocky kid checking a glowing wristwatch while the empty stre"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_04.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 116462,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "DIMINUINDO A CADA MINUTO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious low-angle shot of the shrunk thumb-sized blocky kid standing beside a towering giant blocky s"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_05.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 90138,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "DO TAMANHO DE UMA BORRACHA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, adorable tiny blocky kid sitting on top of a bright pink blocky school eraser waving both tiny arms f"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_06.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118494,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "CADÊ VOCÊ, FILHO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, worried blocky mom avatar bending down and looking around the empty school bench holding her keys while the ti"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_07.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 185761,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "O ABRAÇO FEZ VOLTAR! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming magical scene of the smiling blocky mom hugging her kid tightly as golden sparkles swirl around"
+    },
+    {
+      "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_08.jpg",
+      "source": "projects/roblox-escola-ultimo-buscado-encolhe",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 147146,
+      "tags": [
+        "buscado",
+        "encolhe",
+        "escola",
+        "roblox",
+        "ultimo"
+      ],
+      "description": "ELA SEMPRE CHEGA ANTES... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the smiling blocky mom waiting proudly at the front of the school gate holding a s"
+    },
+    {
       "path": "projects/roblox-furar-fila-envelhece/assets/cena_01.jpg",
       "source": "projects/roblox-furar-fila-envelhece",
       "style": "roblox",
@@ -6308,6 +6858,126 @@
         "roblox"
       ],
       "description": "NUNCA APRONTE EM CASA... Vertical 9:16, 3D blocky Roblox game aesthetic, bright playful living room doorway, a smiling blocky boy character in a red hoodie winking toward the camera while holding a gleaming blue flower v"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_01.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 127487,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "ELA RESPONDEU MEU CHAT! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of a cheerful blocky mom avatar sitting at a glowing gamer desk typing enthusiasticall"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_02.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 133046,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "SÓ FUI BEBER ÁGUA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful kitchen where a relaxed blocky kid pours a cool glass of water from the fridge totally unaware"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_03.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 189588,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "UM CARA METIDO ME ZOANDO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, glowing bright blocky neon racetrack lobby where a smug spiky-haired blocky rival avatar with gold sung"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_04.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119751,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "SUA MÃE SABE DISSO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the polite blocky mom wearing glasses smiling sweetly while typing carefully on the glowin"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_05.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 184352,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "O VALENTÃO SUMIU NA HORA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide shot of the smug blocky rival dropping his sunglasses and running away in comic panic wh"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_06.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118793,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "VÃO FAZER LIÇÃO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny bright game plaza where a row of blocky gamer avatars suddenly salute politely and pull out tiny blocky to"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_07.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 144097,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "DEIXA SUA MÃE JOGAR! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful bright scene of cheering blocky friends lifting a glowing golden crown onto the laughing blocky mom a"
+    },
+    {
+      "path": "projects/roblox-mae-respondeu-meu-chat/assets/cena_08.jpg",
+      "source": "projects/roblox-mae-respondeu-meu-chat",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122495,
+      "tags": [
+        "chat",
+        "mae",
+        "meu",
+        "respondeu",
+        "roblox"
+      ],
+      "description": "VIREI LENDA DEPOIS QUE... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny heartwarming close-up of the blocky mom and blocky kid wearing matching bright gaming headsets gi"
     },
     {
       "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_01.jpg",
