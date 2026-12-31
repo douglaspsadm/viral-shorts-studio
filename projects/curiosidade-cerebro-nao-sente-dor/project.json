@@ -1,0 +1,129 @@
+{
+  "title": "Seu Cérebro Não Sente Dor — E Isso É Bizarro! 🧠 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "O seu cérebro não consegue sentir dor!",
+      "caption": "SEU CÉREBRO NÃO SENTE DOR!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent amber and ice-blue holographic human brain suspended in deep pitch-black darkness with subtle sparkling electric neural pulses, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a glowing translucent human brain pulsing with delicate electric light in darkness"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Parece impossível, porque é ele que processa cada dor do seu corpo inteiro.",
+      "caption": "ELE PROCESSA TODA A DOR",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden-white electrical impulses racing rapidly along dark translucent neural pathways in macro perspective against deep charcoal background, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas o tecido cerebral em si tem exatamente zero receptores de dor.",
+      "caption": "ZERO RECEPTORES DE DOR!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, ethereal dark scientific visualization of millions of tiny glowing golden synapses firing calmly in silent velvety darkness, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Aí você pergunta: então o que dói quando a gente tem uma dor de cabeça forte?",
+      "caption": "ENTÃO O QUE DÓI NA CABEÇA?!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody twilight close-up silhouette of a thoughtful person gently touching their temple in a dimly lit quiet room illuminated by soft cold window light, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O que dói são os vasos sanguíneos, os músculos e as membranas em volta dele — nunca o cérebro.",
+      "caption": "SÃO AS MEMBRANAS EM VOLTA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic glowing layered anatomical light-projection showing delicate translucent protective layers surrounding a radiant silent blue core in darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "E é por causa desse detalhe bizarro que médicos fazem algo que parece filme!",
+      "caption": "PARECE CENA DE FILME!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric wide shot of a modern high-tech hospital neuro-monitor room bathed in dramatic overhead surgical spotlight and glowing blue digital brainwave screens, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Em certas cirurgias cerebrais, o paciente fica acordado conversando ou tocando violino!",
+      "caption": "ACORDADO TOCANDO VIOLINO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, poignant dramatic close-up of a wooden classical violin bow gliding across glowing strings under a warm golden spotlight in a hushed dark studio, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow poetic push-in on a classical violin glowing under a warm dramatic spotlight in hushed darkness"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Assim, enquanto os médicos testam cada área, eles sabem na hora se a fala e os movimentos estão intactos.",
+      "caption": "TESTAM A FALA EM TEMPO REAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody close-up of glowing green and gold brainwave telemetry graphs oscillating smoothly across a dark glass medical monitor, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "O órgão que cria todas as sensações da sua vida vive em silêncio absoluto.",
+      "caption": "SILÊNCIO ABSOLUTO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene luminous constellation of delicate neural stars glowing softly inside a dark translucent human profile silhouette, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E pouca gente acredita quando descobre que...",
+      "caption": "POUCA GENTE ACREDITA QUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, striking dark minimalist close-up of a single glowing golden synapse spark floating in deep quiet space, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Seu Cérebro Não Sente Dor — E Isso É Bizarro! 🧠 #curiosidades #shorts",
+    "description": "O órgão responsável por processar toda dor do corpo humano tem exatamente ZERO receptores de dor — e é por isso que algumas cirurgias são feitas com o paciente acordado tocando violino!\n\nVocê teria coragem de ficar acordado em uma cirurgia assim? Comenta aqui! 👇\n\n#curiosidades #ciencia #cerebro #corpohumano #medicina #shorts",
+    "tags": [
+      "curiosidades",
+      "cerebro",
+      "corpo humano",
+      "ciencia",
+      "medicina",
+      "dor de cabeca",
+      "neurociencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

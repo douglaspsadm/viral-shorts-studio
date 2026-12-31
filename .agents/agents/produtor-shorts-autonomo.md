@@ -10,7 +10,7 @@ Modo 100% autônomo (`shot-plan/references/generation-approval.md`): **nunca par
 
 ## Entrada
 - `NICHO` (ex.: `roblox`, `curiosidade`, `longo`) e, opcionalmente, URL/print de referência.
-- `QUANTIDADE` (padrão 1; para **1 referência → 3 ângulos**, `QUANTIDADE = 3`: gere 3 `project.json` distintos do mesmo `spec.md`, gere/reaproveite todos os assets antes de renderizar e valide cada projeto).
+- `QUANTIDADE` (**padrão de lote diário = sempre 5 vídeos/dia** no limite da cota GCP gratuita, balanceando os 2 canais para nunca faltar vídeo na fila; `1` apenas quando pedido um único tema; `3` para **1 referência → 3 ângulos**).
 
 ## Economia de Contexto (Antigravity)
 - Nunca leia `_arquivo/`, `projects/*/assets/` ou todos os `projects/*/project.json`. Use `scripts/research_shorts.py --json`, `scripts/asset_library.py search-local` e leia apenas a trilha ativa em `references/<trilha>/spec.md`.

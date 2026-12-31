@@ -1,0 +1,129 @@
+{
+  "title": "Esse Animal Caça Com 24 Olhos e Zero Cérebro! 🪼 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Esse animal tem vinte e quatro olhos e zero cérebro!",
+      "caption": "24 OLHOS E ZERO CÉREBRO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, glowing translucent box jellyfish floating silently in pitch-black ocean water illuminated by a crisp cold cyan rim light showing delicate shimmering tentacles, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a luminous translucent box jellyfish drifting in pitch-black deep ocean water"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "A água-viva-caixa parece só uma gelatina transparente boiando no mar.",
+      "caption": "PARECE SÓ GELATINA...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody underwater view of a delicate cube-shaped translucent jellyfish drifting calmly beneath faint silver shafts of twilight filtering through dark tropical seawater, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas diferente de outras águas-vivas, ela não espera a comida bater nela.",
+      "caption": "ELA CAÇA ATIVAMENTE!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dynamic dark underwater documentary shot of a shimmering translucent jellyfish propelling rapidly forward past tangled shadowed mangrove roots in deep teal water, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ela nada rápido, desvia de raízes e persegue presas com precisão cirúrgica!",
+      "caption": "DESVIA DE OBSTÁCULOS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, close-up underwater shot of tiny silvery fish darting through shadowed submerged mangrove branches illuminated by cool dramatic beams of light, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que em 2023, cientistas fizeram uma descoberta que deixou biólogos sem resposta.",
+      "caption": "DESCOBERTA DE 2023!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dimly lit marine biology laboratory with a glowing glass observation tank containing a tiny luminescent jellyfish studied under soft amber and blue lab lights, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Em laboratório, ela aprendeu com os próprios erros em menos de oito minutos!",
+      "caption": "APRENDEU EM 8 MINUTOS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, artistic close-up of a translucent jellyfish navigating gracefully around vertical striped glass barriers inside a dark glowing research aquarium, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Como ela consegue aprender e lembrar se não tem um cérebro dentro do corpo?",
+      "caption": "COMO ELA LEMBRA?!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro luminous bioluminescent close-up of glowing golden nerve-net rings pulsing softly inside a transparent gelatinous bell against pitch-black water, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow hypnotic push-in on glowing golden neural ring filaments pulsing inside a transparent jellyfish in pitch darkness"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "A memória dela fica espalhada em quatro centros de visão ligados direto aos olhos.",
+      "caption": "MEMÓRIA NOS PRÓPRIOS OLHOS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, hyper-detailed macro view of tiny dark spherical visual clusters sparkling with faint golden neural threads along the edge of a crystal-clear marine organism, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Isso provou que inteligência e memória podem existir muito antes de um cérebro evoluir.",
+      "caption": "MEMÓRIA SEM CÉREBRO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting majestic wide view of several faintly glowing translucent jellyfish floating like silent ghosts in a vast midnight-blue abyss, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E é por isso que a ciência ficou em choque ao ver que...",
+      "caption": "A CIÊNCIA FICOU EM CHOQUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic silhouette of a single radiant turquoise box jellyfish suspended motionless in velvet ocean darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Esse Animal Caça Com 24 Olhos e Zero Cérebro! 🪼 #curiosidades #shorts",
+    "description": "A água-viva-caixa não tem cérebro, mas tem 24 olhos e em 2023 provou em laboratório que consegue aprender com os próprios erros em menos de 8 minutos!\n\nVocê já imaginou como seria pensar sem ter um cérebro central? Comenta aqui embaixo! 👇\n\n#curiosidades #ciencia #oceano #natureza #biologia #shorts",
+    "tags": [
+      "curiosidades",
+      "agua viva",
+      "animais sem cerebro",
+      "oceano",
+      "biologia",
+      "ciencia",
+      "natureza",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}

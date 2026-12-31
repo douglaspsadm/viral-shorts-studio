@@ -1,0 +1,113 @@
+{
+  "title": "Minha Mãe Respondeu o Chat dos Meus Amigos! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Minha mãe respondeu o chat dos meus amigos!",
+      "caption": "ELA RESPONDEU MEU CHAT!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of a cheerful blocky mom avatar sitting at a glowing gamer desk typing enthusiastically with one finger on a colorful blocky keyboard while her blocky kid drops his glass of water in total comic shock behind her, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast comic zoom-in on the smiling blocky mom typing on the gamer keyboard while the kid freezes in shock"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Eu só fui na cozinha beber água por trinta segundos...",
+      "caption": "SÓ FUI BEBER ÁGUA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful kitchen where a relaxed blocky kid pours a cool glass of water from the fridge totally unaware of what is happening in the next room, vibrant playful 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Um cara metido do servidor tava me zoando e desafiando pra uma corrida!",
+      "caption": "UM CARA METIDO ME ZOANDO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, glowing bright blocky neon racetrack lobby where a smug spiky-haired blocky rival avatar with gold sunglasses laughs arrogantly pointing at a glowing trophy podium, vivid 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Aí minha mãe sentou na cadeira e digitou: boa tarde querido, sua mãe sabe disso?",
+      "caption": "SUA MÃE SABE DISSO?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the polite blocky mom wearing glasses smiling sweetly while typing carefully on the glowing RGB keyboard with colorful chat bubbles floating above the monitor, crisp 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O servidor inteiro congelou de choque e o valentão sumiu na hora!",
+      "caption": "O VALENTÃO SUMIU NA HORA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide shot of the smug blocky rival dropping his sunglasses and running away in comic panic while a crowd of blocky players around the racetrack burst out laughing, vivid colorful 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Pior que ela ainda mandou todo mundo ir escovar os dentes e fazer lição!",
+      "caption": "VÃO FAZER LIÇÃO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny bright game plaza where a row of blocky gamer avatars suddenly salute politely and pull out tiny blocky toothbrushes and notebooks in unison, bright cheerful 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "No dia seguinte, meus amigos me pediram pra deixar a minha mãe jogar de novo!",
+      "caption": "DEIXA SUA MÃE JOGAR!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful bright scene of cheering blocky friends lifting a glowing golden crown onto the laughing blocky mom avatar while her proud blocky kid gives a huge thumbs-up, warm colorful 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Celebratory pull-back as cheering blocky friends crown the laughing blocky mom while the kid smiles proudly"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E foi assim que eu virei lenda depois que...",
+      "caption": "VIREI LENDA DEPOIS QUE...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny heartwarming close-up of the blocky mom and blocky kid wearing matching bright gaming headsets giving each other a high-five at the colorful desk, vibrant 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Minha Mãe Respondeu o Chat dos Meus Amigos! 😱 #roblox #shorts",
+    "description": "Ele só foi beber água por 30 segundos e a mãe assumiu o teclado e colocou ordem no servidor inteiro! 😂👑\n\nComenta aqui embaixo: o que a sua mãe escreveria se pegasse o seu chat aberto? 👇\n\n#roblox #historiasderoblox #mae #chat #comedia #familia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "mae respondeu chat",
+      "mae gamer",
+      "comedia",
+      "familia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

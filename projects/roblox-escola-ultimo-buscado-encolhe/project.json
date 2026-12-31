@@ -1,0 +1,113 @@
+{
+  "title": "Nessa Escola Quem Fica Por Último Encolhe! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa escola, quem fica por último encolhe!",
+      "caption": "QUEM FICA POR ÚLTIMO ENCOLHE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of a tiny miniature blocky kid avatar standing next to his own giant oversized school backpack at the sunny school gate looking up in shock as taller classmates wave goodbye, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the miniature blocky kid standing beside his giant backpack at the school gate"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "O sinal tocou e todo mundo foi correndo pros carros dos pais.",
+      "caption": "TODO MUNDO FOI EMBORA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful blocky elementary school entrance at afternoon dismissal with cheerful blocky parents greeting kids beside bright colorful blocky cars along the curb, lively sunny 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que o carro da minha mãe travou no trânsito e eu fiquei sozinho no portão!",
+      "caption": "SOZINHO NO PORTÃO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, quiet golden-hour schoolyard gate with a nervous blocky kid checking a glowing wristwatch while the empty street stretches far ahead, warm comic lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "A cada cinco minutos de atraso, eu diminuía metade do meu tamanho!",
+      "caption": "DIMINUINDO A CADA MINUTO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious low-angle shot of the shrunk thumb-sized blocky kid standing beside a towering giant blocky sneaker and a huge fallen notebook on the school bench with sparkles around him, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Eu já tava do tamanho de uma borracha quando o portão finalmente abriu!",
+      "caption": "DO TAMANHO DE UMA BORRACHA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, adorable tiny blocky kid sitting on top of a bright pink blocky school eraser waving both tiny arms frantically toward the school gate in warm late-afternoon light, crisp 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Minha mãe chegou correndo desesperada, mas não me achava em lugar nenhum!",
+      "caption": "CADÊ VOCÊ, FILHO?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, worried blocky mom avatar bending down and looking around the empty school bench holding her keys while the tiny miniature blocky kid jumps up and down on top of the big backpack right in front of her, bright comic 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Quando ela me ouviu gritar e me deu um abraço, eu voltei ao normal na hora!",
+      "caption": "O ABRAÇO FEZ VOLTAR!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming magical scene of the smiling blocky mom hugging her kid tightly as golden sparkles swirl around them restoring him to full normal height at the sunny school gate, joyful golden lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Warm magical pull-back as golden sparkles swirl around the hugging blocky mom and kid restoring him to normal size"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E hoje ela sempre chega dez minutos antes porque...",
+      "caption": "ELA SEMPRE CHEGA ANTES...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the smiling blocky mom waiting proudly at the front of the school gate holding a snack box while her happy blocky kid runs toward her laughing, bright sunny 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Escola Quem Fica Por Último Encolhe! 😱 #roblox #shorts",
+    "description": "Quem nunca ficou esperando por último no portão da escola achando que a mãe tinha esquecido? 😂 Mas aqui o atraso tem uma regra absurda!\n\nComenta aqui embaixo: você já ficou por último na escola esperando seus pais? 👇\n\n#roblox #historiasderoblox #escola #mae #familia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "escola",
+      "mae",
+      "familia",
+      "encolher",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

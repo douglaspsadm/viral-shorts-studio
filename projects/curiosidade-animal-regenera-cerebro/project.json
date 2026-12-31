@@ -1,0 +1,129 @@
+{
+  "title": "Esse Animal Regenera Até o Próprio Cérebro! 🦎 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Esse animal regenera até o próprio cérebro!",
+      "caption": "REGENERA O PRÓPRIO CÉREBRO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, macro portrait of a delicate pale pink Mexican axolotl salamander with feathery coral gills floating gracefully in dark still lake water illuminated by a soft golden-blue underwater spotlight, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a luminous pale pink axolotl hovering gracefully in dark misty underwater light"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele parece um bichinho fofo de aquário chamado axolote, nascido em lagos do México.",
+      "caption": "O AXOLOTE DO MÉXICO",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric misty dawn over ancient dark tranquil Mexican Xochimilco lake canals framed by tall shadowed willow silhouettes and subtle golden fog, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que dentro dele existe o maior superpoder biológico já estudado pela ciência.",
+      "caption": "SUPERPODER BIOLÓGICO REAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic macro close-up of a translucent glowing pink axolotl resting quietly on dark volcanic riverbed pebbles with delicate water bubbles rising around it, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Se ele perder uma pata inteira, outra cresce perfeita — com ossos, músculos e nervos.",
+      "caption": "RECONSTRÓI OSSOS E NERVOS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, luminous golden-teal scientific light visualization of glowing regenerating cellular fibers knitting cleanly together inside a dark microscopic world, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o que realmente assusta os pesquisadores vai muito além de uma pata...",
+      "caption": "MUITO ALÉM DE UMA PATA...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody shadowy genetics research laboratory with glowing cyan microscope lenses and luminous DNA double-helix projections on dark glass screens, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "O axolote reconstrói pedaços do coração, da coluna e até partes do cérebro sem nenhuma cicatriz!",
+      "caption": "SEM NENHUMA CICATRIZ!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, stunning macro artistic bioluminescent view of a glowing translucent amphibian silhouette pulsing softly with warm amber light along its spine and head in pitch darkness, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "O segredo está no genoma dele, que é dez vezes maior que o genoma humano!",
+      "caption": "DNA 10X MAIOR QUE O NOSSO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental glowing golden DNA helix spiraling upward through vast dark cosmic laboratory shadows with sparkling light particles, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow awe-inspiring push-in on a monumental glowing golden DNA spiral floating in deep dark shadows"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Enquanto nosso corpo forma cicatrizes pra fechar rápido, as células dele voltam a agir como recém-nascidas.",
+      "caption": "CÉLULAS RECÉM-NASCIDAS",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, poetic microscopic documentary view of radiant translucent emerald and gold cells dividing harmoniously in dark liquid light, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "O irônico é que esse animal quase imortal está criticamente ameaçado na natureza.",
+      "caption": "QUASE EXTINTO NA NATUREZA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary fragile pale pink axolotl swimming alone in a narrow beam of cold moonlight inside dark murky lake waters, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E é surreal pensar que, bem aqui na Terra...",
+      "caption": "BEM AQUI NA TERRA...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, close-up dark cinematic portrait of the axolotl's tiny bright dark eyes reflecting a faint golden light speck in tranquil deep water, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Esse Animal Regenera Até o Próprio Cérebro! 🦎 #curiosidades #shorts",
+    "description": "O axolote tem um genoma 10 vezes maior que o humano e consegue reconstruir patas, coração, medula e até partes do próprio cérebro sem deixar uma única cicatriz!\n\nVocê acha que a medicina humana um dia vai conseguir ativar essa regeneração? Comenta aí! 👇\n\n#curiosidades #ciencia #axolote #natureza #biologia #shorts",
+    "tags": [
+      "curiosidades",
+      "axolote",
+      "regeneracao",
+      "biologia",
+      "ciencia",
+      "natureza",
+      "animais incriveis",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
