@@ -1,0 +1,113 @@
+{
+  "title": "Ele Disse Que Não Queria Mais Mãe e Ela Esqueceu Dele! 😢 #roblox #shorts",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "No dia seguinte, a mãe dele não lembrava quem ele era!",
+      "caption": "ELA NÃO LEMBRAVA DELE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, emotional close-up of a blocky mom avatar in a bright morning kitchen looking politely confused at her stunned blocky son while holding a single cup of coffee as framed family photos on the wall faintly blur, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast emotional zoom-in on the confused blocky mom and her stunned blocky son in the sunlit morning kitchen"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Na noite anterior, ele ficou bravo por causa do videogame e gritou: eu não quero mais mãe!",
+      "caption": "ELE GRITOU COM RAIVA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, evening living room where an upset blocky boy holds a game controller crossing his arms stubbornly while his sad gentle blocky mom steps back holding a warm bowl of soup, soft dramatic lighting, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que nessa cidade, qualquer desejo falado com raiva se realiza de madrugada!",
+      "caption": "O DESEJO SE REALIZOU!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, magical starry midnight bedroom where faint swirling silver mist drifts gently out of a glowing bedside clock across the quiet hallway, atmospheric 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "De manhã, não tinha café pronto, ninguém chamou o nome dele e ela perguntou: quem é você?",
+      "caption": "QUEM É VOCÊ?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, quiet bright kitchen table with only one plate set as the bewildered blocky boy stares with glistening eyes at his calm blocky mom walking past toward the door, crisp 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Em cinco minutos de silêncio, ele percebeu tudo que ela fazia todo dia sem reclamar.",
+      "caption": "TUDO QUE ELA FAZIA...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, poignant sunlit hallway where the sad blocky boy holds his neatly ironed school uniform and a tiny folded lunchbox note remembering his mom's care, warm emotional 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ele correu até ela chorando, pediu desculpa de verdade e deu o abraço mais forte da vida!",
+      "caption": "ME DESCULPA, MÃE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, touching sunny doorstep where the tearful blocky boy runs forward and wraps both arms tightly around his surprised blocky mom as warm golden sparkles begin glowing around them, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "No mesmo segundo, todas as fotos voltaram a brilhar e ela sussurrou: eu nunca te esqueceria, filho!",
+      "caption": "EU NUNCA TE ESQUECERIA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming golden-lit living room where the smiling blocky mom hugs her happy blocky son tightly as framed family photos on the wall shine brightly again, radiant 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Emotional uplifting pull-back as the smiling blocky mom and son hug tightly while glowing family photos shine on the wall"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E ele nunca mais esqueceu o susto quando...",
+      "caption": "NUNCA MAIS ESQUECEU...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sweet close-up of the smiling blocky boy bringing a warm cup of coffee to his beaming blocky mom at the sunny breakfast table, joyful 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Ele Disse Que Não Queria Mais Mãe e Ela Esqueceu Dele! 😢 #roblox #shorts",
+    "description": "Às vezes a gente fala coisas no calor da raiva sem perceber o quanto uma mãe faz todos os dias em silêncio... 💖\n\nSe você ama a sua mãe, comenta um ❤️ aqui embaixo e dá um abraço nela hoje! 👇\n\n#roblox #historiasderoblox #mae #familia #emocionante #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "mae",
+      "familia",
+      "historia emocionante",
+      "respeito",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

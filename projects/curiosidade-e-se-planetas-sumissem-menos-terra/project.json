@@ -1,0 +1,130 @@
+{
+  "title": "E Se Todos os Planetas Sumissem Menos a Terra? 🪐 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, cenário 'E se...' com quebra de padrão e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se todos os planetas sumissem, menos a Terra?",
+      "caption": "SÓ A TERRA NO SISTEMA SOLAR!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lonely radiant blue planet Earth orbiting completely alone around a blazing distant Sun inside an eerie empty pitch-black solar system void, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in on a solitary planet Earth orbiting completely alone in a vast empty dark solar system"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nos primeiros meses, quase ninguém perceberia diferença nenhuma no dia a dia.",
+      "caption": "NO COMEÇO, NADA MUDA...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet twilight silhouette of a lone stargazer on a dark coastal cliff looking up at an unusually empty star-filled sky without bright evening planets, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "O Sol continuaria brilhando, as estações funcionariam e a Lua seguiria firme na órbita.",
+      "caption": "O SOL CONTINUA IGUAL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking orbital view of golden sunlight rising gently over the curved blue horizon of Earth and the silver crescent Moon in calm darkness, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Só que a Terra acabaria de perder o maior guarda-costas da história do universo!",
+      "caption": "PERDEMOS O GUARDA-COSTAS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting fading translucent ghost-like silhouette of colossal Jupiter dissolving into faint golden cosmic dust in deep black space, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Júpiter tem uma gravidade tão gigantesca que desvia ou engole cometas vindos do espaço profundo.",
+      "caption": "O ESCUDO DE JÚPITER!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic deep-space shot of glowing icy comets curving sharply away along luminous gravitational arcs around the immense stormy edge of Jupiter, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Sem Júpiter e Saturno, bilhões de asteroides do cinturão perderiam o equilíbrio gravitacional!",
+      "caption": "ASTEROIDES SEM CONTROLE!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie dark expanse of jagged drifting metallic asteroids tumbling silently through shadow illuminated by cold distant starlight, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "A chance de um asteroide gigante atingir a Terra aumentaria em até mil vezes!",
+      "caption": "1.000 VEZES MAIS RISCO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic fiery amber meteor streaks slashing across a pitch-black starry night sky above a dark misty mountain silhouette, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic slow push-in as bright fiery meteors streak silently across a dark star-filled night sky above mountains"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Além disso, sem a puxada sutil de Vênus e Júpiter, nossa órbita ficaria perfeitamente circular.",
+      "caption": "ÓRBITA CIRCULAR PERFEITA",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, minimalist glowing golden orbital ring tracing a clean circle around a bright distant star in velvet space darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Ou seja: o clima ficaria mais estável, mas viveríamos em um campo de tiro cósmico!",
+      "caption": "CAMPO DE TIRO CÓSMICO!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring dark orbital view of fragile luminous blue Earth surrounded by faint glowing trails of distant passing space rocks in deep shadow, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Por isso cientistas sempre perguntam...",
+      "caption": "CIENTISTAS SEMPRE PERGUNTAM...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene dark cosmic portrait of Earth shining like a solitary sapphire jewel suspended in infinite black space, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Todos os Planetas Sumissem Menos a Terra? 🪐 #curiosidades #shorts",
+    "description": "No começo nada mudaria na Terra se todos os outros planetas desaparecessem... mas sem Júpiter funcionando como escudo gravitacional, nosso planeta ficaria exposto a muito mais asteroides e cometas!\n\nVocê sabia que Júpiter protege a Terra como um guarda-costas cósmico? Comenta aí! 👇\n\n#curiosidades #espaco #jupiter #planetas #ciencia #universo #shorts",
+    "tags": [
+      "curiosidades",
+      "e se",
+      "planetas",
+      "jupiter",
+      "asteroides",
+      "espaco",
+      "universo",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
