@@ -1,5 +1,5 @@
 {
-  "total": 678,
+  "total": 722,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -2538,6 +2538,156 @@
       "description": "SUPER-FÔLEGO OU SEM INSETOS? Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic moody lighting, shallow depth of field, 35mm film grain, awe-inspiring wide twilight view of Earth "
     },
     {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_01.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 143992,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "SÓ A TERRA NO SISTEMA SOLAR! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lonely radiant blue planet Earth orbiting completely alone a"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_02.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 244691,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "NO COMEÇO, NADA MUDA... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet twilight silhouette of a lone stargazer on a dark coastal c"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_03.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 114434,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "O SOL CONTINUA IGUAL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking orbital view of golden sunlight rising gently over the "
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_04.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 161683,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "PERDEMOS O GUARDA-COSTAS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting fading translucent ghost-like silhouette of colossal J"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_05.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 211895,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "O ESCUDO DE JÚPITER! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic deep-space shot of glowing icy comets curving sharply away "
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_06.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 234393,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "ASTEROIDES SEM CONTROLE! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, eerie dark expanse of jagged drifting metallic asteroids tumblin"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_07.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 245691,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "1.000 VEZES MAIS RISCO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic fiery amber meteor streaks slashing across a pitch-black"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_08.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 151921,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "ÓRBITA CIRCULAR PERFEITA Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, minimalist glowing golden orbital ring tracing a clean circle ar"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_09.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 211684,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "CAMPO DE TIRO CÓSMICO! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring dark orbital view of fragile luminous blue Earth sur"
+    },
+    {
+      "path": "projects/curiosidade-e-se-planetas-sumissem-menos-terra/assets/cena_10.jpg",
+      "source": "projects/curiosidade-e-se-planetas-sumissem-menos-terra",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 90269,
+      "tags": [
+        "curiosidade",
+        "menos",
+        "planetas",
+        "sumissem",
+        "terra"
+      ],
+      "description": "CIENTISTAS SEMPRE PERGUNTAM... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, serene dark cosmic portrait of Earth shining like a solita"
+    },
+    {
       "path": "projects/curiosidade-e-se-terra-fosse-reta/assets/cena_01.jpg",
       "source": "projects/curiosidade-e-se-terra-fosse-reta",
       "style": "cinematic",
@@ -4800,6 +4950,176 @@
       "description": "VOCÊ JÁ SABE QUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, atmospheric twilight view of gentle foaming ocean waves washing aroun"
     },
     {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_01.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 158502,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "TODOS CABEM ENTRE A TERRA E A LUA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking deep-space perspective showing Earth in t"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_02.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 193246,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "PARECE COLADA NA TERRA... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark study desk illuminated by a single warm brass lamp c"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_03.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 205465,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "384.000 QUILÔMETROS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary orbital spacecraft window looking out across an impossibly "
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_04.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 123853,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "30 PLANETAS TERRA EM FILA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic glowing blue orbital visualization of multiple tiny g"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_05.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 87796,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "AGORA VEM O CHOQUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental swirling storm bands of gigantic planet Jupiter emerging"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_06.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 191560,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "OS 7 OUTROS PLANETAS! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring vertical cosmic alignment of realistic planets includ"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_07.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 186484,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "380.000 KM NO TOTAL! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic realistic deep-space panorama showing giant Saturn and Jupi"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_08.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 237175,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "SOBRAM 4.000 KM DE FOLGA! Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting close-up of the glowing sunlit edge of ringed Saturn h"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_09.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 161982,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "ESCALA INIMAGINÁVEL Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet poetic wide shot of a lone silver full moon hanging in a deep s"
+    },
+    {
+      "path": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua/assets/cena_10.jpg",
+      "source": "projects/curiosidade-todos-planetas-cabem-entre-terra-lua",
+      "style": "cinematic",
+      "kind": "image",
+      "bytes": 180254,
+      "tags": [
+        "cabem",
+        "curiosidade",
+        "entre",
+        "lua",
+        "planetas",
+        "terra",
+        "todos"
+      ],
+      "description": "DIFÍCIL DE ACREDITAR QUE... Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, striking dark orbital close-up of the luminous pale blue curv"
+    },
+    {
       "path": "projects/curiosidade-vox-cofre-artico/assets/cena_01.jpg",
       "source": "projects/curiosidade-vox-cofre-artico",
       "style": "cinematic",
@@ -6022,6 +6342,142 @@
       "description": "VIROU UMA CAIXA DE SAPATO Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny comedic justice lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing proudly smiling hold"
     },
     {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_01.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119539,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "ELA NÃO LEMBRAVA DELE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, emotional close-up of a blocky mom avatar in a bright morning kitchen looking politely confused at her stu"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_02.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 115601,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "ELE GRITOU COM RAIVA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, evening living room where an upset blocky boy holds a game controller crossing his arms stubbornly while hi"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_03.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 103261,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "O DESEJO SE REALIZOU! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, magical starry midnight bedroom where faint swirling silver mist drifts gently out of a glowing bedside clo"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_04.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 92046,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "QUEM É VOCÊ?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, quiet bright kitchen table with only one plate set as the bewildered blocky boy stares with glistening eyes at his "
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_05.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 158123,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "TUDO QUE ELA FAZIA... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, poignant sunlit hallway where the sad blocky boy holds his neatly ironed school uniform and a tiny folded l"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_06.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 129232,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "ME DESCULPA, MÃE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, touching sunny doorstep where the tearful blocky boy runs forward and wraps both arms tightly around his surpri"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_07.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 156623,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "EU NUNCA TE ESQUECERIA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming golden-lit living room where the smiling blocky mom hugs her happy blocky son tightly as fra"
+    },
+    {
+      "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_08.jpg",
+      "source": "projects/roblox-ele-disse-nao-quero-mais-mae",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121792,
+      "tags": [
+        "disse",
+        "ele",
+        "mae",
+        "mais",
+        "nao",
+        "quero",
+        "roblox"
+      ],
+      "description": "NUNCA MAIS ESQUECEU... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, sweet close-up of the smiling blocky boy bringing a warm cup of coffee to his beaming blocky mom at the su"
+    },
+    {
       "path": "projects/roblox-escola-ultimo-buscado-encolhe/assets/cena_01.jpg",
       "source": "projects/roblox-escola-ultimo-buscado-encolhe",
       "style": "roblox",
@@ -6978,6 +7434,118 @@
         "roblox"
       ],
       "description": "VIREI LENDA DEPOIS QUE... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny heartwarming close-up of the blocky mom and blocky kid wearing matching bright gaming headsets gi"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_01.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 119312,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "ELA VOLTOU DA REUNIÃO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic comic close-up of a blocky kid avatar peeking nervously from behind a colorful couch as the front"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_02.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 136672,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "ARRUMEI A CASA TODA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny sparkling clean kitchen where the sweating blocky kid wears oversized yellow dish gloves standing besi"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_03.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 110071,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "ELA VAI CONTAR TUDO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful classroom flashback showing a blocky teacher with glasses looking sternly at two giggling bl"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_04.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 130816,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "SENTA AQUI AGORA... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, suspenseful bright dining room where the serious blocky mom places a neat yellow school folder on the table w"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_05.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 112671,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "ELA COMEÇOU A SORRIR! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful close-up of the blocky mom opening the folder revealing a shining golden star certificate as her ser"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_06.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 165827,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "AJUDEI O ALUNO NOVO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming sunny school playground where the kind blocky kid shares his colorful lunchbox on a bench with "
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_07.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139318,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "TENHO ORGULHO DE VOCÊ! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, touching golden-hour living room scene of the proud blocky mom giving her happy blocky kid a huge warm hug"
+    },
+    {
+      "path": "projects/roblox-mae-voltou-da-reuniao/assets/cena_08.jpg",
+      "source": "projects/roblox-mae-voltou-da-reuniao",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 128611,
+      "tags": [
+        "mae",
+        "reuniao",
+        "roblox",
+        "voltou"
+      ],
+      "description": "NÃO TIVE MEDO QUANDO... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the smiling blocky mom and kid walking out together toward an ice cream shop holding"
     },
     {
       "path": "projects/roblox-moeda-que-rouba-sorte/assets/cena_01.jpg",
@@ -9268,6 +9836,134 @@
         "vira"
       ],
       "description": "PERDOAVA OU DEIXAVA PRESO? Vertical 9:16, 3D blocky Roblox game aesthetic, crisp golden sunrise lighting in the colorful Roblox town plaza, the confident smiling blue-hoodie spiky-brown-hair protagonist standing free and"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_01.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 129662,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "TUDO QUE A MÃE FALA ACONTECE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of a wide-eyed blocky kid avatar in a bright sunny kitchen watching tiny green w"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_02.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 190945,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "VAI NASCER UMA ÁRVORE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny colorful dining table scene where a giant blocky mini watermelon tree suddenly pops up like an umbre"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_03.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 124201,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "SE EU FOR AÍ E ACHAR... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic bedroom scene where a blocky mom points confidently into an empty corner and a glowing golden sne"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_04.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 137086,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "APARECEU COMO MÁGICA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny low-angle shot of a sparkling neon-blue blocky sneaker floating gently on a pedestal of golden light "
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_05.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 162334,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "VOCÊ VAI CONGELAR! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious sunny neighborhood sidewalk where a single tiny personal snow cloud follows only the shivering block"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_06.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 121695,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "TIVE UMA IDEIA GENIAL! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, mischievous smiling blocky kid holding a glowing lightbulb icon over his head whispering excitedly to his "
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_07.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 165427,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "HOJE VAI CHOVER SORVETE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful fantastical backyard where colorful blocky ice cream cones parachute softly down from a bright pa"
+    },
+    {
+      "path": "projects/roblox-tudo-que-a-mae-fala-acontece/assets/cena_08.jpg",
+      "source": "projects/roblox-tudo-que-a-mae-fala-acontece",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 93244,
+      "tags": [
+        "acontece",
+        "fala",
+        "mae",
+        "que",
+        "roblox",
+        "tudo"
+      ],
+      "description": "A MELHOR VANTAGEM PORQUE... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, happy close-up of the blocky mom and blocky kid clinking giant colorful blocky ice cream cones togeth"
     },
     {
       "path": "projects/roblox-tudo-que-rouba-cresce/assets/cena_01.jpg",

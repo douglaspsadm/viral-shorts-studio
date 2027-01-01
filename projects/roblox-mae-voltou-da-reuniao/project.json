@@ -1,0 +1,113 @@
+{
+  "title": "Minha Mãe Voltou da Reunião da Escola! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Minha mãe voltou da reunião da escola!",
+      "caption": "ELA VOLTOU DA REUNIÃO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic comic close-up of a blocky kid avatar peeking nervously from behind a colorful couch as the front door opens revealing his blocky mom standing silhouetted in bright sunlight holding a folded yellow school folder, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast suspenseful zoom-in on the blocky mom entering the sunlit doorway holding the school folder while the kid peeks from the couch"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Eu já tinha arrumado o quarto, lavado a louça e até dobrado a roupa sem ela pedir!",
+      "caption": "ARRUMEI A CASA TODA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny sparkling clean kitchen where the sweating blocky kid wears oversized yellow dish gloves standing beside a shiny stack of plates and neatly folded laundry, vivid bright 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Porque eu tinha certeza que a professora ia contar das conversas na aula.",
+      "caption": "ELA VAI CONTAR TUDO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful classroom flashback showing a blocky teacher with glasses looking sternly at two giggling blocky kids passing a tiny folded paper airplane across desks, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ela entrou em silêncio, colocou a pasta na mesa e disse: senta aqui agora.",
+      "caption": "SENTA AQUI AGORA...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, suspenseful bright dining room where the serious blocky mom places a neat yellow school folder on the table while the nervous blocky kid sits frozen stiff on a chair, vivid lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Meu coração parou... até ela abrir a pasta e começar a sorrir!",
+      "caption": "ELA COMEÇOU A SORRIR!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful close-up of the blocky mom opening the folder revealing a shining golden star certificate as her serious expression melts into a huge proud smile, warm sunlight, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A professora contou que eu ajudei o aluno novo que tava sozinho no recreio!",
+      "caption": "AJUDEI O ALUNO NOVO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming sunny school playground where the kind blocky kid shares his colorful lunchbox on a bench with a shy new blocky classmate who begins smiling happily, warm bright 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Minha mãe me deu um abraço apertado e disse: eu tenho muito orgulho de você!",
+      "caption": "TENHO ORGULHO DE VOCÊ!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, touching golden-hour living room scene of the proud blocky mom giving her happy blocky kid a huge warm hug with floating soft heart sparkles around them, vibrant 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Heartwarming pull-back as the proud blocky mom hugs her smiling kid with soft glowing sparkles around them"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E foi a primeira vez que eu não tive medo quando...",
+      "caption": "NÃO TIVE MEDO QUANDO...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, cheerful close-up of the smiling blocky mom and kid walking out together toward an ice cream shop holding the golden star certificate proudly, sunny 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Minha Mãe Voltou da Reunião da Escola! 😱 #roblox #shorts",
+    "description": "Todo mundo já entrou em pânico esperando a mãe voltar da reunião de pais... mas o que a professora contou deixou ela emocionada! 💖📄\n\nComenta aqui embaixo: você já ficou com medo da reunião de pais e acabou ganhando elogio? 👇\n\n#roblox #historiasderoblox #mae #escola #familia #emocionante #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "reuniao da escola",
+      "mae",
+      "escola",
+      "familia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

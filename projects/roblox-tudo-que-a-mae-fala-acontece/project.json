@@ -1,0 +1,113 @@
+{
+  "title": "Nessa Cidade Tudo Que a Mãe Fala Acontece! 😱 #roblox #shorts",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v2 (8 cenas rápidas, apelo duplo Mães 25-44 + Crianças, Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Nessa cidade, tudo que a mãe fala acontece!",
+      "caption": "TUDO QUE A MÃE FALA ACONTECE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of a wide-eyed blocky kid avatar in a bright sunny kitchen watching tiny green watermelon vines and leaves sprout comically out of his shirt pocket while his surprised blocky mom holds a slice of watermelon, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the shocked blocky kid as tiny green watermelon vines sprout playfully from his pocket"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela disse: não engole o caroço da melancia que nasce uma árvore!",
+      "caption": "VAI NASCER UMA ÁRVORE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny colorful dining table scene where a giant blocky mini watermelon tree suddenly pops up like an umbrella above the startled blocky kid's head with bright green leaves and tiny round watermelons, vivid lighting, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Depois eu falei que não achava meu tênis, e ela disse: se eu for aí e achar...",
+      "caption": "SE EU FOR AÍ E ACHAR...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic bedroom scene where a blocky mom points confidently into an empty corner and a glowing golden sneaker teleports right into existence out of sparkles while the blocky kid drops his jaw in disbelief, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Na hora o tênis apareceu brilhando bem na minha frente como mágica!",
+      "caption": "APARECEU COMO MÁGICA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny low-angle shot of a sparkling neon-blue blocky sneaker floating gently on a pedestal of golden light in the middle of the bedroom floor while the blocky kid stares at it wide-eyed, bright 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "O pior foi quando eu saí sem casaco e ela avisou: você vai congelar!",
+      "caption": "VOCÊ VAI CONGELAR!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious sunny neighborhood sidewalk where a single tiny personal snow cloud follows only the shivering blocky kid covering him in fluffy snowflakes while everyone else walks in bright sunshine, vivid 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Então eu tive uma ideia genial e pedi pra ela falar uma coisa boa...",
+      "caption": "TIVE UMA IDEIA GENIAL!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, mischievous smiling blocky kid holding a glowing lightbulb icon over his head whispering excitedly to his laughing blocky mom on the colorful living room sofa, warm bright lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ela riu e disse: hoje vai chover sorvete e você vai tirar dez na prova!",
+      "caption": "HOJE VAI CHOVER SORVETE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful fantastical backyard where colorful blocky ice cream cones parachute softly down from a bright pastel sky as the cheering blocky kid and smiling blocky mom catch them laughing, epic bright 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Joyful pull-back as colorful ice cream cones parachute down into the sunny backyard while mom and kid laugh"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E foi assim que eu descobri a melhor vantagem porque...",
+      "caption": "A MELHOR VANTAGEM PORQUE...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, happy close-up of the blocky mom and blocky kid clinking giant colorful blocky ice cream cones together smiling warmly at the camera, vibrant 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Nessa Cidade Tudo Que a Mãe Fala Acontece! 😱 #roblox #shorts",
+    "description": "Imagina se cada frase clássica de mãe virasse realidade na hora: 'vai nascer árvore na barriga', 'se eu for aí e achar', 'leva casaco'! 😂🍉\n\nComenta aqui embaixo: qual frase de mãe viraria o maior caos se acontecesse de verdade? 👇\n\n#roblox #historiasderoblox #mae #familia #comedia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "frases de mae",
+      "mae",
+      "familia",
+      "comedia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

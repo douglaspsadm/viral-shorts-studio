@@ -1,23 +1,23 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2026-12-31-retention-v2` (filling Fri `01/01` completely on both channels + Sat `02/01` morning slots on both channels), recorded permanent **always 5 videos/day** rule in `AGENTS.md` and `produtor-shorts-autonomo.md`, reindexed library to `678` items, archiving Actions artifacts to Google Drive, and auto-merging PR into `main`.
+- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2027-01-01-retention-v2` (closing Sat `02/01` completely on both channels + Mon `04/01` completely on Channel 1 + Mon `04/01` morning on Channel 2), reindexed library to `722` items, archived `6/6` Actions artifacts (`56.20 MB`) to Google Drive (`0` active remaining), and auto-merging PR into `main`.
 - **Completed (with evidence):**
-  - **Process update:** Recorded permanent **5 videos/day daily batch** rule in `AGENTS.md` and `.agents/agents/produtor-shorts-autonomo.md`.
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `46/46` on first try, `0` Cloudflare `3030` errors):** `roblox-escola-ultimo-buscado-encolhe` (8), `roblox-mae-respondeu-meu-chat` (8), `curiosidade-animais-sem-cerebro` (10), `curiosidade-cerebro-nao-sente-dor` (10), `curiosidade-animal-regenera-cerebro` (10).
-  - **Visual QA & `--strict` validation (`46/46` approved):** all 5 projects passed `render_short.py --validate-only --strict` and full visual inspection of all 46 generated images.
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `44/44` on first try, `0` Cloudflare `3030` errors):** `roblox-tudo-que-a-mae-fala-acontece` (8), `roblox-mae-voltou-da-reuniao` (8), `roblox-ele-disse-nao-quero-mais-mae` (8), `curiosidade-todos-planetas-cabem-entre-terra-lua` (10), `curiosidade-e-se-planetas-sumissem-menos-terra` (10).
+  - **Visual QA & `--strict` validation (`44/44` approved):** all 5 projects passed `render_short.py --validate-only --strict` and full visual inspection of all 44 generated images.
   - **Scheduled uploads (`render-and-upload.yml`, sequential, `5/5` PT-day GCP quota):**
-    - `roblox-escola-ultimo-buscado-encolhe` (`9:16`): YT `N-mXgDSkupE` / FB `42306961528903270` (`2027-01-01T21:17:00Z`).
-    - `roblox-mae-respondeu-meu-chat` (`9:16`): YT `I4jCnJ35AIg` / FB `1491759879813963` (`2027-01-02T15:17:00Z`).
-    - `curiosidade-animais-sem-cerebro` (`9:16`): YT `KB79o2cXqqs` / FB `1828774791563787` (`2027-01-01T15:37:00Z`).
-    - `curiosidade-cerebro-nao-sente-dor` (`9:16`): YT `ruWROPRn3Y8` / FB `1322663186731277` (`2027-01-01T21:37:00Z`).
-    - `curiosidade-animal-regenera-cerebro` (`9:16`): YT `3IqOJ79QV1M` / FB `2122475701746540` (`2027-01-02T15:37:00Z`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `678` items (+46).
-- **In progress:** Archiving active Actions artifacts to Drive, running `validate.test.mjs` + `check-all.mjs`, and auto-merging PR into `main`.
+    - `roblox-tudo-que-a-mae-fala-acontece` (`9:16`): YT `ccJPJStI81E` / FB `3013873015638356` (`2027-01-02T21:17:00Z`).
+    - `roblox-mae-voltou-da-reuniao` (`9:16`): YT `qBch2NCjGBQ` / FB `2512130199618519` (`2027-01-04T15:17:00Z`).
+    - `roblox-ele-disse-nao-quero-mais-mae` (`9:16`): YT `LqCPJDCe-DM` / FB `1005002575796822` (`2027-01-04T21:17:00Z`).
+    - `curiosidade-todos-planetas-cabem-entre-terra-lua` (`9:16`): YT `GqeCzNkBAt0` / FB `1450222077183166` (`2027-01-02T21:37:00Z`).
+    - `curiosidade-e-se-planetas-sumissem-menos-terra` (`9:16`): YT `yVsC5-NnIkU` / FB `1216655407981777` (`2027-01-04T15:37:00Z`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `722` items (+44).
+  - **Drive backup:** `6/6` active artifacts (`56.20 MB`) archived to Google Drive (`manifest-20270101T160021Z.json`) and deleted from Actions (`0` active remaining).
+- **In progress:** Running `validate.test.mjs` + `check-all.mjs` and auto-merging PR into `main`.
 - **Blockers & awaiting approval:** None (standing Human Owner authorization for validated PR auto-merge).
-- **Decisions taken (and rationale):** Balanced 2 Canal 1 dual-audience Mom+Kids Shorts + 3 Canal 2 dark-documentary biology/neuroscience Shorts to close Fri `01/01` completely and open Sat `02/01` on both channels.
+- **Decisions taken (and rationale):** Balanced 3 Canal 1 dual-audience Mom+Kids Shorts + 2 Canal 2 dark-documentary planetary scale Shorts based on top trending 1–2 day videos (22k–56k views).
 - **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
-- **Files touched:** `AGENTS.md`, `.agents/agents/produtor-shorts-autonomo.md`, `projects/{roblox-escola-ultimo-buscado-encolhe,roblox-mae-respondeu-meu-chat,curiosidade-animais-sem-cerebro,curiosidade-cerebro-nao-sente-dor,curiosidade-animal-regenera-cerebro}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Files touched:** `projects/{roblox-tudo-que-a-mae-fala-acontece,roblox-mae-voltou-da-reuniao,roblox-ele-disse-nao-quero-mais-mae,curiosidade-todos-planetas-cabem-entre-terra-lua,curiosidade-e-se-planetas-sumissem-menos-terra}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (Fri `01/01` full + Sat `02/01` morning slots + Dom `03/01` full `16:9` on both channels; next open `9:16` slots: Sat `02/01 18h17` Canal 1, Sat `02/01 18h37` Canal 2, then Mon `04/01`).
-- **Next step:** Produce next mandatory `5/5` batch filling Sat `02/01` evening + Mon `04/01` slots (and/or Sun `10/01` `16:9` specials).
+- **Open risks:** None (Sat `02/01` full + Dom `03/01` full `16:9` + Mon `04/01` Canal 1 full & Canal 2 morning scheduled; next open `9:16` slots: Mon `04/01 18h37` Canal 2 & Tue `05/01` both channels).
+- **Next step:** Produce next mandatory `5/5` batch filling Mon `04/01 18h37` (Canal 2) + Tue `05/01` on both channels (plus Sun `10/01` `16:9` specials when desired).

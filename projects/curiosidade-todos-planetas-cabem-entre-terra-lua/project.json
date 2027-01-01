@@ -1,0 +1,129 @@
+{
+  "title": "Todos os Planetas Cabem Entre a Terra e a Lua! 🪐 #curiosidades #shorts",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "-2Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "cinematic",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/sub_drop_revelacao.mp3",
+  "transition": "fadeblack",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_cinematic_loop.mp3",
+  "transition_sfx": "assets/sfx/swoosh_cinematico.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v2 (10 cenas cinematográficas sombrias, 32-38s, micro-história de escala espacial e Loop Sem Costura)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Todos os planetas cabem entre a Terra e a Lua!",
+      "caption": "TODOS CABEM ENTRE A TERRA E A LUA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, breathtaking deep-space perspective showing Earth in the dark foreground and the pale silver Moon far in the distance with a glowing amber scale line stretching across the vast pitch-black void between them, centered main subject, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast dramatic zoom-in across the vast dark void stretching between Earth and the distant Moon"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Nos livros da escola, a Lua sempre aparece coladinha na Terra.",
+      "caption": "PARECE COLADA NA TERRA...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, moody dark study desk illuminated by a single warm brass lamp casting shadows over an antique open astronomy atlas and a glowing brass armillary sphere, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas a distância real até ela é de trezentos e oitenta e quatro mil quilômetros!",
+      "caption": "384.000 QUILÔMETROS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, solitary orbital spacecraft window looking out across an impossibly immense pitch-black gulf toward a tiny gleaming crescent Earth hanging in total silence, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Isso é espaço suficiente para enfileirar trinta planetas Terra um atrás do outro.",
+      "caption": "30 PLANETAS TERRA EM FILA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic glowing blue orbital visualization of multiple tiny glowing planet Earths aligned neatly in a curving row across velvety deep space, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Agora vem a parte que buga qualquer cérebro...",
+      "caption": "AGORA VEM O CHOQUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, monumental swirling storm bands of gigantic planet Jupiter emerging slowly from pitch-black cosmic shadow with dramatic golden rim light, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Se você pegar Mercúrio, Vênus, Marte, Júpiter, Saturno, Urano e Netuno...",
+      "caption": "OS 7 OUTROS PLANETAS!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, awe-inspiring vertical cosmic alignment of realistic planets including ringed Saturn, colossal Jupiter, red Mars, and deep-blue Neptune floating in dark space, centered main subject, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Colocando todos eles encostados lado a lado, a soma dá trezentos e oitenta mil quilômetros!",
+      "caption": "380.000 KM NO TOTAL!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, dramatic realistic deep-space panorama showing giant Saturn and Jupiter touching edge-to-edge alongside ice giants in a tight dark cosmic line illuminated by crisp distant sunlight, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Slow majestic push-in along the tight cosmic row of giant planets aligned edge-to-edge in deep darkness"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Todos os gigantes gasosos cabem perfeitamente nesse vão — e ainda sobram quatro mil quilômetros!",
+      "caption": "SOBRAM 4.000 KM DE FOLGA!",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, haunting close-up of the glowing sunlit edge of ringed Saturn hovering silently just beside the cratered dark horizon of Earth's Moon, centered main subject, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "O espaço é tão absurdamente vazio que nossa mente nem consegue imaginar a escala real.",
+      "caption": "ESCALA INIMAGINÁVEL",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, quiet poetic wide shot of a lone silver full moon hanging in a deep star-filled pitch-black sky above a shadowed mountain ridge, centered main subject, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "E é difícil acreditar na primeira vez que você descobre que...",
+      "caption": "DIFÍCIL DE ACREDITAR QUE...",
+      "visual_prompt": "Vertical 9:16, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, striking dark orbital close-up of the luminous pale blue curve of Earth's atmosphere fading into endless starry darkness, centered main subject, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "Todos os Planetas Cabem Entre a Terra e a Lua! 🪐 #curiosidades #shorts",
+    "description": "Parece impossível, mas a distância média entre a Terra e a Lua (384.400 km) é grande o suficiente para enfileirar Mercúrio, Vênus, Marte, Júpiter, Saturno, Urano e Netuno — e ainda sobram cerca de 4.000 km!\n\nQual planeta você achava que era grande demais pra caber nesse espaço? Comenta aí! 👇\n\n#curiosidades #espaco #universo #planetas #astronomia #ciencia #shorts",
+    "tags": [
+      "curiosidades",
+      "planetas",
+      "terra e lua",
+      "sistema solar",
+      "astronomia",
+      "espaco",
+      "universo",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  }
+}
