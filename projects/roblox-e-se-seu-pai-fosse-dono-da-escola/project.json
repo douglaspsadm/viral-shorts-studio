@@ -1,0 +1,130 @@
+{
+  "title": "E Se Seu Pai Fosse o Dono da Escola? 😱",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v3 (Fórmula Vida de Bloco: 10 cenas rápidas 42-48s, super close de rosto na Cena 1, tensão sobe-e-desce, título <=50 chars sem hashtags, CTA de 1 palavra)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se o seu pai fosse o dono da sua escola?",
+      "caption": "SEU PAI É O DONO DA ESCOLA?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the beaming shocked face of a blocky boy wearing a school backpack while behind him his tall blocky dad in a sharp blue suit holds glowing golden school keys, bright sunny lighting, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the shocked blocky boy's face as his dad holds up glowing golden school keys behind him"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "No primeiro dia, você acha que vai ter recreio infinito e zero lição de casa!",
+      "caption": "RECREIO INFINITO?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful close-up of the daydreaming blocky boy smiling with floating colorful blocky ice creams, soccer balls, and glowing stars around his head in a bright colorful schoolyard, vivid 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Só que acontece exatamente o contrário do que você imaginava...",
+      "caption": "ACONTECEU O CONTRÁRIO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of the serious blocky dad standing right outside the classroom window peeking in with giant cartoon binoculars while the sweating blocky boy sits stiff at his desk, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Se você atrasa um segundo pra aula, ele já aparece no corredor olhando o relógio!",
+      "caption": "ELE OLHA O RELÓGIO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky dad tapping his huge shiny wristwatch in a bright colorful school hallway while the startled blocky boy freezes mid-run holding his books, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas o pior não é nem isso: seus amigos acham que você pode cancelar a prova!",
+      "caption": "CANCELA A PROVA AÍ!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic close-up of four pleading blocky classmates with puppy eyes surrounding the overwhelmed blocky boy at his locker holding out candy and notebooks, bright 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Então você vai na sala dele pedir só cinco minutinhos a mais de recreio...",
+      "caption": "SÓ 5 MINUTINHOS A MAIS...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, nervous close-up of the blocky boy peeking shyly over a massive polished wooden principal desk while his blocky dad looks over glasses holding a fountain pen, warm sunny office, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Só que ele faz cara brava, aperta o microfone da escola inteira...",
+      "caption": "APERTA O MICROFONE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic extreme close-up on the blocky dad's stern face leaning into a shiny retro chrome school intercom microphone with glowing sound waves pulsing out, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic push-in on the blocky dad speaking into the glowing chrome school intercom microphone"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "E anuncia: hoje tem quinze minutos extras de recreio porque meu filho tirou nota boa!",
+      "caption": "15 MINUTOS EXTRAS DE RECREIO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, explosive joyful schoolyard where dozens of cheering blocky students throw colorful confetti and jump in celebration while lifting the stunned smiling blocky boy onto their shoulders, sunny 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Celebratory pull-back as cheering blocky students throw confetti in the sunny schoolyard"
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Mas ele ainda piscou pra mim e disse: em casa tem lição dobrada!",
+      "caption": "EM CASA TEM LIÇÃO DOBRADA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the winking blocky dad holding up two thick colorful homework workbooks while the blocky boy laughs nervously scratching his head, bright lighting, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Comenta PAI se o seu te salvaria ou te daria lição dobrada!",
+      "caption": "COMENTA PAI! 👇",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming extreme close-up of the proud smiling blocky dad and laughing blocky boy giving a high-five outside the bright school entrance, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Seu Pai Fosse o Dono da Escola? 😱",
+    "description": "Você acha que ter o pai como dono da escola seria o paraíso... até ele aparecer no corredor olhando o relógio! 😂🏫\n\nComenta PAI aqui embaixo: o seu te salvaria no recreio ou te daria lição dobrada? 👇\n\n#roblox #historiasderoblox #pai #escola #familia #comedia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "pai dono da escola",
+      "e se seu pai",
+      "escola",
+      "familia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

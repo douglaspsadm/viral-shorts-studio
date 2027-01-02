@@ -1,0 +1,130 @@
+{
+  "title": "O Rio Que Ferve Vivo no Meio da Floresta!",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+0Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "papercraft",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/pop_virada.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_papercraft_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v3 Papercraft 3D Diorama Brilhante (estética vencedora de 1k views no canal, mini-explorador de papel em close na Cena 1, título <=50 chars sem hashtags, CTA de 1 palavra)",
+    "skills_used": [
+      "papercraft",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Existe um rio na floresta que ferve vivo a quase cem graus!",
+      "caption": "UM RIO QUE FERVE A 100 GRAUS!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro photography, close-up of a cute miniature blocky paper explorer wearing a yellow hat staring in wide-eyed amazement at a glowing bright turquoise layered paper river rising with fluffy white curled paper steam clouds inside a lush emerald layered paper rainforest, crisp vibrant colors, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the amazed miniature paper explorer standing beside a steaming turquoise papercraft river"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ele fica escondido na Amazônia do Peru e se chama Shanay-Timpishka.",
+      "caption": "NA AMAZÔNIA DO PERU!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright daylight studio lighting, tilt-shift macro, sweeping miniature layered paper pop-up map of vibrant green Amazon rainforest canopy with a winding bright cyan paper river curving through folded emerald hills, vivid pastel sky, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Durante séculos, os cientistas acharam que esse rio era só uma lenda indígena!",
+      "caption": "ACHAVAM QUE ERA LENDA!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm studio lighting, tilt-shift macro, charming miniature paper geoscientist with tiny paper glasses examining an open folded beige paper adventure book with glowing golden compass icons popping off the pages, crisp clean shadows, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Até um pesquisador entrar na mata com um termômetro e quase derrubar ele no chão!",
+      "caption": "QUASE DERRUBOU O TERMÔMETRO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro, close-up of the tiny paper explorer kneeling on layered tan cardstock riverbanks dipping a bright red-and-white paper thermometer into bubbling glowing turquoise paper water, vivid colors, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "A água chega a noventa e cinco graus — quente o suficiente pra fazer chá na hora!",
+      "caption": "95 GRAUS NA HORA!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright cheerful studio lighting, tilt-shift macro, playful miniature paper teacup made of pastel blue cardstock steaming with curled white paper steam right beside the shimmering warm turquoise paper stream, crisp lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Só que tem um mistério que deixou todo mundo sem resposta...",
+      "caption": "MAS TEM UM MISTÉRIO...",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, puzzled miniature paper explorer holding a tiny paper magnifying glass looking at a giant colorful folded paper globe showing a huge gap between the river and distant volcanoes, crisp colorful cardstock, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "O vulcão mais próximo fica a setecentos quilômetros de distância dali!",
+      "caption": "700 KM DO VULCÃO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright daylight studio lighting, tilt-shift macro, stunning cross-section layered cardstock diorama showing a bright green Amazon valley on one side and a tiny distant orange paper volcano far across layered pastel mountain ranges, vibrant colors, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth dramatic push-in across the colorful layered papercraft cross-section connecting the valley to distant mountains"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Então de onde vem tanto calor? De falhas gigantes lá no fundo da crosta da Terra!",
+      "caption": "FALHAS NO FUNDO DA TERRA!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, vibrant architectural cardstock cutaway showing bright blue rainwater sinking deep through colorful terracotta earth layers until it hits glowing warm orange geothermal rock layers and shoots back up as turquoise hot springs, crisp shadows, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "A água da chuva desce quilômetros, esquenta lá embaixo e volta fervendo por mais de seis quilômetros de rio!",
+      "caption": "6 KM DE ÁGUA FERVENDO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright golden sunlit studio lighting, tilt-shift macro, breathtaking top-down pop-up diorama of a bright turquoise steaming paper river glowing with warm golden sunlight winding through rich layered emerald paper trees, crisp vibrant colors, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Gentle sweeping pull-back over the glowing turquoise steaming papercraft river winding through emerald paper trees"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Comenta RIO se você teria coragem de visitar esse lugar!",
+      "caption": "COMENTA RIO! 👇",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro, cheerful close-up of the cute miniature paper explorer waving enthusiastically from a safe wooden paper bridge above the bright steaming turquoise river, vibrant colors, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "O Rio Que Ferve Vivo no Meio da Floresta!",
+    "description": "Escondido na Amazônia do Peru existe o Shanay-Timpishka, um rio real que chega a quase 95 graus mesmo ficando a 700 km do vulcão mais próximo! 🌋🌊\n\nComenta RIO aqui embaixo se você teria coragem de conhecer esse lugar! 👇\n\n#curiosidades #natureza #amazonia #geografia #ciencia #shorts",
+    "tags": [
+      "curiosidades",
+      "rio fervente",
+      "amazonia",
+      "peru",
+      "natureza",
+      "lugares incriveis",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

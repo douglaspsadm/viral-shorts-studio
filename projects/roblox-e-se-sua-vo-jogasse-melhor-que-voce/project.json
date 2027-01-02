@@ -1,0 +1,130 @@
+{
+  "title": "E Se Sua Vó Jogasse Melhor Que Você? 😱",
+  "channel": "roblox",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v3 (Fórmula Vida de Bloco: 10 cenas rápidas 42-48s, super close de rosto na Cena 1, tensão sobe-e-desce, título <=50 chars sem hashtags, CTA de 1 palavra)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se você descobrisse que a sua vó joga escondido melhor que você?",
+      "caption": "SUA VÓ JOGA ESCONDIDO?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the adorable sneaky face of a silver-haired blocky grandma wearing glowing neon gamer glasses and a cozy knit sweater holding a glowing game controller in a dimly lit cozy room, crisp 3D render, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the sneaky smiling blocky grandma wearing glowing gamer glasses holding a controller"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Todo domingo você vai almoçar na casa dela e ela finge que nem sabe mexer no celular.",
+      "caption": "FINGE QUE NÃO SABE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, warm sunny cozy kitchen where the sweet blocky grandma holds a tray of freshly baked blocky cookies smiling innocently at her visiting blocky grandson, vivid 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Mas na escola, todo mundo fala de um jogador misterioso número um do ranking!",
+      "caption": "NÚMERO 1 DO RANKING!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful neon game arena hall showing a giant glowing golden trophy statue at the top of a shiny leaderboard podium while amazed blocky kids point up in awe, crisp 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ninguém nunca venceu ele numa corrida — e você decide desafiar esse lendário!",
+      "caption": "VOCÊ DESAFIOU A LENDA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of the confident blocky grandson wearing bright headphones cracking his knuckles eagerly in front of a glowing racetrack screen, vibrant lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Só que no meio da corrida, você ouve um grito de comemoração vindo do quarto da sua vó!",
+      "caption": "UM GRITO NO QUARTO DA VÓ?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, suspenseful close-up of the puzzled blocky grandson freezing in a bright cozy hallway staring at bright purple and cyan gamer lights glowing under his grandma's closed bedroom door, crisp 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Quando você abre a porta devagarinho, quase cai pra trás de susto!",
+      "caption": "QUASE CAIU PRA TRÁS!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide reveal of a cozy grandma bedroom secretly transformed into an epic rainbow RGB esports setup with three glowing screens and a rocking gaming chair, vivid 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic comic zoom-in revealing the grandma's secret glowing rainbow esports setup inside her cozy bedroom"
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Ela tá lá de fone luminoso, tomando chá e te dando uma surra na corrida sem nem suar!",
+      "caption": "TOMANDO CHÁ E VENCENDO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the calm blocky grandma sipping from a delicate floral teacup with one hand while effortlessly pressing glowing RGB keys with the other hand, bright 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Ela olha pra você por cima dos óculos e diz: não conta pra sua mãe que eu fico até tarde!",
+      "caption": "NÃO CONTA PRA SUA MÃE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, adorable close-up of the playful blocky grandma putting one blocky finger to her lips with a cheeky wink while her jaw-dropped grandson laughs in disbelief, warm lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Agora todo domingo depois do almoço a gente faz dupla e ninguém ganha da vovó!",
+      "caption": "NINGUÉM GANHA DA VOVÓ!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming cheerful scene of the blocky grandma and blocky grandson sitting side by side wearing matching bright headphones raising a huge golden trophy together surrounded by cookies, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Joyful pull-back as the blocky grandma and grandson celebrate holding a golden trophy side by side"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Comenta VÓ se a sua também te deixaria de boca aberta!",
+      "caption": "COMENTA VÓ! 👇",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, charming extreme close-up of the smiling blocky grandma giving a playful peace sign with glowing neon glasses and a golden crown, bright 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Sua Vó Jogasse Melhor Que Você? 😱",
+    "description": "Ela fingia que nem sabia mexer no celular... até o neto abrir a porta do quarto e descobrir quem era o número 1 do ranking! 😂👵👑\n\nComenta VÓ aqui embaixo se a sua também te deixaria de boca aberta! 👇\n\n#roblox #historiasderoblox #vo #vovo #familia #comedia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "vo jogando",
+      "vovo gamer",
+      "familia",
+      "comedia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

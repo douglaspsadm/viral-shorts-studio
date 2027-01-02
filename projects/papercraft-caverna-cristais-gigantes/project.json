@@ -1,0 +1,130 @@
+{
+  "title": "A Caverna Com Cristais Maiores Que Prédios",
+  "channel": "curiosidades",
+  "status": "ready",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+0Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "papercraft",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/pop_virada.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/curiosidade_papercraft_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 2 Curiosidades 9:16 — Retenção v3 Papercraft 3D Diorama Brilhante (estética vencedora de 1k views no canal, mini-explorador de papel em close na Cena 1, título <=50 chars sem hashtags, CTA de 1 palavra)",
+    "skills_used": [
+      "papercraft",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "Abaixo do deserto existe uma caverna com cristais maiores que prédios!",
+      "caption": "CRISTAIS MAIORES QUE PRÉDIOS!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright radiant studio lighting, tilt-shift macro photography, close-up of a cute miniature paper explorer in a bright orange helmet staring up in jaw-dropped awe at colossal translucent white and pastel-cyan faceted paper crystal pillars towering inside a glowing warm cream layered paper cavern, crisp vibrant colors, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the amazed miniature paper explorer beneath colossal glowing white paper crystal pillars"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "Ela fica trezentos metros abaixo do solo em Naica, no México, e parece cenário de outro planeta!",
+      "caption": "300 METROS ABAIXO DO SOLO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, vibrant layered cardstock cross-section showing a sunny golden desert mountain with tiny green paper cacti on top and a glowing pastel-blue crystal chamber hidden deep beneath colorful earth strata, crisp shadows, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Os maiores cristais de selenita ali dentro chegam a doze metros de comprimento e pesam cinquenta e cinco toneladas!",
+      "caption": "12 METROS E 55 TONELADAS!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright crisp studio lighting, tilt-shift macro, playful scale comparison inside a colorful paper diorama showing a giant gleaming white paper crystal beam next to a tiny miniature yellow paper school bus, bright clean pastel palette, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Ela só foi descoberta por acaso no ano dois mil, quando mineradores drenaram a água de um túnel.",
+      "caption": "DESCOBERTA POR ACASO EM 2000!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm studio lighting, tilt-shift macro, two tiny miniature paper miners with bright yellow helmets shining paper flashlights into a newly opened glowing white crystal archway inside folded tan cardstock rocks, crisp lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas tem um detalhe assustador: nenhum humano aguenta ficar mais de dez minutos lá dentro!",
+      "caption": "SÓ 10 MINUTOS LÁ DENTRO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm orange-tinted studio lighting, tilt-shift macro, close-up of the tiny paper explorer wiping a comical paper sweat drop off his forehead while holding a bright red glowing paper stopwatch surrounded by shimmering white crystal columns, vibrant colors, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "A temperatura bate cinquenta e oito graus com quase cem por cento de umidade!",
+      "caption": "58 GRAUS E 100% UMIDADE!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright glowing studio lighting, tilt-shift macro, glowing warm coral-orange paper cavern floor steaming with curled white paper mist beneath towering icy-white paper crystal beams, dramatic vibrant contrast, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "Cientistas precisaram usar trajes refrigerados com gelo no corpo inteiro só pra conseguir estudar o lugar.",
+      "caption": "TRAJES REFRIGERADOS COM GELO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright crisp studio lighting, tilt-shift macro, adorable miniature paper scientist wearing a puffy pastel-blue cooling suit with tiny translucent ice-pack backpacks walking carefully along a giant white paper crystal bridge, vivid clean colors, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Smooth push-in on the miniature paper scientist in a pastel-blue cooling suit crossing a giant white crystal beam"
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Esses cristais levaram quinhentos mil anos crescendo debaixo de água mineral superaquecida por magma.",
+      "caption": "500 MIL ANOS CRESCENDO!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, magical cutaway paper diorama showing glowing turquoise mineral water swirling gently around growing white faceted paper crystals above a bright warm orange magma layer, crisp colorful details, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Hoje a caverna foi inundada de novo pra preservar os cristais — e ninguém mais pode entrar lá!",
+      "caption": "INUNDADA E FECHADA PRA SEMPRE!",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright serene studio lighting, tilt-shift macro, breathtaking luminous translucent turquoise layered paper water filling the crystal cathedral as shimmering white crystal spires glow peacefully underwater, vibrant colors, no text, no watermark",
+      "motion": "pan_right",
+      "animate": true,
+      "motion_prompt": "Gentle pull-back across the peaceful turquoise-flooded papercraft crystal cathedral"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Comenta CRISTAL se você teria coragem de entrar com traje de gelo!",
+      "caption": "COMENTA CRISTAL! 👇",
+      "visual_prompt": "Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright cheerful studio lighting, tilt-shift macro, close-up of the smiling miniature paper explorer holding a sparkling translucent cyan paper crystal shard in front of the glowing crystal cavern backdrop, vibrant colors, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "A Caverna Com Cristais Maiores Que Prédios",
+    "description": "A 300 metros abaixo do deserto do México existe a Caverna dos Cristais de Naica, com pilares de 12 metros e 55 toneladas — onde nenhum humano aguenta mais de 10 minutos sem traje refrigerado! 💎🏜️\n\nComenta CRISTAL aqui embaixo se você teria coragem de entrar lá! 👇\n\n#curiosidades #ciencia #natureza #caverna #cristais #lugaresincriveis #shorts",
+    "tags": [
+      "curiosidades",
+      "caverna dos cristais",
+      "naica",
+      "mexico",
+      "cristais gigantes",
+      "natureza",
+      "ciencia",
+      "shorts"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}

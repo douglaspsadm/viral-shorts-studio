@@ -1,5 +1,5 @@
 {
-  "total": 722,
+  "total": 772,
   "items": [
     {
       "path": "assets/bgm/curiosidade_cinematic_loop.mp3",
@@ -6030,6 +6030,296 @@
       "description": "FICAVA NA CIDADE OU IA PRO INTERIOR? Horizontal 16:9, dark atmospheric cinematic documentary photography, photorealistic, dramatic chiaroscuro lighting, 35mm film grain, lone lantern glowing softly on a misty hilltop ove"
     },
     {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_01.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 108933,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "CRISTAIS MAIORES QUE PRÉDIOS! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright radiant studio lighting, tilt-shift macro photography, close-up of a cute miniature "
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_02.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 123690,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "300 METROS ABAIXO DO SOLO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, vibrant layered cardstock cross-section showing a su"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_03.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 71573,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "12 METROS E 55 TONELADAS! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright crisp studio lighting, tilt-shift macro, playful scale comparison inside a colorful pape"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_04.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 122531,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "DESCOBERTA POR ACASO EM 2000! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm studio lighting, tilt-shift macro, two tiny miniature paper miners with bright "
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_05.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 112330,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "SÓ 10 MINUTOS LÁ DENTRO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm orange-tinted studio lighting, tilt-shift macro, close-up of the tiny paper explorer"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_06.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 124208,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "58 GRAUS E 100% UMIDADE! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright glowing studio lighting, tilt-shift macro, glowing warm coral-orange paper cavern floor s"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_07.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 87280,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "TRAJES REFRIGERADOS COM GELO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright crisp studio lighting, tilt-shift macro, adorable miniature paper scientist wearing "
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_08.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 131478,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "500 MIL ANOS CRESCENDO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, magical cutaway paper diorama showing glowing turquoise"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_09.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 171244,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "INUNDADA E FECHADA PRA SEMPRE! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright serene studio lighting, tilt-shift macro, breathtaking luminous translucent turquoi"
+    },
+    {
+      "path": "projects/papercraft-caverna-cristais-gigantes/assets/cena_10.jpg",
+      "source": "projects/papercraft-caverna-cristais-gigantes",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 130302,
+      "tags": [
+        "caverna",
+        "cristais",
+        "gigantes",
+        "papercraft"
+      ],
+      "description": "COMENTA CRISTAL! 👇 Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright cheerful studio lighting, tilt-shift macro, close-up of the smiling miniature paper explorer ho"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_01.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 186769,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "UM RIO QUE FERVE A 100 GRAUS! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro photography, close-up of a cute miniature bl"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_02.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 165285,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "NA AMAZÔNIA DO PERU! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright daylight studio lighting, tilt-shift macro, sweeping miniature layered paper pop-up map of vi"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_03.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 161238,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "ACHAVAM QUE ERA LENDA! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright warm studio lighting, tilt-shift macro, charming miniature paper geoscientist with tiny pap"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_04.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 165905,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "QUASE DERRUBOU O TERMÔMETRO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro, close-up of the tiny paper explorer kneeling"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_05.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 115801,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "95 GRAUS NA HORA! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright cheerful studio lighting, tilt-shift macro, playful miniature paper teacup made of pastel blue c"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_06.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 128672,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "MAS TEM UM MISTÉRIO... Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, puzzled miniature paper explorer holding a tiny paper ma"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_07.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 161227,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "700 KM DO VULCÃO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright daylight studio lighting, tilt-shift macro, stunning cross-section layered cardstock diorama sho"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_08.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 170224,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "FALHAS NO FUNDO DA TERRA! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright studio lighting, tilt-shift macro, vibrant architectural cardstock cutaway showing brigh"
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_09.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 165467,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "6 KM DE ÁGUA FERVENDO! Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright golden sunlit studio lighting, tilt-shift macro, breathtaking top-down pop-up diorama of a "
+    },
+    {
+      "path": "projects/papercraft-rio-que-ferve-amazonia/assets/cena_10.jpg",
+      "source": "projects/papercraft-rio-que-ferve-amazonia",
+      "style": "papercraft",
+      "kind": "image",
+      "bytes": 166501,
+      "tags": [
+        "amazonia",
+        "ferve",
+        "papercraft",
+        "que",
+        "rio"
+      ],
+      "description": "COMENTA RIO! 👇 Vertical 9:16, handcrafted colorful 3D papercraft pop-up diorama, matte textured cardstock layers, bright sunny studio lighting, tilt-shift macro, cheerful close-up of the cute miniature paper explorer wav"
+    },
+    {
       "path": "projects/roblox-3-palavras/assets/animated/cena_01.mp4",
       "source": "projects/roblox-3-palavras",
       "style": "roblox",
@@ -6340,6 +6630,486 @@
         "roblox"
       ],
       "description": "VIROU UMA CAIXA DE SAPATO Vertical 9:16, 3D blocky Roblox game aesthetic, bright sunny comedic justice lighting, Roblox boy avatar with messy brown hair, navy blue hoodie and yellow backpack standing proudly smiling hold"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_01.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 120862,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "SEU PAI É O DONO DA ESCOLA?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the beaming shocked face of a blocky boy wearing"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_02.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 110058,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "RECREIO INFINITO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful close-up of the daydreaming blocky boy smiling with floating colorful blocky ice creams, soccer balls, "
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_03.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 142009,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "ACONTECEU O CONTRÁRIO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of the serious blocky dad standing right outside the classroom window peeking in with g"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_04.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 149803,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "ELE OLHA O RELÓGIO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky dad tapping his huge shiny wristwatch in a bright colorful school hallway while "
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_05.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 159724,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "CANCELA A PROVA AÍ! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic close-up of four pleading blocky classmates with puppy eyes surrounding the overwhelmed blocky boy at"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_06.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118715,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "SÓ 5 MINUTINHOS A MAIS... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, nervous close-up of the blocky boy peeking shyly over a massive polished wooden principal desk while hi"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_07.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 140171,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "APERTA O MICROFONE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic extreme close-up on the blocky dad's stern face leaning into a shiny retro chrome school intercom mi"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_08.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 193901,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "15 MINUTOS EXTRAS DE RECREIO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, explosive joyful schoolyard where dozens of cheering blocky students throw colorful confetti and ju"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_09.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 98034,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "EM CASA TEM LIÇÃO DOBRADA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the winking blocky dad holding up two thick colorful homework workbooks while the bl"
+    },
+    {
+      "path": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola/assets/cena_10.jpg",
+      "source": "projects/roblox-e-se-seu-pai-fosse-dono-da-escola",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118442,
+      "tags": [
+        "dono",
+        "escola",
+        "fosse",
+        "pai",
+        "roblox",
+        "seu"
+      ],
+      "description": "COMENTA PAI! 👇 Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming extreme close-up of the proud smiling blocky dad and laughing blocky boy giving a high-five outside t"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_01.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 120953,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "E SE SUA MÃE JOGASSE POR VOCÊ?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the expressive shocked face of a blocky mom w"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_02.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 141713,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "CAIU NO PRIMEIRO BURACO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of a confused blocky mom avatar with wide comic eyes wobbling at the edge of a bright rai"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_03.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 133534,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "ACHANDO QUE IA DESISTIR... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a giggling blocky boy pointing playfully at the screen while his blocky mom adjusts her gl"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_04.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 150286,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "CHAMOU ELA DE NOVATA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a smug spiky-haired blocky rival avatar wearing golden shades laughing mockingly inside a brigh"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_05.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 124755,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "MÃE NUNCA PERDE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic extreme close-up on the determined blocky mom's face with glowing fiery golden sparks reflecting in her"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_06.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 141770,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "ATIVOU O MODO TURBO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dynamic action shot of the blocky mom avatar leaping effortlessly across glowing floating neon blocks leavin"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_07.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 106199,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "PASSOU ACENANDO NA CHEGADA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of the smiling blocky mom crossing a bright checkered finish line waving politely "
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_08.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 118418,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "AGORA TEM UM PROBLEMA... Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky boy's wide panicked face looking at the wall clock while his happy blocky m"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_09.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 110882,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "TOMOU SUA CADEIRA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic scene of the blocky mom wearing a shiny golden crown relaxing in the colorful gaming chair holding a s"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar/assets/cena_10.jpg",
+      "source": "projects/roblox-e-se-sua-mae-jogasse-no-seu-lugar",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 95856,
+      "tags": [
+        "jogasse",
+        "lugar",
+        "mae",
+        "roblox",
+        "seu",
+        "sua"
+      ],
+      "description": "COMENTA MÃE! 👇 Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful extreme close-up of the laughing blocky mom wearing a golden crown and glowing headphones winking playfully"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_01.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 161397,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "SUA VÓ JOGA ESCONDIDO?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the adorable sneaky face of a silver-haired blocky gr"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_02.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 139329,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "FINGE QUE NÃO SABE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, warm sunny cozy kitchen where the sweet blocky grandma holds a tray of freshly baked blocky cookies smiling i"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_03.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 154374,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "NÚMERO 1 DO RANKING! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, bright colorful neon game arena hall showing a giant glowing golden trophy statue at the top of a shiny lead"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_04.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 124223,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "VOCÊ DESAFIOU A LENDA! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of the confident blocky grandson wearing bright headphones cracking his knuckles eagerly in front"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_05.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 108833,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "UM GRITO NO QUARTO DA VÓ?! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, suspenseful close-up of the puzzled blocky grandson freezing in a bright cozy hallway staring at brigh"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_06.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 220387,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "QUASE CAIU PRA TRÁS! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious wide reveal of a cozy grandma bedroom secretly transformed into an epic rainbow RGB esports setup "
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_07.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 122332,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "TOMANDO CHÁ E VENCENDO! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the calm blocky grandma sipping from a delicate floral teacup with one hand while effor"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_08.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 110379,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "NÃO CONTA PRA SUA MÃE! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, adorable close-up of the playful blocky grandma putting one blocky finger to her lips with a cheeky wink w"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_09.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 115884,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "NINGUÉM GANHA DA VOVÓ! Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, heartwarming cheerful scene of the blocky grandma and blocky grandson sitting side by side wearing matchin"
+    },
+    {
+      "path": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce/assets/cena_10.jpg",
+      "source": "projects/roblox-e-se-sua-vo-jogasse-melhor-que-voce",
+      "style": "roblox",
+      "kind": "image",
+      "bytes": 89381,
+      "tags": [
+        "jogasse",
+        "melhor",
+        "que",
+        "roblox",
+        "sua",
+        "voce"
+      ],
+      "description": "COMENTA VÓ! 👇 Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, charming extreme close-up of the smiling blocky grandma giving a playful peace sign with glowing neon glasses and a"
     },
     {
       "path": "projects/roblox-ele-disse-nao-quero-mais-mae/assets/cena_01.jpg",
