@@ -1,23 +1,24 @@
 # HANDOFF.md — Cross-Session State (viral-shorts-studio)
 
-- **Current state / stage:** Completed **5/5 Retention v2** daily batch on `feat/batch-2027-01-01-retention-v2` (closing Sat `02/01` completely on both channels + Mon `04/01` completely on Channel 1 + Mon `04/01` morning on Channel 2), reindexed library to `722` items, archived `6/6` Actions artifacts (`56.20 MB`) to Google Drive (`0` active remaining), and auto-merging PR into `main`.
+- **Current state / stage:** Completed real YouTube Studio audit + 4 reference video analysis (**Retention v3**) and **5/5** daily batch on `feat/batch-2027-01-02-retention-v3` (closing Mon `04/01` completely on both channels + Tue `05/01` completely on Channel 1 and morning on Channel 2 + Wed `06/01` morning on Channel 1), reindexed library to `772` items, archived all 5 new Actions artifacts (`55.45 MB`) to Google Drive, and auto-merging PR into `main`.
 - **Completed (with evidence):**
-  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `44/44` on first try, `0` Cloudflare `3030` errors):** `roblox-tudo-que-a-mae-fala-acontece` (8), `roblox-mae-voltou-da-reuniao` (8), `roblox-ele-disse-nao-quero-mais-mae` (8), `curiosidade-todos-planetas-cabem-entre-terra-lua` (10), `curiosidade-e-se-planetas-sumissem-menos-terra` (10).
-  - **Visual QA & `--strict` validation (`44/44` approved):** all 5 projects passed `render_short.py --validate-only --strict` and full visual inspection of all 44 generated images.
+  - **Audit & Retention v3 rules (`.agents/rules/learned-fixes.md` §12):** diagnosed Canal 2 collapse (`7–167` views on dark black-background videos vs `1,000` views on bright Papercraft 3D dioramas) and Canal 1 `~1k` ceiling (short `24–27s` runtime, `#hashtags` in title, medium shots on Frame 1, no 1-word end CTA — validated against *Vida de Bloco* / Matheus Celtic, *O Milionário*, *Fala aí Bigode*, *PausaAiTV*).
+  - **Images generated sequentially (`generate-images.yml`, `mark_ready=false`, `50/50` on first try, `0` Cloudflare `3030` errors):** `roblox-e-se-sua-mae-jogasse-no-seu-lugar` (10), `roblox-e-se-seu-pai-fosse-dono-da-escola` (10), `roblox-e-se-sua-vo-jogasse-melhor-que-voce` (10), `papercraft-rio-que-ferve-amazonia` (10), `papercraft-caverna-cristais-gigantes` (10).
+  - **Visual QA & `--strict` validation (`50/50` approved):** all 5 projects passed `render_short.py --validate-only --strict` and full visual inspection of all 50 generated images.
   - **Scheduled uploads (`render-and-upload.yml`, sequential, `5/5` PT-day GCP quota):**
-    - `roblox-tudo-que-a-mae-fala-acontece` (`9:16`): YT `ccJPJStI81E` / FB `3013873015638356` (`2027-01-02T21:17:00Z`).
-    - `roblox-mae-voltou-da-reuniao` (`9:16`): YT `qBch2NCjGBQ` / FB `2512130199618519` (`2027-01-04T15:17:00Z`).
-    - `roblox-ele-disse-nao-quero-mais-mae` (`9:16`): YT `LqCPJDCe-DM` / FB `1005002575796822` (`2027-01-04T21:17:00Z`).
-    - `curiosidade-todos-planetas-cabem-entre-terra-lua` (`9:16`): YT `GqeCzNkBAt0` / FB `1450222077183166` (`2027-01-02T21:37:00Z`).
-    - `curiosidade-e-se-planetas-sumissem-menos-terra` (`9:16`): YT `yVsC5-NnIkU` / FB `1216655407981777` (`2027-01-04T15:37:00Z`).
-  - **Asset library:** `assets/library/catalog.json` reindexed to `722` items (+44).
-  - **Drive backup:** `6/6` active artifacts (`56.20 MB`) archived to Google Drive (`manifest-20270101T160021Z.json`) and deleted from Actions (`0` active remaining).
+    - `roblox-e-se-sua-mae-jogasse-no-seu-lugar` (`9:16`): YT `sfSUoTsGFg0` / FB `1687756566147648` (`2027-01-05T15:17:00Z`).
+    - `roblox-e-se-seu-pai-fosse-dono-da-escola` (`9:16`): YT `aX8PUi0Yab8` / FB `1775191490603281` (`2027-01-05T21:17:00Z`).
+    - `roblox-e-se-sua-vo-jogasse-melhor-que-voce` (`9:16`): YT `WZQBR_set4U` / FB `1673609233821985` (`2027-01-06T15:17:00Z`).
+    - `papercraft-rio-que-ferve-amazonia` (`9:16`): YT `PFUuvKMapzs` / FB `2232234424038620` (`2027-01-04T21:37:00Z`).
+    - `papercraft-caverna-cristais-gigantes` (`9:16`): YT `sqpe9jgMVrM` / FB `1980500453388219` (`2027-01-05T15:37:00Z`).
+  - **Asset library:** `assets/library/catalog.json` reindexed to `772` items (+50).
+  - **Drive backup:** `5/5` new batch artifacts (`55.45 MB`) archived to Google Drive (`manifest-20270102T095015Z.json`) and deleted from Actions.
 - **In progress:** Running `validate.test.mjs` + `check-all.mjs` and auto-merging PR into `main`.
 - **Blockers & awaiting approval:** None (standing Human Owner authorization for validated PR auto-merge).
-- **Decisions taken (and rationale):** Balanced 3 Canal 1 dual-audience Mom+Kids Shorts + 2 Canal 2 dark-documentary planetary scale Shorts based on top trending 1–2 day videos (22k–56k views).
-- **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`.
-- **Files touched:** `projects/{roblox-tudo-que-a-mae-fala-acontece,roblox-mae-voltou-da-reuniao,roblox-ele-disse-nao-quero-mais-mae,curiosidade-todos-planetas-cabem-entre-terra-lua,curiosidade-e-se-planetas-sumissem-menos-terra}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
+- **Decisions taken (and rationale):** Switched Canal 2 new Shorts back to bright 3D Papercraft (`papercraft-*` slugs, `caption_preset: "papercraft"`, `contains_synthetic_media: false`) based on real YouTube Studio evidence (`1,000` views vs `7–167` on dark videos); upgraded Canal 1 Shorts to 10-scene `42–52s` `"E Se..."` family outliers with clean titles (zero `#hashtags`), extreme close-up Frame 1, and 1-word end CTA.
+- **Skills used (§2.2.1 I):** `github`, `gdrive`, `viral-hooks-engine`, `ganchos-shorts`, `shot-plan`, `ctas-shorts`, `papercraft`.
+- **Files touched:** `.agents/rules/learned-fixes.md`, `projects/{roblox-e-se-sua-mae-jogasse-no-seu-lugar,roblox-e-se-seu-pai-fosse-dono-da-escola,roblox-e-se-sua-vo-jogasse-melhor-que-voce,papercraft-rio-que-ferve-amazonia,papercraft-caverna-cristais-gigantes}/*`, `assets/library/catalog.json`, `STATE.md`, `HANDOFF.md`.
 - **Resume commands:**
   - `node --test tests/validate.test.mjs && node scripts/governance/check-all.mjs`
-- **Open risks:** None (Sat `02/01` full + Dom `03/01` full `16:9` + Mon `04/01` Canal 1 full & Canal 2 morning scheduled; next open `9:16` slots: Mon `04/01 18h37` Canal 2 & Tue `05/01` both channels).
-- **Next step:** Produce next mandatory `5/5` batch filling Mon `04/01 18h37` (Canal 2) + Tue `05/01` on both channels (plus Sun `10/01` `16:9` specials when desired).
+- **Open risks:** None (Mon `04/01` full + Tue `05/01` Canal 1 full & Canal 2 morning + Wed `06/01` Canal 1 morning scheduled; next open `9:16` slots: Tue `05/01 18h37` Canal 2 & Wed `06/01 18h17` Canal 1).
+- **Next step:** Produce next mandatory `5/5` Retention v3 batch filling Tue `05/01 18h37` (Canal 2), Wed `06/01` on both channels, and monitor 48h Studio metrics on the new Retention v3 videos.
