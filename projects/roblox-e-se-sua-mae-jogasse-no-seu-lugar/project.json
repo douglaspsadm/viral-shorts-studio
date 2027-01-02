@@ -1,0 +1,130 @@
+{
+  "title": "E Se Sua Mãe Jogasse no Seu Lugar? 😱",
+  "channel": "roblox",
+  "status": "draft",
+  "aspect": "9:16",
+  "voice": "pt-BR-AntonioNeural",
+  "voice_rate": "+12%",
+  "voice_pitch": "+6Hz",
+  "caption_style": "word_highlight",
+  "caption_preset": "roblox",
+  "trim_silence": true,
+  "auto_punch_in": true,
+  "hook_sfx": "assets/sfx/impacto_seco.mp3",
+  "transition": "smoothleft",
+  "transition_duration": 0.22,
+  "bgm": "assets/bgm/roblox_tensao_loop.mp3",
+  "transition_sfx": "assets/sfx/whoosh_suave.mp3",
+  "reference_notes": {
+    "format": "Canal 1 Roblox 9:16 — Retenção v3 (Fórmula Vida de Bloco: 10 cenas rápidas 42-48s, super close de rosto na Cena 1, tensão sobe-e-desce, título <=50 chars sem hashtags, CTA de 1 palavra)",
+    "skills_used": [
+      "youtube-trend-hunter",
+      "viral-hooks-engine",
+      "ganchos-shorts",
+      "shot-plan",
+      "ctas-shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "image": "assets/cena_01.jpg",
+      "narration": "E se a sua mãe começasse a jogar no seu lugar?",
+      "caption": "E SE SUA MÃE JOGASSE POR VOCÊ?!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, extreme close-up filling 65 percent of the frame on the expressive shocked face of a blocky mom wearing bright headphones and glasses staring intensely at a glowing colorful monitor, crisp studio lighting, no text, no watermark",
+      "motion": "snap_zoom",
+      "animate": true,
+      "motion_prompt": "Fast energetic zoom-in on the intensely focused blocky mom's face wearing glowing gaming headphones"
+    },
+    {
+      "image": "assets/cena_02.jpg",
+      "narration": "No primeiro minuto, ela nem sabe andar direito e cai no primeiro buraco do mapa!",
+      "caption": "CAIU NO PRIMEIRO BURACO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of a confused blocky mom avatar with wide comic eyes wobbling at the edge of a bright rainbow obstacle course platform as her kid facepalms beside her, vivid 3D render, no text, no watermark",
+      "motion": "pan_right",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_03.jpg",
+      "narration": "Aí você ri achando que ela vai desistir em cinco segundos...",
+      "caption": "ACHANDO QUE IA DESISTIR...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a giggling blocky boy pointing playfully at the screen while his blocky mom adjusts her glasses with a sudden determined eyebrow raise, bright sunny bedroom, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_04.jpg",
+      "narration": "Só que um jogador metido começa a rir dela no chat e chama ela de novata!",
+      "caption": "CHAMOU ELA DE NOVATA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, close-up of a smug spiky-haired blocky rival avatar wearing golden shades laughing mockingly inside a bright neon arena while pointing at the mom's avatar, crisp 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_05.jpg",
+      "narration": "Mas ele não sabia de uma coisa: mãe nunca perde uma discussão!",
+      "caption": "MÃE NUNCA PERDE!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dramatic extreme close-up on the determined blocky mom's face with glowing fiery golden sparks reflecting in her glasses as she leans forward over the colorful keyboard, vivid lighting, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": true,
+      "motion_prompt": "Dramatic energetic push-in on the determined blocky mom's face as golden sparks reflect in her glasses"
+    },
+    {
+      "image": "assets/cena_06.jpg",
+      "narration": "Ela ativa o modo turbo, pula todos os obstáculos sem errar um único passo...",
+      "caption": "ATIVOU O MODO TURBO!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, dynamic action shot of the blocky mom avatar leaping effortlessly across glowing floating neon blocks leaving a trail of bright golden stars while other players stare in shock below, vivid 3D render, no text, no watermark",
+      "motion": "pan_left",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_07.jpg",
+      "narration": "E passa pelo jogador metido bem na linha de chegada acenando com um sorriso!",
+      "caption": "PASSOU ACENANDO NA CHEGADA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, hilarious close-up of the smiling blocky mom crossing a bright checkered finish line waving politely while the stunned blocky rival drops his jaw behind her, colorful confetti, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_08.jpg",
+      "narration": "Só que agora tem um problema gigantesco pra você...",
+      "caption": "AGORA TEM UM PROBLEMA...",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, funny close-up of the blocky boy's wide panicked face looking at the wall clock while his happy blocky mom refuses to stand up from his gaming chair, bright lighting, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": false
+    },
+    {
+      "image": "assets/cena_09.jpg",
+      "narration": "Ela gostou tanto que tomou sua cadeira, virou líder do servidor e mandou você lavar a louça!",
+      "caption": "TOMOU SUA CADEIRA!",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, comedic scene of the blocky mom wearing a shiny golden crown relaxing in the colorful gaming chair holding a snack while the bewildered blocky boy walks away holding yellow dish gloves, vivid 3D render, no text, no watermark",
+      "motion": "zoom_out",
+      "animate": true,
+      "motion_prompt": "Playful pull-back showing the crowned blocky mom enjoying the gaming chair while the kid heads off with dish gloves"
+    },
+    {
+      "image": "assets/cena_10.jpg",
+      "narration": "Comenta MÃE se a sua faria exatamente igual!",
+      "caption": "COMENTA MÃE! 👇",
+      "visual_prompt": "Vertical 9:16, vibrant 3D blocky Roblox game aesthetic, colorful plastic toy-like avatars, joyful extreme close-up of the laughing blocky mom wearing a golden crown and glowing headphones winking playfully at the camera, vibrant 3D render, no text, no watermark",
+      "motion": "zoom_in",
+      "animate": false
+    }
+  ],
+  "youtube": {
+    "title": "E Se Sua Mãe Jogasse no Seu Lugar? 😱",
+    "description": "Ela começou sem saber andar no mapa... mas quando riram dela, ela virou a melhor jogadora do servidor e ainda tomou a cadeira gamer! 😂👑\n\nComenta MÃE aqui embaixo se a sua faria exatamente igual! 👇\n\n#roblox #historiasderoblox #mae #familia #comedia #shorts",
+    "tags": [
+      "roblox",
+      "historias de roblox",
+      "animacao roblox",
+      "mae jogando",
+      "e se sua mae",
+      "familia",
+      "comedia",
+      "shorts"
+    ],
+    "category_id": "20",
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
