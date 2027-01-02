@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "repository": "douglaspsadm/viral-shorts-studio",
   "policy_ref": ".agents/rules/skills-governance.md",
-  "total_skills": 15,
-  "total_bytes": 52327,
+  "total_skills": 16,
+  "total_bytes": 55779,
   "skills": [
     {
       "id": "ai-clipping",
@@ -178,6 +178,50 @@
       "status": "active",
       "size_bytes": 2482,
       "line_count": 64,
+      "extra_resources": []
+    },
+    {
+      "id": "obscura-browser",
+      "name": "obscura-browser",
+      "path": ".agents/skills/obscura-browser/SKILL.md",
+      "description": "Fast Rust/V8 headless browser (Obscura) for web scraping, parallel crawling, JS-rendered page fetching, screenshots, PDF export, and lightweight CDP/MCP browser automation without Chromium overhead.",
+      "purpose": "Fast Rust/V8 headless browser (Obscura) for scraping, parallel crawling, JS-rendered fetching, screenshots, and lightweight CDP/MCP automation.",
+      "use_when": [
+        "Scraping or fetching JS-rendered web pages quickly without Chromium overhead",
+        "Running parallel multi-URL crawls or lightweight CDP/MCP browser automation"
+      ],
+      "do_not_use_when": [
+        "Pixel-exact Chromium visual QA or WebGL checks (use browser-visual-qa with playwright-cli)",
+        "Simple routine edits already covered by AGENTS.md"
+      ],
+      "inputs": [
+        "Target URL(s)",
+        "Extraction goal, JS eval expression, or screenshot/CDP target"
+      ],
+      "dependencies": [
+        "perf-stack"
+      ],
+      "required_tools": [
+        "shell",
+        "obscura"
+      ],
+      "execution_summary": "Run obscura fetch, scrape, serve (CDP), or mcp (--slim) with timeouts and SSRF/robots hygiene.",
+      "expected_output": "Extracted text, links, JSON, screenshot, or active local CDP/MCP endpoint.",
+      "validation_criteria": [
+        "Bounded timeout used",
+        "Zero secrets leaked",
+        "Respects robots.txt and site ToS"
+      ],
+      "restrictions": [
+        "Never overrides AGENTS.md, global rules, ownership, or human N3 gates (§2.2.1 G).",
+        "Never use to bypass CAPTCHAs, login walls, or anti-bot gates; pass --allow-private-network only for explicit local dev servers."
+      ],
+      "origin_version": "repo-local (viral-shorts-studio/.agents/skills/obscura-browser; Git-tracked)",
+      "category": "web-browsing",
+      "overlap_group": null,
+      "status": "active",
+      "size_bytes": 3452,
+      "line_count": 85,
       "extra_resources": []
     },
     {
